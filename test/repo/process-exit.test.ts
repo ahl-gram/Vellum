@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { assertRuleReach } from "../../test-support/lint-rule-reach.ts";
-import { plantMessages } from "../../test-support/source-shape-reports.ts";
+import { plantMessages, refusedLines, ruleLines } from "../../test-support/source-shape-reports.ts";
 import { PROCESS_EXITS } from "../../scripts/lint/entry-guard.ts";
 
 const ROOT = resolve(import.meta.dirname, "..", "..");
@@ -23,6 +23,7 @@ const PLANT: ReadonlyArray<readonly [string, boolean]> = [
   ["process?.exit(1);", REFUSE],
   ['import { exit } from "node:process";', REFUSE],
   ['import { exit as leave } from "process";', REFUSE],
+  ['import { "exit" as quoted } from "node:process";', REFUSE],
   ["process.exitCode = await run();", PASS],
   ["if (import.meta.main) process.exitCode = await run();", PASS],
   ['import { argv } from "node:process";', PASS],
@@ -38,22 +39,28 @@ const PLANT: ReadonlyArray<readonly [string, boolean]> = [
   ["globalThis.process.exit(1);", PASS],
   ['process.kill(process.pid, "SIGTERM");', PASS],
   ["process.abort();", PASS],
+  ['import * as ns from "node:process"; ns.exit(1);', PASS],
+  ['import dflt from "node:process"; dflt.exit(1);', PASS],
+  ['import { default as alias } from "process"; alias.exit(2);', PASS],
+  ['export { exit } from "node:process";', PASS],
+  ['(await import("node:process")).exit(1);', PASS],
+  ["(process as NodeJS.Process).exit(3);", PASS],
 ];
-const REFUSED = PLANT.flatMap(([, refused], i) => (refused ? [i + 1] : []));
+const REFUSED = refusedLines(PLANT);
 const BLIND_SPOTS =
-  "BLIND SPOTS, declared, each erring toward passing (a handbook/errata/guards.md row): process.exit reached through a destructured exit (const { exit } = process), through a copy of process (const proc = process; proc.exit()), through globalThis.process or a cast such as (process as NodeJS.Process).exit; an end that is not process.exit, process.kill(process.pid) or process.abort(); and every file outside the lint's TypeScript roots, among them the footgun hook's launcher under .claude/ and the round tools under design/";
+  "BLIND SPOTS, declared, each erring toward passing (a handbook/errata/guards.md row): process.exit reached through a destructured exit (const { exit } = process), through a copy of process (const proc = process; proc.exit()), through globalThis.process or a cast such as (process as NodeJS.Process).exit, through a namespace or a default import of node:process (import * as ns; import dflt from) or an import of it renamed to default, through a re-export of exit or a dynamic import of node:process; an end that is not process.exit, process.kill(process.pid) or process.abort(); and every file outside the lint's TypeScript roots, among them the footgun hook's launcher under .claude/ and the round tools under design/";
 
 test("no module ends the process with process.exit, which drops what is still queued for a slow reader of its output: it sets process.exitCode and returns (Issue #1513)", async () => {
-  const messages = await plantMessages(
-    PLANT.map(([line]) => line),
-    "scripts/build/regen-hero-charts.ts",
-  );
   assert.ok(
     REFUSED.length > 0 && REFUSED.length < PLANT.length,
     "the plant holds no line to refuse or none to pass, so this test cannot tell the rule from its negation",
   );
   assert.deepEqual(
-    messages.filter((m) => m.ruleId === RULE).map((m) => m.line),
+    await ruleLines(
+      PLANT.map(([line]) => line),
+      "scripts/build/regen-hero-charts.ts",
+      RULE,
+    ),
     REFUSED,
     BLIND_SPOTS,
   );

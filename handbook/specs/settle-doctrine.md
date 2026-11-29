@@ -707,7 +707,7 @@ section points there rather than restating it.
   unawaited promise `rm` is cut off by an exit. An ad-hoc script driving the harness ends the same
   way the runner does: `cleanup()`, then `process.exitCode` set and the script returned, never
   `process.exit`, which drops what is still queued for a slow reader of its output
-  (`vellum/no-process-exit` in `scripts/lint/entry-guard.ts` refuses it in tracked code); async
+  (`vellum/no-process-exit` in `scripts/lint/entry-guard.ts` refuses it in the lint's TypeScript roots, which `design/` is not); async
   teardown added to one is awaited before it returns. A killed run leaves its profile and often its
   browser, and that debt is not paid by a failure: it starves the machine, and the symptom is a lane
   that STALLS rather than fails, its log going quiet with the process alive and no red check to read.
