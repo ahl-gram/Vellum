@@ -17,6 +17,8 @@ import { pr36Faults } from "../../test-support/built-reads/print-room.ts";
 import {
   anchorFaults,
   chartFaults,
+  chartTitleFaults,
+  chartTitlePrintFaults,
   datelineFaults,
   entryCountFaults,
   indexCountFaults,
@@ -147,6 +149,22 @@ test("BP-P7 the chart of lessons stands at the head of the Primer's sheet, befor
     steps: s.ladder.lessons.flatMap((l) => l.steps.map((st) => st.id)),
   }));
   assert.deepEqual(chartFaults(documentOf(page("/primer/")), taught), []);
+});
+
+test("BP-P8 the chart of lessons opens on its title, a heading over its drawing in the ruled words, and the drawing carries no title of its own (Alex, 2026-11-28, Issue #1258 comment 7249018551, ruling 10; the words, Issue #1155 comment 7136681098, Q7)", () => {
+  assert.deepEqual(chartTitleFaults(documentOf(page("/primer/")), "A Chart of the Lessons"), []);
+});
+
+test("BP-P9 on paper the chart's title stays with its chart: the built sheet's print block keeps .col-title from a break after it (the print finding of the pull request 1509 plate read and cold review; the orchestrator's amendment under ruling 10, Issue #1258)", () => {
+  assert.deepEqual(chartTitlePrintFaults(served("shared/chart-of-lessons.css")), []);
+  const inert = "@media print { .col-head .col-title { break-after: auto; /* break-after: avoid; */ } }";
+  assert.equal(chartTitlePrintFaults(inert).length, 1, "a declaration held only in a comment is not a live one");
+  const live = "@media print { .col-head .col-title { break-after: avoid; } }";
+  assert.deepEqual(
+    chartTitlePrintFaults(live),
+    [],
+    "the fixture's live form reads as held, so the inert one's fault is the comment's",
+  );
 });
 
 test("BP-T1 every page whose room the Primer teaches carries one press on its own line straight after the head cluster's trail, opening that room on the Primer, and no other page carries one (Issue #1155 ruling 2 and N4; Issue #1254)", () => {

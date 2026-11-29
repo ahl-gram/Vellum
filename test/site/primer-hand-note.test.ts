@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { parseHTML } from "linkedom";
 import { EXPLORER } from "../../src/site/shared/primer/explorer.ts";
+import { DOG_EAR } from "../../src/site/shared/primer/explorer-sheet.ts";
 import { handSpot, noteWidth, ringBox, ringTargets } from "../../src/site/shared/primer/hand-geometry.ts";
 import { buildNote, markDone } from "../../src/site/shared/primer/hand-note.ts";
 import { stepAddress } from "../../src/site/shared/primer/hand-steps.ts";
@@ -47,8 +48,55 @@ test("PK11 ringBox wraps the standing boxes grown by six pixels, handSpot stands
   );
   assert.deepEqual(
     ringTargets(stepOf("explorer-dog-ear"), () => true),
-    [],
+    [DOG_EAR],
   );
+  const two: HandStep = {
+    ...prospect,
+    words: [],
+    first: [
+      { kind: "click", css: "#a" },
+      { kind: "click", css: "#b" },
+    ],
+  };
+  assert.deepEqual(
+    ringTargets(two, () => true),
+    ["#a"],
+    "of two standing opening acts, the first",
+  );
+});
+
+test("PK36 a step whose opening act waits for a control rings it once it shows and only then, the turned-up corner on both corner steps, and a wait after another act is never ringed, so the Print Room's ring steps away from its thumbnails while the atlas binds again (Issue #1258 ruling 6)", () => {
+  const opening = STEPS.filter((s) => s.first[0]?.kind === "wait");
+  assert.deepEqual(
+    opening.map((s) => s.id),
+    ["explorer-dog-ear", "explorer-portfolio-turn-down"],
+  );
+  for (const s of opening) {
+    const waited = s.first[0]!.css;
+    assert.equal(waited, DOG_EAR, s.id);
+    assert.deepEqual(
+      ringTargets(s, (c) => c === waited),
+      [waited],
+      `${s.id}: the corner has shown`,
+    );
+    assert.deepEqual(
+      ringTargets(s, () => false),
+      [],
+      `${s.id}: the corner has not shown`,
+    );
+  }
+  for (const id of ["print-room-turn", "print-room-keep"]) {
+    const step = stepOf(id);
+    assert.ok(
+      step.first.some((a, i) => i > 0 && a.kind === "wait"),
+      `${id} waits after another act`,
+    );
+    assert.deepEqual(
+      ringTargets(step, (c) => !["#pr-bind", "#pr-print", "#pr-download"].includes(c)),
+      [],
+      `${id}: Bind, Print and Download greyed, the earlier atlas's thumbnails standing`,
+    );
+  }
 });
 
 test("PK12 the note carries the step: where it comes from, its lesson and place, its sentence with chips, the road back to its own step and the road on", () => {

@@ -141,14 +141,23 @@
   text-anchor: middle;
   fill: var(--ink-brown);
 }
-.col-paper .col-title {
+.col-head .col-title {
+  column-span: none;
+  margin: 0 0 0.75rem;
+  padding: 0;
+  border: 0;
   font-family: var(--font-display);
-  font-size: 13.44px;
-  letter-spacing: 0.11em;
-  fill: var(--ink-dark);
+  font-weight: 400;
+  font-size: 1.06rem;
+  letter-spacing: 0.09em;
+  line-height: 1.2;
+  color: var(--ink-dark);
 }
 @media print {
   .col-paper :is(.col-open, .col-next) {
     display: none;
+  }
+  .col-head .col-title {
+    break-after: avoid;
   }
 }

@@ -112,7 +112,7 @@ const CHART_ROOMS: ChartRoom[] = [
   { id: "a", route: "/explorer/", lessons: [{ steps: [{ id: "a1" }, { id: "a2", only: "touch" }] }] },
   { id: "b", route: "/prospect/", lessons: [{ steps: [{ id: "b1" }] }, { steps: [{ id: "b2" }] }] },
 ];
-const CHART = chartOfLessonsSvg(chartOfLessons(CHART_ROOMS), "t");
+const CHART = chartOfLessonsSvg(chartOfLessons(CHART_ROOMS));
 
 function chartBound(sealed: string, press?: string) {
   const { document, Event, error: bindError } = load(CHART, "", sealed);
