@@ -92,6 +92,7 @@ export type SealWhen = "never" | "arrival" | "use" | "outcome";
 
 export function sealWhen(step: HandStep, device: Device): SealWhen {
   if (!applies(step.only ?? undefined, device)) return "never";
+  if (step.kind === "commission" && step.then !== null) return "outcome";
   if (step.kind !== null || (step.do.length > 0 && step.then === null)) return "use";
   return step.then === null ? "arrival" : "outcome";
 }

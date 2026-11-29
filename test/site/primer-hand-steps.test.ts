@@ -76,7 +76,7 @@ test("PK5 handSteps places every step once in ladder order, with its lesson, its
   assert.deepEqual(JSON.parse(JSON.stringify(STEPS)), STEPS);
 });
 
-test("PK6 sealWhen: a device step that cannot apply never, a step with nothing to see on arrival, a play step, a commission and a step with an act and no outcome on use, any other step on its outcome", () => {
+test("PK6 sealWhen: a device step that cannot apply never, a step with nothing to see on arrival, a play step, a commission with no outcome and a step with an act and no outcome on use, any other step on its outcome", () => {
   const hand = stepOf("explorer-in-hand");
   assert.equal(sealWhen(hand, { touch: false, motion: true }), "never");
   assert.equal(sealWhen(hand, { touch: true, motion: true }), "arrival");
@@ -93,7 +93,7 @@ test("PK6 sealWhen: a device step that cannot apply never, a step with nothing t
     "a touch step on a touch device with motion off",
   );
   assert.equal(sealWhen(stepOf("explorer-to-print"), DESK), "arrival");
-  for (const id of ["explorer-dice", "explorer-enter", "explorer-theme", "explorer-commission"])
+  for (const id of ["explorer-dice", "explorer-enter", "explorer-theme", "writing-room-commission"])
     assert.equal(sealWhen(stepOf(id), DESK), "use", id);
   for (const id of ["explorer-islands", "explorer-sea-level"]) assert.equal(sealWhen(stepOf(id), DESK), "outcome", id);
 });
@@ -137,11 +137,7 @@ test("PK7 useWatches maps each act to the event a reader's use sends", () => {
     ],
   );
   assert.deepEqual(useWatches(stepOf("explorer-survey")), [{ event: "click", css: "#ages" }]);
-  assert.deepEqual(useWatches(stepOf("explorer-commission")), [
-    { event: "change", css: "#type" },
-    { event: "change", css: "#band" },
-    { event: "change", css: "#style" },
-  ]);
+  assert.deepEqual(useWatches(stepOf("writing-room-commission")), [{ event: "change", css: "#wr-line" }]);
 });
 
 test("PK20 the Reading Room's steps are used as M3 rules: Play at its press, the pace at 2× or 4×, the ages at a change of its bar, and the read step at the dice, Enter in the seed box or Read; the Journal and the road are sealed on arrival (Issue #1253 pull request 3)", () => {
