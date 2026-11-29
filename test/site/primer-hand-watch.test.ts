@@ -1,7 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { parseHTML } from "linkedom";
-import { outcomeDone, watchUse, type OutcomeRead } from "../../src/site/shared/primer/hand-watch.ts";
+import { sealWhen } from "../../src/site/shared/primer/hand-steps.ts";
+import { outcomeDone, readOutcome, watchUse, type OutcomeRead } from "../../src/site/shared/primer/hand-watch.ts";
 import { stepOf } from "../../test-support/hand-steps.ts";
 
 const read = (got: string | null, ok = true, state: OutcomeRead["state"] = "reachable"): OutcomeRead => ({
@@ -97,4 +98,50 @@ test("PK19 watchUse counts a form sent from inside it as a press of the press it
   stopped.stop();
   stopped.fire("#wr-form", "submit");
   assert.equal(stopped.calls(), 0, "after stop");
+});
+
+const DESK = { touch: false, motion: true };
+const PLAIN_42 = { "data-vellum-map-type": "island", "data-vellum-band": "temperate", "data-vellum-style": "antique" };
+const MADE = {
+  "data-vellum-map-type": "archipelago",
+  "data-vellum-band": "polar",
+  "data-vellum-style": "nautical",
+  "data-vellum-isle-size": "varied",
+  "data-vellum-islands": "38",
+};
+const SHORT: Readonly<Record<string, Readonly<Record<string, string>>>> = {
+  "data-vellum-map-type": { ...MADE, "data-vellum-map-type": "island" },
+  "data-vellum-band": { ...MADE, "data-vellum-band": "temperate" },
+  "data-vellum-style": { ...MADE, "data-vellum-style": "antique" },
+  "data-vellum-isle-size": { ...MADE, "data-vellum-isle-size": "equal" },
+};
+const chartOf = (attrs: Readonly<Record<string, string>>): Document =>
+  parseHTML(
+    `<!doctype html><html><body><div id="map"><svg ${Object.entries(attrs)
+      .map(([k, v]) => `${k}="${v}"`)
+      .join(" ")}></svg></div></body></html>`,
+  ).document;
+const withStyle = (body: () => void): void => {
+  const g = globalThis as Record<string, unknown>;
+  const had = "getComputedStyle" in g;
+  const saved = g.getComputedStyle;
+  g.getComputedStyle = () => ({ display: "block", visibility: "visible", clipPath: "" });
+  try {
+    body();
+  } finally {
+    if (had) g.getComputedStyle = saved;
+    else delete g.getComputedStyle;
+  }
+};
+
+test("PK33 the Explorer's commission is sealed by its outcome once the chart shows a polar archipelago of every size in the nautical style, whatever its island count, and not while any of the four is missing (Issue #1258 ruling 7)", () => {
+  const step = stepOf("explorer-commission");
+  assert.equal(sealWhen(step, DESK), "outcome");
+  const then = step.then ?? [];
+  withStyle(() => {
+    const arrival = readOutcome(chartOf(PLAIN_42), then);
+    assert.equal(outcomeDone(arrival, readOutcome(chartOf(MADE), then)), true, "the four, at 38 islands");
+    for (const [attr, short] of Object.entries(SHORT))
+      assert.equal(outcomeDone(arrival, readOutcome(chartOf(short), then)), false, `short of ${attr}`);
+  });
 });
