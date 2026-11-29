@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { bindChartDrawer } from "../../src/site/explorer/chart-drawer-bind.ts";
 import { tabLine } from "../../src/site/explorer/chart-drawer.ts";
 import { TABLE_CAP, type TableItem } from "../../src/site/shared/table-address.ts";
+import { drawer } from "../../test-support/chart-drawer-harness.ts";
 import { El, installShim } from "../../test-support/element-shim.ts";
 import { PORTFOLIO_ROUTE } from "../../scripts/build/generate-discovery.ts";
 import { surveyAt } from "../../test-support/table-address-fixtures.ts";
@@ -14,43 +14,6 @@ installShim();
 const fill = (n: number): TableItem[] => Array.from({ length: n }, (_, i) => surveyAt(i));
 const SVG = '<svg xmlns="http://www.w3.org/2000/svg"></svg>';
 
-function drawer(
-  opts: { onScreen?: boolean; drawThumb?: (item: TableItem) => Promise<{ url: string; title: string } | null> } = {},
-) {
-  const el = (tag: string) => new El(tag);
-  const cuttings = el("ol");
-  cuttings.rect =
-    opts.onScreen === false
-      ? { left: 0, top: 0, right: 0, bottom: 0 }
-      : { left: 251, top: 567, right: 1077, bottom: 785 };
-  const root = el("div");
-  root.rect =
-    opts.onScreen === false
-      ? { left: 0, top: 0, right: 0, bottom: 0 }
-      : { left: 0, top: 552, right: 1280, bottom: 800 };
-  const said: string[] = [];
-  const changes: number[] = [];
-  const els = {
-    root,
-    tab: el("button"),
-    shut: el("button"),
-    count: el("p"),
-    cuttings,
-    full: el("p"),
-    road: el("button"),
-  };
-  const deps = {
-    say: (line: string) => {
-      said.push(line);
-    },
-    onChange: (items: ReadonlyArray<TableItem>) => {
-      changes.push(items.length);
-    },
-    ...(opts.drawThumb ? { drawThumb: opts.drawThumb } : {}),
-  };
-  const table = bindChartDrawer(els as unknown as Parameters<typeof bindChartDrawer>[0], deps);
-  return { table, els, said, changes, cuttings };
-}
 const lis = (cuttings: El): El[] => cuttings.children;
 type Drawn = { url: string; title: string } | null;
 function thumbs() {

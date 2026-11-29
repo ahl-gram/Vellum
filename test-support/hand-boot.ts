@@ -73,3 +73,14 @@ export function placeAt(document: Document, css: string, r: DOMRect): void {
   assert.ok(el !== null, css);
   el.getBoundingClientRect = () => r;
 }
+
+export function press(
+  b: Pick<ReturnType<typeof booted>, "document" | "Event">,
+  css: string,
+  init: Record<string, unknown> = {},
+): Event {
+  const e = new b.Event("click", { bubbles: true, cancelable: true });
+  for (const [k, v] of Object.entries(init)) Object.defineProperty(e, k, { value: v });
+  b.document.querySelector(css)?.dispatchEvent(e);
+  return e;
+}

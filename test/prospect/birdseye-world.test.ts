@@ -13,7 +13,7 @@ import type { Box, TownItem } from "../../src/prospect/birdseye/types.ts";
 import type { Pt } from "../../src/prospect/geometry.ts";
 import { SAMPLE_STEP, SY } from "../../src/prospect/birdseye/window.ts";
 import { COAST_WIDTH } from "../../src/prospect/dress/birdseye-land.ts";
-import { KEY_ENTRIES, planKey, withinKey, type KeyDraft } from "../../src/prospect/birdseye/names.ts";
+import { KEY_ENTRIES, gateTown, planKey, withinKey, type KeyDraft } from "../../src/prospect/birdseye/names.ts";
 import { firstTownsByRoad } from "../../test-support/road-walk.ts";
 import { worldFor } from "../../test-support/seed-worlds.ts";
 
@@ -87,25 +87,62 @@ const townsBeyondEachGate = (p: ReturnType<typeof places>[number]): Array<Set<nu
   });
 };
 
-test("a gate is named for the first town its road reaches", () => {
+test("a gate is named for the first town its road reaches, and the key names each such town once", () => {
   let entries = 0;
+  let merged = 0;
   for (const seed of SEEDS) {
     for (const p of places(seed)) {
       if (eraFor(p.input, p.year) !== "standing" || planTown(p.w, p.index).wall === null) continue;
-      const named = bird(p).key.filter((k) => k.label.endsWith(" Gate"));
-      const gated = townsBeyondEachGate(p).filter((r) => r.size > 0);
+      const named = bird(p)
+        .key.filter((k) => / Gates?$/.test(k.label))
+        .map((k) => k.label.replace(/ Gates$/, " Gate"));
+      const gated = townsBeyondEachGate(p)
+        .filter((r) => r.size > 0)
+        .map((r) => [...r].map((t) => `The ${p.w.settlements[t]!.name} Gate`));
       const where = `seed ${seed} index ${p.index}`;
-      assert.ok(named.length <= gated.length, `${where}: more gate entries than gates that reach a town`);
+      assert.equal(new Set(named).size, named.length, `${where}: the key names a gate's town on two lines`);
       entries += named.length;
-      const labels = named.map((k, i) => ({
-        label: k.label,
-        towns: [...gated[i]!].map((t) => `The ${p.w.settlements[t]!.name} Gate`),
-      }));
-      for (const { label, towns } of labels)
-        assert.ok(towns.includes(label), `${where}: ${label} is not among ${towns.join(", ")}`);
+      let k = 0;
+      for (const towns of gated) {
+        if (k < named.length && towns.includes(named[k]!)) k++;
+        else if (towns.some((t) => named.slice(0, k).includes(t))) merged++;
+        else
+          assert.ok(
+            k === named.length,
+            `${where}: a gate before ${named[k]} is left out, and no line above names its town`,
+          );
+      }
+      assert.equal(k, named.length, `${where}: ${named[k]} is not among the towns its gates reach, in order`);
     }
   }
   assert.ok(entries >= 10, `the three seeds name at least ten gates (${entries})`);
+  assert.ok(merged >= 1, `the three seeds hold a gate whose town a line above names (${merged})`);
+});
+
+test("gates whose roads reach one town share one line of the key, reading Gates, at the first of them", () => {
+  const pen = places(1).find((p) => p.index === 6)!;
+  assert.equal(pen.input.kind, "town", "seed 1 index 6 is a town");
+  const plan = planTown(pen.w, pen.index);
+  const distinct = plan.gates.filter((g, i) => !plan.gates.slice(0, i).some((h) => sq(h.at, g.at) < 0.25 * 0.25));
+  assert.deepEqual(
+    distinct.map((g) => {
+      const t = gateTown(pen.w, plan, g);
+      return t === null ? null : pen.w.settlements[t]!.name;
+    }),
+    ["Mectlan", "Tzi", "Mectlan"],
+    "Pen's first and third gates lead to Mectlan, its second to Tzi",
+  );
+  const around = plateSurroundings(pen.w, pen.index, pen.year);
+  assert.deepEqual(
+    planKey(pen.w, plan, "town", around.seaName, around.riverName)
+      .filter((d) => d.of === "gate")
+      .map((d) => ({ label: d.label, at: d.at })),
+    [
+      { label: "The Mectlan Gates", at: distinct[0]!.at },
+      { label: "The Tzi Gate", at: distinct[1]!.at },
+    ],
+    "Pen's key names Mectlan once, as Gates, at its first gate, then Tzi",
+  );
 });
 
 const meets = (a: Box, b: Box): boolean =>

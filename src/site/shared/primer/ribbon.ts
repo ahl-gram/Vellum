@@ -17,6 +17,7 @@ export const RIBBON: Ladder = {
       steps: [
         {
           id: "ribbon-enter",
+          leaves: "#place-card .pc-ribbon",
           act: `In the Explorer, click a town and press {${ROAD_ON_CARD}}.`,
           see: "The road from that town is unrolled strip by strip, each one inked in after the last. With motion turned off, it is all there at once.",
           at: EXPLORER_AT,
@@ -54,6 +55,7 @@ export const RIBBON: Ladder = {
         },
         {
           id: "ribbon-pill",
+          leaves: "#rb-itinerary .row-prospect",
           act: "Press {prospect} on a town's row.",
           see: "That town's prospect opens.",
           at: AT,
@@ -61,6 +63,7 @@ export const RIBBON: Ladder = {
         },
         {
           id: "ribbon-end",
+          leaves: "#rb-prospect-link",
           act: `Press {See Homaitani in ${roomOf("/prospect/")}}, the road out to the road's end.`,
           see: "The Prospect of the town the road is bound for.",
           at: AT,

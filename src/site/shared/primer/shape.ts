@@ -25,7 +25,7 @@ export type Act =
   | { readonly kind: "repeat"; readonly css: string; readonly until: string }
   | { readonly kind: "wait"; readonly css: string };
 
-// words are the controls the sentence marks in braces and relies those it leans on unmarked; first is done before either is read, do is the step itself, then is what shows once it is done, and only marks a step for a tablet or for motion; picture is the address, in the shared grammar and naming its style, legend, arms and beasts, of the chart once the step is done, which the build draws for its picture.
+// words are the controls the sentence marks in braces and relies those it leans on unmarked; first is done before either is read, do is the step itself, then is what shows once it is done, and only marks a step for a tablet or for motion; picture is the address, in the shared grammar and naming its style, legend, arms and beasts, of the chart once the step is done, which the build draws for its picture; leaves is the press that takes the reader to another room, which carries the step there.
 export interface Step {
   readonly id: string;
   readonly act: string;
@@ -39,6 +39,7 @@ export interface Step {
   readonly picture?: string;
   readonly kind?: "play" | "commission";
   readonly only?: "touch" | "motion";
+  readonly leaves?: string;
 }
 
 export interface Lesson {

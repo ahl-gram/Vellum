@@ -5,7 +5,7 @@ import { keyOf, pressPoint } from "./primer-judge.ts";
 import { AIM, CHOSEN, FIELD, FIRST_ENTRY, FOCUS, PICK_OPTION, PRESENT, SET_VALUE } from "./primer-reads.ts";
 import type { PrimerKit } from "./primer-walk.ts";
 
-const press = async (k: PrimerKit, act: Extract<Act, { kind: "click" }>): Promise<void> => {
+export const press = async (k: PrimerKit, act: Extract<Act, { kind: "click" }>): Promise<void> => {
   const aim = await k.evaluate(AIM(act.css, act.nth ?? 0));
   if (aim === null || aim.box.w === 0 || aim.box.h === 0) throw new Error(`${act.css} has no box to press`);
   const p = pressPoint(aim.box, aim.clip, act.at);
