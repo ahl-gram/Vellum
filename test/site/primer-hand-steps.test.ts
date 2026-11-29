@@ -111,7 +111,7 @@ test("PK32 every step the room seals by its outcome names in its sentence each v
     s.do.flatMap((a) =>
       a.kind === "set" ? [a.value] : a.kind === "choose" ? [a.option] : a.kind === "pick" ? [a.text] : [],
     );
-  for (const id of ["explorer-draw", "explorer-climate", "print-room-style"])
+  for (const id of ["explorer-draw", "explorer-climate", "explorer-shape"])
     assert.ok(
       swept.some((s) => s.id === id && valuesOf(s).length > 0),
       `the sweep reads ${id}, which sets, chooses or picks a value`,
