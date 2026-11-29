@@ -39,6 +39,7 @@ export const READING_ROOM: Ladder = {
           at: AT,
           words: [aria(".rf-range", "The ages")],
           do: [set(".rf-range", "912")],
+          kind: "play",
         },
         {
           id: "reading-room-journal",
