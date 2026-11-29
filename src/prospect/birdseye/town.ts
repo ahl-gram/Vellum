@@ -7,7 +7,7 @@ import type { PlanPoint, TownPlan } from "../town-plan/types.ts";
 import { chaikin, dist, insideRing, nearestOnPolyline, simplify, unit } from "../town-plan/geom.ts";
 import { boundaryRings, components, lattice, maskOf } from "../town-plan/lattice.ts";
 import type { BirdseyeKind, BirdseyeTown, BirdseyeWindow, TownItem } from "./types.ts";
-import { leanHouses } from "./houses.ts";
+import { planHouses } from "./houses.ts";
 import { SX, SY, projector } from "./window.ts";
 
 export function townGround(world: World, centre: PlanPoint, wall: ReadonlyArray<PlanPoint>): PlanPoint[][] {
@@ -65,7 +65,7 @@ export function townLayer(
   if (era === "before-founding") return null;
   const to = projector(world, w);
   const standing = era === "standing";
-  const lean = leanHouses(plan, kind);
+  const lean = planHouses(plan, kind, "lean");
   const pick = createRng(plan.seed).fork(`spike-ruin:${plan.index}`);
   const drafts: Draft[] = [];
   lean.forEach((lh, at) => {

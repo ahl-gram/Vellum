@@ -389,7 +389,10 @@ it against the dot rather than assuming they agree.
 wall or outline on the shore, so a harbour place can have none (Issue #793's cold review, comment
 7200399716 on Issue #755); the bird's-eye stands ships only round that landmark (`harbourOf` in
 `src/prospect/birdseye/harbour.ts`), and a surface that draws a harbour reads the landmark, never the
-world's `harbor` flag.
+world's `harbor` flag. The view from the rise is an exception: it draws its town from the plan and its
+quay, mole, jetty, boats and ships by the flag (`composeSeaFront` in `src/prospect/foreground.ts`,
+through `composeProspect`), as Issue #793's ruled skyline drew it (Issue #1521), so a harbour place with
+no quay keeps them from the rise.
 
 **A ribbon event can sit at a road's exact end**, past the arrival waypoint, where a half-open strip
 filter drops it, a border whose realm the arrival town stands in included. `stripFor` in
