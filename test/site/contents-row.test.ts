@@ -145,6 +145,7 @@ function checkProspectKey(writeNote: ProspectWrite): void {
     epithet: "the capital",
     founded: 402,
     year: 1059,
+    hamlet: null,
   };
   writeNote(pf as unknown as Parameters<typeof writeNote>[0], plate as unknown as Parameters<typeof writeNote>[1]);
   assert.deepEqual(key.children.map(serialize), [

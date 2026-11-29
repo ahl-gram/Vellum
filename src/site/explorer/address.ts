@@ -1,5 +1,7 @@
 // The Issue #192 address grammar, pure and DOM-free. Ratified vocabulary (the 2026-07-26 comment on Issue #192): a bare `survey` flag or `year=N`, never both and no sentinel year; `survey=<t>` is reserved for mid-sweep addresses and deliberately not built.
 import { parseYear } from "../shared/year.ts";
+import type { PlateTarget } from "../../render/place-manifest.ts";
+import type { HamletPlace } from "../../society/hamlets.ts";
 
 export type Live = { kind: "survey" } | { kind: "year"; year: number };
 
@@ -27,9 +29,28 @@ export function forwardTarget(hash: string): string | null {
   return live?.kind === "year" ? "/reading-room/#" + raw : null;
 }
 
-export function prospectTarget(hash: string, idx: number): string {
+export function prospectTarget(hash: string, target: PlateTarget): string {
   const raw = hash.startsWith("#") ? hash.slice(1) : hash;
-  return "/prospect/#" + (raw ? raw + "&" : "") + "i=" + idx;
+  const keys =
+    target.kind === "settlement"
+      ? `i=${target.index}`
+      : hamletPairs(target.hamlet)
+          .map(([k, v]) => `${k}=${v}`)
+          .join("&");
+  return "/prospect/#" + (raw ? raw + "&" : "") + keys;
+}
+
+export function readHamletPlace(get: (key: string) => string | null | undefined): HamletPlace | null {
+  const ix = seedFromHash(get("hx") ?? null);
+  const iy = seedFromHash(get("hy") ?? null);
+  return ix === null || iy === null ? null : { ix, iy, sea: false, river: false };
+}
+
+export function hamletPairs(p: HamletPlace): ReadonlyArray<readonly [string, string]> {
+  return [
+    ["hx", String(p.ix)],
+    ["hy", String(p.iy)],
+  ];
 }
 
 export function ribbonTarget(hash: string, idx: number): string {

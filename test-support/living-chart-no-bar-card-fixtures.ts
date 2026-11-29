@@ -1,5 +1,6 @@
 // Issue #522 Sub 4: the card's filing press, injected on the same terms as the prospect link.
 // The shim's querySelector answers null by design, so showing a card needs the .pc-inner stub place-card-clamp.test.ts already uses.
+import type { PlateTarget } from "../src/render/place-manifest.ts";
 export const armShow = async (mount: { children: unknown[] }) => {
   const { walk } = await import("./element-shim.ts");
   const overlay = (mount.children as ReturnType<typeof walk>).find((c) => c.classList.contains("place-overlay"))!;
@@ -18,16 +19,18 @@ export const armShow = async (mount: { children: unknown[] }) => {
 };
 
 export const layHost = (over: { refuses?: boolean } = {}) => {
-  const laid: number[] = [];
+  const laid: PlateTarget[] = [];
   return {
     laid,
     dep: {
-      state: (idx: number) => ({
-        label: over.refuses ? "No room on the table" : `lay ${idx}`,
+      state: (t: PlateTarget) => ({
+        label: over.refuses
+          ? "No room on the table"
+          : `lay ${t.kind === "settlement" ? t.index : `${t.hamlet.ix}.${t.hamlet.iy}`}`,
         refuses: !!over.refuses,
       }),
-      lay: (idx: number) => {
-        laid.push(idx);
+      lay: (t: PlateTarget) => {
+        laid.push(t);
       },
     },
   };

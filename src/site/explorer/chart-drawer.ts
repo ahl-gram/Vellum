@@ -17,6 +17,7 @@ import { prospectTitle } from "../prospect/note-lines.ts";
 import type { WorldRecipe } from "../../world/types.ts";
 import type { RenderOptions } from "../../render/map-renderer.ts";
 import type { StyleName } from "../../render/style.ts";
+import type { PlateTarget } from "../../render/place-manifest.ts";
 import type { ProspectJob, RegionJob, RegionResult, ProspectResult } from "./worker-client.ts";
 
 const sameSheet = (a: TableItem, b: TableItem): boolean => emitTable([a]) === emitTable([b]);
@@ -63,14 +64,15 @@ export interface FilingSheet {
 export function filingAt(at: {
   readonly turning: boolean;
   readonly sheet: FilingSheet | null;
-  readonly index: number;
+  readonly target: PlateTarget;
 }): ProspectItem | null {
   if (at.turning || !at.sheet) return null;
   return prospectItemFrom({
     seed: at.sheet.seed,
     overrides: at.sheet.overrides,
     style: at.sheet.style,
-    index: at.index,
+    index: at.target.kind === "settlement" ? at.target.index : null,
+    hamlet: null,
     year: at.sheet.presentYear,
     view: "rise",
   });
@@ -176,6 +178,7 @@ export function thumbJobFor(item: TableItem): RegionJob | ProspectJob {
       seed: item.seed,
       overrides: item.overrides,
       index: item.index,
+      hamlet: null,
       dress: plateDressFor(item.style),
       year: item.year,
       view: item.view,

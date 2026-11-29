@@ -8,12 +8,14 @@ import {
   type PlateView,
   type WorldKeys,
 } from "../shared/address-grammar.ts";
-import { seedFromHash } from "../explorer/address.ts";
+import { readHamletPlace, seedFromHash } from "../explorer/address.ts";
+import type { HamletPlace } from "../../society/hamlets.ts";
 
 export { parseYear };
 
 export interface ProspectAddress extends WorldKeys {
   readonly index: number | null;
+  readonly hamlet: HamletPlace | null;
   readonly year: number | null;
   readonly view: PlateView | null;
 }
@@ -24,6 +26,7 @@ export function parseProspectAddress(hash: string): ProspectAddress {
   return {
     ...readWorldKeys(p),
     index: seedFromHash(p.get("i")),
+    hamlet: readHamletPlace((k) => p.get(k)),
     year: yearRaw === null ? null : parseYear(yearRaw),
     view: oneOf(p.get("view"), PLATE_VIEWS),
   };

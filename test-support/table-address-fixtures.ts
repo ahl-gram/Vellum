@@ -26,6 +26,7 @@ export const prospect: ProspectItem = {
   overrides: {},
   style: "ink",
   index: 3,
+  hamlet: null,
   year: 814,
   view: "rise",
 };

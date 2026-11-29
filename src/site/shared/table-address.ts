@@ -30,6 +30,7 @@ import type { ClimateBand } from "../../climate/climate.ts";
 import type { StyleName } from "../../render/style.ts";
 import type { ThemeName } from "../../render/layers/field.ts";
 import { CULTURE_IDS, type CultureId } from "../../society/culture-ids.ts";
+import type { HamletPlace } from "../../society/hamlets.ts";
 import type { WorldRecipe } from "../../world/types.ts";
 
 export const TABLE_KEY = "table";
@@ -88,6 +89,7 @@ export interface ProspectItem extends TableWorld {
   readonly kind: "prospect";
   readonly style: StyleName;
   readonly index: number | null;
+  readonly hamlet: HamletPlace | null;
   readonly year: number | null;
   readonly view: PlateView;
 }
@@ -188,7 +190,7 @@ function readItem(chunk: string): TableItem | null {
     const viewRaw = fields.get("view");
     const view: PlateView | null = viewRaw === undefined ? "rise" : viewRaw === "above" ? "above" : null;
     if (index === null || year === null || view === null) return null;
-    return { kind: "prospect", ...world, style, index: index ?? null, year: year ?? null, view };
+    return { kind: "prospect", ...world, style, index: index ?? null, hamlet: null, year: year ?? null, view };
   }
   return null;
 }
@@ -299,6 +301,7 @@ export function prospectItemFrom(c: {
   readonly overrides: TableOverrides;
   readonly style: StyleName;
   readonly index: number | null;
+  readonly hamlet: HamletPlace | null;
   readonly year: number | null;
   readonly view: PlateView;
 }): ProspectItem | null {
@@ -311,6 +314,7 @@ export function prospectItemFrom(c: {
     overrides: tableOverridesOf(c.overrides),
     style: plateDressFor(c.style),
     index: c.index,
+    hamlet: c.hamlet,
     year: c.year,
     view: c.view,
   };

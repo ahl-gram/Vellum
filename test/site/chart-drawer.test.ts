@@ -172,7 +172,16 @@ test("a sheet differing in ANY field the address carries is a different sheet (#
 });
 
 test("a prospect is told from a survey, and from another prospect (#520)", () => {
-  const p1: TableItem = { kind: "prospect", seed: 42, overrides: {}, style: "ink", index: 3, year: 1059, view: "rise" };
+  const p1: TableItem = {
+    kind: "prospect",
+    seed: 42,
+    overrides: {},
+    style: "ink",
+    index: 3,
+    hamlet: null,
+    year: 1059,
+    view: "rise",
+  };
   assert.equal(layOnTable([surveyAt(4)], p1).refused, false, "a prospect is never the survey beside it");
   assert.equal(layOnTable([p1], p1).refused, true, "the same prospect twice is refused");
   assert.equal(layOnTable([p1], { ...p1, index: 4 }).refused, false, "a different plate is a different prospect");
@@ -197,6 +206,7 @@ const prospect = (over: Partial<ProspectItem> = {}): ProspectItem => ({
   overrides: {},
   style: "ink",
   index: 3,
+  hamlet: null,
   year: 1059,
   view: "rise",
   ...over,
@@ -299,7 +309,7 @@ test("CT6 the card's press wears the two ruled faces, and a table that is BOTH f
 test("CT7 the sheet a filing is made from carries its own present year, so a world and a year can never be paired from different charts (#522, both cold review rounds on PR #631)", () => {
   const sheet: FilingSheet = { seed: 42, overrides: {}, style: "ink", presentYear: 1059 };
   const filedFrom = (from: FilingSheet, index = 3) => {
-    const filed = filingAt({ turning: false, sheet: from, index });
+    const filed = filingAt({ turning: false, sheet: from, target: { kind: "settlement", index } });
     assert.ok(filed, "a settled sheet files");
     return filed;
   };
@@ -309,8 +319,16 @@ test("CT7 the sheet a filing is made from carries its own present year, so a wor
     [42, {}, "ink", 1059, 3],
     "and it files that sheet's world at that sheet's year",
   );
-  assert.equal(filingAt({ turning: false, sheet: null, index: 3 }), null, "nothing before the first draw lands");
-  assert.equal(filingAt({ turning: true, sheet, index: 3 }), null, "and nothing while the sheet is mid-flip");
+  assert.equal(
+    filingAt({ turning: false, sheet: null, target: { kind: "settlement", index: 3 } }),
+    null,
+    "nothing before the first draw lands",
+  );
+  assert.equal(
+    filingAt({ turning: true, sheet, target: { kind: "settlement", index: 3 } }),
+    null,
+    "and nothing while the sheet is mid-flip",
+  );
   assert.equal(filedFrom({ ...sheet, seed: 43 }).seed, 43, "the seed is the sheet's own");
   assert.deepEqual(
     filedFrom({ ...sheet, overrides: { mapType: "island" } }).overrides,

@@ -43,12 +43,7 @@ function hamletOf(world: World, idx: number): HamletPlace | null {
 }
 
 export type PlateTarget =
-  | { readonly kind: "settlement"; readonly index: number }
-  | { readonly kind: "hamlet"; readonly hamlet: HamletPlace };
-
-export function plateTargetOf(mark: Readonly<PlaceMark>): PlateTarget | null {
-  return mark.worldIdx === null ? null : { kind: "settlement", index: mark.worldIdx };
-}
+  { readonly kind: "settlement"; readonly index: number } | { readonly kind: "hamlet"; readonly hamlet: HamletPlace };
 
 export function regionPlaceManifest(parent: World, region: World, widthPx: number): PlaceManifest {
   const manifest = buildPlaceManifest(region, widthPx);

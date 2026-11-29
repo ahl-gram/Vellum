@@ -1,12 +1,16 @@
 import type { PlaceCard } from "../../../render/place-card.ts";
-import type { PlaceMark } from "../../../render/place-manifest.ts";
+import type { PlaceMark, PlateTarget } from "../../../render/place-manifest.ts";
 import type { Hold } from "./place-card-hold.ts";
 import type { LayProspectHost, PlaceOverlayDeps, PlaceOverlayState } from "./place-overlay.ts";
 
 export const PROSPECT_ON_CARD = "View the prospect";
 export const ROAD_ON_CARD = "Take the road";
 
-function makeLayPress(host: LayProspectHost): HTMLButtonElement {
+export function plateTargetOf(mark: Readonly<PlaceMark>): PlateTarget | null {
+  return mark.worldIdx === null ? null : { kind: "settlement", index: mark.worldIdx };
+}
+
+function makeLayPress(host: LayProspectHost, current: () => PlateTarget | null): HTMLButtonElement {
   const press = document.createElement("button");
   press.type = "button";
   press.className = "pc-lay";
@@ -14,8 +18,8 @@ function makeLayPress(host: LayProspectHost): HTMLButtonElement {
     press.addEventListener(ev, (e) => e.stopPropagation());
   }
   press.addEventListener("click", () => {
-    const at = Number(press.dataset["idx"]);
-    if (Number.isInteger(at) && at >= 0) host.lay(at);
+    const target = current();
+    if (target?.kind === "settlement") host.lay(target);
   });
   return press;
 }
@@ -45,6 +49,7 @@ export function cardActs(
   prospectHref: PlaceOverlayDeps["prospectHref"],
   layProspect: Readonly<LayProspectHost> | undefined,
   ribbonHref: PlaceOverlayDeps["ribbonHref"],
+  current: () => PlateTarget | null,
 ) {
   let prospectLink: HTMLAnchorElement | null = null;
   if (prospectHref) {
@@ -58,7 +63,7 @@ export function cardActs(
     ribbonLink.className = "pc-ribbon";
     ribbonLink.textContent = ROAD_ON_CARD;
   }
-  const layPress = layProspect ? makeLayPress(layProspect) : null;
+  const layPress = layProspect ? makeLayPress(layProspect, current) : null;
   const acts = prospectLink || ribbonLink || layPress ? document.createElement("div") : null;
   if (acts) {
     acts.className = "pc-acts";

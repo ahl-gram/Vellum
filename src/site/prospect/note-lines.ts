@@ -25,6 +25,6 @@ const DRAWN: Readonly<Record<PlateView, string>> = {
   above: "drawn from above, as a bird sees the town and its country",
 };
 
-export function subLine(r: Pick<Facts, "title" | "formerName" | "view">): string {
+export function subLine(r: Pick<Facts, "title" | "formerName" | "view" | "hamlet">): string {
   return r.formerName ? `${r.title} · once called ${r.formerName}` : `${r.title} · ${DRAWN[r.view]}`;
 }

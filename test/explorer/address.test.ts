@@ -164,18 +164,21 @@ test("forwardTarget: the both-keys set is ignored whole, so it stays", () => {
 
 test("prospectTarget: the chart's hash rides through verbatim with the settlement index appended (#242)", () => {
   assert.equal(
-    prospectTarget("#seed=42&style=ink&legend=1&arms=0", 3),
+    prospectTarget("#seed=42&style=ink&legend=1&arms=0", { kind: "settlement", index: 3 }),
     "/prospect/#seed=42&style=ink&legend=1&arms=0&i=3",
   );
   assert.equal(
-    prospectTarget("#seed=7&style=antique&cx=0.5100&cy=0.4900&k=3.0000&flag&note=a%20b", 0),
+    prospectTarget("#seed=7&style=antique&cx=0.5100&cy=0.4900&k=3.0000&flag&note=a%20b", {
+      kind: "settlement",
+      index: 0,
+    }),
     "/prospect/#seed=7&style=antique&cx=0.5100&cy=0.4900&k=3.0000&flag&note=a%20b&i=0",
   );
 });
 
 test("prospectTarget: a bare-visit Explorer (empty hash) still addresses the place", () => {
-  assert.equal(prospectTarget("", 5), "/prospect/#i=5");
-  assert.equal(prospectTarget("#", 5), "/prospect/#i=5");
+  assert.equal(prospectTarget("", { kind: "settlement", index: 5 }), "/prospect/#i=5");
+  assert.equal(prospectTarget("#", { kind: "settlement", index: 5 }), "/prospect/#i=5");
 });
 
 test("ribbonTarget: the chart's hash rides through verbatim with the place as the departure, a=, and no b (Issue #428)", () => {

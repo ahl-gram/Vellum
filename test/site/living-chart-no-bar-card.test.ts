@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { barlessHost, realWorld } from "../../test-support/living-chart-hosts.ts";
 import { HOLD_GRACE_MS } from "../../src/site/shared/living-chart/place-card-hold.ts";
 import { armShow, layHost } from "../../test-support/living-chart-no-bar-card-fixtures.ts";
+import { prospectTarget } from "../../src/site/explorer/address.ts";
 
 const cardFace = async (mount: { children: unknown[] }) => {
   const { walk } = await import("../../test-support/element-shim.ts");
@@ -25,7 +26,7 @@ const cardFace = async (mount: { children: unknown[] }) => {
 test("PC1 a hover over another town never leaves a pinned card naming one town while it opens or files another (#750 point 3)", async () => {
   const { manifest } = await realWorld();
   const host = layHost();
-  const { lc, mount } = await barlessHost({ prospectHref: (idx) => `/prospect/#i=${idx}`, layProspect: host.dep });
+  const { lc, mount } = await barlessHost({ prospectHref: (t) => prospectTarget("", t), layProspect: host.dep });
   lc.buildPlaceOverlay(manifest);
   const armed = await armShow(mount);
   const face = await cardFace(mount);
@@ -57,7 +58,7 @@ test("PC1 a hover over another town never leaves a pinned card naming one town w
 
 test("PC2 the second click of a double-click keeps the pinned card, and a later deliberate click or Enter still closes it (#750 point 4, ruled 2026-10-04)", async () => {
   const { manifest } = await realWorld();
-  const { lc, mount } = await barlessHost({ prospectHref: (idx) => `/prospect/#i=${idx}` });
+  const { lc, mount } = await barlessHost({ prospectHref: (t) => prospectTarget("", t) });
   lc.buildPlaceOverlay(manifest);
   const armed = await armShow(mount);
   const face = await cardFace(mount);
@@ -83,7 +84,7 @@ test("PC2 the second click of a double-click keeps the pinned card, and a later 
 const holdRig = async () => {
   const { walk } = await import("../../test-support/element-shim.ts");
   const { manifest } = await realWorld();
-  const { lc, mount } = await barlessHost({ prospectHref: (idx) => `/prospect/#i=${idx}`, layProspect: layHost().dep });
+  const { lc, mount } = await barlessHost({ prospectHref: (t) => prospectTarget("", t), layProspect: layHost().dep });
   const docListeners = new Map<string, Set<(e: unknown) => void>>();
   const on = (type: string) => docListeners.get(type) ?? docListeners.set(type, new Set()).get(type)!;
   (mount as unknown as { ownerDocument: unknown }).ownerDocument = {

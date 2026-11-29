@@ -4,6 +4,7 @@ import { barlessHost, realWorld } from "../../test-support/living-chart-hosts.ts
 import { armShow, layHost } from "../../test-support/living-chart-no-bar-card-fixtures.ts";
 import type { PlaceManifest } from "../../src/render/place-manifest.ts";
 import { PROSPECT_ON_CARD, ROAD_ON_CARD } from "../../src/site/shared/living-chart/place-overlay-card.ts";
+import { prospectTarget } from "../../src/site/explorer/address.ts";
 
 const BOX = { x: 0.25, y: 0.25, w: 0.5, h: 0.5 };
 const SHIFT = 7;
@@ -18,7 +19,7 @@ test("the place card carries the prospect way in wherever its host provides one,
   const { walk } = await import("../../test-support/element-shim.ts");
   const { manifest } = await realWorld();
 
-  const linked = await barlessHost({ prospectHref: (idx) => `/prospect/#i=${idx}` });
+  const linked = await barlessHost({ prospectHref: (t) => prospectTarget("", t) });
   linked.lc.buildPlaceOverlay(manifest);
   const overlay = linked.mount.children.find((c) => c.classList.contains("place-overlay"))!;
   const link = walk(overlay).find((n) => n.classList.contains("pc-prospect"));
@@ -49,7 +50,7 @@ test("LP1 the card carries the LAY press only where its host provides one, on a 
   const { manifest } = await realWorld();
 
   const host = layHost();
-  const linked = await barlessHost({ prospectHref: (idx) => `/prospect/#i=${idx}`, layProspect: host.dep });
+  const linked = await barlessHost({ prospectHref: (t) => prospectTarget("", t), layProspect: host.dep });
   linked.lc.buildPlaceOverlay(manifest);
   const overlay = linked.mount.children.find((c) => c.classList.contains("place-overlay"))!;
   const press = walk(overlay).find((n) => n.classList.contains("pc-lay"));
@@ -87,7 +88,7 @@ test("LP2 the card's actions sit inside ONE .pc-acts row, the road to the Ribbon
   const { manifest } = await realWorld();
   const host = layHost();
   const { lc, mount } = await barlessHost({
-    prospectHref: (idx) => `/prospect/#i=${idx}`,
+    prospectHref: (t) => prospectTarget("", t),
     ribbonHref: (idx) => `/ribbon/#a=${idx}`,
     layProspect: host.dep,
   });
@@ -116,7 +117,7 @@ test("LP5 the card carries the road to the Ribbon only where its host provides o
   const { manifest } = await realWorld();
 
   const linked = await barlessHost({
-    prospectHref: (idx) => `/prospect/#i=${idx}`,
+    prospectHref: (t) => prospectTarget("", t),
     ribbonHref: (idx) => `/ribbon/#a=${idx}`,
   });
   linked.lc.buildPlaceOverlay(manifest);
@@ -134,7 +135,7 @@ test("LP5 the card carries the road to the Ribbon only where its host provides o
     "a close-up's card carries the road to the Ribbon too",
   );
 
-  const prospectOnly = await barlessHost({ prospectHref: (idx) => `/prospect/#i=${idx}` });
+  const prospectOnly = await barlessHost({ prospectHref: (t) => prospectTarget("", t) });
   prospectOnly.lc.buildPlaceOverlay(manifest);
   const plain = prospectOnly.mount.children.find((c) => c.classList.contains("place-overlay"))!;
   assert.ok(
@@ -183,7 +184,11 @@ test("LP4 the press names the place the card is SHOWING, so a second card's pres
   armed.show(1);
   assert.equal(armed.press().dataset["idx"], "1", "and follows the card to the next place");
   armed.press().fire("click");
-  assert.deepEqual(host.laid, [1], "so pressing files the place on screen, not the one before it");
+  assert.deepEqual(
+    host.laid,
+    [{ kind: "settlement", index: 1 }],
+    "so pressing files the place on screen, not the one before it",
+  );
 });
 
 const hrefOf = (el: object): unknown => (el as { href?: string }).href;
@@ -213,7 +218,7 @@ test("LP7 both roads are repainted for the SHOWN place when the table changes un
   const { manifest } = await realWorld();
   let table = "before";
   const { lc, mount } = await barlessHost({
-    prospectHref: (idx) => `/prospect/#table=${table}&i=${idx}`,
+    prospectHref: (t) => prospectTarget(`#table=${table}`, t),
     ribbonHref: (idx) => `/ribbon/#table=${table}&a=${idx}`,
   });
   lc.buildPlaceOverlay(manifest);
@@ -243,7 +248,7 @@ test("LP8 on a close-up every card action names the place's WORLD number, a plac
   const { manifest } = await realWorld();
   const host = layHost();
   const { lc, mount } = await barlessHost({
-    prospectHref: (idx) => `/prospect/#i=${idx}`,
+    prospectHref: (t) => prospectTarget("", t),
     ribbonHref: (idx) => `/ribbon/#a=${idx}`,
     layProspect: host.dep,
   });
@@ -271,5 +276,5 @@ test("LP8 on a close-up every card action names the place's WORLD number, a plac
   assert.equal(armed.press().dataset["idx"], "8", "a table change repaints the press by the world number");
   assert.equal(hrefOf(prospect), "/prospect/#i=8");
   armed.press().fire("click");
-  assert.deepEqual(host.laid, [8]);
+  assert.deepEqual(host.laid, [{ kind: "settlement", index: 8 }]);
 });

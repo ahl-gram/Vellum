@@ -28,13 +28,15 @@ import { $ } from "../shared/by-id.ts";
 import { nextObjectUrl } from "../shared/object-url.ts";
 import { foundAddress, pageFounder, writtenParams } from "../shared/written-world.ts";
 import { bootHandOnce } from "../shared/primer-hand.ts";
+import type { HamletPlace } from "../../society/hamlets.ts";
 
 declare global {
   interface Window {
     __vellumProspectUsesWorker?: typeof usesWorker;
     __vellumProspectState?: () => {
       seed: number;
-      index: number;
+      index: number | null;
+      hamlet: HamletPlace | null;
       year: number;
       presentYear: number;
       name: string;
@@ -115,6 +117,7 @@ function filedItem(): TableItem | null {
         overrides,
         style: addr.style ?? "antique",
         index: last.index,
+        hamlet: last.hamlet,
         year: last.year,
         view: last.view,
       });
@@ -146,7 +149,7 @@ layPress.addEventListener("click", () => {
   writeStoredTable(store, table);
   history.replaceState(null, "", tableHash(location.hash, emitTable(table)));
   chartLink.href = chartTarget(location.hash);
-  if (last) ribbonLink.href = ribbonTarget(location.hash, last.index);
+  if (last?.index != null) ribbonLink.href = ribbonTarget(location.hash, last.index);
   paintLay();
 });
 
@@ -158,13 +161,13 @@ window.addEventListener("pageshow", (e) => {
   table = held;
   history.replaceState(null, "", tableHash(location.hash, emitTable(table)));
   chartLink.href = chartTarget(location.hash);
-  if (last) ribbonLink.href = ribbonTarget(location.hash, last.index);
+  if (last?.index != null) ribbonLink.href = ribbonTarget(location.hash, last.index);
   paintLay();
 });
 
-function writeRoads(res: { readonly index: number; readonly name: string; readonly roads: boolean }): void {
+function writeRoads(res: { readonly index: number | null; readonly name: string; readonly roads: boolean }): void {
   chartLink.href = chartTarget(location.hash);
-  ribbonLink.href = ribbonTarget(location.hash, res.index);
+  if (res.index !== null) ribbonLink.href = ribbonTarget(location.hash, res.index);
   ribbonVerb.textContent = `Take the road from ${res.name} in`;
   ribbonLink.style.display = res.roads ? "" : "none";
 }
@@ -173,7 +176,7 @@ function draw(year: number | null, writeAddress: boolean): void {
   const myGen = ++drawGen;
   const t0 = performance.now();
   status.textContent = "The engraver is at the plate…";
-  runJob({ kind: "prospect", seed, overrides, index: addr.index, dress, year, view })
+  runJob({ kind: "prospect", seed, overrides, index: addr.index, hamlet: addr.hamlet, dress, year, view })
     .then((res) => {
       if (myGen !== drawGen) return;
       lastUrl = nextObjectUrl(lastUrl, new Blob([res.svg], { type: "image/svg+xml" }));
@@ -189,6 +192,7 @@ function draw(year: number | null, writeAddress: boolean): void {
       last = {
         seed,
         index: res.index,
+        hamlet: res.hamlet,
         year: res.year,
         presentYear: res.presentYear,
         name: res.name,

@@ -23,7 +23,7 @@ test("HK1 every hamlet a close-up draws carries its lattice spot in the carry, a
     assert.equal(keys.length, region.settlements.length);
     const seen = new Set<string>();
     region.settlements.forEach((s, i) => {
-      const key = keys[i]!;
+      const key = keys[i] ?? null;
       assert.equal(key !== null, s.kind === "hamlet", `${s.name} (${s.kind}) keys exactly when it is a hamlet`);
       if (key === null) return;
       const c = hamletAt(world, key.ix, key.iy);

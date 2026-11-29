@@ -22,6 +22,7 @@ test("parseProspectAddress reads the Explorer's world keys plus i and year", () 
     coast: 0.55,
     shape: {},
     index: 3,
+    hamlet: null,
     year: 814,
     view: null,
   });
@@ -38,6 +39,7 @@ test("parseProspectAddress: absent keys are null and never default to zero (pres
     coast: null,
     shape: {},
     index: null,
+    hamlet: null,
     year: null,
     view: null,
   });

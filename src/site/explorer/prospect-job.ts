@@ -1,13 +1,14 @@
 // The prospect job's engine glue, shared by ./worker.ts and the backup copy in ./inline-jobs.ts so the two transports cannot drift apart.
 import type { ProspectDress } from "../../prospect/dress/context.ts";
 import { engravedProspectPlate } from "../../prospect/finished.ts";
+import type { HamletPlace } from "../../society/hamlets.ts";
 import { engravedBirdseyePlate } from "../../prospect/birdseye/plate.ts";
 import { createRng } from "../../core/rng.ts";
 import { createLoreWriter } from "../../society/lore.ts";
 import { roadMask, roadReachable } from "../../itinerary/route.ts";
 import type { PlateEra } from "../../prospect/caption.ts";
 import { STYLES } from "../../render/style.ts";
-import type { World } from "../../world/types.ts";
+import type { NamedSettlement, World } from "../../world/types.ts";
 import type { PlateView } from "../shared/address-grammar.ts";
 
 export type PlateDress = ProspectDress;
@@ -22,6 +23,7 @@ export function resolveProspectIndex(world: World, index: number | null): number
 
 export interface ProspectSpec {
   readonly index: number | null;
+  readonly hamlet: HamletPlace | null;
   readonly dress: PlateDress;
   readonly year: number | null;
   readonly view: PlateView;
@@ -35,7 +37,8 @@ export interface PlateKeyRow {
 export interface ProspectPlateResult {
   readonly svg: string;
   readonly name: string;
-  readonly index: number;
+  readonly index: number | null;
+  readonly hamlet: HamletPlace | null;
   readonly year: number;
   readonly presentYear: number;
   readonly title: string;
@@ -49,10 +52,8 @@ export interface ProspectPlateResult {
   readonly view: PlateView;
 }
 
-const settlementNote = (world: World, index: number): string =>
-  createLoreWriter(world, createRng(world.recipe.seed).fork("seed-of-the-day")).settlementNote(
-    world.settlements[index]!,
-  );
+const settlementNote = (world: World, s: NamedSettlement): string =>
+  createLoreWriter(world, createRng(world.recipe.seed).fork("seed-of-the-day")).settlementNote(s);
 
 export function prospectResultFor(world: World, spec: ProspectSpec): ProspectPlateResult {
   const index = resolveProspectIndex(world, spec.index);
@@ -69,6 +70,7 @@ export function prospectResultFor(world: World, spec: ProspectSpec): ProspectPla
     name: s.name,
     ...(s.formerName === undefined ? {} : { formerName: s.formerName }),
     index,
+    hamlet: null,
     year,
     presentYear: world.title.year,
     title: world.title.title,
@@ -76,7 +78,7 @@ export function prospectResultFor(world: World, spec: ProspectSpec): ProspectPla
     epithet: plate.caption.epithet,
     founded: s.founded,
     key: plate.key.map(({ letter, label }) => ({ letter, label })),
-    note: settlementNote(world, index),
+    note: settlementNote(world, s),
     roads: roadReachable(world, roadMask(world), index).length > 0,
     view: spec.view,
   };
