@@ -315,6 +315,7 @@ test("no page downloads the plate's code before it draws a plate, and the page a
   checkWorkerReachesPlate(p, workers, rel, carrying, plateModules);
 });
 
+// A written list, not derived (survey.ts stays at load for the living chart), so it reads edges to these nine only: a static import of any other engine module from page code, or a late import() of inline-jobs.ts called at boot, passes, both erring toward passing a page that loads more engine than it needs.
 const BACKUP_COPY: ReadonlyArray<string> = [
   "src/site/explorer/inline-jobs.ts",
   "src/render/map-renderer.ts",
