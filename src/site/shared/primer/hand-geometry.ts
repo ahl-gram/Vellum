@@ -29,6 +29,6 @@ export const noteWidth = (headLeft: number, slipLeft: number | null, pageWidth: 
 export function ringTargets(step: HandStep, stands: (css: string) => boolean): readonly string[] {
   const named = step.words.map((w) => w.css).filter(stands);
   if (named.length > 0) return named;
-  const first = step.first.find((a) => a.kind !== "wait" && stands(a.css));
+  const first = step.first.find((a, i) => (i === 0 || a.kind !== "wait") && stands(a.css));
   return first === undefined ? [] : [first.css];
 }
