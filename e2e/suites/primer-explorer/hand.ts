@@ -78,6 +78,8 @@ const FIT: Payload<Fit> = `(() => {
   return { done: true, fonts: document.fonts.status, past, act: a.width, lines: a.height / parseFloat(getComputedStyle(act).lineHeight), room: right - left, rows };
 })()`;
 
+const HOLD_ROAD: Payload<boolean> = `(document.addEventListener("click", (e) => { if (e.target.closest("#order-plates")) e.preventDefault(); }), true)`;
+
 type Where = { readonly sealed: boolean; readonly search: string; readonly hash: string };
 const WHERE = (id: string): Payload<Where> =>
   `(() => ({ sealed: (localStorage.getItem(${JSON.stringify(PRIMER_STORE_KEY)}) || "").split(",").includes(${JSON.stringify(id)}), search: location.search, hash: location.hash }))()`;
@@ -249,9 +251,11 @@ export async function handChecks(ctx: SuiteContext): Promise<void> {
       "PH9 at 1024 the done note keeps its row and its sentence: every press of the row stands inside the note, and the sentence reads on one line or across the note",
       async () => {
         await ctx.send("Emulation.setDeviceMetricsOverride", NARROW);
-        // explorer-to-print's done sentence is squeezed to 49 px over nine lines at 1024 under the note's grid before Issue #1385 (the Issue #1258 E planner's probe), and its done row, with Back a step, is the Explorer's widest, the cases PH9 needs.
+        // explorer-to-print's done sentence is squeezed to 49 px over nine lines at 1024 under the note's grid before Issue #1385 (the Issue #1258 E planner's probe), and its done row, with Back a step, is the Explorer's widest, the cases PH9 needs; it is done only at its road's press (Issue #1258 ruling 1), so PH9 presses the road and holds the page back.
         const toPrint = handStep("explorer-to-print");
         await open(k, toPrint, "PH9");
+        await k.evaluate(HOLD_ROAD);
+        await perform(k, click("#order-plates"), "PH9 the road");
         const fit = await k.settle(
           FIT,
           (d, last) => d.done && d.fonts === "loaded" && last !== null && sameJson(d, last),
