@@ -11,7 +11,7 @@ import {
 } from "../../src/site/shared/primer/hand-steps.ts";
 import { headOf, onward } from "../../src/site/shared/primer/hand-words.ts";
 import { parseTable } from "../../src/site/shared/table-address.ts";
-import { STEPS, stepOf } from "../../test-support/hand-steps.ts";
+import { SLIDER_STEPS, STEPS, stepOf } from "../../test-support/hand-steps.ts";
 
 const DESK = { touch: false, motion: true };
 
@@ -95,7 +95,27 @@ test("PK6 sealWhen: a device step that cannot apply never, a step with nothing t
   assert.equal(sealWhen(stepOf("explorer-to-print"), DESK), "arrival");
   for (const id of ["explorer-dice", "explorer-enter", "explorer-theme", "explorer-commission"])
     assert.equal(sealWhen(stepOf(id), DESK), "use", id);
-  for (const id of ["explorer-islands", "explorer-sea-level"]) assert.equal(sealWhen(stepOf(id), DESK), "outcome", id);
+  for (const id of SLIDER_STEPS) assert.equal(sealWhen(stepOf(id), DESK), "use", id);
+  for (const id of ["explorer-draw", "explorer-archipelago"]) assert.equal(sealWhen(stepOf(id), DESK), "outcome", id);
+});
+
+test("PK32 every step the room seals by its outcome names in its sentence each value its acts set, so a reader who does what it says can seal it (Issue #1258)", () => {
+  const wordsOf = (t: string): string =>
+    ` ${t
+      .split(/[^\p{L}\p{N}]+/u)
+      .filter((w) => w !== "")
+      .join(" ")} `;
+  const swept = STEPS.filter((s) => sealWhen(s, DESK) === "outcome" && s.do.some((a) => a.kind === "set"));
+  assert.ok(
+    swept.some((s) => s.id === "explorer-draw"),
+    "the sweep reads explorer-draw, whose sentence names the 42 it sets",
+  );
+  const unnamed = swept.flatMap((s) =>
+    s.do.flatMap((a) =>
+      a.kind === "set" && !wordsOf(s.act).includes(wordsOf(a.value)) ? [`${s.id} sets ${a.css} to ${a.value}`] : [],
+    ),
+  );
+  assert.deepEqual(unnamed, []);
 });
 
 test("PK7 useWatches maps each act to the event a reader's use sends", () => {
