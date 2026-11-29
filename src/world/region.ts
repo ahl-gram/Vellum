@@ -292,7 +292,11 @@ function regionPeople(
   const peopled = smallest.length > 0 ? [...settlements, ...smallest] : settlements;
   const worldOf = new Map([...placed.regionIdxOf].map(([wi, ri]) => [ri, wi] as const));
   const parentIdx = peopled.map((_, ri) => worldOf.get(ri) ?? null);
-  const hamletKeys = peopled.map(() => null);
+  const hamletKeys = [
+    ...settlements.map(() => null),
+    ...keyed.map(({ ix, iy }) => ({ ix, iy })),
+    ...farms.map(() => null),
+  ];
   return { peopled, roads, roadLabels, seats, parentIdx, hamletKeys };
 }
 
