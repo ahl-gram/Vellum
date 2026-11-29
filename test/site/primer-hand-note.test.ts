@@ -8,8 +8,8 @@ import { buildNote, markDone } from "../../src/site/shared/primer/hand-note.ts";
 import { stepAddress, type HandStep } from "../../src/site/shared/primer/hand-steps.ts";
 import { LADDERS } from "../../src/site/shared/primer/ladders.ts";
 import { PRIMER_STORE_KEY } from "../../src/site/shared/primer/seals.ts";
-import { bootHand, type HandEnv } from "../../src/site/shared/primer-hand.ts";
-import { FakeStore } from "../../test-support/fake-store.ts";
+import type { HandEnv } from "../../src/site/shared/primer-hand.ts";
+import { booted, placeAt, rect } from "../../test-support/hand-boot.ts";
 import { HAND_ROOMS, SLIDER_STEPS, STEPS, stepOf } from "../../test-support/hand-steps.ts";
 
 const noteOf = (
@@ -172,55 +172,6 @@ test("PK37 every step's done note says what it did, its own what-you-will-see se
   }
 });
 
-function booted(
-  address: string,
-  steps: readonly HandStep[] = STEPS,
-  chrome = true,
-  more: {
-    readonly body?: string;
-    readonly scroll?: HandEnv["scroll"];
-    readonly pageWidth?: HandEnv["pageWidth"];
-    readonly frame?: HandEnv["frame"];
-  } = {},
-) {
-  const { document, Event } = parseHTML(
-    `<!doctype html><html><body>${chrome ? `<header class="chrome"></header>` : ""}${more.body ?? ""}</body></html>`,
-  );
-  const [beforeHash = "", hash = ""] = address.split(/(?=#)/);
-  const q = beforeHash.indexOf("?");
-  const location = {
-    pathname: q === -1 ? beforeHash : beforeHash.slice(0, q),
-    search: q === -1 ? "" : beforeHash.slice(q),
-    hash,
-  };
-  const store = new FakeStore();
-  const replaced: string[] = [];
-  let fetched = 0;
-  const env: HandEnv = {
-    doc: document,
-    location,
-    replace: (url) => void replaced.push(url),
-    store: () => store,
-    device: { touch: false, motion: false },
-    fetchSteps: () => {
-      fetched++;
-      return Promise.resolve(steps);
-    },
-    frame: more.frame ?? (() => 1),
-    cancelFrame: () => {},
-    scroll: more.scroll ?? (() => ({ x: 0, y: 0 })),
-    pageWidth: more.pageWidth ?? (() => 1024),
-  };
-  return {
-    document,
-    Event,
-    store,
-    replaced,
-    fetched: () => fetched,
-    run: () => bootHand(env),
-  };
-}
-
 test("PK14 bootHand drops the key with the hash kept once the step is done, writes the seal, and leaves an address with no key, an unknown key or a key for another room alone", async () => {
   const done = booted("/explorer/?step=explorer-to-print#seed=42");
   await done.run();
@@ -294,9 +245,6 @@ test("PK35 bootHand seals a slider step when the slider is let go at a value oth
     assert.equal(b.store.held[PRIMER_STORE_KEY], id, `${id} let go at ${at}`);
   }
 });
-
-const rect = (left: number, top: number, width: number, height: number): DOMRect =>
-  ({ left, top, width, height, x: left, y: top, right: left + width, bottom: top + height }) as DOMRect;
 
 test("PK18 the × sets the note aside: the ring, the manicule and the note go, the watchers stop, and the key leaves with the hash kept (Issue #1253 skeptic)", async () => {
   const b = booted("/explorer/?step=explorer-dice#seed=42", STEPS, true, { body: '<button id="random">⚄</button>' });
@@ -376,11 +324,7 @@ test("PK22 a named control that is greyed does not stand, so the ring holds the 
       body: `<button id="pr-bind">Bind the atlas</button><button id="pr-print" ${grey}>Print</button><button id="pr-download" ${grey}>Download</button>`,
       frame: (fn) => frames.push(fn),
     });
-    const at = (css: string, r: DOMRect): void => {
-      const el = b.document.querySelector(css);
-      assert.ok(el !== null, css);
-      el.getBoundingClientRect = () => r;
-    };
+    const at = (css: string, r: DOMRect): void => placeAt(b.document, css, r);
     at("#pr-bind", rect(900, 360, 120, 35));
     at("#pr-print", rect(900, 650, 60, 35));
     at("#pr-download", rect(970, 650, 80, 35));

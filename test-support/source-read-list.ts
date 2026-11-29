@@ -30,6 +30,7 @@ export const SOURCE_READS: Readonly<Record<string, readonly SourceRead[]>> = {
   "test/site/house-style.test.ts": [kept("src/styles/shared/house.css")],
   "test/site/hunt-zoom.test.ts": [witness("src/site/seed-of-the-day/app.ts")],
   "test/site/landfall-doors.test.ts": [kept("src/styles/index.css"), kept("src/pages/index.astro")],
+  "test/site/primer-rings.test.ts": [data("src/styles/shared/primer-hand.css")],
   "test/site/print-room-room.test.ts": [kept("src/site/print-room/bound-atlas.ts")],
   "test/site/reading-room-room.test.ts": [kept("src/site/reading-room/app.ts")],
   "test/site/region-detail-wiring.test.ts": [kept("src/site/explorer/worker.ts")],
