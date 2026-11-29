@@ -59,9 +59,14 @@ test("HM5 a hamlet's households come down onto the near meadow with its byre and
     "a river hamlet's land dressing stands in front",
   );
 
-  assert.deepEqual(
-    engravePlate(fieldsHamlet, STYLES.antique, 1040).key,
-    [],
-    "before its founding a hamlet keys nothing",
-  );
+  for (const input of [fieldsHamlet, seaHamlet, riverHamlet]) {
+    assert.deepEqual(engravePlate(input, STYLES.antique, 1040).key, [], "before its founding a hamlet keys nothing");
+    const ruined = { ...input, ruined: true, ruinedYear: 1150 };
+    assert.equal(engravePlate(ruined, STYLES.antique, 1200).era, "ruined");
+    assert.deepEqual(
+      engravePlate(ruined, STYLES.antique, 1200).key.map((k) => k.label),
+      ["In Testrealm"],
+      "a ruined hamlet is not drawn as a living one",
+    );
+  }
 });
