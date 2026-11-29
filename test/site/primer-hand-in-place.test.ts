@@ -12,10 +12,10 @@ const AT = "/print-room/#seed=42";
 const THUMB = "#pr-contents .thumb";
 const PHOTO = "#seed=42&style=ink&legend=1&arms=0&beasts=0";
 const ATLAS = `<button id="pr-bind">Bind it again</button><ol id="pr-contents"><li><button class="thumb">I</button></li></ol><button id="pr-print">Print</button><button id="pr-download">Download</button>`;
-function atlasBooted(id: string) {
+function atlasBooted(id: string, steps: typeof STEPS = STEPS) {
   const frames = new Map<number, () => void>();
   let n = 0;
-  const b = booted(stepAddress(id, AT), STEPS, true, {
+  const b = booted(stepAddress(id, AT), steps, true, {
     body: ATLAS,
     frame: (fn) => {
       n += 1;
@@ -116,6 +116,16 @@ test("PK43 a Next that moves in place keeps the page: the press is kept from the
     "onto the impression step, which opens with no act of its own: the browser's",
   );
   assert.deepEqual(load.replaced, []);
+  const dangling = atlasBooted(
+    "print-room-turn",
+    STEPS.filter((s) => s.id !== "print-room-keep"),
+  );
+  await dangling.run();
+  assert.equal(
+    press(dangling, "a.primer-slip-next").defaultPrevented,
+    false,
+    "a Next onto a step the steps do not hold: the browser's",
+  );
 });
 
 test("PK44 a Next that moves the hand in place hands the keyboard's focus, where it held it, to the next step's Next; a press that held none hands none (Issue #1258 ruling 5)", async () => {
