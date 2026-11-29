@@ -79,13 +79,7 @@ export function composeBirdseye(
     scatter,
     town,
     harbour: harbourOf(world, w, plan, kind, era),
-    neighbours: neighboursIn(
-      world,
-      w,
-      index,
-      year,
-      createRng(input.seed).fork(`prospect:${index}:c:neighbours`),
-    ),
+    neighbours: neighboursIn(world, w, index, year, createRng(input.seed).fork(`prospect:${index}:c:neighbours`)),
     seaName: sea === null ? null : { text: sea.toUpperCase(), bands: seaBands(w, seaRise(sea.toUpperCase())) },
     key,
   });

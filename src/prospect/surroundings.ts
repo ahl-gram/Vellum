@@ -166,6 +166,10 @@ const realmProclaimedBy = (world: World, s: Site, year: number): boolean => {
   return rise === undefined || rise.year <= year;
 };
 
+export function hamletSurroundings(world: World, s: Site, year: number): Surroundings {
+  return NO_SURROUNDINGS;
+}
+
 /** World sheets only, like buildProspectInput: what the plate of settlement `index` may truthfully name at `year`. */
 export function plateSurroundings(world: World, index: number, year: number): Surroundings {
   const s = world.settlements[index];

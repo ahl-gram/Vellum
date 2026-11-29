@@ -1,4 +1,5 @@
 import type { World } from "../world/types.ts";
+import type { HamletCandidate, HamletPlace } from "../society/hamlets.ts";
 import type { PlateSubject } from "./subject.ts";
 import type { Arms } from "../society/heraldry.ts";
 import { biomeName, type BiomeName } from "../climate/biomes.ts";
@@ -50,7 +51,7 @@ function biomeAt(world: World, x: number, y: number): BiomeName {
   return biomeName(world.biomes[xi + yi * w] as number);
 }
 
-type Site = World["settlements"][number];
+export type Site = World["settlements"][number];
 
 function transects(
   world: World,
@@ -88,6 +89,41 @@ export function buildProspectInput(world: World, index: number): ProspectInput {
   if (s === undefined) {
     throw new RangeError(`settlement index ${index} out of range 0..${world.settlements.length - 1}`);
   }
+  const ruinEvent = world.history.events.find((e) => e.kind === "ruin" && e.settlement === index);
+  const ruinedYear = s.ruined ? (ruinEvent?.year ?? null) : null;
+  return inputAt(world, s, { kind: "settlement", index }, prospectKind(world, s, index), ruinedYear);
+}
+
+export function hamletSiteOf(world: World, c: HamletCandidate, place: HamletPlace): Site {
+  return {
+    x: Math.round(c.u * (world.recipe.gridW - 1)),
+    y: Math.round(c.v * (world.recipe.gridH - 1)),
+    kind: "hamlet",
+    harbor: place.sea,
+    onRiver: place.river,
+    score: c.score,
+    name: c.name,
+    founded: c.founded,
+    ruined: false,
+  };
+}
+
+export function landBehind(world: World, s: Site, band: ReadonlyArray<BiomeName>): ReadonlyArray<BiomeName> {
+  return band;
+}
+
+export function buildHamletInput(world: World, c: HamletCandidate, place: HamletPlace): ProspectInput {
+  const site = hamletSiteOf(world, c, { ...place, sea: false, river: false });
+  return inputAt(world, site, { kind: "hamlet", ix: place.ix, iy: place.iy }, "hamlet", null);
+}
+
+function inputAt(
+  world: World,
+  s: Site,
+  subject: PlateSubject,
+  kind: ProspectKind,
+  ruinedYear: number | null,
+): ProspectInput {
   const { elev, seaLevel } = world;
   const span = minMax(elev).max - seaLevel || 1;
   const rel = (e: number): number => (e - seaLevel) / span;
@@ -96,12 +132,10 @@ export function buildProspectInput(world: World, index: number): ProspectInput {
   const { backdrop, foreground } = transects(world, s, view, rel);
 
   const realm = world.realms.labels[s.x + s.y * elev.w] ?? -1;
-  const kind = prospectKind(world, s, index);
-  const ruinEvent = world.history.events.find((e) => e.kind === "ruin" && e.settlement === index);
 
   return {
     seed: world.recipe.seed,
-    subject: { kind: "settlement", index },
+    subject,
     name: s.name,
     kind,
     score: s.score,
@@ -109,7 +143,7 @@ export function buildProspectInput(world: World, index: number): ProspectInput {
     onRiver: s.onRiver,
     founded: s.founded,
     ruined: s.ruined,
-    ruinedYear: s.ruined ? (ruinEvent?.year ?? null) : null,
+    ruinedYear,
     realm,
     realmName: realm >= 0 ? (world.names.realms[realm] ?? null) : null,
     arms: realm >= 0 ? (world.arms[realm] ?? null) : null,
