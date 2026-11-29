@@ -49,6 +49,7 @@ export const TODAY: Ladder = {
         },
         {
           id: "seed-of-the-day-to-explorer",
+          leaves: '[data-road="explorer"]',
           act: `Press {Open today's seed in ${roomOf("/explorer/")}}.`,
           see: "Today's world, with every control of the Explorer. Come back tomorrow for a new one.",
           at: AT,

@@ -71,6 +71,7 @@ export const WRITING_ROOM: Ladder = {
         },
         {
           id: "writing-room-explore-it",
+          leaves: "#wr-explorer",
           act: `Press {Explore it in ${roomOf("/explorer/")}}.`,
           see: `Your world opens in the Explorer, its Land and Strand held by your sentence: to change them, ${WRITE_ANEW}.`,
           at: AT_FOUNDED,

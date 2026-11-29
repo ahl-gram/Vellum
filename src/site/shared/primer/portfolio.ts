@@ -41,6 +41,7 @@ export const PORTFOLIO: Ladder = {
         },
         {
           id: "explorer-portfolio-take",
+          leaves: "#table-road",
           act: `Open {${PLATE_TAB}} and press {${TO_PORTFOLIO}}.`,
           see: "Every sheet you laid comes here, drafted again from its number.",
           at: LAID,

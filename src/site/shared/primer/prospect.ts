@@ -19,6 +19,7 @@ export const PROSPECT: Ladder = {
       steps: [
         {
           id: "prospect-enter",
+          leaves: "#place-card .pc-prospect",
           act: `In the Explorer, click a town and press {${PROSPECT_ON_CARD}}.`,
           see: "The Prospect opens on that town.",
           at: "/explorer/#seed=42",
@@ -55,6 +56,7 @@ export const PROSPECT: Ladder = {
         },
         {
           id: "prospect-road",
+          leaves: "#pp-ribbon-link",
           act: `Press {Take the road from Laukuwelua in ${roomOf("/ribbon/")}}.`,
           see: "The Ribbon unrolls the road setting out from this town.",
           at: AT,
