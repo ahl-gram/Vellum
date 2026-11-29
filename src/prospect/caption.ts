@@ -52,6 +52,8 @@ function standingEpithet(input: ProspectInput, g: ProspectGeometry, seaName: str
       if (input.onRiver) return `a river village ${habitat}`;
       return `a village ${habitat}`;
     case "hamlet":
+      if (input.harbor) return `a fisher hamlet upon ${sea}`;
+      if (input.onRiver) return "a hamlet at the ford";
       return `a hamlet ${habitat}`;
   }
 }

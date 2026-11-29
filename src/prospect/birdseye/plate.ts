@@ -2,6 +2,7 @@ import type { World } from "../../world/types.ts";
 import type { MapStyle } from "../../render/style.ts";
 import { renderSvg } from "../../render/svg.ts";
 import { buildProspectInput, type ProspectInput } from "../input.ts";
+import { settlementIndexOf } from "../subject.ts";
 import { eraFor, plateCaption } from "../caption.ts";
 import { composeProspect } from "../compose.ts";
 import { plateSurroundings } from "../surroundings.ts";
@@ -61,7 +62,8 @@ export function engraveBirdseye(
   year: number,
   opts: BirdseyeOptions = {},
 ): EngravedBirdseye {
-  const surroundings = opts.surroundings ?? plateSurroundings(world, input.index, year);
+  const index = settlementIndexOf(input.subject, "a bird's-eye");
+  const surroundings = opts.surroundings ?? plateSurroundings(world, index, year);
   const era = eraFor(input, year);
   const g =
     era === "before-founding"
@@ -69,7 +71,7 @@ export function engraveBirdseye(
       : composeProspect(era === "ruined" ? input : { ...input, ruined: false });
   const caption = plateCaption(input, g, era, year, surroundings.seaName);
   const geometry = composeBirdseye(world, input, year, surroundings);
-  const suffix = opts.idSuffix ?? `c-${style.name}-${input.seed}-${input.index}`;
+  const suffix = opts.idSuffix ?? `c-${style.name}-${input.seed}-${index}`;
   const render = (geo: BirdseyeGeometry) => {
     const { node, boxes } = engraveC(style, {
       input,

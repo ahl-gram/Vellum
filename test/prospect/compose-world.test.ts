@@ -43,11 +43,11 @@ function quantize(v: unknown): unknown {
 
 // Pinned 2026-08-10 from a measured run over the same five inputs input.test.ts pins; a deliberate grammar change re-pins these with the cause named in the commit.
 const PINNED: ReadonlyArray<{ seed: number; index: number; sum: number }> = [
-  { seed: 42, index: 0, sum: 1146413912 }, // Laukuwelua, capital, harbor
-  { seed: 42, index: 5, sum: 532485178 }, // Loatunui, town, harbor
-  { seed: 1, index: 1, sum: 2234456648 }, // Mectlan, seat
-  { seed: 3, index: 19, sum: 1584219769 }, // Saharabad, village, inland + ruined
-  { seed: 7, index: 3, sum: 4215483533 }, // Wutoanu, town, harbor
+  { seed: 42, index: 0, sum: 2374147293 }, // Laukuwelua, capital, harbor
+  { seed: 42, index: 5, sum: 2815331697 }, // Loatunui, town, harbor
+  { seed: 1, index: 1, sum: 4025195829 }, // Mectlan, seat
+  { seed: 3, index: 19, sum: 939053980 }, // Saharabad, village, inland + ruined
+  { seed: 7, index: 3, sum: 2249029000 }, // Wutoanu, town, harbor
 ];
 
 test("pinned geometry checksums freeze the grammar's frozen mappings", () => {

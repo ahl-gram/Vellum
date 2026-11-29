@@ -34,7 +34,13 @@ export type HamletCandidate = {
   readonly name: string;
   readonly score: number;
   readonly founded: number;
+  readonly ix: number;
+  readonly iy: number;
 };
+
+export type HamletKey = { readonly ix: number; readonly iy: number };
+
+export type HamletPlace = HamletKey & { readonly sea: boolean; readonly river: boolean };
 
 export function nameSetOf(settlements: ReadonlyArray<NamedSettlement>, n: FeatureNames): Set<string> {
   const taken = new Set<string>();
@@ -152,7 +158,12 @@ function hamletAtPoint(
   const presentYear = world.title.year;
   const founded = presentYear - 8 - r.fork("age").int(Math.max(1, Math.min(240, presentYear - 16)));
 
-  return { u, v, name, score, founded };
+  return { u, v, name, score, founded, ix, iy };
+}
+
+export function hamletAt(world: World, ix: number, iy: number): HamletCandidate | null {
+  if (!Number.isInteger(ix) || !Number.isInteger(iy) || ix < 0 || iy < 0) return null;
+  return hamletAtPoint(world, hamletGround(world), worldNameSet(world), ix, iy);
 }
 
 export function hamletSpotAt(

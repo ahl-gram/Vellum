@@ -1,5 +1,6 @@
 import { createRng, type Rng } from "../core/rng.ts";
 import type { ProspectInput } from "./input.ts";
+import { subjectStream } from "./subject.ts";
 import { type ForegroundElement, type ProspectGeometry, type Water, VIEW_X0 } from "./geometry.ts";
 import { buildGround, buildRidge } from "./ground.ts";
 import { composeTownscape, type Townscape } from "./masses.ts";
@@ -19,7 +20,7 @@ export type ComposeOptions = { readonly era?: "standing" | "before-founding" };
 
 const SERPENT_ODDS = 1 / 12;
 
-type GeometryBase = Pick<ProspectGeometry, "seed" | "index" | "ground" | "ridge">;
+type GeometryBase = Pick<ProspectGeometry, "seed" | "subject" | "ground" | "ridge">;
 type Scene = {
   readonly input: ProspectInput;
   readonly treatment: Treatment;
@@ -93,12 +94,12 @@ export function composeProspect(input: ProspectInput, opts: ComposeOptions = {})
   const treatment = treatmentFor(input.foreground);
   const ground = buildGround(input);
   const ridge = buildRidge(input, ground);
-  const base = { seed: input.seed, index: input.index, ground, ridge };
+  const base = { seed: input.seed, subject: input.subject, ground, ridge };
 
   const rng = createRng(input.seed);
-  const rGeo = rng.fork(`prospect:${input.index}:masses`);
-  const rDecor = rng.fork(`prospect:${input.index}:decor`);
-  const rDelight = rng.fork(`prospect:${input.index}:delight`);
+  const rGeo = rng.fork(`prospect:${subjectStream(input.subject)}:masses`);
+  const rDecor = rng.fork(`prospect:${subjectStream(input.subject)}:decor`);
+  const rDelight = rng.fork(`prospect:${subjectStream(input.subject)}:delight`);
 
   const sea = input.harbor;
   const river = !sea && input.onRiver;

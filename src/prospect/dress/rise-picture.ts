@@ -4,6 +4,7 @@ import { VIEW_X0, VIEW_X1, type Pt } from "../geometry.ts";
 import { groundSweep, poly, r1, stroke, treeClump, washOr, yOnPolyline, type Engraver } from "./burin.ts";
 import { shipEngraved } from "./townscape.ts";
 import { castFor, figureNodes, FIGURE_WIDTH, type Figure } from "./figures.ts";
+import { hamletLayer, type HamletLayerArgs } from "./hamlet.ts";
 import {
   LIFT,
   RISE_BOTTOM,
@@ -185,7 +186,7 @@ function meadowBand(meadowTop: number | null): Pt[] | null {
   return band;
 }
 
-export function picture(e: Engraver, scene: Scene, s: Streams, beastRng: Rng): Picture {
+export function picture(e: Engraver, scene: Scene, s: Streams, beastRng: Rng, hamlet: HamletLayerArgs | null): Picture {
   const g = scene.g;
   const river = g.water?.kind === "river";
   const v = vignette(e, scene, s);
@@ -204,13 +205,16 @@ export function picture(e: Engraver, scene: Scene, s: Streams, beastRng: Rng): P
   const shipX = sea && scene.era === "standing" ? VIEW_X1 - 70 - s.rise.next() * 30 : null;
   const seat = scene.beast && sea ? seatBeast(figureBoxes, shipX) : null;
   const shipAt = shipX !== null && (seat === null || seat.ship) ? shipX : null;
+  const layer = hamlet === null ? null : hamletLayer(e, hamlet.rng, hamlet.input, hamlet.layout);
+  const serpentY = layer?.serpentY ?? SERPENT_Y;
   return {
     nodes: [
       ...(river ? [] : plain),
       ...v.nodes,
       ...(river ? plain : []),
+      ...(layer === null ? [] : layer.nodes),
       ...(shipAt === null ? [] : shipEngraved(e, shipAt, WATER_BOTTOM - 26, SHIP, scene.kind !== "hamlet", s.rise)),
-      ...(seat === null ? [] : serpentNodes(e, seat.x, SERPENT_Y, beastRng)),
+      ...(seat === null ? [] : serpentNodes(e, seat.x, serpentY, beastRng)),
       ...riseGround(e, s.rise),
       ...figures.map((f) => figureNodes(e, f, scene.arms)),
     ],
@@ -223,8 +227,8 @@ export function picture(e: Engraver, scene: Scene, s: Streams, beastRng: Rng): P
         : {
             x0: seat.x - SERPENT_LEFT,
             x1: seat.x + SERPENT_RIGHT,
-            y0: SERPENT_Y - 15 * SERPENT - 6,
-            y1: SERPENT_Y + 6,
+            y0: serpentY - 15 * SERPENT - 6,
+            y1: serpentY + 6,
           },
   };
 }

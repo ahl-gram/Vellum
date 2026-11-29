@@ -166,6 +166,19 @@ const realmProclaimedBy = (world: World, s: Site, year: number): boolean => {
   return rise === undefined || rise.year <= year;
 };
 
+export function hamletSurroundings(world: World, s: Site, year: number): Surroundings {
+  const view = viewDirection(world.elev, world.seaLevel, s);
+  return {
+    seaName: world.names.sea,
+    riverName: riverUnder(world, s),
+    rangeName: rangeBehind(world, s, view),
+    roadTowns: [],
+    roadCount: 0,
+    beast: beastInBay(world, s, view, year),
+    realmProclaimed: realmProclaimedBy(world, s, year),
+  };
+}
+
 /** World sheets only, like buildProspectInput: what the plate of settlement `index` may truthfully name at `year`. */
 export function plateSurroundings(world: World, index: number, year: number): Surroundings {
   const s = world.settlements[index];

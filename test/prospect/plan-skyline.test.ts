@@ -143,13 +143,13 @@ test("a village whose plan stands no block keeps today's skyline from the rise (
   assert.deepEqual(composeWorldProspect(w, input, "standing"), composeProspect({ ...input, ruined: false }));
 });
 
-// 2026-11-29: read at b52b5124 on darwin arm64 off the build staged in the planner's tree (Issue #1521 plan, 1521-readings.log); seed 3 index 19 is a ruin at the present, so its sum is compose-world.test.ts's.
+// 2026-11-29: read at b52b5124 on darwin arm64 off the build staged in the planner's tree (Issue #1521 plan, 1521-readings.log); seed 3 index 19 is a ruin at the present, so its sum is compose-world.test.ts's. Re-read on 2026-11-29 after Issue #1200 PR #1529 made the geometry's `index` a `subject`: each of the five old sums comes back when the `subject` object is written back as `index`.
 const PINNED: ReadonlyArray<{ seed: number; index: number; sum: number }> = [
-  { seed: 42, index: 0, sum: 2788408435 }, // Laukuwelua, capital, harbor
-  { seed: 42, index: 5, sum: 2574143730 }, // Loatunui, town, harbor
-  { seed: 1, index: 1, sum: 3498150942 }, // Mectlan, seat
-  { seed: 3, index: 19, sum: 1584219769 }, // Saharabad, village, inland + ruined
-  { seed: 7, index: 3, sum: 3453253735 }, // Wutoanu, town, harbor
+  { seed: 42, index: 0, sum: 3593206888 }, // Laukuwelua, capital, harbor
+  { seed: 42, index: 5, sum: 655533729 }, // Loatunui, town, harbor
+  { seed: 1, index: 1, sum: 2601562677 }, // Mectlan, seat
+  { seed: 3, index: 19, sum: 939053980 }, // Saharabad, village, inland + ruined
+  { seed: 7, index: 3, sum: 2454913592 }, // Wutoanu, town, harbor
 ];
 
 test("pinned skyline checksums freeze the view from the rise drawn from the plan", () => {
