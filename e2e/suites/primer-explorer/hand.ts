@@ -264,6 +264,7 @@ export async function handChecks(ctx: SuiteContext): Promise<void> {
           fit.lines < ONE_LINE || fit.act >= fit.room - EDGE,
           JSON.stringify(fit),
         );
+        // 2026-11-29, Issue #1258: PH9 (c) reads 2 lines on the Mac, the row 501.56 px unwrapped against the 470.6 px box, 30.96 px over (the F planner's probe), and 2 lines on the CI runner, room 470.6 px (run 46261911113).
         k.check(
           "PH9 (c) the fixture reaches its case: the done row's presses take two lines at 1024",
           fit.rows >= 2,
