@@ -10,6 +10,15 @@ export function stepOf(id: string): HandStep {
   return s;
 }
 
+export const SLIDER_STEPS: readonly string[] = [
+  "explorer-islands",
+  "explorer-sea-level",
+  "explorer-coast",
+  "explorer-ragged",
+  "explorer-looseness",
+  "reading-room-ages",
+];
+
 export const HAND_ROOMS: readonly string[] = [
   "/explorer/",
   "/writing-room/",

@@ -4,11 +4,11 @@ import { parseHTML } from "linkedom";
 import { EXPLORER } from "../../src/site/shared/primer/explorer.ts";
 import { handSpot, noteWidth, ringBox, ringTargets } from "../../src/site/shared/primer/hand-geometry.ts";
 import { buildNote, markDone } from "../../src/site/shared/primer/hand-note.ts";
-import type { HandStep } from "../../src/site/shared/primer/hand-steps.ts";
+import { stepAddress, type HandStep } from "../../src/site/shared/primer/hand-steps.ts";
 import { PRIMER_STORE_KEY } from "../../src/site/shared/primer/seals.ts";
 import { bootHand, type HandEnv } from "../../src/site/shared/primer-hand.ts";
 import { FakeStore } from "../../test-support/fake-store.ts";
-import { HAND_ROOMS, STEPS, stepOf } from "../../test-support/hand-steps.ts";
+import { HAND_ROOMS, SLIDER_STEPS, STEPS, stepOf } from "../../test-support/hand-steps.ts";
 
 const noteOf = (
   id: string,
@@ -207,6 +207,22 @@ test("PK31 bootHand takes its room from the page's own address: in each room tha
         `${step.id}, a step of ${room}, opens a note at ${other}`,
       );
     }
+  }
+});
+
+test("PK35 bootHand seals a slider step when the slider is let go at a value other than the one its act sets, as ruling 8 has it (Issue #1258)", async () => {
+  for (const id of SLIDER_STEPS) {
+    const step = stepOf(id);
+    const [set] = step.do.flatMap((a) => (a.kind === "set" ? [a] : []));
+    assert.ok(set !== undefined && /^[#.][\w-]+$/.test(set.css), `${id} sets no slider by one id or class`);
+    const at = String(Number(set.value) + 9);
+    const mark = set.css.startsWith("#") ? "id" : "class";
+    const b = booted(stepAddress(id, step.at), STEPS, true, {
+      body: `<input type="range" ${mark}="${set.css.slice(1)}" value="${at}">`,
+    });
+    await b.run();
+    b.document.querySelector(set.css)?.dispatchEvent(new b.Event("change", { bubbles: true }));
+    assert.equal(b.store.held[PRIMER_STORE_KEY], id, `${id} let go at ${at}`);
   }
 });
 
