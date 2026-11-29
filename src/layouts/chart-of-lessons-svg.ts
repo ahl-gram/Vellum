@@ -29,7 +29,7 @@ function placeOf(place: ChartPlace): SvgNode {
   ]);
 }
 
-export function chartOfLessonsSvg(chart: LessonChart, title: string): string {
+export function chartOfLessonsSvg(chart: LessonChart): string {
   const { frame } = chart;
   const rose = el(
     "g",
@@ -67,7 +67,6 @@ export function chartOfLessonsSvg(chart: LessonChart, title: string): string {
       ...chart.places.map(placeOf),
       hand,
       rose,
-      el("text", { class: "col-title", x: frame.x + 16, y: frame.y + frame.h - 10, ...HIDDEN }, [title]),
     ]),
   );
 }

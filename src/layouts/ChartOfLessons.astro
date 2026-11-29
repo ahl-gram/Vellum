@@ -5,10 +5,11 @@ import { CHART_KEY, CHART_LABEL, CHART_TITLE } from "../site/primer/words.ts";
 interface Props {
   rooms: readonly ChartRoom[];
 }
-const svg = chartOfLessonsSvg(chartOfLessons(Astro.props.rooms), CHART_TITLE);
+const svg = chartOfLessonsSvg(chartOfLessons(Astro.props.rooms));
 ---
 
 <nav class="col-head col-paper" aria-label={CHART_LABEL}>
+  <h2 class="col-title">{CHART_TITLE}</h2>
   <div class="col-frame" set:html={svg}></div>
   <p class="col-caption">{CHART_KEY}</p>
 </nav>

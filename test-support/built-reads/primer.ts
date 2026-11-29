@@ -234,7 +234,8 @@ export function chartTitleFaults(doc: Document, title: string): string[] {
     head !== null || "the Primer has no chart of lessons",
     first?.matches("h2.col-title") === true ||
       `the chart of lessons opens on ${first === null ? "nothing" : first.tagName + "." + [...first.classList].join(".")}, not its title`,
-    text(first) === title || `the chart's first line reads ${JSON.stringify(text(first))}, not ${JSON.stringify(title)}`,
+    text(first) === title ||
+      `the chart's first line reads ${JSON.stringify(text(first))}, not ${JSON.stringify(title)}`,
     (first !== null && !first.hasAttribute("hidden") && !first.hasAttribute("aria-hidden")) ||
       "the chart's title is hidden",
     drawing !== null || "the chart of lessons holds no drawing",
