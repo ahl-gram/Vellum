@@ -11,7 +11,9 @@ import {
   VIEW_X0,
   VIEW_X1,
   WALLED_KEEP_RAISE,
+  covered,
   groundAt,
+  mergeIntervals,
   type Ground,
   type Mass,
   type ProspectGeometry,
@@ -165,6 +167,21 @@ function nearWall(plan: TownPlan, kind: BirdseyeKind, f: Frame): WallSegment[] {
   return out;
 }
 
+function settled(masses: ReadonlyArray<Mass>, walls: ReadonlyArray<WallSegment>, ground: Ground): Mass[] {
+  const cover = mergeIntervals([
+    ...masses.filter((m) => m.raise === 0).map((m) => ({ x0: m.x, x1: m.x + m.w })),
+    ...walls.map((w) => ({ x0: w.x0, x1: w.x1 })),
+  ]);
+  const bare = (m: Mass): boolean => m.raise > 0 && !covered(cover, m.x, m.x + m.w);
+  const kept = masses.filter((m) => !bare(m));
+  const grounded = masses
+    .filter(bare)
+    .map((m) => ({ ...m, h: m.h + m.raise, base: groundAt(ground, m.x + m.w / 2), raise: 0 }));
+  const split = kept.findIndex((m) => m.raise < BACK_ROW_RAISE);
+  const at = split === -1 ? kept.length : split;
+  return [...kept.slice(0, at), ...grounded, ...kept.slice(at)];
+}
+
 export function planSkyline(
   world: World,
   input: ProspectInput,
@@ -191,7 +208,7 @@ export function planSkyline(
   const church = churchOf(plan, f, r, rng);
   const walls = nearWall(plan, kind, f);
   const masses = [...back, ...keep, ...front, ...church.nave, ...church.spire];
-  return { ...today, masses, walls };
+  return { ...today, masses: settled(masses, walls, today.ground), walls };
 }
 
 export function composeWorldProspect(world: World, input: ProspectInput, era: PlateEra): ProspectGeometry {
