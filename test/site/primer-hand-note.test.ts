@@ -5,7 +5,7 @@ import { EXPLORER } from "../../src/site/shared/primer/explorer.ts";
 import { DOG_EAR } from "../../src/site/shared/primer/explorer-sheet.ts";
 import { handSpot, noteWidth, ringBox, ringTargets } from "../../src/site/shared/primer/hand-geometry.ts";
 import { buildNote, markDone } from "../../src/site/shared/primer/hand-note.ts";
-import { stepAddress } from "../../src/site/shared/primer/hand-steps.ts";
+import { stepAddress, type HandStep } from "../../src/site/shared/primer/hand-steps.ts";
 import { PRIMER_STORE_KEY } from "../../src/site/shared/primer/seals.ts";
 import type { HandEnv } from "../../src/site/shared/primer-hand.ts";
 import { booted, placeAt, rect } from "../../test-support/hand-boot.ts";
