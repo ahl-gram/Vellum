@@ -1,4 +1,4 @@
-// The Primer's pointing hand in the Explorer (Issue #1253): a Try it opened with its step key, the ring and the note it lays, the seal a step earns, the key that leaves the address with its hash kept, and the done note's sentence reading on one line or across the note at 1024 (Issue #1385).
+// The Primer's pointing hand in the Explorer (Issue #1253): a Try it opened with its step key, the ring and the note it lays, the seal a step earns, the key that leaves the address with its hash kept, and the done note keeping its row inside it and its sentence on one line or across the note at 1024 (Issue #1385; Issue #1258).
 import { handStepFor, handSteps, stepAddress, type HandStep } from "../../../src/site/shared/primer/hand-steps.ts";
 import { LADDERS } from "../../../src/site/shared/primer/ladders.ts";
 import type { Box } from "../../../src/site/shared/primer/judge.ts";
@@ -15,7 +15,7 @@ import type { Payload, SuiteContext } from "../../types.ts";
 
 const DESK = { width: 1280, height: 800, deviceScaleFactor: 1, mobile: false } as const;
 const NARROW = { width: 1024, height: 768, deviceScaleFactor: 1, mobile: false } as const;
-// 2026-11-28, Issue #1258: across the note, PH9's done sentence reads 470.625 px in a 470.6 px content box at 1024 (the E planner's probe); half a pixel at scale 1 is the edge.
+// 2026-11-29, Issue #1258: at 1024 PH9's done row ends 0.013 px inside the note's 470.6 px content box and its sentence reads 470.625 px across it (the E and F planners' probes); half a pixel at scale 1 is the edge.
 const EDGE = 0.5;
 // 2026-11-28, Issue #1258: PH9's done sentence reads 1.23 of its line heights on one line, its seal standing proud of the line, and 9.0 squeezed under the note's grid before Issue #1385 (the E planner's probe).
 const ONE_LINE = 1.5;
@@ -57,20 +57,25 @@ const NOTE: Payload<Note> = `(() => {
 type Fit = {
   readonly done: boolean;
   readonly fonts: string;
+  readonly past: number;
   readonly act: number;
   readonly lines: number;
   readonly room: number;
+  readonly rows: number;
 };
 const FIT: Payload<Fit> = `(() => {
   const n = document.querySelector(".primer-slip");
+  const row = n && n.querySelector(".primer-slip-row");
   const act = n && n.querySelector(".primer-slip-said");
-  if (!n || !act) return { done: false, fonts: document.fonts.status, act: 0, lines: 0, room: 0 };
+  if (!n || !row || !act) return { done: false, fonts: document.fonts.status, past: 0, act: 0, lines: 0, room: 0, rows: 0 };
   const s = getComputedStyle(n);
   const b = n.getBoundingClientRect();
   const left = b.left + parseFloat(s.borderLeftWidth) + parseFloat(s.paddingLeft);
   const right = b.right - parseFloat(s.borderRightWidth) - parseFloat(s.paddingRight);
+  const past = Math.max(...[row, ...row.children].map((e) => { const r = e.getBoundingClientRect(); return Math.max(r.right - right, left - r.left); }));
+  const rows = new Set([...row.children].map((e) => Math.round(e.getBoundingClientRect().top))).size;
   const a = act.getBoundingClientRect();
-  return { done: true, fonts: document.fonts.status, act: a.width, lines: a.height / parseFloat(getComputedStyle(act).lineHeight), room: right - left };
+  return { done: true, fonts: document.fonts.status, past, act: a.width, lines: a.height / parseFloat(getComputedStyle(act).lineHeight), room: right - left, rows };
 })()`;
 
 type Where = { readonly sealed: boolean; readonly search: string; readonly hash: string };
@@ -240,24 +245,33 @@ export async function handChecks(ctx: SuiteContext): Promise<void> {
         );
       },
     );
-    await step("PH9 at 1024 the done note keeps its sentence: it reads on one line or across the note", async () => {
-      await ctx.send("Emulation.setDeviceMetricsOverride", NARROW);
-      // explorer-to-print's done sentence is squeezed to 49 px over nine lines at 1024 under the note's grid before Issue #1385 (the Issue #1258 E planner's probe), the case PH9 needs.
-      const toPrint = handStep("explorer-to-print");
-      await open(k, toPrint, "PH9");
-      const fit = await k.settle(
-        FIT,
-        (d, last) => d.done && d.fonts === "loaded" && last !== null && sameJson(d, last),
-        "PH9: the done note comes to rest",
-        k.waitTries,
-      );
-      k.check(
-        "PH9 (b) the step's sentence reads on one line or across the note's width",
-        fit.lines < ONE_LINE || fit.act >= fit.room - EDGE,
-        JSON.stringify(fit),
-      );
-      await ctx.send("Emulation.setDeviceMetricsOverride", DESK);
-    });
+    await step(
+      "PH9 at 1024 the done note keeps its row and its sentence: every press of the row stands inside the note, and the sentence reads on one line or across the note",
+      async () => {
+        await ctx.send("Emulation.setDeviceMetricsOverride", NARROW);
+        // explorer-to-print's done sentence is squeezed to 49 px over nine lines at 1024 under the note's grid before Issue #1385 (the Issue #1258 E planner's probe), and its done row, with Back a step, is the Explorer's widest, its presses taking two lines at 1024, the cases PH9 needs.
+        const toPrint = handStep("explorer-to-print");
+        await open(k, toPrint, "PH9");
+        const fit = await k.settle(
+          FIT,
+          (d, last) => d.done && d.fonts === "loaded" && last !== null && sameJson(d, last),
+          "PH9: the done note comes to rest",
+          k.waitTries,
+        );
+        k.check("PH9 (a) every press of the done row stands inside the note", fit.past <= EDGE, JSON.stringify(fit));
+        k.check(
+          "PH9 (b) the step's sentence reads on one line or across the note's width",
+          fit.lines < ONE_LINE || fit.act >= fit.room - EDGE,
+          JSON.stringify(fit),
+        );
+        k.check(
+          "PH9 (c) the fixture reaches its case: the done row's presses take two lines at 1024",
+          fit.rows >= 2,
+          JSON.stringify(fit),
+        );
+        await ctx.send("Emulation.setDeviceMetricsOverride", DESK);
+      },
+    );
   });
   gate.check("PH8 the pointing hand logged no console error and fetched nothing that answered 4xx");
 }

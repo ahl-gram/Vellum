@@ -31,6 +31,7 @@ export interface HandStep {
   readonly n: number;
   readonly of: number;
   readonly siblings: readonly string[];
+  readonly back: { readonly id: string; readonly at: string } | null;
   readonly next: { readonly id: string; readonly at: string; readonly word: string | null } | null;
 }
 
@@ -39,7 +40,9 @@ export function handSteps(ladders: readonly Ladder[]): readonly HandStep[] {
     const flat = ladder.lessons.flatMap((lesson) => lesson.steps);
     return ladder.lessons.flatMap((lesson) =>
       lesson.steps.map((step, i): HandStep => {
-        const after = flat[flat.indexOf(step) + 1];
+        const k = flat.indexOf(step);
+        const before = flat[k - 1];
+        const after = flat[k + 1];
         return {
           id: step.id,
           route: routeOf(step.at),
@@ -57,6 +60,7 @@ export function handSteps(ladders: readonly Ladder[]): readonly HandStep[] {
           n: i + 1,
           of: lesson.steps.length,
           siblings: lesson.steps.map((x) => x.id),
+          back: before === undefined ? null : { id: before.id, at: before.at },
           next: after === undefined ? null : { id: after.id, at: after.at, word: phrasesOf(after.act)[0] ?? null },
         };
       }),

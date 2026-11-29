@@ -130,6 +130,42 @@ test("PK12 the note carries the step: where it comes from, its lesson and place,
   assert.equal(text(road?.querySelector("b") ?? null).length > 0, true, "and its place");
 });
 
+test("PK41 the note's row carries ‹ Back a step straight after Back to The Primer, opening the step before it in its room of the Primer at that step's own address, across a lesson's edge and a page's; a room's first step has none, and the done note keeps it (Issue #1258 ruling 3)", () => {
+  const before = new Map(
+    LADDERS.flatMap((l) => {
+      const flat = l.lessons.flatMap((lesson) => lesson.steps);
+      return flat.map((s, i) => [s.id, flat[i - 1] ?? null] as const);
+    }),
+  );
+  assert.equal(before.size, STEPS.length);
+  let backs = 0;
+  for (const step of STEPS) {
+    const { note } = noteOf(step.id);
+    const prev = note.querySelector("a.primer-slip-prev");
+    const want = before.get(step.id) ?? null;
+    if (want === null) {
+      assert.equal(prev === null, true, `${step.id}, a room's first step, has no step back`);
+    } else {
+      backs++;
+      assert.ok(prev !== null, `${step.id} steps back`);
+      assert.equal(text(prev), "‹ Back a step", `${step.id}'s words`);
+      assert.equal(prev.getAttribute("href"), stepAddress(want.id, want.at), `${step.id} opens ${want.id}`);
+      assert.equal(
+        prev.previousElementSibling?.classList.contains("primer-slip-back"),
+        true,
+        `${step.id}: straight after Back to The Primer`,
+      );
+      markDone(note, step, new Set([step.id]));
+      assert.equal(
+        note.querySelector("a.primer-slip-prev")?.getAttribute("href"),
+        stepAddress(want.id, want.at),
+        `${step.id}'s done note keeps it`,
+      );
+    }
+  }
+  assert.equal(backs, STEPS.length - LADDERS.length);
+});
+
 test("PK13 done, the note shows the seal with the step's number beside what the step did, its row carries no word done, and its press turns onward to the next step's word; a step that cannot apply carries its mark and says nothing done; the last step has no press onward", () => {
   const { note, step } = noteOf("explorer-islands", ["explorer-dice"]);
   assert.equal(note.querySelector(".primer-slip-said") === null, true);

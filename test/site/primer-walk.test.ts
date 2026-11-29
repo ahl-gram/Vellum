@@ -49,11 +49,12 @@ test("PW4 a step's address lands on that step while unsealed; sealed, on the nex
   assert.deepEqual(landing(rooms, at, set("a1", "a3"), desktop), { room: "A", step: null, done: "a1", end: false });
 });
 
-test("PW5 Skip and Back walk every step of a room in order, sealed or not, and stop at its ends (Issue #1392 D1)", () => {
+test("PW5 Skip and Back walk every step of a room in order, sealed or not, and stop at its ends, the step before a room's end being its last (Issue #1392 D1; Issue #1258 ruling 4)", () => {
   assert.equal(stepAfter(A, "a1"), "a2");
   assert.equal(stepAfter(A, "a3"), null);
   assert.equal(stepBefore(A, "a2"), "a1");
   assert.equal(stepBefore(A, "a1"), null);
+  assert.equal(stepBefore(A, null), "a3", "the step before a room's end is its last");
   assert.equal(stepAfter(A, "zz"), null);
 });
 

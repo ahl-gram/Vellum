@@ -1,6 +1,6 @@
-import { headOf } from "../shared/primer/hand-words.ts";
+import { BACK_A_STEP, headOf } from "../shared/primer/hand-words.ts";
 import { dotsOf, make } from "../shared/primer/hand-note.ts";
-import { BACK_A_STEP, DONE_LINE, SKIP_THIS_STEP } from "./words.ts";
+import { DONE_LINE, SKIP_THIS_STEP } from "./words.ts";
 
 const press = (doc: Document, className: string, words: string): HTMLButtonElement => {
   const button = make(doc, "button", className, words);
