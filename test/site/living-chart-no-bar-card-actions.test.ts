@@ -278,3 +278,41 @@ test("LP8 on a close-up every card action names the place's WORLD number, a plac
   armed.press().fire("click");
   assert.deepEqual(host.laid, [{ kind: "settlement", index: 8 }]);
 });
+
+test("LP9 a hamlet's card offers its plate and the filing press by its lattice spot and never the road, after a town's card too (Issue #1200)", async () => {
+  const { walk } = await import("../../test-support/element-shim.ts");
+  const { manifest } = await realWorld();
+  const hamlet = { ix: 35, iy: 19, sea: true, river: false };
+  const host = layHost();
+  const { lc, mount } = await barlessHost({
+    prospectHref: (t) => prospectTarget("", t),
+    ribbonHref: (idx) => `/ribbon/#a=${idx}`,
+    layProspect: host.dep,
+  });
+  const inset = insetOf(manifest);
+  lc.buildPlaceOverlay(
+    { ...inset, places: inset.places.map((p) => (p.idx === 0 ? { ...p, hamlet } : p)) },
+    { box: BOX },
+  );
+  const armed = await armShow(mount);
+  const acts = walk(mount).find((n) => n.classList.contains("pc-acts"))!;
+  const prospect = walk(mount).find((n) => n.classList.contains("pc-prospect"))!;
+  const road = armed.road()!;
+
+  armed.show(1);
+  assert.equal(hrefOf(prospect), "/prospect/#i=8", "the town's card first, so a hamlet's must clear what it left");
+  assert.equal(road.style.display, "");
+  armed.show(0);
+  assert.equal(acts.style.display, "", "a hamlet's card shows its row");
+  assert.equal(hrefOf(prospect), "/prospect/#hx=35&hy=19&sea=1");
+  assert.equal(road.style.display, "none", "and never the road, which the town's card before it had shown");
+  assert.equal(armed.press().dataset["hamlet"], "35.19");
+  assert.equal(armed.press().dataset["idx"], undefined, "the press holds no town number");
+  assert.equal(armed.press().textContent, "lay 35.19");
+  armed.press().fire("click");
+  assert.deepEqual(host.laid, [{ kind: "hamlet", hamlet }]);
+
+  lc.relabelLay();
+  assert.equal(hrefOf(prospect), "/prospect/#hx=35&hy=19&sea=1", "a table change keeps the way in");
+  assert.equal(armed.press().dataset["hamlet"], "35.19", "and the press");
+});
