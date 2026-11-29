@@ -19,10 +19,26 @@ export function ringBox(boxes: readonly Box[]): Box | null {
   return { x: left - RING_PAD, y: top - RING_PAD, w: right - left + 2 * RING_PAD, h: bottom - top + 2 * RING_PAD };
 }
 
-export function ringsOf(groups: readonly (readonly Box[])[]): Box[] {
-  const r = ringBox(groups.flat());
-  return r === null ? [] : [r];
-}
+const hull = (a: Box, b: Box): Box => {
+  const x = Math.min(a.x, b.x);
+  const y = Math.min(a.y, b.y);
+  return { x, y, w: Math.max(a.x + a.w, b.x + b.w) - x, h: Math.max(a.y + a.h, b.y + b.h) - y };
+};
+
+const meet = (a: Box, b: Box): boolean =>
+  Math.max(a.x, b.x) - Math.min(a.x + a.w, b.x + b.w) < 2 * RING_LINE &&
+  Math.max(a.y, b.y) - Math.min(a.y + a.h, b.y + b.h) < 2 * RING_LINE;
+
+const joined = (rings: readonly Box[]): Box[] => {
+  for (const [i, a] of rings.entries()) {
+    const b = rings.slice(i + 1).find((r) => meet(a, r));
+    if (b !== undefined) return joined(rings.flatMap((r) => (r === a ? [hull(a, b)] : r === b ? [] : [r])));
+  }
+  return [...rings];
+};
+
+export const ringsOf = (groups: readonly (readonly Box[])[]): Box[] =>
+  joined(groups.map(ringBox).filter((r): r is Box => r !== null));
 
 export const handSpot = (ring: Box, glyph: { readonly h: number }): { x: number; y: number } => ({
   x: Math.max(HAND_MARGIN, ring.x - HAND_GAP),
