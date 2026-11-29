@@ -18,6 +18,7 @@ export interface HandStep {
   readonly id: string;
   readonly route: string;
   readonly act: string;
+  readonly see: string;
   readonly at: string;
   readonly words: readonly Words[];
   readonly relies: readonly Words[];
@@ -43,6 +44,7 @@ export function handSteps(ladders: readonly Ladder[]): readonly HandStep[] {
           id: step.id,
           route: routeOf(step.at),
           act: step.act,
+          see: step.see,
           at: step.at,
           words: step.words,
           relies: step.relies ?? [],

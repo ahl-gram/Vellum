@@ -5,6 +5,7 @@ import { EXPLORER } from "../../src/site/shared/primer/explorer.ts";
 import { handSpot, noteWidth, ringBox, ringTargets } from "../../src/site/shared/primer/hand-geometry.ts";
 import { buildNote, markDone } from "../../src/site/shared/primer/hand-note.ts";
 import { stepAddress, type HandStep } from "../../src/site/shared/primer/hand-steps.ts";
+import { LADDERS } from "../../src/site/shared/primer/ladders.ts";
 import { PRIMER_STORE_KEY } from "../../src/site/shared/primer/seals.ts";
 import { bootHand, type HandEnv } from "../../src/site/shared/primer-hand.ts";
 import { FakeStore } from "../../test-support/fake-store.ts";
@@ -81,26 +82,46 @@ test("PK12 the note carries the step: where it comes from, its lesson and place,
   assert.equal(text(road?.querySelector("b") ?? null).length > 0, true, "and its place");
 });
 
-test("PK13 done, the note shows the seal with the step's number, says done and turns its press onward to the next step's word; a step that cannot apply carries its mark and no done row; the last step has no press onward", () => {
+test("PK13 done, the note shows the seal with the step's number beside what the step did, its row carries no word done, and its press turns onward to the next step's word; a step that cannot apply carries its mark and says nothing done; the last step has no press onward", () => {
   const { note, step } = noteOf("explorer-islands", ["explorer-dice"]);
-  assert.equal(note.querySelector(".primer-slip-done") === null, true);
+  assert.equal(note.querySelector(".primer-slip-said") === null, true);
   markDone(note, step, new Set(["explorer-dice", "explorer-islands"]));
-  assert.equal(text(note.querySelector("b.primer-seal")), "2");
-  assert.ok(text(note.querySelector(".primer-slip-done")).includes("done"));
+  assert.equal(text(note.querySelector(".primer-slip-said b.primer-seal")), "2");
+  assert.equal(
+    text(note.querySelector(".primer-slip-said span")),
+    "The sea fills with isles, and the readout says about how many. A few may touch or sink, so the count is never exact.",
+  );
+  assert.equal(note.querySelector(".primer-slip-done") === null, true, "the row carries no word done");
   const next = note.querySelector("a.primer-slip-next");
   assert.equal(text(next), "Next, sizes ›");
   assert.equal(next?.className, "primer-slip-next go");
   assert.equal(note.querySelectorAll(".primer-slip-dots i")[1]?.className, "on");
   markDone(note, step, new Set(["explorer-islands"]));
-  assert.equal(note.querySelectorAll(".primer-slip-done").length, 1, "done is written once");
+  assert.equal(note.querySelectorAll(".primer-slip-said").length, 1, "what it did is written once");
   const never = noteOf("explorer-in-hand", [], "never").note;
   assert.equal(text(never.querySelector("span.mark")), "on a tablet");
-  assert.equal(never.querySelector(".primer-slip-done") === null, true);
+  assert.equal(never.querySelector(".primer-slip-said") === null, true);
   const last = EXPLORER.lessons.flatMap((l) => l.steps).at(-1)!;
   const end = noteOf(last.id);
   assert.equal(end.note.querySelector("a.primer-slip-next") === null, true);
   markDone(end.note, end.step, new Set([last.id]));
   assert.equal(end.note.querySelector("a.primer-slip-next") === null, true);
+});
+
+test("PK37 every step's done note says what it did, its own what-you-will-see sentence beside its seal, in place of its instruction (Issue #1258 ruling 2)", () => {
+  const sees = new Map(
+    LADDERS.flatMap((l) => l.lessons.flatMap((lesson) => lesson.steps.map((s) => [s.id, s.see] as const))),
+  );
+  assert.equal(sees.size, STEPS.length);
+  for (const step of STEPS) {
+    const { note } = noteOf(step.id);
+    markDone(note, step, new Set([step.id]));
+    const said = note.querySelector("p.primer-slip-said");
+    assert.ok(said !== null, `${step.id} says what it did`);
+    assert.equal(text(said.querySelector("span")), sees.get(step.id), `${step.id}'s sentence`);
+    assert.equal(text(said.querySelector("b.primer-seal")), String(step.n), `${step.id}'s seal`);
+    assert.equal(note.querySelector(".primer-slip-act") === null, true, `${step.id} no longer shows its instruction`);
+  }
 });
 
 function booted(
@@ -162,9 +183,9 @@ test("PK14 bootHand drops the key with the hash kept once the step is done, writ
     "the note is the head's last child",
   );
   assert.equal(
-    done.document.querySelector(".primer-slip-done") === null,
+    done.document.querySelector(".primer-slip-said") === null,
     false,
-    "an arrival step's note says done at once",
+    "an arrival step's note says what it did at once",
   );
   const none = booted("/explorer/#seed=42");
   await none.run();
