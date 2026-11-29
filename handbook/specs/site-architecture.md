@@ -327,6 +327,13 @@ precisely, because a token that falls outside it looks identical at the point of
   refuses that form). The worker's own chunks land in `explorer/chunks/worker/`, apart from the
   page's, because the press lets the two builds overwrite a chunk of the same name without a word.
   `test/site/app-bundles.test.ts` holds the split and the separation.
+- **The backup copy of the engine loads on demand too.** `runInline` in
+  `src/site/explorer/worker-client.ts` reaches the engine only through `import()` of
+  `src/site/explorer/inline-jobs.ts`, the page's own answer to every job kind, so a page whose worker
+  is alive downloads none of it, and a page whose worker fails fetches it at its first job and waits
+  for it. A new job kind's inline branch goes in that module, never in `worker-client.ts`.
+  `test/site/app-bundles.test.ts` holds the split, and `test/site/prospect-job.test.ts` holds that the
+  worker and the backup copy answer every kind alike.
 - **`npm run check` is three passes, and code that runs where no page does may not name the page.**
   `tsconfig.json` checks every TypeScript root with the browser libraries. `tsconfig.engine.json`
   checks every `.ts` under `src/` outside `src/site/` without the DOM libraries: the generator, the
