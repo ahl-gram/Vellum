@@ -80,6 +80,7 @@
     inset 0 0 0 2px rgb(255 255 255 / 0.12);
 }
 .primer .walk-done .primer-seal {
+  flex: none;
   width: 1.6rem;
   height: 1.6rem;
   font-family: var(--font-display);

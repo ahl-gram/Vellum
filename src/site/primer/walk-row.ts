@@ -32,8 +32,8 @@ export function buildRow(
   return row;
 }
 
-export function buildDone(doc: Document, num: string, act: string): HTMLElement {
+export function buildDone(doc: Document, num: string, see: string): HTMLElement {
   const line = make(doc, "p", "walk-done");
-  line.append(make(doc, "b", "primer-seal", num), doc.createTextNode(DONE_LINE(act)));
+  line.append(make(doc, "b", "primer-seal", num), doc.createTextNode(DONE_LINE(see)));
   return line;
 }

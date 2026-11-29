@@ -2,7 +2,7 @@
 :root {
   --primer-slip-h: 0px;
 }
-/* 2026-11-22: a note with a one-line step adds 62.42 px to the head cluster waiting and 65.38 px done, at 1024 and 1280 (the Issue #1253 pull request 8 planner's probe); 4.1rem keeps the Gallery's first row 39.22 px under a done note. */
+/* 2026-11-28: a note with a one-line step adds 62.42 px to the head cluster waiting and, once done and saying what it did, 1.6 px more than the 65.38 px it added before (the Issue #1253 pull request 8 and Issue #1258 pull request E planners' probes); 4.1rem keeps the Gallery's first row 37.83 px under a done note. */
 :root:has(.primer-slip) {
   --primer-slip-h: 4.1rem;
 }
@@ -90,13 +90,24 @@
   margin-left: auto;
   margin-right: 1.1rem;
 }
-.primer-slip-act {
+.primer-slip-act,
+.primer-slip-said {
   flex: 1 1 auto;
   min-width: 0;
   margin: 0.1rem 0 0;
   font-weight: 600;
   font-size: 0.9rem;
   line-height: 1.35;
+}
+.primer-slip-said {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.primer-slip-said .primer-seal {
+  flex: none;
+  font-family: var(--font-display);
+  letter-spacing: 0.08em;
 }
 .primer-slip-row {
   flex: 0 1 auto;
@@ -126,16 +137,6 @@
 .primer-slip-row a.go {
   background: var(--control-gold);
   border-color: var(--ink-dark);
-}
-.primer-slip-done {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  font-family: var(--font-display);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  color: var(--iron-red);
-  white-space: nowrap;
 }
 .primer-slip .primer-seal {
   font-weight: 400;

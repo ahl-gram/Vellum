@@ -1,5 +1,5 @@
 import { stepAddress, type HandStep, type SealWhen } from "./hand-steps.ts";
-import { ASIDE, BACK, DONE, FROM, headOf, MARKS, NEXT_STEP, onward } from "./hand-words.ts";
+import { ASIDE, BACK, FROM, headOf, MARKS, NEXT_STEP, onward } from "./hand-words.ts";
 import { segmentsOf } from "./segments.ts";
 
 export const make = <K extends keyof HTMLElementTagNameMap>(
@@ -63,15 +63,16 @@ export function buildNote(doc: Document, step: HandStep, sealed: ReadonlySet<str
 
 export function markDone(note: HTMLElement, step: HandStep, sealed: ReadonlySet<string>): void {
   const doc = note.ownerDocument;
+  const act = note.querySelector(".primer-slip-act");
   const row = note.querySelector(".primer-slip-row");
-  if (row === null || row.querySelector(".primer-slip-done") !== null) return;
+  if (act === null || row === null) return;
   [...note.querySelectorAll(".primer-slip-dots i")].forEach((dot, i) => {
     dot.setAttribute("class", dotsOf(step.siblings, step.id, sealed, true)[i] ?? "");
   });
-  const done = make(doc, "span", "primer-slip-done");
-  done.append(make(doc, "b", "primer-seal", String(step.n)), doc.createTextNode(DONE));
+  const said = make(doc, "p", "primer-slip-said");
+  said.append(make(doc, "b", "primer-seal", String(step.n)), make(doc, "span", "", step.see));
+  act.replaceWith(said);
   const next = row.querySelector("a.primer-slip-next");
-  row.insertBefore(done, next);
   if (next !== null && step.next !== null) {
     next.textContent = onward(step.next.word);
     next.className = "primer-slip-next go";
