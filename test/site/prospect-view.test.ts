@@ -17,10 +17,10 @@ import { PROSPECT } from "../../test-support/table-address-fixtures.ts";
 const world = generateWorld(defaultRecipe(42));
 
 const item = (view: "rise" | "above") =>
-  prospectItemFrom({ seed: 42, overrides: {}, style: "ink", index: 3, year: 814, view })!;
+  prospectItemFrom({ seed: 42, overrides: {}, style: "ink", index: 3, hamlet: null, year: 814, view })!;
 
 test("PV1 prospectResultFor draws the view from above through engravedBirdseyePlate byte for byte, and names the view it drew", () => {
-  const above = prospectResultFor(world, { index: 1, dress: "antique", year: null, view: "above" });
+  const above = prospectResultFor(world, { index: 1, hamlet: null, dress: "antique", year: null, view: "above" });
   const engraved = engravedBirdseyePlate(world, 1, STYLES.antique, world.title.year);
   assert.equal(above.svg, engraved.svg);
   assert.equal(above.view, "above");
@@ -28,7 +28,7 @@ test("PV1 prospectResultFor draws the view from above through engravedBirdseyePl
     above.key,
     engraved.key.map(({ letter, label }) => ({ letter, label })),
   );
-  const rise = prospectResultFor(world, { index: 1, dress: "ink", year: 300, view: "rise" });
+  const rise = prospectResultFor(world, { index: 1, hamlet: null, dress: "ink", year: 300, view: "rise" });
   assert.equal(rise.svg, prospectPlate(world, 1, STYLES.ink, 300));
   assert.equal(rise.view, "rise");
 });
@@ -77,7 +77,7 @@ test("PV7 the place card files the view from the rise", () => {
   const filed = filingAt({
     turning: false,
     sheet: { seed: 42, overrides: {}, style: "antique", presentYear: 1059 },
-    index: 3,
+    target: { kind: "settlement", index: 3 },
   });
   assert.equal(filed?.view, "rise");
 });
@@ -105,11 +105,11 @@ test("PV10 the room's lines name the view", () => {
   assert.equal(prospectTitle("Nailo", "rise"), "The Prospect of Nailo");
   assert.equal(plateName("Nailo", "above"), "The bird's-eye of Nailo");
   assert.equal(
-    subLine({ title: "The Isle of Rahai", view: "above" }),
+    subLine({ title: "The Isle of Rahai", view: "above", hamlet: null }),
     "The Isle of Rahai · drawn from above, as a bird sees the town and its country",
   );
   assert.equal(
-    subLine({ title: "The Isle of Rahai", formerName: "Haitani", view: "above" }),
+    subLine({ title: "The Isle of Rahai", formerName: "Haitani", view: "above", hamlet: null }),
     "The Isle of Rahai · once called Haitani",
   );
 });
@@ -117,7 +117,7 @@ test("PV10 the room's lines name the view", () => {
 test("PV11 the plate's name in the room is the plate's own aria-label, and the two views' names differ", () => {
   assert.notEqual(plateName("Nailo", "above"), plateName("Nailo", "rise"));
   for (const view of PLATE_VIEWS) {
-    const { svg } = prospectResultFor(world, { index: 4, dress: "antique", year: null, view });
+    const { svg } = prospectResultFor(world, { index: 4, hamlet: null, dress: "antique", year: null, view });
     const label = `aria-label="${escapeXml(`${plateName("Nailo", view)}, chart 42`)}"`;
     assert.ok(svg.includes(label), `the ${view} plate does not carry ${label}`);
   }

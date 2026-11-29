@@ -23,18 +23,21 @@ import { errorText } from "../shared/error-text.ts";
 import { parseProspectAddress, chartTarget, parseYear, ribbonTarget, viewHash, yearHash } from "./address.ts";
 import { overridesOfLand, oneOf, PLATE_VIEWS, type PlateView } from "../shared/address-grammar.ts";
 import { seedForDate } from "../../world/seed-of-the-day.ts";
+import { HAMLET_DRAWN } from "./note-lines.ts";
 import { bindProspectRoom, showPlate, writeFolio, writeNote, type RoomFurniture } from "./seats.ts";
 import { $ } from "../shared/by-id.ts";
 import { nextObjectUrl } from "../shared/object-url.ts";
 import { foundAddress, pageFounder, writtenParams } from "../shared/written-world.ts";
 import { bootHandOnce } from "../shared/primer-hand.ts";
+import type { HamletPlace } from "../../society/hamlets.ts";
 
 declare global {
   interface Window {
     __vellumProspectUsesWorker?: typeof usesWorker;
     __vellumProspectState?: () => {
       seed: number;
-      index: number;
+      index: number | null;
+      hamlet: HamletPlace | null;
       year: number;
       presentYear: number;
       name: string;
@@ -57,6 +60,7 @@ const yearForm = $<HTMLFormElement>("pp-year-form");
 const yearInput = $<HTMLInputElement>("pp-year");
 const layPress = $<HTMLButtonElement>("pp-lay");
 const layCount = $("pp-lay-count");
+const viewSwitch = $("pp-view");
 const furniture: RoomFurniture = {
   stage: document.querySelector<HTMLElement>(".stage")!,
   sheet: $("sheet"),
@@ -66,6 +70,7 @@ const furniture: RoomFurniture = {
   noteTitle: $("note-title"),
   noteWhere: document.querySelector<HTMLElement>("#note .card-where")!,
   noteProse: $("pp-note"),
+  gloss: document.querySelector<HTMLElement>("#note .era-gloss")!,
   keyHead: $("pp-key-head"),
   key: $("pp-key"),
   era: $("pp-era"),
@@ -76,6 +81,10 @@ const furniture: RoomFurniture = {
 const sheet = bindProspectRoom(furniture);
 
 const addr = parseProspectAddress(location.hash);
+if (addr.hamlet !== null) {
+  furniture.noteWhere.textContent = HAMLET_DRAWN;
+  viewSwitch.style.display = "none";
+}
 const written = await foundAddress(location.hash, pageFounder());
 if (written !== null)
   history.replaceState(null, "", "#" + writtenParams(new URLSearchParams(location.hash.slice(1)), written).toString());
@@ -115,6 +124,7 @@ function filedItem(): TableItem | null {
         overrides,
         style: addr.style ?? "antique",
         index: last.index,
+        hamlet: last.hamlet,
         year: last.year,
         view: last.view,
       });
@@ -146,7 +156,7 @@ layPress.addEventListener("click", () => {
   writeStoredTable(store, table);
   history.replaceState(null, "", tableHash(location.hash, emitTable(table)));
   chartLink.href = chartTarget(location.hash);
-  if (last) ribbonLink.href = ribbonTarget(location.hash, last.index);
+  if (last?.index != null) ribbonLink.href = ribbonTarget(location.hash, last.index);
   paintLay();
 });
 
@@ -158,13 +168,13 @@ window.addEventListener("pageshow", (e) => {
   table = held;
   history.replaceState(null, "", tableHash(location.hash, emitTable(table)));
   chartLink.href = chartTarget(location.hash);
-  if (last) ribbonLink.href = ribbonTarget(location.hash, last.index);
+  if (last?.index != null) ribbonLink.href = ribbonTarget(location.hash, last.index);
   paintLay();
 });
 
-function writeRoads(res: { readonly index: number; readonly name: string; readonly roads: boolean }): void {
+function writeRoads(res: { readonly index: number | null; readonly name: string; readonly roads: boolean }): void {
   chartLink.href = chartTarget(location.hash);
-  ribbonLink.href = ribbonTarget(location.hash, res.index);
+  if (res.index !== null) ribbonLink.href = ribbonTarget(location.hash, res.index);
   ribbonVerb.textContent = `Take the road from ${res.name} in`;
   ribbonLink.style.display = res.roads ? "" : "none";
 }
@@ -173,7 +183,7 @@ function draw(year: number | null, writeAddress: boolean): void {
   const myGen = ++drawGen;
   const t0 = performance.now();
   status.textContent = "The engraver is at the plate…";
-  runJob({ kind: "prospect", seed, overrides, index: addr.index, dress, year, view })
+  runJob({ kind: "prospect", seed, overrides, index: addr.index, hamlet: addr.hamlet, dress, year, view })
     .then((res) => {
       if (myGen !== drawGen) return;
       lastUrl = nextObjectUrl(lastUrl, new Blob([res.svg], { type: "image/svg+xml" }));
@@ -189,6 +199,7 @@ function draw(year: number | null, writeAddress: boolean): void {
       last = {
         seed,
         index: res.index,
+        hamlet: res.hamlet,
         year: res.year,
         presentYear: res.presentYear,
         name: res.name,
@@ -200,6 +211,7 @@ function draw(year: number | null, writeAddress: boolean): void {
         view: res.view,
       };
       paintView();
+      viewSwitch.style.display = res.hamlet === null ? "" : "none";
       // AFTER `last`, never before it: the press files what `last` names, and painted a beat early it reads the previous plate or none at all.
       paintLay();
       void bootHandOnce();

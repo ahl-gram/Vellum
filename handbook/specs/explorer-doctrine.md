@@ -499,10 +499,14 @@ image. A future surface inherits the Explorer's rule the moment its chart is inl
   that number. A region inset renumbers its places, so a town it carries over takes its world index
   from the region carry (`parentIdx`, `generateRegionWorld` in `src/world/region.ts`), and its road
   flag reads the world's network (`regionPlaceManifest` in `src/render/place-manifest.ts`), since the
-  Ribbon walks the world's roads and a close-up finds only the towns inside its window. A hamlet,
-  farmstead or mill has no world index, and its card hides the action row through style
-  (`paintActs` in `src/site/shared/living-chart/place-overlay-card.ts`), never the `hidden`
-  attribute, which the row's own `display` makes inert.
+  Ribbon walks the world's roads and a close-up finds only the towns inside its window. A hamlet
+  has no world index: its card names it by its fixed lattice spot and the water its close-up drew
+  beside it (`hamlet` on a `PlaceMark` in `src/render/place-manifest.ts`, `plateTargetOf` in
+  `src/site/shared/living-chart/place-overlay-card.ts`), and offers the way in to its prospect and
+  the filing press, never the road, since no road departs from one (Issue #1200). A farmstead or a
+  mill names neither, and its card hides the action row through style (`paintActs` in
+  `src/site/shared/living-chart/place-overlay-card.ts`), never the `hidden` attribute, which the
+  row's own `display` makes inert.
 - **A shown card holds while the pointer is anywhere over its outline, and stays see-through
   while it does** (Issue #750, the rules pure in `src/site/shared/living-chart/place-card-hold.ts`). The
   outline is the card's rectangle read against the pointer, never a card that takes the pointer, so

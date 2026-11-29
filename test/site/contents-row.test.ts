@@ -145,6 +145,7 @@ function checkProspectKey(writeNote: ProspectWrite): void {
     epithet: "the capital",
     founded: 402,
     year: 1059,
+    hamlet: null,
   };
   writeNote(pf as unknown as Parameters<typeof writeNote>[0], plate as unknown as Parameters<typeof writeNote>[1]);
   assert.deepEqual(key.children.map(serialize), [
@@ -160,4 +161,47 @@ test("the hosts build the kit's row through the builder: the Ribbon keeps strong
 
   checkRibbonRows(writeItinerary);
   checkProspectKey(writeNote);
+});
+
+test("RW2 the Prospect's note writes the ruled gloss for a hamlet's plate and leaves the page's own for a town's, even where the link named a hamlet the lattice does not hold (Issue #1200)", async () => {
+  const { writeNote } = await import("../../src/site/prospect/seats.ts");
+  const { HAMLET_GLOSS } = await import("../../src/site/prospect/note-lines.ts");
+  const furniture = () => ({
+    noteTitle: new El("h2"),
+    noteWhere: new El("p"),
+    noteProse: new El("p"),
+    gloss: new El("p"),
+    key: new El("ol"),
+    keyHead: new El("p"),
+    era: new El("p"),
+  });
+  const plate = (hamlet: { ix: number; iy: number; sea: boolean; river: boolean } | null) => ({
+    name: "Kaki",
+    note: "A few cottages.",
+    key: [],
+    era: "standing",
+    epithet: "a hamlet under the greenwood",
+    founded: 837,
+    year: 1059,
+    hamlet,
+  });
+  const write = (f: ReturnType<typeof furniture>, hamlet: Parameters<typeof plate>[0]) =>
+    writeNote(
+      f as unknown as Parameters<typeof writeNote>[0],
+      plate(hamlet) as unknown as Parameters<typeof writeNote>[1],
+    );
+
+  const hamlet = furniture();
+  hamlet.gloss.textContent = "the page's town gloss";
+  write(hamlet, { ix: 35, iy: 33, sea: false, river: false });
+  assert.equal(hamlet.gloss.textContent, HAMLET_GLOSS);
+
+  const town = furniture();
+  town.gloss.textContent = "the page's town gloss";
+  write(town, null);
+  assert.equal(
+    town.gloss.textContent,
+    "the page's town gloss",
+    "a plate that is no hamlet's leaves the gloss the page printed",
+  );
 });

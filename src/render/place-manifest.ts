@@ -2,11 +2,13 @@ import type { World } from "../world/types.ts";
 import type { SettlementKind } from "../society/sites.ts";
 import type { HistoricalEvent } from "../society/history.ts";
 import { roadMask, roadReachable } from "../itinerary/route.ts";
+import type { HamletPlace } from "../society/hamlets.ts";
 import { createProjection, marginFor } from "./transform.ts";
 
 export type PlaceMark = {
   readonly idx: number;
   readonly worldIdx: number | null;
+  readonly hamlet: HamletPlace | null;
   readonly name: string;
   readonly formerName?: string;
   readonly kind: SettlementKind;
@@ -34,6 +36,15 @@ function worldIdxOf(world: World, idx: number): number | null {
   return world.region === undefined ? idx : (world.region.parentIdx[idx] ?? null);
 }
 
+function hamletOf(world: World, idx: number): HamletPlace | null {
+  const key = world.region?.hamletKeys[idx] ?? null;
+  const s = world.settlements[idx];
+  return key === null || s === undefined ? null : { ix: key.ix, iy: key.iy, sea: s.harbor, river: s.onRiver };
+}
+
+export type PlateTarget =
+  { readonly kind: "settlement"; readonly index: number } | { readonly kind: "hamlet"; readonly hamlet: HamletPlace };
+
 export function regionPlaceManifest(parent: World, region: World, widthPx: number): PlaceManifest {
   const manifest = buildPlaceManifest(region, widthPx);
   const mask = roadMask(parent);
@@ -54,6 +65,7 @@ export function buildPlaceManifest(world: World, widthPx: number): PlaceManifest
   const places: PlaceMark[] = world.settlements.map((s, idx) => ({
     idx,
     worldIdx: worldIdxOf(world, idx),
+    hamlet: hamletOf(world, idx),
     name: s.name,
     ...(s.formerName === undefined ? {} : { formerName: s.formerName }),
     kind: s.kind,

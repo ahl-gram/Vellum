@@ -9,6 +9,7 @@ import { booted, placeAt, press, rect } from "../../test-support/hand-boot.ts";
 import { barlessHost, realWorld } from "../../test-support/living-chart-hosts.ts";
 import { armShow } from "../../test-support/living-chart-no-bar-card-fixtures.ts";
 import { STEPS, stepOf } from "../../test-support/hand-steps.ts";
+import { prospectTarget } from "../../src/site/explorer/address.ts";
 
 const AT = "/print-room/#seed=42";
 const THUMB = "#pr-contents .thumb";
@@ -213,7 +214,7 @@ test("PK45 once every press a step opens with is done, its control and a wait af
 
 test("PK46 a Next that moves the hand in place never reaches the room's own outside-click handling: the Explorer's pinned town card stays open across the three card steps, pressed by the mouse or by the keyboard, and an ordinary click outside it still closes it (Issue #1258 ruling 5; its pull request's rulings, comment 7258621258)", async () => {
   const { manifest } = await realWorld();
-  const { lc, mount } = await barlessHost({ prospectHref: (idx) => `/prospect/#i=${idx}` });
+  const { lc, mount } = await barlessHost({ prospectHref: (t) => prospectTarget("", t) });
   lc.buildPlaceOverlay(manifest);
   const armed = await armShow(mount);
   const { walk } = await import("../../test-support/element-shim.ts");

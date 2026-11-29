@@ -40,7 +40,7 @@ import { $ } from "../shared/by-id.ts";
 import { prefersReduce } from "../shared/reduced-motion.ts";
 import { bootHandOnce } from "../shared/primer-hand.ts";
 import { seedForDate } from "../../world/seed-of-the-day.ts";
-import type { PlaceManifest } from "../../render/place-manifest.ts";
+import type { PlaceManifest, PlateTarget } from "../../render/place-manifest.ts";
 import type { Survey } from "../../render/survey.ts";
 import type { StyleName } from "../../render/style.ts";
 import type { ThemeName } from "../../render/layers/field.ts";
@@ -95,22 +95,22 @@ const tokenMs = (name: string, fallback: number): number => {
 
 const tourOrder = createTourOrder({ runJob });
 
-const prospectAt = (idx: number): TableItem | null =>
-  filingAt({ turning: sheetEl.classList.contains("turning"), sheet: lastSheet, index: idx });
+const prospectAt = (target: PlateTarget): TableItem | null =>
+  filingAt({ turning: sheetEl.classList.contains("turning"), sheet: lastSheet, target });
 
 const lc = createLivingChart({
   mapEl: mapDiv,
   statusEl: status,
   tourOrder,
-  prospectHref: (idx) => prospectTarget(location.hash, idx),
+  prospectHref: (t) => prospectTarget(location.hash, t),
   ribbonHref: (idx) => ribbonTarget(location.hash, idx),
   layProspect: {
-    state: (idx) => {
-      const item = prospectAt(idx);
+    state: (t) => {
+      const item = prospectAt(t);
       return item ? tableFace(chartTable, item, LAY_ON_CARD) : { label: LAY_ON_CARD, refuses: true };
     },
-    lay: (idx) => {
-      const item = prospectAt(idx);
+    lay: (t) => {
+      const item = prospectAt(t);
       if (!item) return;
       // Nothing is handed over as art: the plate crosses no navigation, so the drawer's own deferred draw fetches it through one prospect job.
       if (!chartTable.lay(item, null)) return;

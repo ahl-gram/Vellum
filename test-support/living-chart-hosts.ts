@@ -1,7 +1,7 @@
 // Shared hosts and recorders for the living-chart boundary suites; outside test/ so node --test does not collect it. The engine is imported DYNAMICALLY inside the functions that need it, so importing this helper cannot smuggle the engine past the no-DOM import guard.
 import type { LivingChart } from "../src/site/shared/living-chart/index.ts";
 import type { VoyageLogPanel } from "../src/site/shared/living-chart/voyage-log-panel.ts";
-import type { PlaceManifest } from "../src/render/place-manifest.ts";
+import type { PlaceManifest, PlateTarget } from "../src/render/place-manifest.ts";
 import type { Survey } from "../src/render/survey.ts";
 import type { World } from "../src/world/types.ts";
 import type { El } from "./element-shim.ts";
@@ -197,9 +197,12 @@ export async function realWorld(): Promise<{ manifest: PlaceManifest; survey: Su
 }
 
 export async function barlessHost(opts?: {
-  prospectHref?: (idx: number) => string;
+  prospectHref?: (target: PlateTarget) => string;
   ribbonHref?: (idx: number) => string;
-  layProspect?: { state: (idx: number) => { label: string; refuses: boolean }; lay: (idx: number) => void };
+  layProspect?: {
+    state: (target: PlateTarget) => { label: string; refuses: boolean };
+    lay: (target: PlateTarget) => void;
+  };
 }): Promise<{ lc: LivingChart; mount: El; calls: string[] }> {
   const [{ El }, { createLivingChart }] = await Promise.all([
     import("./element-shim.ts"),

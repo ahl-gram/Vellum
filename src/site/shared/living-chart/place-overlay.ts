@@ -1,6 +1,6 @@
 // The story cards: a per-draw layer of invisible hit-targets over the baked chart feeding one reused parchment card. Card text is composed client-side from the manifest (composePlaceCard), never createLoreWriter, whose order-dependent prose would diverge from the gazetteer for the same town.
 import { composePlaceCard, placeAriaLabel, cardSide, clampOffset, type CardBox } from "../../../render/place-card.ts";
-import type { PlaceManifest, PlaceMark } from "../../../render/place-manifest.ts";
+import type { PlaceManifest, PlaceMark, PlateTarget } from "../../../render/place-manifest.ts";
 import type { HistoricalEvent } from "../../../society/history.ts";
 import {
   CLOSED,
@@ -15,7 +15,15 @@ import {
   type HoldInput,
   type Point,
 } from "./place-card-hold.ts";
-import { cardActs, cardShell, fillCardInner, paintActs, paintRoad, seatCard } from "./place-overlay-card.ts";
+import {
+  cardActs,
+  cardShell,
+  fillCardInner,
+  paintActs,
+  paintRoad,
+  plateTargetOf,
+  seatCard,
+} from "./place-overlay-card.ts";
 
 export interface PlaceOverlayState {
   card: HTMLDivElement;
@@ -57,14 +65,14 @@ export interface PlaceAnchor {
 }
 
 export interface LayProspectHost {
-  state: (idx: number) => { label: string; refuses: boolean };
-  lay: (idx: number) => void;
+  state: (target: PlateTarget) => { label: string; refuses: boolean };
+  lay: (target: PlateTarget) => void;
 }
 
 export interface PlaceOverlayDeps {
   mapEl: HTMLElement;
   isSuppressed: () => boolean;
-  prospectHref?: (idx: number) => string;
+  prospectHref?: (target: PlateTarget) => string;
   ribbonHref?: (idx: number) => string;
   layProspect?: LayProspectHost;
   clampBox?: () => CardBox | null;
@@ -118,7 +126,7 @@ export function createPlaceOverlay(deps: PlaceOverlayDeps) {
     fillCardInner(inner, card, placeOverlay.acts);
     paintActs(placeOverlay.acts, place);
     paintRoads(place);
-    paintLay(place.worldIdx);
+    paintLay(plateTargetOf(place));
     const at = placeOverlay.anchors[idx]!;
     el.style.setProperty("--pc-nx", String(at.nx));
     el.style.setProperty("--pc-ny", String(at.ny));
@@ -142,19 +150,25 @@ export function createPlaceOverlay(deps: PlaceOverlayDeps) {
     clampIntoView(placeOverlay.card);
   }
 
-  function paintLay(idx: number | null): void {
+  function paintLay(target: PlateTarget | null): void {
     const press = placeOverlay && placeOverlay.layPress;
-    if (!press || !layProspect || idx === null || idx < 0) return;
-    const face = layProspect.state(idx);
+    if (!press || !layProspect || target === null) return;
+    const face = layProspect.state(target);
     press.textContent = face.label;
-    press.dataset["idx"] = String(idx);
+    if (target.kind === "settlement") {
+      press.dataset["idx"] = String(target.index);
+      delete press.dataset["hamlet"];
+    } else {
+      press.dataset["hamlet"] = `${target.hamlet.ix}.${target.hamlet.iy}`;
+      delete press.dataset["idx"];
+    }
     press.classList.toggle("dim", face.refuses);
   }
 
   function paintRoads(place: Readonly<PlaceMark>): void {
     if (!placeOverlay) return;
-    if (placeOverlay.prospectLink && place.worldIdx !== null)
-      placeOverlay.prospectLink.href = prospectHref!(place.worldIdx);
+    const target = plateTargetOf(place);
+    if (placeOverlay.prospectLink && target !== null) placeOverlay.prospectLink.href = prospectHref!(target);
     paintRoad(placeOverlay.ribbonLink, place, ribbonHref);
   }
 
@@ -162,7 +176,7 @@ export function createPlaceOverlay(deps: PlaceOverlayDeps) {
     if (!placeOverlay) return;
     const place = placeOverlay.places[placeOverlay.currentIdx];
     if (!place) return;
-    paintLay(place.worldIdx);
+    paintLay(plateTargetOf(place));
     paintRoads(place);
   }
 
@@ -303,7 +317,17 @@ export function createPlaceOverlay(deps: PlaceOverlayDeps) {
     card.addEventListener("focusout", (e) => {
       feed({ kind: "focusOut", staysNear: inCard(e.relatedTarget) || isHit(e.relatedTarget) });
     });
-    const { prospectLink, ribbonLink, layPress, acts } = cardActs(inner, prospectHref, layProspect, ribbonHref);
+    const current = (): PlateTarget | null => {
+      const place = placeOverlay?.places[placeOverlay.currentIdx];
+      return place ? plateTargetOf(place) : null;
+    };
+    const { prospectLink, ribbonLink, layPress, acts } = cardActs(
+      inner,
+      prospectHref,
+      layProspect,
+      ribbonHref,
+      current,
+    );
     const wiring = { feed, inCard, markPress, takePress, track };
     const anchors = manifest.places.map((place) => anchorOf(place, opts?.box));
     const hits = manifest.places.map((place, idx) => {

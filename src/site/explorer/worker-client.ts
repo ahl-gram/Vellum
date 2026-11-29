@@ -14,6 +14,7 @@ import type { StyleName } from "../../render/style.ts";
 import type { MapType, UvWindow } from "../../terrain/heightfield.ts";
 import type { WorldRecipe } from "../../world/types.ts";
 import type { PlateView } from "../shared/address-grammar.ts";
+import type { HamletPlace } from "../../society/hamlets.ts";
 
 export interface DrawJob {
   readonly kind: "draw";
@@ -49,6 +50,7 @@ export interface ProspectJob {
   readonly seed: number;
   readonly overrides?: Partial<WorldRecipe>;
   readonly index: number | null;
+  readonly hamlet: HamletPlace | null;
   readonly dress: PlateDress;
   readonly year: number | null;
   readonly view: PlateView;

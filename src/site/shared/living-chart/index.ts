@@ -12,7 +12,7 @@ import { createVoyageLogPanel, type VoyageLogPanel } from "./voyage-log-panel.ts
 import { createAges, type Ages } from "./ages.ts";
 import { barlessAges, barlessLogPanel } from "./no-bar.ts";
 import type { AgesPos } from "../../../render/ages-track.ts";
-import type { PlaceManifest } from "../../../render/place-manifest.ts";
+import type { PlaceManifest, PlateTarget } from "../../../render/place-manifest.ts";
 import type { Survey } from "../../../render/survey.ts";
 import type { CardBox } from "../../../render/place-card.ts";
 import type { ToldEntry } from "./told.ts";
@@ -40,7 +40,7 @@ export interface LivingChartHost {
   statusEl: HTMLElement;
   scrubber?: ScrubberRefs;
   restingTrackSink?: RestingTrackSink;
-  prospectHref?: (idx: number) => string;
+  prospectHref?: (target: PlateTarget) => string;
   ribbonHref?: (idx: number) => string;
   layProspect?: LayProspectHost;
   clampBox?: () => CardBox | null;

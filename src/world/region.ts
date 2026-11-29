@@ -7,7 +7,7 @@ import { computeFlow, type FlowResult } from "../hydrology/flow.ts";
 import { markRiverCells, type River } from "../hydrology/rivers.ts";
 import { buildHeightfield, type UvWindow } from "../terrain/heightfield.ts";
 import type { Road } from "../society/roads.ts";
-import { HAMLET_MAX_WINDOW_UV, placeHamlets } from "../society/hamlets.ts";
+import { HAMLET_MAX_WINDOW_UV, placeHamletsKeyed, type HamletKey } from "../society/hamlets.ts";
 import { FARMSTEAD_MAX_WINDOW_UV, placeFarmsteads } from "../society/farmsteads.ts";
 import { layRegionRivers } from "./region-rivers.ts";
 import { layWorldRoads } from "./region-roads.ts";
@@ -248,6 +248,7 @@ function regionCarry(
   labels: Int16Array,
   detail: number,
   parentIdx: ReadonlyArray<number | null>,
+  hamletKeys: ReadonlyArray<HamletKey | null>,
 ): NonNullable<World["region"]> {
   const { world, window, gridW, gridH } = g;
   const { recipe } = world;
@@ -255,6 +256,7 @@ function regionCarry(
     window,
     detail,
     parentIdx,
+    hamletKeys,
     worldGridW: recipe.gridW,
     worldGridH: recipe.gridH,
     seaGate: regionSeaGate(world, window, { gridW, gridH }, land),
@@ -274,6 +276,7 @@ function regionPeople(
   roadLabels: Int16Array;
   seats: number[];
   parentIdx: (number | null)[];
+  hamletKeys: (HamletKey | null)[];
 } {
   const { world, window } = g;
   const placed = projectSettlements(g, spec, land);
@@ -282,13 +285,19 @@ function regionPeople(
   const roadLabels = regionRoadLabels(g, land, placed);
   const roads = layWorldRoads(world, window, land, placed);
 
-  const hamlets = window.u1 - window.u0 <= HAMLET_MAX_WINDOW_UV + 1e-9 ? placeHamlets(world, window, land) : [];
+  const keyed = window.u1 - window.u0 <= HAMLET_MAX_WINDOW_UV + 1e-9 ? placeHamletsKeyed(world, window, land) : [];
+  const hamlets = keyed.map((p) => p.settlement);
   const farms = window.u1 - window.u0 <= FARMSTEAD_MAX_WINDOW_UV + 1e-9 ? placeFarmsteads(world, window, land) : [];
   const smallest = [...hamlets, ...farms];
   const peopled = smallest.length > 0 ? [...settlements, ...smallest] : settlements;
   const worldOf = new Map([...placed.regionIdxOf].map(([wi, ri]) => [ri, wi] as const));
   const parentIdx = peopled.map((_, ri) => worldOf.get(ri) ?? null);
-  return { peopled, roads, roadLabels, seats, parentIdx };
+  const hamletKeys = [
+    ...settlements.map(() => null),
+    ...keyed.map(({ ix, iy }) => ({ ix, iy })),
+    ...farms.map(() => null),
+  ];
+  return { peopled, roads, roadLabels, seats, parentIdx, hamletKeys };
 }
 
 export function generateRegionWorld(world: World, spec: RegionSpec): World {
@@ -303,7 +312,7 @@ export function generateRegionWorld(world: World, spec: RegionSpec): World {
   const { dry, flow, rivers, riverCells, laidRiverCells } = regionWaters(g, { elev, ground, seaLevel }, elevSpan);
   const { climate, biomes } = regionClimate(elev, seaLevel, dry, riverCells, elevSpan);
 
-  const { peopled, roads, roadLabels, seats, parentIdx } = regionPeople(g, spec, {
+  const { peopled, roads, roadLabels, seats, parentIdx, hamletKeys } = regionPeople(g, spec, {
     elev,
     seaLevel,
     riverCells,
@@ -332,7 +341,7 @@ export function generateRegionWorld(world: World, spec: RegionSpec): World {
     history: { events: [] },
     beasts: regionBeasts(g),
     oceanDist,
-    region: regionCarry(g, { elev, seaLevel }, roadLabels, regionDetailLevel(spec), parentIdx),
+    region: regionCarry(g, { elev, seaLevel }, roadLabels, regionDetailLevel(spec), parentIdx, hamletKeys),
   };
 }
 

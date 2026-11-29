@@ -9,6 +9,7 @@ const plate = (index: number): ProspectItem => ({
   overrides: {},
   style: "antique",
   index,
+  hamlet: null,
   year: 1059,
   view: "rise",
 });

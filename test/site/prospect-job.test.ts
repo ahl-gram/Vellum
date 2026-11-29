@@ -1,7 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { generateWorld, defaultRecipe } from "../../src/world/generate.ts";
-import { engravedProspectPlate, prospectPlate } from "../../src/prospect/finished.ts";
+import { engravedHamletPlate, engravedProspectPlate, prospectPlate } from "../../src/prospect/finished.ts";
+import { hamletAt } from "../../src/society/hamlets.ts";
 import { createRng } from "../../src/core/rng.ts";
 import { createLoreWriter } from "../../src/society/lore.ts";
 import { roadMask, roadReachable } from "../../src/itinerary/route.ts";
@@ -50,7 +51,7 @@ test("resolveProspectIndex passes a valid index through and falls back to the ca
 });
 
 test("prospectResultFor renders through prospectPlate byte-for-byte and defaults the year to the present", () => {
-  const res = prospectResultFor(world, { index: 1, dress: "ink", year: null, view: "rise" });
+  const res = prospectResultFor(world, { index: 1, hamlet: null, dress: "ink", year: null, view: "rise" });
   assert.equal(res.svg, prospectPlate(world, 1, STYLES.ink, world.title.year));
   assert.equal(res.year, world.title.year, "a null year is the present year");
   assert.equal(res.presentYear, world.title.year);
@@ -60,13 +61,13 @@ test("prospectResultFor renders through prospectPlate byte-for-byte and defaults
 });
 
 test("prospectResultFor honors an explicit viewing year (the year is a pure era filter, #241)", () => {
-  const res = prospectResultFor(world, { index: 1, dress: "antique", year: 300, view: "rise" });
+  const res = prospectResultFor(world, { index: 1, hamlet: null, dress: "antique", year: 300, view: "rise" });
   assert.equal(res.svg, prospectPlate(world, 1, STYLES.antique, 300));
   assert.equal(res.year, 300);
 });
 
 test("prospectResultFor with no index opens the capital's plate", () => {
-  const res = prospectResultFor(world, { index: null, dress: "antique", year: null, view: "rise" });
+  const res = prospectResultFor(world, { index: null, hamlet: null, dress: "antique", year: null, view: "rise" });
   assert.equal(res.index, capital);
   assert.equal(res.name, world.settlements[capital]!.name);
   assert.equal(res.svg, prospectPlate(world, capital, STYLES.antique, world.title.year));
@@ -75,18 +76,18 @@ test("prospectResultFor with no index opens the capital's plate", () => {
 test("prospectResultFor carries the former name through to the page (#49)", () => {
   const i = world.settlements.findIndex((s) => s.formerName !== undefined);
   assert.equal(
-    prospectResultFor(world, { index: i, dress: "antique", year: null, view: "rise" }).formerName,
+    prospectResultFor(world, { index: i, hamlet: null, dress: "antique", year: null, view: "rise" }).formerName,
     world.settlements[i]!.formerName,
   );
   const j = world.settlements.findIndex((s) => s.formerName === undefined && !s.ruined);
-  const plain = prospectResultFor(world, { index: j, dress: "antique", year: null, view: "rise" });
+  const plain = prospectResultFor(world, { index: j, hamlet: null, dress: "antique", year: null, view: "rise" });
   assert.equal(plain.formerName, undefined);
   assert.ok(!("formerName" in plain), "an absent former name should not leave the key behind");
 });
 
 // The note is Today's card's (Issue #494 ruling 4 was made on a preview carrying it), NOT the bound atlas's gazetteer note for the same town, which the same writer only reaches after walking the rows before it.
 test("prospectResultFor carries the engraver's note: the era, the epithet, the founding, the lettered key and Today's card's note for the town", () => {
-  const res = prospectResultFor(world, { index: 1, dress: "ink", year: null, view: "rise" });
+  const res = prospectResultFor(world, { index: 1, hamlet: null, dress: "ink", year: null, view: "rise" });
   const e = engravedProspectPlate(world, 1, STYLES.ink, world.title.year);
   assert.equal(res.era, e.era);
   assert.equal(res.epithet, e.caption.epithet);
@@ -101,12 +102,12 @@ test("prospectResultFor carries the engraver's note: the era, the epithet, the f
     createLoreWriter(world, createRng(42).fork("seed-of-the-day")).settlementNote(world.settlements[i]!);
   assert.equal(res.note, todays(1));
   assert.equal(
-    prospectResultFor(world, { index: capital, dress: "antique", year: null, view: "rise" }).note,
+    prospectResultFor(world, { index: capital, hamlet: null, dress: "antique", year: null, view: "rise" }).note,
     todays(capital),
     "the capital's note is the line Today's card shows for this seed",
   );
   assert.notEqual(res.note, todays(capital), "premise: the fork is not handing every town one note");
-  const early = prospectResultFor(world, { index: 1, dress: "antique", year: 300, view: "rise" });
+  const early = prospectResultFor(world, { index: 1, hamlet: null, dress: "antique", year: 300, view: "rise" });
   assert.equal(early.era, "before-founding");
   const town = new Set([
     "The Keep",
@@ -128,13 +129,47 @@ test("prospectResultFor says whether a road leaves the place: yes for a roaded t
   const mask = roadMask(world);
   const orphan = world.settlements.findIndex((_, i) => roadReachable(world, mask, i).length === 0);
   assert.ok(orphan >= 0, "premise: seed 42 has a settlement no road leaves");
-  assert.equal(prospectResultFor(world, { index: 1, dress: "antique", year: null, view: "rise" }).roads, true);
-  assert.equal(prospectResultFor(world, { index: orphan, dress: "antique", year: null, view: "rise" }).roads, false);
   assert.equal(
-    prospectResultFor(world, { index: capital, dress: "antique", year: null, view: "rise" }).roads,
+    prospectResultFor(world, { index: 1, hamlet: null, dress: "antique", year: null, view: "rise" }).roads,
+    true,
+  );
+  assert.equal(
+    prospectResultFor(world, { index: orphan, hamlet: null, dress: "antique", year: null, view: "rise" }).roads,
+    false,
+  );
+  assert.equal(
+    prospectResultFor(world, { index: capital, hamlet: null, dress: "antique", year: null, view: "rise" }).roads,
     true,
     "the capital is the road network's root",
   );
+});
+
+test("J1 the prospect job draws a hamlet from its link as PR 1's plate, with its own note, no road and no view from above, and falls back to the capital where the lattice holds no hamlet (Issue #1200)", () => {
+  const hamlet = { ix: 35, iy: 19, sea: true, river: false };
+  const spec = { index: null, hamlet, dress: "antique", year: null, view: "above" } as const;
+  const res = prospectResultFor(world, spec);
+  assert.deepEqual(
+    [res.name, res.index, res.hamlet, res.founded, res.roads, res.view],
+    ["Poakoa", null, hamlet, 988, false, "rise"],
+  );
+  assert.equal(res.epithet, "a fisher hamlet upon the Great Woaku");
+  assert.equal(res.note, "A lantern in the last cottage is the only light on this shore.");
+  const drawn = engravedHamletPlate(world, hamletAt(world, 35, 19)!, hamlet, STYLES.antique, world.title.year);
+  assert.equal(res.svg, drawn.svg);
+
+  assert.equal(hamletAt(world, 0, 0), null, "premise: the lattice holds no hamlet at (0, 0)");
+  const empty = prospectResultFor(world, {
+    index: 3,
+    hamlet: { ix: 0, iy: 0, sea: false, river: false },
+    dress: "antique",
+    year: null,
+    view: "rise",
+  });
+  assert.deepEqual([empty.index, empty.hamlet, empty.name], [capital, null, world.settlements[capital]!.name]);
+  assert.notEqual(capital, 3, "premise: the capital is not the town the spec names");
+
+  const town = prospectResultFor(world, { index: 1, hamlet: null, dress: "antique", year: null, view: "rise" });
+  assert.equal(town.hamlet, null);
 });
 
 type Answer = { readonly id?: number; readonly ready?: boolean; readonly ok?: boolean; readonly error?: string };
@@ -173,6 +208,7 @@ const PROSPECT: ProspectJob = {
   seed: 42,
   overrides: {},
   index: 1,
+  hamlet: null,
   dress: "ink",
   year: 300,
   view: "rise",
