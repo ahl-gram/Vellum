@@ -7,7 +7,8 @@ export const PROSPECT_ON_CARD = "View the prospect";
 export const ROAD_ON_CARD = "Take the road";
 
 export function plateTargetOf(mark: Readonly<PlaceMark>): PlateTarget | null {
-  return mark.worldIdx === null ? null : { kind: "settlement", index: mark.worldIdx };
+  if (mark.worldIdx !== null) return { kind: "settlement", index: mark.worldIdx };
+  return mark.hamlet === null ? null : { kind: "hamlet", hamlet: mark.hamlet };
 }
 
 function makeLayPress(host: LayProspectHost, current: () => PlateTarget | null): HTMLButtonElement {

@@ -24,7 +24,7 @@ import {
   type PlateView,
 } from "./address-grammar.ts";
 import { readShapeKeys, shapeOf, shapePairs, type ShapeOverrides } from "./shape-address.ts";
-import { seedFromHash } from "../explorer/address.ts";
+import { HAMLET_KEYS, hamletPairs, readHamletPlace, seedFromHash } from "../explorer/address.ts";
 import type { UvWindow, MapType } from "../../terrain/heightfield.ts";
 import type { ClimateBand } from "../../climate/climate.ts";
 import type { StyleName } from "../../render/style.ts";
@@ -190,7 +190,18 @@ function readItem(chunk: string): TableItem | null {
     const viewRaw = fields.get("view");
     const view: PlateView | null = viewRaw === undefined ? "rise" : viewRaw === "above" ? "above" : null;
     if (index === null || year === null || view === null) return null;
-    return { kind: "prospect", ...world, style, index: index ?? null, hamlet: null, year: year ?? null, view };
+    const hamlet = readHamletPlace((k) => fields.get(k));
+    if (hamlet === null && [...fields.keys()].some((k) => HAMLET_KEYS.test(k))) return null;
+    if ([fields.get("sea"), fields.get("river")].some((v) => v !== undefined && v !== "1")) return null;
+    return {
+      kind: "prospect",
+      ...world,
+      style,
+      index: hamlet === null ? (index ?? null) : null,
+      hamlet,
+      year: year ?? null,
+      view: hamlet === null ? view : "rise",
+    };
   }
   return null;
 }
@@ -238,6 +249,7 @@ const dressFields = (item: TableItem): string[] =>
       ]
     : [
         ...(item.index !== null ? [`i${PAIR}${item.index}`] : []),
+        ...(item.hamlet !== null ? hamletPairs(item.hamlet).map(([k, v]) => `${k}${PAIR}${v}`) : []),
         ...(item.year !== null ? [`year${PAIR}${item.year}`] : []),
         ...(item.view === "above" ? [`view${PAIR}above`] : []),
       ];
@@ -306,7 +318,8 @@ export function prospectItemFrom(c: {
   readonly view: PlateView;
 }): ProspectItem | null {
   if (!Number.isInteger(c.seed) || c.seed < 0) return null;
-  if (c.index === null || !Number.isInteger(c.index) || c.index < 0) return null;
+  if ((c.index === null) === (c.hamlet === null)) return null;
+  if (c.index !== null && (!Number.isInteger(c.index) || c.index < 0)) return null;
   if (c.year === null || !Number.isInteger(c.year) || c.year <= 0) return null;
   return {
     kind: "prospect",
@@ -316,7 +329,7 @@ export function prospectItemFrom(c: {
     index: c.index,
     hamlet: c.hamlet,
     year: c.year,
-    view: c.view,
+    view: c.hamlet === null ? c.view : "rise",
   };
 }
 

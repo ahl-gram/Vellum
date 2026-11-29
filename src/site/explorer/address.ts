@@ -40,16 +40,20 @@ export function prospectTarget(hash: string, target: PlateTarget): string {
   return "/prospect/#" + (raw ? raw + "&" : "") + keys;
 }
 
+export const HAMLET_KEYS = /^(hx|hy|sea|river)(=|$)/;
+
 export function readHamletPlace(get: (key: string) => string | null | undefined): HamletPlace | null {
   const ix = seedFromHash(get("hx") ?? null);
   const iy = seedFromHash(get("hy") ?? null);
-  return ix === null || iy === null ? null : { ix, iy, sea: false, river: false };
+  return ix === null || iy === null ? null : { ix, iy, sea: get("sea") === "1", river: get("river") === "1" };
 }
 
 export function hamletPairs(p: HamletPlace): ReadonlyArray<readonly [string, string]> {
   return [
     ["hx", String(p.ix)],
     ["hy", String(p.iy)],
+    ...(p.sea ? ([["sea", "1"]] as const) : []),
+    ...(p.river ? ([["river", "1"]] as const) : []),
   ];
 }
 

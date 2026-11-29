@@ -8,7 +8,7 @@ import {
   type PlateView,
   type WorldKeys,
 } from "../shared/address-grammar.ts";
-import { readHamletPlace, seedFromHash } from "../explorer/address.ts";
+import { HAMLET_KEYS, readHamletPlace, seedFromHash } from "../explorer/address.ts";
 import type { HamletPlace } from "../../society/hamlets.ts";
 
 export { parseYear };
@@ -23,22 +23,24 @@ export interface ProspectAddress extends WorldKeys {
 export function parseProspectAddress(hash: string): ProspectAddress {
   const p = new URLSearchParams(hash.startsWith("#") ? hash.slice(1) : hash);
   const yearRaw = p.get("year");
+  const hamlet = readHamletPlace((k) => p.get(k));
   return {
     ...readWorldKeys(p),
-    index: seedFromHash(p.get("i")),
-    hamlet: readHamletPlace((k) => p.get(k)),
+    index: hamlet === null ? seedFromHash(p.get("i")) : null,
+    hamlet,
     year: yearRaw === null ? null : parseYear(yearRaw),
     view: oneOf(p.get("view"), PLATE_VIEWS),
   };
 }
 
 export function chartTarget(hash: string): string {
-  const keys = keptKeys(hash, /^(i|year|view)(=|$)/);
+  const keys = keptKeys(hash, /^(i|year|view)(=|$)/).filter((kv) => !HAMLET_KEYS.test(kv));
   return "/explorer/" + (keys.length ? "#" + keys.join("&") : "");
 }
 
 export function ribbonTarget(hash: string, index: number): string {
-  return "/ribbon/#" + [...keptKeys(hash, /^(i|year|a|b|view)(=|$)/), `a=${index}`].join("&");
+  const keys = keptKeys(hash, /^(i|year|a|b|view)(=|$)/).filter((kv) => !HAMLET_KEYS.test(kv));
+  return "/ribbon/#" + [...keys, `a=${index}`].join("&");
 }
 
 export function yearHash(hash: string, year: number): string {

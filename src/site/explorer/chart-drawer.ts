@@ -72,7 +72,7 @@ export function filingAt(at: {
     overrides: at.sheet.overrides,
     style: at.sheet.style,
     index: at.target.kind === "settlement" ? at.target.index : null,
-    hamlet: null,
+    hamlet: at.target.kind === "hamlet" ? at.target.hamlet : null,
     year: at.sheet.presentYear,
     view: "rise",
   });
@@ -178,7 +178,7 @@ export function thumbJobFor(item: TableItem): RegionJob | ProspectJob {
       seed: item.seed,
       overrides: item.overrides,
       index: item.index,
-      hamlet: null,
+      hamlet: item.hamlet,
       dress: plateDressFor(item.style),
       year: item.year,
       view: item.view,
