@@ -244,8 +244,9 @@ export function chartTitleFaults(doc: Document, title: string): string[] {
 }
 
 // Blind spot: a declaration that is present and loses in the cascade reads as held; the print PDF the plate reader renders is what sees it lose.
-export function chartTitlePrintFaults(sheet: string | null): string[] {
-  if (sheet === null) return ["the built chart sheet is not served"];
+export function chartTitlePrintFaults(served: string | null): string[] {
+  if (served === null) return ["the built chart sheet is not served"];
+  const sheet = served.replace(/\/\*[\s\S]*?\*\//g, "");
   const at = sheet.indexOf("@media print");
   if (at === -1) return ["the built chart sheet has no print block"];
   const open = sheet.indexOf("{", at);
