@@ -80,7 +80,8 @@ export function stepIdOf(search: string): string | null {
 export const handStepFor = (steps: readonly HandStep[], id: string, route: string): HandStep | null =>
   steps.find((s) => s.id === id && s.route === route) ?? null;
 
-export const roadStep = (_steps: readonly HandStep[], _id: string): HandStep | null => null;
+export const roadStep = (steps: readonly HandStep[], id: string): HandStep | null =>
+  steps.find((s) => s.id === id && s.leaves !== null) ?? null;
 
 export function stepAddress(id: string, at: string): string {
   const cut = at.indexOf("#");
@@ -104,6 +105,7 @@ export type SealWhen = "never" | "arrival" | "use" | "outcome" | "road";
 
 export function sealWhen(step: HandStep, device: Device): SealWhen {
   if (!applies(step.only ?? undefined, device)) return "never";
+  if (step.leaves !== null) return "road";
   if (step.kind === "commission" && step.then !== null) return "outcome";
   if (step.kind !== null || (step.do.length > 0 && step.then === null)) return "use";
   return step.then === null ? "arrival" : "outcome";

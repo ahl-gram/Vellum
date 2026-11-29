@@ -1,10 +1,12 @@
 import { TOUCH_PRIMARY } from "./chart-touch.ts";
 import { handSpot, noteWidth, ringBox, ringsOf, ringTargets } from "./primer/hand-geometry.ts";
 import { buildNote, markDone } from "./primer/hand-note.ts";
+import { holdRoad, keyRoad } from "./primer/hand-road.ts";
 import {
   HAND_STEPS_PATH,
   handStepFor,
   movesInPlace,
+  roadStep,
   sealWhen,
   stepAddress,
   stepIdOf,
@@ -12,7 +14,7 @@ import {
   type Device,
   type HandStep,
 } from "./primer/hand-steps.ts";
-import { greyed, watchOutcome, watchUse } from "./primer/hand-watch.ts";
+import { greyed, watchOutcome, watchRoad, watchUse } from "./primer/hand-watch.ts";
 import type { Box } from "./primer/judge.ts";
 import { readSeals, writeSeal } from "./primer/seals.ts";
 import { pageBox, pageX, pageY } from "./page-box.ts";
@@ -67,14 +69,21 @@ export async function bootHand(env: HandEnv): Promise<void> {
   const id = stepIdOf(env.location.search);
   if (id === null) return;
   const steps = await env.fetchSteps();
-  const step = handStepFor(steps, id, env.location.pathname);
+  const own = handStepFor(steps, id, env.location.pathname);
+  const step = own ?? roadStep(steps, id);
   if (step === null) return;
   const chrome = env.doc.querySelector("header.chrome");
   if (chrome === null) return;
-  mountStep(env, steps, chrome, step);
+  mountStep(env, steps, chrome, step, own === null);
 }
 
-function mountStep(env: HandEnv, steps: readonly HandStep[], chrome: Element, step: HandStep): HTMLElement {
+function mountStep(
+  env: HandEnv,
+  steps: readonly HandStep[],
+  chrome: Element,
+  step: HandStep,
+  arrived = false,
+): HTMLElement {
   const { doc } = env;
   const when = sealWhen(step, env.device);
   const note = buildNote(doc, step, readSeals(env.store), when);
@@ -117,7 +126,7 @@ function mountStep(env: HandEnv, steps: readonly HandStep[], chrome: Element, st
       const el = doc.querySelector(css);
       return el !== null && !greyed(el) && ringBox(boxesOf(el, s)) !== null;
     };
-    const around = ringsOf(controlBoxes(doc, ringTargets(step, stands), lift, s));
+    const around = arrived ? [] : ringsOf(controlBoxes(doc, ringTargets(step, stands), lift, s));
     show(around.length);
     for (const [i, r] of rings.entries()) {
       const a = around[i];
@@ -146,6 +155,7 @@ function mountStep(env: HandEnv, steps: readonly HandStep[], chrome: Element, st
     for (const s of stops) s();
     stops = [];
   };
+  const address = (): string => `${env.location.pathname}${env.location.search}${env.location.hash}`;
   const dropKey = (): void => env.replace(withoutStep(env.location.pathname, env.location.search, env.location.hash));
   let finished = false;
   const finish = (): void => {
@@ -184,11 +194,23 @@ function mountStep(env: HandEnv, steps: readonly HandStep[], chrome: Element, st
       if (held) next.querySelector<HTMLElement>(css)?.focus();
     });
   };
-  move("a.primer-slip-next", step.next);
+  if (!arrived) move("a.primer-slip-next", step.next);
   frameId = env.frame(place);
-  if (when === "arrival") finish();
+  if (arrived) {
+    markDone(note, step, readSeals(env.store));
+    dropKey();
+  } else if (when === "arrival") finish();
   else if (when === "use") stops = [watchUse(doc, step, finish)];
   else if (when === "outcome") stops = [watchOutcome(doc, step, finish)];
+  else if (when === "road")
+    stops = [
+      holdRoad(step, address),
+      watchRoad(doc, step, (road) => {
+        const restore = keyRoad(road, step.id, address());
+        if (restore !== null) env.frame(restore);
+        finish();
+      }),
+    ];
   return note;
 }
 
