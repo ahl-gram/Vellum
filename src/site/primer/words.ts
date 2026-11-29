@@ -9,7 +9,7 @@ export const OF = (room: string): string => `a room of ${room}`;
 export const ENTERED = (how: string): string => `You come to it ${how}.`;
 export const BACK_A_STEP = "‹ Back a step";
 export const SKIP_THIS_STEP = "Skip this step ›";
-export const DONE_LINE = (act: string): string => `Done: ${act}`;
+export const DONE_LINE = (see: string): string => `Done: ${see}`;
 export const WALK_OPENING =
   "Press Try it and its room opens, with a hand pointing at what to press. Nothing you do there can spoil a world.";
 export const NEXT = "Turn the page to";
