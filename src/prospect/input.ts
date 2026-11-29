@@ -1,4 +1,5 @@
 import type { World } from "../world/types.ts";
+import type { PlateSubject } from "./subject.ts";
 import type { Arms } from "../society/heraldry.ts";
 import { biomeName, type BiomeName } from "../climate/biomes.ts";
 import { minMax } from "../core/grid.ts";
@@ -20,8 +21,7 @@ export type ProspectKind = "capital" | "seat" | "town" | "village" | "hamlet";
 
 export type ProspectInput = {
   readonly seed: number;
-  /** Index into world.settlements; NOT stable across region sheets, which filter and reindex. */
-  readonly index: number;
+  readonly subject: PlateSubject;
   readonly name: string;
   readonly kind: ProspectKind;
   /** Raw placeSettlements score, unnormalized; hamlet scores use a slimmer capped formula and are NOT on the same scale. */
@@ -101,7 +101,7 @@ export function buildProspectInput(world: World, index: number): ProspectInput {
 
   return {
     seed: world.recipe.seed,
-    index,
+    subject: { kind: "settlement", index },
     name: s.name,
     kind,
     score: s.score,

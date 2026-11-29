@@ -1,3 +1,5 @@
+import type { PlateSubject } from "./subject.ts";
+
 /** Coordinates are NOT rounded here: dressing rounds at SVG emit, and groundingViolations relies on exact equality. */
 
 export type Pt = { readonly x: number; readonly y: number };
@@ -137,7 +139,7 @@ export type ForegroundElement =
 
 export type ProspectGeometry = {
   readonly seed: number;
-  readonly index: number;
+  readonly subject: PlateSubject;
   readonly ground: Ground;
   readonly ridge: ReadonlyArray<Pt> | null;
   readonly water: Water | null;

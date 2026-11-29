@@ -36,7 +36,7 @@ export function makeInput(overrides: Partial<ProspectInput> = {}): ProspectInput
   const kind = overrides.kind ?? "town";
   return {
     seed: 4242,
-    index: 0,
+    subject: { kind: "settlement", index: 0 },
     name: "Testholm",
     kind,
     score: TYPICAL_SCORE[kind],

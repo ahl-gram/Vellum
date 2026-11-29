@@ -91,7 +91,7 @@ test("settlement attributes and realm identity flow through", () => {
     w.settlements.forEach((s, i) => {
       const p = buildProspectInput(w, i);
       assert.equal(p.seed, seed);
-      assert.equal(p.index, i);
+      assert.deepEqual(p.subject, { kind: "settlement", index: i });
       assert.equal(p.name, s.name);
       assert.equal(p.score, s.score);
       assert.equal(p.harbor, s.harbor);

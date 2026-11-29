@@ -108,7 +108,7 @@ function crowdedGeometry(): ProspectGeometry {
   const gate: Mass = { form: "tower", x: 120, w: 12, h: 22, base: 228, raise: 0, broken: false };
   return {
     seed: 1,
-    index: 0,
+    subject: { kind: "settlement", index: 0 },
     ground: { base: 232, rise: 0, line: [] },
     ridge: null,
     water: { kind: "river", y0: 238, y1: 276 },

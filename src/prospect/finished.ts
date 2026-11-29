@@ -3,6 +3,7 @@ import type { MapStyle } from "../render/style.ts";
 import { renderSvg, type SvgNode } from "../render/svg.ts";
 import { buildProspectInput, type ProspectInput } from "./input.ts";
 import { composeProspect } from "./compose.ts";
+import { subjectId } from "./subject.ts";
 import type { ProspectGeometry } from "./geometry.ts";
 import { eraFor, plateCaption, type PlateCaption, type PlateEra } from "./caption.ts";
 import { plateKey, type PlateKeyEntry } from "./key.ts";
@@ -31,7 +32,7 @@ export function engravePlate(input: ProspectInput, style: MapStyle, year: number
   const surroundings = opts.surroundings ?? NO_SURROUNDINGS;
   const caption = plateCaption(input, g, era, year, surroundings.seaName);
   const key = plateKey(g, { input, surroundings, era });
-  const suffix = opts.idSuffix ?? `${style.name}-${g.seed}-${g.index}`;
+  const suffix = opts.idSuffix ?? `${style.name}-${g.seed}-${subjectId(g.subject)}`;
   const engraved = engraveE(style, {
     input,
     g,
