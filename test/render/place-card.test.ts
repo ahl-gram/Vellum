@@ -20,6 +20,7 @@ const UNCERTAIN_LINE = "Of uncertain derivation, even to the philologists.";
 const mark = (over: Partial<PlaceMark> = {}): PlaceMark => ({
   idx: 0,
   worldIdx: 0,
+  hamlet: null,
   name: "Aelmoor",
   kind: "town",
   founded: 312,

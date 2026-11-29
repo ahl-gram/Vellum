@@ -4,6 +4,7 @@ import type { HistoricalEvent } from "../src/society/history.ts";
 export const mark = (over: Partial<PlaceMark> = {}): PlaceMark => ({
   idx: 0,
   worldIdx: 0,
+  hamlet: null,
   name: "Aelmoor",
   kind: "town",
   founded: 300,
