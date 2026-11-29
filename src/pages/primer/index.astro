@@ -26,7 +26,7 @@ const [faq, glossary] = LEANED_ON.map((route) => `..${route}`);
 <ChartOfLessons rooms={page.rooms} />
 <div class="opening">
 <p class="lede">{LEDE}</p>
-<p>Press <a class="inline-try" href={`#${first}`}>{TRY}</a> beside a step and its room opens already set for that step, so you may begin anywhere and skip whatever you know. Nothing you do there can spoil a world: every world comes back from its number.</p>
+<p>Press <a class="inline-try" href={`#${first}`}>{TRY}</a> beside any step and its room opens set for it. Nothing you do there can spoil a world.</p>
 </div>
 {page.rooms.map((r) => (
   <section class={r.of === undefined ? "room" : "room sub"} data-route={r.route}>
