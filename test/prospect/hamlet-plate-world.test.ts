@@ -3,8 +3,12 @@ import assert from "node:assert/strict";
 import { createRng } from "../../src/core/rng.ts";
 import { createLoreWriter } from "../../src/society/lore.ts";
 import { hamletAt, type HamletCandidate, type HamletPlace } from "../../src/society/hamlets.ts";
+import { composeProspect } from "../../src/prospect/compose.ts";
+import { treatmentFor } from "../../src/prospect/foreground.ts";
+import { engravedHamletPlate } from "../../src/prospect/finished.ts";
 import { buildHamletInput, hamletSiteOf } from "../../src/prospect/input.ts";
 import { hamletSurroundings, plateSurroundings } from "../../src/prospect/surroundings.ts";
+import { STYLES } from "../../src/render/style.ts";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
 import type { World } from "../../src/world/types.ts";
 
@@ -87,4 +91,52 @@ test("HM7 a hamlet's engraver's note is the round's line for its water and groun
     noteOf(world15, vlarvladov, dry),
     "A handful of households share one well and one oven. Reed-cutters work the fens at low water.",
   );
+});
+
+test("HM6 a real hamlet's plate takes the water its link names: its words, its key and its households, the land behind the coast where it stands dry (Issue #1200)", () => {
+  const sea = { sea: true, river: false };
+  const river = { sea: false, river: true };
+  const plateOf = (world: World, c: HamletCandidate, water: { sea: boolean; river: boolean }) =>
+    engravedHamletPlate(world, c, place(c, water), STYLES.antique, world.title.year);
+  const rows: ReadonlyArray<[HamletCandidate, { sea: boolean; river: boolean }, string, ReadonlyArray<string>]> = [
+    [taumotai, dry, "a hamlet under the greenwood", ["The Well", "Mount Tauwau", "In the Ratoa Atolls"]],
+    [
+      poakoa,
+      sea,
+      "a fisher hamlet upon the Great Woaku",
+      ["The Jetty", "The Great Woaku", "In the Chiefdom of Rekekoa"],
+    ],
+    [poakoa, dry, "a hamlet under the pinewood", ["The Well", "In the Chiefdom of Rekekoa"]],
+    [raukona, river, "a hamlet at the ford", ["The Ford", "The Waters of Nulo", "Mount Tauwau", "In the Ratoa Atolls"]],
+  ];
+  for (const [c, water, epithet, key] of rows) {
+    const plate = plateOf(world42, c, water);
+    const where = `${c.name} ${water.sea ? "by the sea" : water.river ? "by a river" : "dry"}`;
+    assert.equal(plate.caption.epithet, epithet, `${where}: its words`);
+    assert.deepEqual(
+      plate.key.map((k) => k.label),
+      key,
+      `${where}: its key`,
+    );
+  }
+
+  assert.equal(
+    treatmentFor(buildHamletInput(world15, vlarvladov, place(vlarvladov, sea)).foreground),
+    "strand",
+    "the premise: Vlarvladov's band on the main chart reads as the strand",
+  );
+  assert.equal(
+    plateOf(world15, vlarvladov, dry).caption.epithet,
+    "a hamlet of the fens",
+    "dry, it reads the land behind the coast",
+  );
+
+  const bySea = plateOf(world42, poakoa, sea);
+  assert.ok(bySea.svg.includes("antique-42-hamlet-35-19"), "its ids carry its lattice spot");
+  assert.ok(!/(class|id)="[^"]*hamlet:/.test(bySea.svg), "no class or id carries the stream's colon");
+  assert.equal(plateOf(world42, poakoa, sea).svg, bySea.svg, "the same hamlet and water press the same plate");
+
+  const masses = (water: { sea: boolean; river: boolean }) =>
+    composeProspect({ ...buildHamletInput(world42, poakoa, place(poakoa, water)), ruined: false }).masses;
+  assert.deepEqual(masses(sea), masses(dry), "the water never changes who lives there");
 });
