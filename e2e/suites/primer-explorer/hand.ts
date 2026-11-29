@@ -251,7 +251,7 @@ export async function handChecks(ctx: SuiteContext): Promise<void> {
       "PH9 at 1024 the done note keeps its row and its sentence: every press of the row stands inside the note, and the sentence reads on one line or across the note",
       async () => {
         await ctx.send("Emulation.setDeviceMetricsOverride", NARROW);
-        // explorer-to-print's done sentence is squeezed to 49 px over nine lines at 1024 under the note's grid before Issue #1385 (the Issue #1258 E planner's probe), and its done row, with Back a step, is the Explorer's widest, the cases PH9 needs; it is done only at its road's press (Issue #1258 ruling 1), so PH9 presses the road and holds the page back.
+        // explorer-to-print's done sentence is squeezed to 49 px over nine lines at 1024 under the note's grid before Issue #1385 (the Issue #1258 E planner's probe), and its done row, with Back a step, is the Explorer's widest, the cases PH9 needs; PH9 presses the road and holds the page back.
         const toPrint = handStep("explorer-to-print");
         await open(k, toPrint, "PH9");
         await k.evaluate(HOLD_ROAD);

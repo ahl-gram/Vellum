@@ -14,7 +14,7 @@ import {
   type Device,
   type HandStep,
 } from "./primer/hand-steps.ts";
-import { greyed, watchOutcome, watchRoad, watchUse } from "./primer/hand-watch.ts";
+import { apart, greyed, watchOutcome, watchRoad, watchUse } from "./primer/hand-watch.ts";
 import type { Box } from "./primer/judge.ts";
 import { readSeals, writeSeal } from "./primer/seals.ts";
 import { pageBox, pageX, pageY } from "./page-box.ts";
@@ -183,7 +183,7 @@ function mountStep(
     const target = to === null ? undefined : steps.find((s) => s.id === to.id);
     if (link === null || target === undefined || !movesInPlace(step, target)) return;
     link.addEventListener("click", (e) => {
-      if (e.button > 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      if (apart(e)) return;
       e.preventDefault();
       e.stopPropagation();
       const held = doc.activeElement === link;
