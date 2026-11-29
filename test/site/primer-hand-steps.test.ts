@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { LADDERS } from "../../src/site/shared/primer/ladders.ts";
 import {
   handStepFor,
+  type HandStep,
   sealWhen,
   stepAddress,
   stepIdOf,
@@ -14,7 +15,7 @@ import { headOf, onward } from "../../src/site/shared/primer/hand-words.ts";
 import { EAR_OPEN } from "../../src/site/shared/primer/explorer-sheet.ts";
 import { wordsHold } from "../../src/site/shared/primer/judge.ts";
 import { parseTable } from "../../src/site/shared/table-address.ts";
-import { STEPS, stepOf } from "../../test-support/hand-steps.ts";
+import { SLIDER_STEPS, STEPS, stepOf } from "../../test-support/hand-steps.ts";
 
 const DESK = { touch: false, motion: true };
 
@@ -79,7 +80,7 @@ test("PK5 handSteps places every step once in ladder order, with its lesson, its
   assert.deepEqual(JSON.parse(JSON.stringify(STEPS)), STEPS);
 });
 
-test("PK6 sealWhen: a device step that cannot apply never, a step with nothing to see on arrival, a play step, a commission and a step with an act and no outcome on use, any other step on its outcome", () => {
+test("PK6 sealWhen: a device step that cannot apply never, a step with nothing to see on arrival, a play step, a commission with no outcome and a step with an act and no outcome on use, any other step on its outcome", () => {
   const hand = stepOf("explorer-in-hand");
   assert.equal(sealWhen(hand, { touch: false, motion: true }), "never");
   assert.equal(sealWhen(hand, { touch: true, motion: true }), "arrival");
@@ -96,9 +97,47 @@ test("PK6 sealWhen: a device step that cannot apply never, a step with nothing t
     "a touch step on a touch device with motion off",
   );
   assert.equal(sealWhen(stepOf("explorer-to-print"), DESK), "arrival");
-  for (const id of ["explorer-dice", "explorer-enter", "explorer-theme", "explorer-commission"])
+  for (const id of ["explorer-dice", "explorer-enter", "explorer-theme", "writing-room-commission"])
     assert.equal(sealWhen(stepOf(id), DESK), "use", id);
-  for (const id of ["explorer-islands", "explorer-sea-level"]) assert.equal(sealWhen(stepOf(id), DESK), "outcome", id);
+  for (const id of SLIDER_STEPS) assert.equal(sealWhen(stepOf(id), DESK), "use", id);
+  for (const id of ["explorer-draw", "explorer-archipelago"]) assert.equal(sealWhen(stepOf(id), DESK), "outcome", id);
+});
+
+test("PK32 every step the room seals by its outcome names in its sentence each value its acts set, choose or pick, so a reader who does what it says can seal it (Issue #1258)", () => {
+  const wordsOf = (t: string): string =>
+    ` ${t
+      .split(/[^\p{L}\p{N}]+/u)
+      .filter((w) => w !== "")
+      .join(" ")} `;
+  const swept = STEPS.filter((s) => sealWhen(s, DESK) === "outcome");
+  // Issue #1258 ruling 7: the commission's island count is asked for and not checked, so its sentence says "about forty" and its set is the one value this sweep does not read.
+  const ASKED_NOT_CHECKED = new Set(["explorer-commission #islands"]);
+  const valuesOf = (s: HandStep): string[] =>
+    s.do.flatMap((a) =>
+      ASKED_NOT_CHECKED.has(`${s.id} ${a.css}`)
+        ? []
+        : a.kind === "set"
+          ? [a.value]
+          : a.kind === "choose"
+            ? [a.option]
+            : a.kind === "pick"
+              ? [a.text]
+              : [],
+    );
+  for (const id of ["explorer-draw", "explorer-climate", "explorer-shape", "explorer-commission"])
+    assert.ok(
+      swept.some((s) => s.id === id && valuesOf(s).length > 0),
+      `the sweep reads ${id}, which sets, chooses or picks a value`,
+    );
+  assert.deepEqual(
+    valuesOf(stepOf("explorer-commission")),
+    ["nautical", "polar", "archipelago"],
+    "only the island count is skipped",
+  );
+  const unnamed = swept.flatMap((s) =>
+    valuesOf(s).flatMap((v) => (wordsOf(s.act).includes(wordsOf(v)) ? [] : [`${s.id} asks for ${v}`])),
+  );
+  assert.deepEqual(unnamed, []);
 });
 
 test("PK7 useWatches maps each act to the event a reader's use sends", () => {
@@ -140,11 +179,7 @@ test("PK7 useWatches maps each act to the event a reader's use sends", () => {
     ],
   );
   assert.deepEqual(useWatches(stepOf("explorer-survey")), [{ event: "click", css: "#ages" }]);
-  assert.deepEqual(useWatches(stepOf("explorer-commission")), [
-    { event: "change", css: "#type" },
-    { event: "change", css: "#band" },
-    { event: "change", css: "#style" },
-  ]);
+  assert.deepEqual(useWatches(stepOf("writing-room-commission")), [{ event: "change", css: "#wr-line" }]);
 });
 
 test("PK20 the Reading Room's steps are used as M3 rules: Play at its press, the pace at 2× or 4×, the ages at a change of its bar, and the read step at the dice, Enter in the seed box or Read; the Journal and the road are sealed on arrival (Issue #1253 pull request 3)", () => {
@@ -256,6 +291,25 @@ test("PK34 a step sealed by its outcome at an address that carries no table read
         for (const name of names)
           assert.ok(wordsHold(name, w), `${s.id} does not read done on the corner named "${name}"`);
     }
+});
+
+test("PK33 every commission's Try it opens a plain chart: its address carries no key but the seed (Issue #1258 ruling 7)", () => {
+  const commissions = STEPS.filter((s) => s.kind === "commission");
+  assert.ok(
+    commissions.some((s) => s.id === "explorer-commission"),
+    "the Explorer's commission is among the steps read",
+  );
+  for (const s of commissions) {
+    const cut = s.at.indexOf("#");
+    const path = cut === -1 ? s.at : s.at.slice(0, cut);
+    const keys = cut === -1 ? [] : [...new URLSearchParams(s.at.slice(cut + 1)).keys()];
+    assert.ok(!path.includes("?"), `${s.id} opens with a query: ${s.at}`);
+    assert.deepEqual(
+      keys.filter((k) => k !== "seed"),
+      [],
+      s.id,
+    );
+  }
 });
 
 test("PK8 the note's words: the lesson and the place, and the press onward", () => {

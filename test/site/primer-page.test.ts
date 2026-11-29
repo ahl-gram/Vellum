@@ -5,6 +5,8 @@ import { option, road, text, type Ladder, type Step } from "../../src/site/share
 import { AFTERWARD, primerPage, roomIdOf, trailPressHref, tryItHref } from "../../src/site/primer/page.ts";
 import { segmentsOf } from "../../src/site/shared/primer/segments.ts";
 import { datelineOf } from "../../src/site/primer/words.ts";
+import { MARKS } from "../../src/site/shared/primer/hand-words.ts";
+import { SLIDER_STEPS } from "../../test-support/hand-steps.ts";
 
 const step = (id: string, at: string, over: Partial<Step> = {}): Step => ({
   id,
@@ -148,4 +150,14 @@ test("PP4 a room the Primer teaches carries a press to its own room on the Prime
   assert.ok(LADDERS.length > 0, "the house teaches rooms");
   for (const l of LADDERS) assert.equal(trailPressHref(l.route), `/primer/#${roomIdOf(l.route)}`, l.route);
   for (const r of ["/", ...LEANED_ON, ...Object.keys(LEFT_UNTAUGHT)]) assert.equal(trailPressHref(r), null, r);
+});
+
+test("PP5 the Primer's sheet marks each slider step play: no wrong answer, as ruling 8 has it (Issue #1258)", () => {
+  const steps = primerPage().rooms.flatMap((r) => r.lessons.flatMap((l) => l.steps));
+  for (const id of SLIDER_STEPS)
+    assert.deepEqual(
+      steps.filter((s) => s.id === id).map((s) => s.marks),
+      [[{ text: MARKS.play, comm: false }]],
+      id,
+    );
 });
