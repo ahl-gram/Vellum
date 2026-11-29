@@ -1,5 +1,5 @@
 import { TOUCH_PRIMARY } from "./chart-touch.ts";
-import { handSpot, noteWidth, ringBox, ringTargets } from "./primer/hand-geometry.ts";
+import { handSpot, noteWidth, ringBox, ringsOf, ringTargets } from "./primer/hand-geometry.ts";
 import { buildNote, markDone } from "./primer/hand-note.ts";
 import {
   HAND_STEPS_PATH,
@@ -30,6 +30,8 @@ export interface HandEnv {
 }
 
 const MANICULE = "☞";
+const PRESS = "button, a[href], select, input, textarea";
+const LEDGER_ROW = ".l-row";
 
 type Scroll = ReturnType<HandEnv["scroll"]>;
 
@@ -47,6 +49,18 @@ function boxesOf(el: Element, s: Scroll): Box[] {
   return parts.map((e) => boxOf(e.getBoundingClientRect(), s));
 }
 
+function controlBoxes(doc: Document, targets: readonly string[], lift: boolean, s: Scroll): Box[][] {
+  const controls = new Map<Element, Box[]>();
+  for (const css of targets) {
+    const named = doc.querySelector(css);
+    if (named === null) continue;
+    const el = lift ? (named.closest(PRESS) ?? named) : named;
+    const key = el.closest(LEDGER_ROW) ?? el;
+    controls.set(key, [...(controls.get(key) ?? []), ...boxesOf(el, s)]);
+  }
+  return [...controls.values()];
+}
+
 export async function bootHand(env: HandEnv): Promise<void> {
   const id = stepIdOf(env.location.search);
   if (id === null) return;
@@ -58,6 +72,7 @@ export async function bootHand(env: HandEnv): Promise<void> {
   const when = sealWhen(step, env.device);
   const note = buildNote(doc, step, readSeals(env.store), when);
   chrome.append(note);
+  const lift = new Set(step.words.map((w) => w.css)).size > 1;
   const ring = doc.createElement("div");
   ring.className = "primer-ring";
   const hand = doc.createElement("div");
@@ -67,6 +82,7 @@ export async function bootHand(env: HandEnv): Promise<void> {
   ring.hidden = true;
   hand.hidden = true;
   doc.body.append(ring, hand);
+  const rings: HTMLElement[] = [ring];
 
   let stops: (() => void)[] = [];
   let frameId = 0;
@@ -77,9 +93,16 @@ export async function bootHand(env: HandEnv): Promise<void> {
     written.set(el, css);
     el.setAttribute("style", css);
   };
-  const show = (on: boolean): void => {
-    if (ring.hidden === on) ring.hidden = !on;
-    if (hand.hidden === on) hand.hidden = !on;
+  const show = (n: number): void => {
+    while (rings.length < n) {
+      const more = doc.createElement("div");
+      more.className = "primer-ring";
+      more.hidden = true;
+      hand.before(more);
+      rings.push(more);
+    }
+    for (const [i, r] of rings.entries()) if (r.hidden === i < n) r.hidden = i >= n;
+    if (hand.hidden === n > 0) hand.hidden = n === 0;
   };
   const place = (): void => {
     const s = env.scroll();
@@ -87,15 +110,15 @@ export async function bootHand(env: HandEnv): Promise<void> {
       const el = doc.querySelector(css);
       return el !== null && !greyed(el) && ringBox(boxesOf(el, s)) !== null;
     };
-    const boxes = ringTargets(step, stands).flatMap((css) => {
-      const el = doc.querySelector(css);
-      return el === null ? [] : boxesOf(el, s);
-    });
-    const around = ringBox(boxes);
-    show(around !== null);
-    if (around !== null) {
-      const spot = handSpot(around, { h: hand.getBoundingClientRect().height });
-      put(ring, `left:${px(around.x)};top:${px(around.y)};width:${px(around.w)};height:${px(around.h)}`);
+    const around = ringsOf(controlBoxes(doc, ringTargets(step, stands), lift, s));
+    show(around.length);
+    for (const [i, r] of rings.entries()) {
+      const a = around[i];
+      if (a !== undefined) put(r, `left:${px(a.x)};top:${px(a.y)};width:${px(a.w)};height:${px(a.h)}`);
+    }
+    const first = around[0];
+    if (first !== undefined) {
+      const spot = handSpot(first, { h: hand.getBoundingClientRect().height });
       put(hand, `left:${px(spot.x)};top:${px(spot.y)}`);
     }
     const slip = doc.querySelector(".slip:not(.folded)");
@@ -130,7 +153,7 @@ export async function bootHand(env: HandEnv): Promise<void> {
 
   note.querySelector(".primer-slip-aside")?.addEventListener("click", () => {
     stop();
-    ring.remove();
+    for (const r of rings) r.remove();
     hand.remove();
     note.remove();
     dropKey();
