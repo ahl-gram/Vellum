@@ -175,6 +175,7 @@ function mountStep(env: HandEnv, steps: readonly HandStep[], chrome: Element, st
     link.addEventListener("click", (e) => {
       if (e.button > 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
+      e.stopPropagation();
       const held = doc.activeElement === link;
       teardown();
       const { pathname, search, hash } = env.location;
