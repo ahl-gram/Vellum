@@ -56,7 +56,8 @@ async function vSetup({ evaluate, waitSettled }: VersoKit): Promise<string> {
   );
   await waitSettled("verso-base");
   const vTitle = await evaluate<string>(
-    `window.__vellumRunInline({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}}).title`,
+    `(async()=>(await window.__vellumRunInline({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}})).title)()`,
+    true,
   );
   return vTitle;
 }

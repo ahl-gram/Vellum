@@ -32,11 +32,14 @@ export async function run(ctx: SuiteContext): Promise<void> {
 
 async function raWorld({ evaluate }: SuiteContext, room: Room) {
   await room.goto("#seed=42&style=antique");
-  const sm = await evaluate<{ present: number; minFounded: number; count: number }>(`(()=>{
-    const r=window.__vellumRunInline({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}});
+  const sm = await evaluate<{ present: number; minFounded: number; count: number }>(
+    `(async()=>{
+    const r=await window.__vellumRunInline({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}});
     const places=r.manifest.places;
     return{present:r.manifest.presentYear,minFounded:Math.min(...places.map((p)=>p.founded)),count:places.length};
-  })()`);
+  })()`,
+    true,
+  );
   const midYear = Math.floor((sm.minFounded + sm.present) / 2);
   return { sm, midYear };
 }

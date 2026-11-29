@@ -55,14 +55,17 @@ async function rv0Arms({ evaluate, check, send, PORT }: SuiteContext, room: Room
 }
 
 async function rv0bFirstTrack({ evaluate, check }: SuiteContext): Promise<void> {
-  const rv0b = await evaluate<{ ports: number[]; refined: number[]; held: boolean; frozen: boolean }>(`(()=>{
+  const rv0b = await evaluate<{ ports: number[]; refined: number[]; held: boolean; frozen: boolean }>(
+    `(async()=>{
     const ports=window.__vellumVoyagePlan().ports.map((p)=>p.idx);
-    const r=window.__vellumRunInline({kind:"draw",seed:526413615,overrides:{},render:{style:"antique",widthPx:1500,legend:true}});
+    const r=await window.__vellumRunInline({kind:"draw",seed:526413615,overrides:{},render:{style:"antique",widthPx:1500,legend:true}});
     const sites=r.manifest.places.map((p)=>({idx:p.idx,x:p.gx,y:p.gy}));
-    const refined=window.__vellumRunInline({kind:"tour",seed:526413615,sites,survey:r.survey,ports}).order;
+    const refined=(await window.__vellumRunInline({kind:"tour",seed:526413615,sites,survey:r.survey,ports})).order;
     const now=document.querySelector(".rf-chart .voyage-track").getAttribute("points");
     return{ports,refined,held:window.__firstTrack!==null,frozen:now===window.__firstTrack};
-  })()`);
+  })()`,
+    true,
+  );
   check(
     "RV0b the first track the room paints IS the travel order, and no second order ever re-shuffles it (#418)",
     // The refinement is idempotent on its own output, so a fixed point proves the arm sailed the ROUTED itinerary; the straight-line tour a quiet arm would ship is not one. `frozen` is the ratified half: a survey rest SHOWS the track (ages.ts setOverlayVisible), so a re-ordering second arm would re-shuffle it in front of the reader.

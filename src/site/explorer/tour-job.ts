@@ -1,4 +1,4 @@
-// The travel matrix as a job, called by ./worker.ts and mirrored by runInline in ./worker-client.ts, so the itinerary cannot depend on which thread computed it.
+// The travel matrix as a job, called by ./worker.ts and by the backup copy in ./inline-jobs.ts, so the itinerary cannot depend on which thread computed it.
 import { prepareVoyageRouter, type Site } from "../../render/voyage-route.ts";
 import { refineTour } from "../../render/voyage-tour.ts";
 import type { Survey } from "../../render/survey.ts";

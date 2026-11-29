@@ -24,14 +24,17 @@ export async function pManifest({ evaluate }: SuiteContext) {
     ruinIdx: number;
     ruinName: string | null;
     tale: string | null;
-  }>(`(()=>{
-    const r=window.__vellumRunInline({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}});
+  }>(
+    `(async()=>{
+    const r=await window.__vellumRunInline({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}});
     const places=r.manifest.places;
     const cap=places.findIndex((p)=>p.kind==="capital");
     const ruinIdx=places.findIndex((p)=>p.ruined);
     const tale=ruinIdx>=0?r.manifest.events.find((e)=>e.settlement===ruinIdx&&e.kind==="ruin"):null;
     return{count:places.length,cap,capName:places[cap].name,capFounded:places[cap].founded,ruinIdx,ruinName:ruinIdx>=0?places[ruinIdx].name:null,tale:tale?tale.text:null};
-  })()`);
+  })()`,
+    true,
+  );
   return pm;
 }
 

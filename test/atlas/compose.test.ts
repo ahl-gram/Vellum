@@ -234,15 +234,15 @@ test("#433 the worker hand-off carries every part of the composition across but 
   }
 });
 
-test("#450 each regional plate is the Glass's second close-up over its town, drawn as the Glass's own region job draws it", () => {
+test("#450 each regional plate is the Glass's second close-up over its town, drawn as the Glass's own region job draws it", async () => {
   const world = generateWorld(defaultRecipe(42));
   const plates = composeAtlas(world).regions;
   const towns = ["Laukuwelua", "Toatauhe"];
   assert.equal(plates.length, towns.length);
-  plates.forEach((plate, i) => {
+  for (const [i, plate] of plates.entries()) {
     const town = towns[i]!;
     const window = glassWindow(world, town);
-    const glass = runInline({
+    const glass = await runInline({
       kind: "region",
       seed: 42,
       overrides: {},
@@ -254,7 +254,7 @@ test("#450 each regional plate is the Glass's second close-up over its town, dra
     });
     assert.equal(digest(plate.svg), digest(glass.svg), `${town}'s plate is the Glass's band-2 sheet, cell for cell`);
     assert.equal(plate.title, glass.title, "and carries the Glass's own title");
-  });
+  }
 });
 
 test("#450 a regional plate carries its stamp, and the stamp alone redraws it byte for byte, its title derived from its window", () => {

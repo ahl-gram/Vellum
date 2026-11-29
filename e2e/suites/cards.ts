@@ -38,7 +38,8 @@ export async function run(ctx: SuiteContext): Promise<void> {
   const pm = await pManifest(ctx);
   await pOverlayReads(ctx, step, pm);
   const narrowCount = await evaluate<number>(
-    `window.__vellumRunInline({kind:"draw",seed:${NARROW_SEED},overrides:{},render:{style:"antique",widthPx:1500,legend:true}}).manifest.places.length`,
+    `(async()=>(await window.__vellumRunInline({kind:"draw",seed:${NARROW_SEED},overrides:{},render:{style:"antique",widthPx:1500,legend:true}})).manifest.places.length)()`,
+    true,
   );
   await step("P19", () => p19CardsFit(k, narrowCount));
   await step("P20 to P27", async () => {
