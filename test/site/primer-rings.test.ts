@@ -49,6 +49,11 @@ test("PK38 ringsOf gives each control a ring six pixels out, in the order the st
     [box(-6, -10, 56, 46)],
     "a ring before the joined pair, that meets only their joined ring, is drawn into it",
   );
+  assert.deepEqual(
+    ringsOf([[box(0, 0, 10, 10)], [box(200, 0, 10, 10)], [box(20, 0, 10, 10)]]),
+    [box(-6, -6, 42, 22), box(194, -6, 22, 22)],
+    "a joined ring keeps the place of its first member, so the manicule still points at the first the step names",
+  );
 });
 
 test("PK39 bootHand draws a ring for each control a step names with the manicule at the first, rings a word set in a press with the whole press where the step names more than one control, rings the words of one ledger row as one control, hides every ring when nothing stands, and takes every ring at the × (Issue #1258 ruling 11)", async () => {
@@ -77,11 +82,8 @@ test("PK39 bootHand draws a ring for each control a step names with the manicule
     },
   );
   const list = "left:554px;top:614px;width:217px;height:40px";
-  assert.deepEqual(
-    p.rings(),
-    [list, "left:414px;top:694px;width:86px;height:62px"],
-    "the list and the whole Desk press, a ring each",
-  );
+  const both = [list, "left:414px;top:694px;width:86px;height:62px"];
+  assert.deepEqual(p.rings(), both, "the list and the whole Desk press, a ring each");
   assert.equal(
     p.b.document.querySelector(".primer-hand")?.getAttribute("style"),
     "left:510px;top:634px",
@@ -96,6 +98,16 @@ test("PK39 bootHand draws a ring for each control a step names with the manicule
   assert.equal(p.b.document.querySelector(".primer-hand")?.hasAttribute("hidden"), true, "and the manicule with them");
   p.b.document.querySelector(".primer-slip-aside")?.dispatchEvent(new p.b.Event("click", { bubbles: true }));
   assert.equal(p.b.document.querySelectorAll(".primer-ring").length, 0, "the × takes every ring");
+  const link = await run(
+    "print-room-impression",
+    `<select id="pr-format"></select><a data-poster="desk" href="/print-room/"><span class="verb dim">2400 px</span><span class="room">Desk</span></a>`,
+    {
+      "#pr-format": rect(560, 620, 205, 28),
+      [desk]: rect(420, 700, 74, 50),
+      [`${desk} .room`]: rect(436, 729, 43, 20),
+    },
+  );
+  assert.deepEqual(link.rings(), both, "a word set in a link press rings the whole link");
   const r = await run(
     "explorer-ragged",
     `<div class="l-row" data-row="ragged"><span class="land-end land-end-min">round</span><input id="ragged" type="range"><span class="land-end land-end-max">ragged</span></div>`,
