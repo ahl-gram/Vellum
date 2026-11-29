@@ -25,6 +25,11 @@ const DRAWN: Readonly<Record<PlateView, string>> = {
   above: "drawn from above, as a bird sees the town and its country",
 };
 
+export const HAMLET_DRAWN = "drawn side-on from the hamlet's own ground";
+
+export const HAMLET_GLOSS =
+  "The same hamlet, chart and year always press the same plate, with the water the close-up you came from drew beside it. Open another settlement's prospect from its card in the Explorer.";
+
 export function subLine(r: Pick<Facts, "title" | "formerName" | "view" | "hamlet">): string {
   return r.formerName ? `${r.title} · once called ${r.formerName}` : `${r.title} · ${DRAWN[r.view]}`;
 }
