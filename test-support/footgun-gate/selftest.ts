@@ -264,4 +264,4 @@ const run = async (): Promise<number> => {
   return fails;
 };
 
-if (import.meta.main) process.exit(await run());
+if (import.meta.main) process.exitCode = await run();

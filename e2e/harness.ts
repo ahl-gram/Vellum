@@ -81,9 +81,7 @@ export function cleanup(): void {
   try {
     server?.close();
   } catch {}
-  // rmSync, not the promise rm: cleanup() is synchronous and every caller exits right after it, so an unawaited promise
-  // never lands and the profile survives. Measured 2026-09-08: 446 leaked profiles, 20GB, which starved the machine until
-  // a full lane stalled mid-suite with no failure to show for it.
+  // rmSync, not the promise rm: cleanup() is synchronous, so the profile is gone when it returns however the process ends after it, where an unawaited promise rm is cut off by an exit. Measured 2026-09-08: 446 leaked profiles, 20GB, which starved the machine until a full lane stalled mid-suite with no failure to show for it.
   try {
     if (userDataDir) rmSync(userDataDir, { recursive: true, force: true });
   } catch {}

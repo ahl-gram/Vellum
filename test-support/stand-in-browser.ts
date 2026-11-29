@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
-import { createServer } from "node:http";
+import { createServer, type Server } from "node:http";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import type { Socket } from "node:net";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
@@ -25,10 +26,15 @@ function main(): void {
   const launch = (existsSync(counter) ? Number(readFileSync(counter, "utf8")) : 0) + 1;
   writeFileSync(counter, String(launch));
   process.stderr.write(`stand-in launch ${launch} on port ${port}\n`);
-  setTimeout(() => process.exit(0), LIFETIME_MS);
+  let server: Server | undefined;
+  const sockets = new Set<Socket>();
+  setTimeout(() => {
+    server?.close();
+    for (const socket of sockets) socket.destroy();
+  }, LIFETIME_MS);
   if (launch <= Number(process.env[STAND_IN_SILENT_VAR] ?? "0")) return;
   const stalls = process.env[STAND_IN_STALLS_VAR];
-  createServer((req, res) => {
+  server = createServer((req, res) => {
     if (stalls === "version" && req.url === "/json/version") return;
     const worker = {
       type: "service_worker",
@@ -38,6 +44,7 @@ function main(): void {
       req.url === "/json" ? [worker, { type: "page", webSocketDebuggerUrl: standInTarget(port, launch) }] : {};
     res.writeHead(200, { "content-type": "application/json" }).end(JSON.stringify(body));
   })
+    .on("connection", (socket: Socket) => sockets.add(socket))
     .on("upgrade", (req, socket) => {
       if (stalls === "upgrade") return;
       const accept = createHash("sha1")

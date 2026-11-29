@@ -13,14 +13,12 @@ const http4xx: string[] = [];
 const skippedGroups: string[] = [];
 const skippedChecks: StartOptions["skippedChecks"] = [];
 
-process.exit(
-  await runE2eFromProcess(
-    { results, consoleErrors, http4xx, skippedGroups, skippedChecks },
-    {
-      findBrowser,
-      start: fingerprinted(start, readBrowserFacts, hostFacts(), (line) => console.log(line)),
-      cleanup,
-      suites: SUITES,
-    },
-  ),
+process.exitCode = await runE2eFromProcess(
+  { results, consoleErrors, http4xx, skippedGroups, skippedChecks },
+  {
+    findBrowser,
+    start: fingerprinted(start, readBrowserFacts, hostFacts(), (line) => console.log(line)),
+    cleanup,
+    suites: SUITES,
+  },
 );
