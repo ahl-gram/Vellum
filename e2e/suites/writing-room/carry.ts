@@ -293,7 +293,8 @@ export async function wr13Names(k: WritingKit): Promise<void> {
   const f = founded(FLAGSHIP);
   await explorer(writtenHash(FLAGSHIP, 1));
   const names = await k.evaluate<Record<string, string>>(
-    `(() => { const r = window.__vellumRunInline({ kind: "draw", seed: ${f.seed}, overrides: ${JSON.stringify(recipeOverrides(f))}, render: { style: "antique", widthPx: 1500, legend: true } }); return Object.fromEntries(r.manifest.places.map((p) => [String(p.idx), p.name])); })()`,
+    `(async () => { const r = await window.__vellumRunInline({ kind: "draw", seed: ${f.seed}, overrides: ${JSON.stringify(recipeOverrides(f))}, render: { style: "antique", widthPx: 1500, legend: true } }); return Object.fromEntries(r.manifest.places.map((p) => [String(p.idx), p.name])); })()`,
+    true,
   );
   const ready = (state: string, status: string): string =>
     `(${state} !== null && document.getElementById(${JSON.stringify(status)}).textContent === "")`;

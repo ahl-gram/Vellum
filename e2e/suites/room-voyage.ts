@@ -61,11 +61,14 @@ async function rw0Boots({ check }: SuiteContext, room: Room): Promise<void> {
 }
 
 async function rw1Armed({ evaluate, check }: SuiteContext): Promise<void> {
-  const vm = await evaluate<{ capitalIdx: number; count: number }>(`(()=>{
-    const r=window.__vellumRunInline({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}});
+  const vm = await evaluate<{ capitalIdx: number; count: number }>(
+    `(async()=>{
+    const r=await window.__vellumRunInline({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}});
     const capital=r.manifest.places.find((p)=>p.kind==="capital");
     return {capitalIdx:capital?capital.idx:-1,count:r.manifest.places.length};
-  })()`);
+  })()`,
+    true,
+  );
 
   const rw1 = await evaluate<{
     hasOverlay: boolean;

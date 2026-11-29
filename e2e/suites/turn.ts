@@ -34,7 +34,8 @@ async function t1StyleTurns({
   await t1BaseDraw({ evaluate });
   await waitSettled("turn-base");
   const gPlaces = await evaluate<number>(
-    `window.__vellumRunInline({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}}).manifest.places.length`,
+    `(async()=>(await window.__vellumRunInline({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}})).manifest.places.length)()`,
+    true,
   );
   await armTurnWatch();
   await evaluate(

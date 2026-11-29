@@ -14,9 +14,14 @@ import {
   runJob,
   type AtlasJob,
   type DrawJob,
+  type DrawResult,
   type ProspectJob,
+  type RegionJob,
   type RenderJob,
+  type RibbonJob,
+  type TourJob,
 } from "../../src/site/explorer/worker-client.ts";
+import { lodWindowFor } from "../../src/world/lod.ts";
 
 const world = generateWorld(defaultRecipe(42));
 const capital = world.settlements.findIndex((s) => s.kind === "capital");
@@ -173,7 +178,7 @@ const PROSPECT: ProspectJob = {
   view: "rise",
 };
 const BIRDSEYE: ProspectJob = { ...PROSPECT, view: "above" };
-const ATLAS: AtlasJob = { kind: "atlas", seed: 42, overrides: {}, width: 1500, bannerStyle: "ink" };
+const ATLAS: AtlasJob = { kind: "atlas", seed: 42, overrides: {}, width: 900, bannerStyle: "ink" };
 const DRAW: DrawJob = {
   kind: "draw",
   seed: 42,
@@ -223,14 +228,34 @@ test("a job that fails comes back as its own error and leaves the jobs behind it
   );
 });
 
-test("the worker and the backup copy answer a plate job alike, byte for byte (Issue #801)", async () => {
+const REGION: RegionJob = {
+  kind: "region",
+  seed: 42,
+  overrides: {},
+  window: lodWindowFor(0.5, 0.5, 0.25),
+  gridW: 320,
+  gridH: 240,
+  band: 2,
+  render: { style: "antique", widthPx: 1500, legend: true },
+};
+const RIBBON: RibbonJob = { kind: "ribbon", seed: 42, overrides: {}, from: null, to: null, dress: "ink" };
+const tourFrom = (drawn: DrawResult): TourJob => ({
+  kind: "tour",
+  seed: 42,
+  sites: drawn.manifest.places.map((p) => ({ idx: p.idx, x: p.gx, y: p.gy })),
+  survey: drawn.survey,
+  ports: drawn.manifest.places.slice(0, 5).map((p) => p.idx),
+});
+
+test("the worker and the backup copy answer every kind of job alike, byte for byte (Issue #801, Issue #809)", async () => {
   await theWorker();
-  for (const plate of [PROSPECT, BIRDSEYE, ATLAS]) {
-    const { id, answered } = post(plate);
+  const drawn = await runJob(DRAW);
+  for (const job of [PROSPECT, BIRDSEYE, ATLAS, DRAW, REGION, RIBBON, tourFrom(drawn)]) {
+    const { id, answered } = post(job);
     assert.deepEqual(
       await answered,
-      { id, ...(await runInline(plate)) },
-      `the worker's ${plate.kind} answer differs from the backup copy's`,
+      { id, ...(await runInline(job)) },
+      `the worker's ${job.kind} answer differs from the backup copy's`,
     );
   }
 });

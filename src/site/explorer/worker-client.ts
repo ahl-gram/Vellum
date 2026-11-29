@@ -1,14 +1,9 @@
-// Render worker plumbing: world-gen + SVG render run in ./worker.ts off the main thread, falling back to the same engine inline; runInline mirrors ./worker.ts exactly so the worker/inline byte-identity check (e2e R2/R3) stays a clean compare.
-import { renderMap, type RenderOptions } from "../../render/map-renderer.ts";
-import { buildPlaceManifest, regionPlaceManifest, type PlaceManifest } from "../../render/place-manifest.ts";
-import { buildSurvey, type Survey } from "../../render/survey.ts";
-import { generateRegionWorld, regionDetailLevel, regionTitle } from "../../world/region.ts";
-import { serializableAtlas } from "./serializable-atlas.ts";
+// Render worker plumbing: world-gen + SVG render run in ./worker.ts off the main thread, falling back to the same engine inline, which runInline loads from ./inline-jobs.ts the first time it is asked.
+import type { RenderOptions } from "../../render/map-renderer.ts";
+import type { PlaceManifest } from "../../render/place-manifest.ts";
+import type { Survey } from "../../render/survey.ts";
 import type { PlateDress, ProspectPlateResult } from "./prospect-job.ts";
-import { ribbonResultFor, type RibbonPlateData } from "./ribbon-job.ts";
-import { tourOrderFor } from "./tour-job.ts";
-import { worldFor } from "./world-cache.ts";
-import { regionChainCache } from "./region-chain-cache.ts";
+import type { RibbonPlateData } from "./ribbon-job.ts";
 import { createPlaceGate } from "./place-gate.ts";
 import { createPlaceLoader, placeOfJob } from "./place-fetch.ts";
 import type { PlaceText } from "./place-source.ts";
@@ -152,68 +147,16 @@ function onJobMessage(e: MessageEvent<WorkerResponse>): void {
   else p.reject(new Error(d.error || "worker error"));
 }
 
-async function inlinePlate(msg: AtlasJob | ProspectJob): Promise<AtlasResult | ProspectResult> {
-  const { world } = worldFor(msg.seed, msg.overrides);
-  if (msg.kind === "prospect") {
-    const { prospectResultFor } = await import("./prospect-job.ts");
-    return { ok: true, ...prospectResultFor(world, msg) };
-  }
-  const { composeAtlas } = await import("../../atlas/compose.ts");
-  return {
-    ok: true,
-    atlas: serializableAtlas(composeAtlas(world, { width: msg.width, bannerStyle: msg.bannerStyle })),
-  };
-}
-
-export function runInline(msg: DrawJob): DrawResult;
-export function runInline(msg: RegionJob): RegionResult;
+export function runInline(msg: DrawJob): Promise<DrawResult>;
+export function runInline(msg: RegionJob): Promise<RegionResult>;
 export function runInline(msg: AtlasJob): Promise<AtlasResult>;
 export function runInline(msg: ProspectJob): Promise<ProspectResult>;
-export function runInline(msg: RibbonJob): RibbonResult;
-export function runInline(msg: TourJob): TourResult;
-export function runInline(msg: RenderJob): JobResult | Promise<JobResult>;
-export function runInline(msg: RenderJob): JobResult | Promise<JobResult> {
-  if (msg.kind === "atlas" || msg.kind === "prospect") return inlinePlate(msg);
-  if (msg.kind === "tour") return { ok: true, order: tourOrderFor(msg) };
-  if (msg.kind === "draw") {
-    const { world } = worldFor(msg.seed, msg.overrides);
-    return {
-      ok: true,
-      svg: renderMap(world, msg.render),
-      manifest: buildPlaceManifest(world, msg.render.widthPx ?? 1500),
-      survey: buildSurvey(world.elev, world.seaLevel, world.roads),
-      title: world.title.title,
-      subtitle: world.title.subtitle,
-      mapType: world.recipe.mapType,
-      band: world.recipe.band,
-    };
-  }
-  if (msg.kind === "region") {
-    const { world, cached } = worldFor(msg.seed, msg.overrides);
-    const title = msg.title ?? regionTitle(world, msg.window);
-    const spec = {
-      window: msg.window,
-      gridW: msg.gridW,
-      gridH: msg.gridH,
-      title,
-      detail: true,
-      chainCache: regionChainCache,
-    };
-    const region = generateRegionWorld(world, spec);
-    const regionRecipe = { window: msg.window, worldGridW: world.recipe.gridW, detail: regionDetailLevel(spec) };
-    return {
-      ok: true,
-      svg: renderMap(region, { ...msg.render, regionRecipe }),
-      manifest: regionPlaceManifest(world, region, msg.render.widthPx ?? 1500),
-      window: msg.window,
-      band: msg.band,
-      title,
-      worldTitle: world.title.title,
-      cached,
-    };
-  }
-  const { world } = worldFor(msg.seed, msg.overrides);
-  return { ok: true, ...ribbonResultFor(world, msg) };
+export function runInline(msg: RibbonJob): Promise<RibbonResult>;
+export function runInline(msg: TourJob): Promise<TourResult>;
+export function runInline(msg: RenderJob): Promise<JobResult>;
+export async function runInline(msg: RenderJob): Promise<JobResult> {
+  const { answerInline } = await import("./inline-jobs.ts");
+  return answerInline(msg);
 }
 
 export const loadPlace = createPlaceLoader((url) => fetch(url));
@@ -243,13 +186,9 @@ function send(msg: RenderJob, place: PlaceText | null): Promise<JobResult> {
   // No worker: defer a macrotask so the status line paints before the main thread blocks on the inline render.
   const next = inlineAnswering.then(
     () =>
-      new Promise<JobResult>((resolve, reject) => {
+      new Promise<JobResult>((resolve) => {
         setTimeout(() => {
-          try {
-            resolve(runInline(msg));
-          } catch (err) {
-            reject(err instanceof Error ? err : new Error(String(err)));
-          }
+          resolve(runInline(msg));
         }, 0);
       }),
   );

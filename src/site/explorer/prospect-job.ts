@@ -1,4 +1,4 @@
-// The prospect job's engine glue, shared by ./worker.ts and runInline in ./worker-client.ts so the two transports cannot drift apart.
+// The prospect job's engine glue, shared by ./worker.ts and the backup copy in ./inline-jobs.ts so the two transports cannot drift apart.
 import type { ProspectDress } from "../../prospect/dress/context.ts";
 import { engravedProspectPlate } from "../../prospect/finished.ts";
 import { engravedBirdseyePlate } from "../../prospect/birdseye/plate.ts";

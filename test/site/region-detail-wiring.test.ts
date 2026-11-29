@@ -61,8 +61,8 @@ test("regionDetailLevel stamps what was DRAWN: nothing on the bare arm, the wind
 });
 
 for (const band of REGION_BANDS) {
-  test(`band ${band.index}: the Explorer's region job draws the chained field and stamps detail ${band.index}`, () => {
-    const svg = runInline(jobFor(band)).svg;
+  test(`band ${band.index}: the Explorer's region job draws the chained field and stamps detail ${band.index}`, async () => {
+    const svg = (await runInline(jobFor(band))).svg;
     assert.equal(digest(svg), digest(drawnAt(band, true)), "the region job draws the detailed field, cell for cell");
     assert.notEqual(
       digest(svg),
@@ -74,39 +74,39 @@ for (const band of REGION_BANDS) {
   });
 }
 
-test("band 0 has no region job at all: the world sheet is what it always was", () => {
-  const svg = runInline({ kind: "draw", seed: SEED, overrides: {}, render: RENDER }).svg;
+test("band 0 has no region job at all: the world sheet is what it always was", async () => {
+  const svg = (await runInline({ kind: "draw", seed: SEED, overrides: {}, render: RENDER })).svg;
   assert.equal(digest(svg), digest(renderMap(world, RENDER)), "the world draw path is untouched by this sub");
   assert.doesNotMatch(svg, /data-vellum-region-/, "and carries no region stamp to acquire a detail level");
 });
 
-test("the region job actually builds in the HELD cache, which no byte comparison can see", () => {
+test("the region job actually builds in the HELD cache, which no byte comparison can see", async () => {
   // The cache is transparent by construction (the key is the whole spec), so every digest here passes with it silently dropped; this asks the cache.
   const deepest = REGION_BANDS[REGION_BANDS.length - 1] as LodBand;
   const touches = (): number => regionChainCache.hits + regionChainCache.misses;
   const before = touches();
-  runInline(jobFor(deepest));
+  await runInline(jobFor(deepest));
   assert.ok(touches() > before, "a region job builds its ancestry IN the held cache, not in one of its own");
   const served = regionChainCache.hits;
-  runInline(jobFor(deepest));
+  await runInline(jobFor(deepest));
   assert.ok(regionChainCache.hits > served, "and a redraw of that window is served back out of it");
 });
 
-test("the stamp follows the WINDOW, not the band index the job happened to carry", () => {
+test("the stamp follows the WINDOW, not the band index the job happened to carry", async () => {
   // At every real band the window and the band index agree; this is the one fixture where they diverge, a deepest-band window carried by a job announcing band 1, which is what a stale hysteresis step would send.
   const deepest = REGION_BANDS[REGION_BANDS.length - 1] as LodBand;
-  const svg = runInline({ ...jobFor(deepest), band: 1 }).svg;
+  const svg = (await runInline({ ...jobFor(deepest), band: 1 })).svg;
   assert.equal(recipeFromSvg(svg)?.region?.detail, deepest.index, "the window implies the level");
   assert.notEqual(deepest.index, 1, "and the two really do disagree, or this fixture proves nothing");
 });
 
-test("a chain cache held across jobs cannot move a byte: the same window redraws identically after another", () => {
+test("a chain cache held across jobs cannot move a byte: the same window redraws identically after another", async () => {
   const deepest = REGION_BANDS[REGION_BANDS.length - 1] as LodBand;
-  const first = digest(runInline(jobFor(deepest)).svg);
-  assert.equal(digest(runInline(jobFor(deepest)).svg), first, "a repeat draw is byte-identical");
-  runInline(jobFor(REGION_BANDS[0] as LodBand));
+  const first = digest((await runInline(jobFor(deepest))).svg);
+  assert.equal(digest((await runInline(jobFor(deepest))).svg), first, "a repeat draw is byte-identical");
+  await runInline(jobFor(REGION_BANDS[0] as LodBand));
   assert.equal(
-    digest(runInline(jobFor(deepest)).svg),
+    digest((await runInline(jobFor(deepest))).svg),
     first,
     "and so is one drawn after an intervening window evicted or warmed the cache",
   );
@@ -117,7 +117,7 @@ test("the worker's region job builds in the held chain cache (kept at the close 
   assert.ok(/chainCache: regionChainCache/.test(worker), "the worker no longer builds in the held chain cache");
 });
 
-test("RP4 the Explorer's region job hands the card the main chart's numbers and the main chart's roads (Issue #403)", () => {
+test("RP4 the Explorer's region job hands the card the main chart's numbers and the main chart's roads (Issue #403)", async () => {
   const world42 = generateWorld(defaultRecipe(42));
   const gridW = 320;
   const gridH = 240;
@@ -137,7 +137,16 @@ test("RP4 the Explorer's region job hands the card the main chart's numbers and 
     false,
     "the close-up's own flag at Paukilua is false",
   );
-  const res = runInline({ kind: "region", seed: 42, overrides: {}, window, gridW, gridH, band: 3, render: RENDER });
+  const res = await runInline({
+    kind: "region",
+    seed: 42,
+    overrides: {},
+    window,
+    gridW,
+    gridH,
+    band: 3,
+    render: RENDER,
+  });
   const places = res.manifest.places;
   assert.equal(places[0]!.name, "Paukilua");
   assert.equal(places[0]!.worldIdx, 1);
@@ -149,7 +158,7 @@ test("RP4 the Explorer's region job hands the card the main chart's numbers and 
   );
 });
 
-test("the Glass's region job over the beast's haunt draws the parent's beast when the seal is set (seed 2, band 2)", () => {
+test("the Glass's region job over the beast's haunt draws the parent's beast when the seal is set (seed 2, band 2)", async () => {
   const beast = world.beasts[0]!;
   const band = LOD_BANDS[2] as LodBand;
   const q = quantizeCenter(beast.x / (world.recipe.gridW - 1), beast.y / (world.recipe.gridH - 1), band.sizeUV);
@@ -163,11 +172,11 @@ test("the Glass's region job over the beast's haunt draws the parent's beast whe
     band: band.index,
     render: { ...RENDER, beasts: true },
   };
-  const sealed = runInline(job).svg;
+  const sealed = (await runInline(job)).svg;
   assert.ok(sealed.includes('id="layer-bestiary"'), "the Glass's close-up over the haunt drew no bestiary");
   assert.ok(sealed.includes(beast.name), "and the beast it drew is not the parent's");
   assert.ok(
-    !runInline({ ...job, render: RENDER }).svg.includes('id="layer-bestiary"'),
+    !(await runInline({ ...job, render: RENDER })).svg.includes('id="layer-bestiary"'),
     "with the seal off the close-up still drew the beast",
   );
 });

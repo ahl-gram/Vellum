@@ -66,7 +66,7 @@ async function r2WorkerParity({ evaluate, check }: Pick<SuiteContext, "evaluate"
     roads: number;
   }>(
     `(async()=>{const m={kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}};` +
-      `const j=await window.__vellumRunJob(m);const i=window.__vellumRunInline(m);` +
+      `const j=await window.__vellumRunJob(m);const i=await window.__vellumRunInline(m);` +
       `const eqBytes=(a,b)=>{if(!a||!b||a.length!==b.length)return false;for(let k=0;k<a.length;k++)if(a[k]!==b[k])return false;return true;};` +
       `const js=j.survey,is=i.survey;` +
       `const srv=!!js&&!!is&&js.gridW===is.gridW&&js.gridH===is.gridH&&eqBytes(js.land,is.land)&&JSON.stringify(js.roads)===JSON.stringify(is.roads);` +

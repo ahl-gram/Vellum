@@ -95,8 +95,9 @@ export const scrubFacts = (evaluate: Evaluate, seed: number) =>
     ruinIdx: number;
     ruinYear: number | null;
     ruinFounded: number | null;
-  }>(`(()=>{
-    const r=window.__vellumRunInline({kind:"draw",seed:${seed},overrides:{},render:{style:"antique",widthPx:1500,legend:true}});
+  }>(
+    `(async()=>{
+    const r=await window.__vellumRunInline({kind:"draw",seed:${seed},overrides:{},render:{style:"antique",widthPx:1500,legend:true}});
     const places=r.manifest.places,events=r.manifest.events,present=r.manifest.presentYear;
     const minFounded=Math.min(...places.map((p)=>p.founded));
     const living=places.filter((p)=>!p.ruined).slice().sort((a,b)=>a.founded-b.founded);
@@ -110,7 +111,9 @@ export const scrubFacts = (evaluate: Evaluate, seed: number) =>
       lateNx:later?later.nx:-1,lateNy:later?later.ny:-1,
       ruinIdx:ruin?ruin.idx:-1,ruinYear:ruin?(ruinEv?ruinEv.year:present):null,
       ruinFounded:ruin?ruin.founded:null};
-  })()`);
+  })()`,
+    true,
+  );
 
 /** Suite-scoped console-error + 4xx delta: every suite after the health checkpoint must carry its own, or it drives the page with nothing watching for a thrown exception. Call at the top, gate.check(label) at the bottom. */
 export const scopedHealth = (ctx: Pick<SuiteContext, "check" | "consoleErrors" | "http4xx">) => {
