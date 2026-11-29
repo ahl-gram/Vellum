@@ -98,12 +98,17 @@ export function planKey(
     drafts.push({ label: bridges.length > 1 ? "The Bridges" : "The Bridge", at: bridges[0]!, of: "bridge" });
   for (const at of marks("harbour")) drafts.push({ label: "The Quay", at, of: "quay" });
   const seen: PlanPoint[] = [];
+  const gates: KeyDraft[] = [];
   for (const gate of plan.gates) {
     if (seen.some((s) => dist(s, gate.at) < 0.25)) continue;
     seen.push(gate.at);
     const town = gateTown(world, plan, gate);
-    if (town !== null) drafts.push({ label: `The ${world.settlements[town]!.name} Gate`, at: gate.at, of: "gate" });
+    if (town !== null) gates.push({ label: `The ${world.settlements[town]!.name} Gate`, at: gate.at, of: "gate" });
   }
+  gates.forEach((g, i) => {
+    if (gates.slice(0, i).some((h) => h.label === g.label)) return;
+    drafts.push(gates.slice(i + 1).some((h) => h.label === g.label) ? { ...g, label: `${g.label}s` } : g);
+  });
   if (seaName !== null) drafts.push({ label: seaName, at: null, of: "sea" });
   if (riverName !== null) drafts.push({ label: riverName, at: null, of: "world" });
   return drafts;
