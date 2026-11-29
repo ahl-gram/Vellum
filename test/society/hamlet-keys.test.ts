@@ -1,18 +1,12 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
-import { generateRegionWorld } from "../../src/world/region.ts";
 import { hamletAt } from "../../src/society/hamlets.ts";
 import type { UvWindow } from "../../src/terrain/heightfield.ts";
+import { LAMAHAI5, PAUKILUA3, POAKOA_E, POAKOA_W, closeUpOf } from "../../test-support/hamlet-closeups.ts";
 
 const world = generateWorld(defaultRecipe(42));
-const closeUp = (window: UvWindow) =>
-  generateRegionWorld(world, { window, gridW: 320, gridH: 240, title: "fixture", detail: true });
-
-const PAUKILUA3 = { u0: 0.34375, v0: 0.65625, u1: 0.46875, v1: 0.78125 };
-const LAMAHAI5 = { u0: 0.54296875, v0: 0.703125, u1: 0.57421875, v1: 0.734375 };
-const POAKOA_W = { u0: 0.453125, v0: 0.328125, u1: 0.578125, v1: 0.453125 };
-const POAKOA_E = { u0: 0.515625, v0: 0.375, u1: 0.640625, v1: 0.5 };
+const closeUp = (window: UvWindow) => closeUpOf(world, window);
 
 test("HK1 every hamlet a close-up draws carries its lattice spot in the carry, and nothing else does (Issue #1200)", () => {
   const lamahai = closeUp(LAMAHAI5);
