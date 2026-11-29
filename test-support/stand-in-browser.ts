@@ -25,10 +25,13 @@ function main(): void {
   const launch = (existsSync(counter) ? Number(readFileSync(counter, "utf8")) : 0) + 1;
   writeFileSync(counter, String(launch));
   process.stderr.write(`stand-in launch ${launch} on port ${port}\n`);
-  setTimeout(() => process.exit(0), LIFETIME_MS);
+  const closers: Array<() => void> = [];
+  setTimeout(() => {
+    for (const close of closers) close();
+  }, LIFETIME_MS);
   if (launch <= Number(process.env[STAND_IN_SILENT_VAR] ?? "0")) return;
   const stalls = process.env[STAND_IN_STALLS_VAR];
-  createServer((req, res) => {
+  const server = createServer((req, res) => {
     if (stalls === "version" && req.url === "/json/version") return;
     const worker = {
       type: "service_worker",
@@ -38,6 +41,7 @@ function main(): void {
       req.url === "/json" ? [worker, { type: "page", webSocketDebuggerUrl: standInTarget(port, launch) }] : {};
     res.writeHead(200, { "content-type": "application/json" }).end(JSON.stringify(body));
   })
+    .on("connection", (socket) => closers.push(() => socket.destroy()))
     .on("upgrade", (req, socket) => {
       if (stalls === "upgrade") return;
       const accept = createHash("sha1")
@@ -50,6 +54,7 @@ function main(): void {
       if (process.env[STAND_IN_DIES_VAR] === "1") socket.once("data", () => process.kill(process.pid, "SIGKILL"));
     })
     .listen(port, "127.0.0.1");
+  closers.unshift(() => server.close());
 }
 
 if (import.meta.main) main();

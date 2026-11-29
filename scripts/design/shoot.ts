@@ -246,18 +246,20 @@ export function parseShootArgs(args: readonly string[]): ShootArgs {
 }
 
 if (import.meta.main) {
-  let args: ShootArgs, shots: Shot[];
+  let input: { args: ShootArgs; shots: Shot[] } | null;
   try {
-    args = parseShootArgs(process.argv.slice(2));
-    shots = parseShots(JSON.parse(readFileSync(args.list, "utf8")));
+    const args = parseShootArgs(process.argv.slice(2));
+    input = { args, shots: parseShots(JSON.parse(readFileSync(args.list, "utf8"))) };
   } catch (err) {
     console.error(err instanceof Error ? err.message : err);
-    process.exit(2);
+    input = null;
   }
-  shootAll(shots, { site: args.site, reducedMotion: args.reducedMotion })
-    .then((results) => console.log(JSON.stringify(results, null, 1)))
-    .catch((err: unknown) => {
-      console.error(err instanceof Error ? err.message : err);
-      process.exitCode = 1;
-    });
+  if (input === null) process.exitCode = 2;
+  else
+    shootAll(input.shots, { site: input.args.site, reducedMotion: input.args.reducedMotion })
+      .then((results) => console.log(JSON.stringify(results, null, 1)))
+      .catch((err: unknown) => {
+        console.error(err instanceof Error ? err.message : err);
+        process.exitCode = 1;
+      });
 }

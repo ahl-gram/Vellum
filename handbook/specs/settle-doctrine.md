@@ -703,10 +703,12 @@ section points there rather than restating it.
 - **A run deletes its own browser profile only if it is allowed to finish.** Each local run mints a
   throwaway profile under `tmpdir()` (`mkdtemp` in `e2e/harness.ts`) and `cleanup()` removes
   it with `rmSync` rather than the promise `rm`, which is not a style choice: `cleanup()` is
-  synchronous and every caller exits immediately after it, so an unawaited promise there never runs
-  and no run ever deletes anything. An ad-hoc script driving the harness owes the same discipline,
-  since `cleanup(); process.exit(0)` is the shape every probe here uses, and async teardown added to
-  one is awaited before the exit or it is decoration. A killed run leaves its profile and often its
+  synchronous, so the profile is gone when it returns however the process ends after it, where an
+  unawaited promise `rm` is cut off by an exit. An ad-hoc script driving the harness ends the same
+  way the runner does: `cleanup()`, then `process.exitCode` set and the script returned, never
+  `process.exit`, which drops what is still queued for a slow reader of its output
+  (`vellum/no-process-exit` in `scripts/lint/entry-guard.ts` refuses it in the lint's TypeScript roots, which `design/` is not); async
+  teardown added to one is awaited before it returns. A killed run leaves its profile and often its
   browser, and that debt is not paid by a failure: it starves the machine, and the symptom is a lane
   that STALLS rather than fails, its log going quiet with the process alive and no red check to read.
   CI never sees this, since the runner is thrown away each time, so it accrues locally across a long
