@@ -26,17 +26,17 @@ const title = (says: string): Words => text("#folio-title", says, "starts");
 
 export const EXPLORER: Ladder = {
   route: "/explorer/",
-  what: "The Explorer draws a whole world from a number, and every control on it reshapes or redresses that world.",
+  what: "The Explorer draws a whole world from a number.",
   lessons: [
     {
       id: "number",
       title: "A world from a number",
-      gloss: "the seed box, the dice and Draw, at the top right",
+      gloss: "at the top right",
       steps: [
         {
           id: "explorer-dice",
-          act: "Press {⚄}, the dice beside the seed box.",
-          see: "A whole new world is drawn, and its number fills the seed box.",
+          act: "Press {⚄}, the dice.",
+          see: "A new world is drawn, its number in the seed box.",
           at: AT,
           words: [text("#random", "⚄")],
           do: [click("#random")],
@@ -45,7 +45,7 @@ export const EXPLORER: Ladder = {
         {
           id: "explorer-draw",
           act: "Type 42 in the seed box and press {Draw}.",
-          see: "The Isle of Rahai comes back, line for line. Every chart is reproducible from the number in its margin.",
+          see: "The Isle of Rahai comes back, line for line.",
           at: "/explorer/#seed=7",
           words: [text("#draw", "Draw")],
           do: [set("#seed", "42"), click("#draw")],
@@ -54,8 +54,8 @@ export const EXPLORER: Ladder = {
         },
         {
           id: "explorer-enter",
-          act: "Type any number you like in the {seed} box and press Enter.",
-          see: "Every number is a world, and the same number is the same world for anyone who types it.",
+          act: "Type any number in the {seed} box and press Enter.",
+          see: "Every number is a world, the same for anyone who types it.",
           at: AT,
           words: [aria("#seed", "seed")],
           do: [
