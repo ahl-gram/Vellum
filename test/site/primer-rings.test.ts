@@ -44,6 +44,11 @@ test("PK38 ringsOf gives each control a ring six pixels out, in the order the st
     [box(-6, -6, 62, 52)],
     "the first and third join, and their ring then meets the second",
   );
+  assert.deepEqual(
+    ringsOf([[box(36, -4, 8, 2)], [box(0, 0, 10, 10)], [box(20, 20, 10, 10)]]),
+    [box(-6, -10, 56, 46)],
+    "a ring before the joined pair, that meets only their joined ring, is drawn into it",
+  );
 });
 
 test("PK39 bootHand draws a ring for each control a step names with the manicule at the first, rings a word set in a press with the whole press where the step names more than one control, rings the words of one ledger row as one control, hides every ring when nothing stands, and takes every ring at the × (Issue #1258 ruling 11)", async () => {
