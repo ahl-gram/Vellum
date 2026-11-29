@@ -1,11 +1,13 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { ringTargets } from "../../src/site/shared/primer/hand-geometry.ts";
-import { movesInPlace, stepAddress } from "../../src/site/shared/primer/hand-steps.ts";
+import { movesInPlace, sealWhen, stepAddress } from "../../src/site/shared/primer/hand-steps.ts";
 import { headOf } from "../../src/site/shared/primer/hand-words.ts";
 import { LADDERS } from "../../src/site/shared/primer/ladders.ts";
 import { PRIMER_STORE_KEY } from "../../src/site/shared/primer/seals.ts";
 import { booted, placeAt, rect } from "../../test-support/hand-boot.ts";
+import { barlessHost, realWorld } from "../../test-support/living-chart-hosts.ts";
+import { armShow } from "../../test-support/living-chart-no-bar-card-fixtures.ts";
 import { STEPS, stepOf } from "../../test-support/hand-steps.ts";
 
 const AT = "/print-room/#seed=42";
@@ -48,15 +50,17 @@ const headOfStep = (id: string): string => {
   const s = stepOf(id);
   return headOf(s.lesson, s.n, s.of);
 };
+const PAIRS = LADDERS.flatMap((l) => {
+  const flat = l.lessons.flatMap((lesson) => lesson.steps).map((s) => stepOf(s.id));
+  return flat.slice(1).map((b, i) => [flat[i]!, b] as const);
+});
+const MOVES = PAIRS.filter(([a, b]) => movesInPlace(a, b));
+const roomBooted = (id: string) => booted(stepAddress(id, stepOf(id).at), STEPS, true);
 
 test("PK42 the note's Next moves the hand in place only onto a step on the same address that opens with acts its address cannot carry: the Explorer's three card steps and its road to the Portfolio, the Writing Room's Explore it and the Print Room's thumbnail, keep and road steps (Issue #1258 ruling 5; its pull request's menu, comment 7258073941)", () => {
-  const pairs = LADDERS.flatMap((l) => {
-    const flat = l.lessons.flatMap((lesson) => lesson.steps).map((s) => stepOf(s.id));
-    return flat.slice(1).map((b, i) => [flat[i]!, b] as const);
-  });
-  assert.equal(pairs.length, STEPS.length - LADDERS.length);
+  assert.equal(PAIRS.length, STEPS.length - LADDERS.length);
   assert.deepEqual(
-    pairs.filter(([a, b]) => movesInPlace(a, b)).map(([, b]) => b.id),
+    MOVES.map(([, b]) => b.id),
     [
       "explorer-view-prospect",
       "explorer-take-road",
@@ -126,6 +130,40 @@ test("PK43 a Next that moves in place keeps the page: the press is kept from the
     false,
     "a Next onto a step the steps do not hold: the browser's",
   );
+  for (const [from, to] of MOVES) {
+    const m = roomBooted(from.id);
+    await m.run();
+    const booting = m.replaced.length;
+    const said = `${from.id} to ${to.id}`;
+    assert.equal(press(m, "a.primer-slip-next").defaultPrevented, true, `${said}: the press is kept from the browser`);
+    assert.equal(m.document.querySelectorAll(".primer-slip").length, 1, `${said}: one note`);
+    assert.equal(title(m), headOfStep(to.id), `${said}: the note holds the next step`);
+    assert.equal(
+      m.replaced[booting],
+      stepAddress(to.id, from.at),
+      `${said}: the next step's key over the room's address`,
+    );
+    assert.equal(m.fetched(), 1, `${said}: from the steps already fetched`);
+  }
+  const arrivals = MOVES.filter(([, to]) => sealWhen(to, { touch: false, motion: false }) === "arrival");
+  assert.deepEqual(
+    arrivals.map(([, to]) => to.id),
+    ["explorer-view-prospect", "explorer-take-road", "explorer-to-portfolio", "writing-room-explore-it"],
+    "the moves onto a step that seals the moment it mounts",
+  );
+  for (const [from, to] of arrivals) {
+    const m = roomBooted(from.id);
+    await m.run();
+    const booting = m.replaced.length;
+    press(m, "a.primer-slip-next");
+    assert.deepEqual(
+      m.replaced.slice(booting),
+      [stepAddress(to.id, from.at), from.at],
+      `${to.id}: its key is written, then dropped at once by its own seal`,
+    );
+    assert.ok(m.store.held[PRIMER_STORE_KEY]?.includes(to.id), `${to.id}: sealed on mount`);
+    assert.equal(m.document.querySelectorAll(".primer-slip").length, 1, `${to.id}: one note after its seal`);
+  }
 });
 
 test("PK44 a Next that moves the hand in place hands the keyboard's focus, where it held it, to the next step's Next; a press that held none hands none (Issue #1258 ruling 5)", async () => {
@@ -143,6 +181,16 @@ test("PK44 a Next that moves the hand in place hands the keyboard's focus, where
   const before = fresh.focused.length;
   press(fresh, "a.primer-slip-next");
   assert.equal(fresh.focused.length, before, "a press that held no focus hands none");
+  for (const [from, to] of MOVES) {
+    const m = roomBooted(from.id);
+    await m.run();
+    m.document.querySelector<HTMLElement>("a.primer-slip-next")?.focus();
+    press(m, "a.primer-slip-next");
+    assert.ok(
+      m.focused.at(-1)?.el === m.document.querySelector("a.primer-slip-next"),
+      `${from.id} to ${to.id}: the focus goes to the next step's Next`,
+    );
+  }
 });
 
 test("PK45 once every press a step opens with is done, its control and a wait after it standing, the ring holds the first of the step's own acts that stands: the Print Room's thumbnail step rings the first thumbnail over a bound atlas, Bind before it binds, and nothing while it binds again; a step that opens with no press rings none of its own acts (Issue #1258 ruling 5; its pull request's menu, comment 7258073941)", () => {
@@ -167,4 +215,31 @@ test("PK45 once every press a step opens with is done, its control and a wait af
     [],
     "the Explorer's look-about step, which opens with no press, keeps its note alone",
   );
+});
+
+test("PK46 a Next that moves the hand in place never reaches the room's own outside-click handling: the Explorer's pinned town card stays open across the three card steps, and an ordinary click outside it still closes it (Issue #1258 ruling 5; its pull request's rulings, comment 7258621258)", async () => {
+  const { manifest } = await realWorld();
+  const { lc, mount } = await barlessHost({ prospectHref: (idx) => `/prospect/#i=${idx}` });
+  lc.buildPlaceOverlay(manifest);
+  const armed = await armShow(mount);
+  const { walk } = await import("../../test-support/element-shim.ts");
+  const overlay = mount.children.find((c) => c.classList.contains("place-overlay"))!;
+  const card = walk(overlay).find((n) => n.getAttribute("id") === "place-card")!;
+  const pin = (): void => {
+    armed.hits[0]!.fire("mouseenter", { clientX: -100, clientY: -100 });
+    armed.hits[0]!.fire("click", { detail: 1, clientX: -100, clientY: -100 });
+  };
+  const b = roomBooted("explorer-card");
+  await b.run();
+  b.document.addEventListener("click", (e) => lc.onDocClick(e as unknown as MouseEvent));
+  pin();
+  assert.equal(card.hidden, false, "the precondition: the press pins the card");
+  b.document.body.dispatchEvent(new b.Event("click", { bubbles: true, cancelable: true }));
+  assert.equal(card.hidden, true, "the witness: a click outside the card closes it through the same handler");
+  pin();
+  for (const id of ["explorer-view-prospect", "explorer-take-road", "explorer-lay-prospect"]) {
+    press(b, "a.primer-slip-next");
+    assert.equal(title(b), headOfStep(id), `Next moves in place onto ${id}`);
+    assert.equal(card.hidden, false, `the card is still open on ${id}`);
+  }
 });
