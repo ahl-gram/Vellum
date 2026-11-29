@@ -93,6 +93,7 @@ export const EXPLORER: Ladder = {
           do: [set("#islands", String(ISLANDS))],
           then: [text("#islands-readout", islandsWord(ISLANDS)), chart("data-vellum-islands", String(ISLANDS))],
           picture: `${AT}&type=archipelago&islands=${ISLANDS}&${PLAIN_DRESS}`,
+          kind: "play",
         },
         {
           id: "explorer-sizes",
@@ -155,6 +156,7 @@ export const EXPLORER: Ladder = {
           do: [set("#land", "300")],
           then: [text("#land-readout", "% land", "contains")],
           picture: `${AT}&land=300&${PLAIN_DRESS}`,
+          kind: "play",
         },
         {
           id: "explorer-coast",
@@ -165,6 +167,7 @@ export const EXPLORER: Ladder = {
           do: [set("#coast", "95")],
           then: [text("#coast-readout", "warp 0.95")],
           picture: `${AT}&coast=95&${PLAIN_DRESS}`,
+          kind: "play",
         },
         {
           id: "explorer-ragged",
@@ -179,6 +182,7 @@ export const EXPLORER: Ladder = {
             chart("data-vellum-raggedness", String(RAGGED / 100)),
           ],
           picture: `${AT}&type=archipelago&islands=${ISLANDS}&raggedness=${RAGGED}&${PLAIN_DRESS}`,
+          kind: "play",
         },
         {
           id: "explorer-looseness",
@@ -189,6 +193,7 @@ export const EXPLORER: Ladder = {
           do: [set("#looseness", String(LOOSENESS))],
           then: [text("#looseness-readout", looseWord(LOOSENESS / 100)), label("coast", "coast")],
           picture: `${AT}&outline=${ICELAND}&looseness=${LOOSENESS}&${PLAIN_DRESS}`,
+          kind: "play",
         },
       ],
     },
