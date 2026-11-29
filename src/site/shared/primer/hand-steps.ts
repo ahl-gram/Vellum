@@ -94,7 +94,7 @@ export function withoutStep(path: string, search: string, hash: string): string 
   return `${path}${kept.length === 0 ? "" : `?${kept.join("&")}`}${hash}`;
 }
 
-export const movesInPlace = (from: HandStep, to: HandStep): boolean => to.at === from.at;
+export const movesInPlace = (from: HandStep, to: HandStep): boolean => to.at === from.at && to.first.length > 0;
 
 export type SealWhen = "never" | "arrival" | "use" | "outcome";
 

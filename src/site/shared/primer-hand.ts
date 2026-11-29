@@ -4,7 +4,9 @@ import { buildNote, markDone } from "./primer/hand-note.ts";
 import {
   HAND_STEPS_PATH,
   handStepFor,
+  movesInPlace,
   sealWhen,
+  stepAddress,
   stepIdOf,
   withoutStep,
   type Device,
@@ -64,11 +66,16 @@ function controlBoxes(doc: Document, targets: readonly string[], lift: boolean, 
 export async function bootHand(env: HandEnv): Promise<void> {
   const id = stepIdOf(env.location.search);
   if (id === null) return;
-  const step = handStepFor(await env.fetchSteps(), id, env.location.pathname);
+  const steps = await env.fetchSteps();
+  const step = handStepFor(steps, id, env.location.pathname);
   if (step === null) return;
-  const { doc } = env;
-  const chrome = doc.querySelector("header.chrome");
+  const chrome = env.doc.querySelector("header.chrome");
   if (chrome === null) return;
+  mountStep(env, steps, chrome, step);
+}
+
+function mountStep(env: HandEnv, steps: readonly HandStep[], chrome: Element, step: HandStep): HTMLElement {
+  const { doc } = env;
   const when = sealWhen(step, env.device);
   const note = buildNote(doc, step, readSeals(env.store), when);
   chrome.append(note);
@@ -151,17 +158,37 @@ export async function bootHand(env: HandEnv): Promise<void> {
     dropKey();
   };
 
-  note.querySelector(".primer-slip-aside")?.addEventListener("click", () => {
+  const teardown = (): void => {
     stop();
     for (const r of rings) r.remove();
     hand.remove();
     note.remove();
+  };
+  note.querySelector(".primer-slip-aside")?.addEventListener("click", () => {
+    teardown();
     dropKey();
   });
+  const move = (css: string, to: { readonly id: string } | null): void => {
+    const link = note.querySelector<HTMLAnchorElement>(css);
+    const target = to === null ? undefined : steps.find((s) => s.id === to.id);
+    if (link === null || target === undefined || !movesInPlace(step, target)) return;
+    link.addEventListener("click", (e) => {
+      if (e.button > 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      const held = doc.activeElement === link;
+      teardown();
+      const { pathname, search, hash } = env.location;
+      env.replace(stepAddress(target.id, withoutStep(pathname, search, hash)));
+      const next = mountStep(env, steps, chrome, target);
+      if (held) next.querySelector<HTMLElement>(css)?.focus();
+    });
+  };
+  move("a.primer-slip-next", step.next);
   frameId = env.frame(place);
   if (when === "arrival") finish();
   else if (when === "use") stops = [watchUse(doc, step, finish)];
   else if (when === "outcome") stops = [watchOutcome(doc, step, finish)];
+  return note;
 }
 
 let booted = false;
