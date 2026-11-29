@@ -126,6 +126,11 @@ test("PK32 every step the room seals by its outcome names in its sentence each v
       swept.some((s) => s.id === id && valuesOf(s).length > 0),
       `the sweep reads ${id}, which sets, chooses or picks a value`,
     );
+  assert.deepEqual(
+    valuesOf(stepOf("explorer-commission")),
+    ["nautical", "polar", "archipelago"],
+    "only the island count is skipped",
+  );
   const unnamed = swept.flatMap((s) =>
     valuesOf(s).flatMap((v) => (wordsOf(s.act).includes(wordsOf(v)) ? [] : [`${s.id} asks for ${v}`])),
   );
