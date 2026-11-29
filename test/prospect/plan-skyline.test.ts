@@ -161,7 +161,7 @@ test("pinned skyline checksums freeze the view from the rise drawn from the plan
   }
 });
 
-// Alex, 2026-11-26: ruling 3 of Issue #793 comment 7181779471, 240 KB per skyline, a limit every town holds by comment 7192821132 (D1).
+// Alex, 2026-11-26: ruling 3 of Issue #793 comment 7181779471, 240 KB per skyline, a limit every town holds by comment 7192821132 (D1), held here by this test on the two heaviest capitals and no thinning step (Alex, 2026-11-29, Issue #1521 comment 7261836493, ruling 3).
 const RULED_BYTES = 240 * 1024;
 const HEAVIEST = [
   [16, 0],
