@@ -10,7 +10,10 @@ import {
   useWatches,
   withoutStep,
 } from "../../src/site/shared/primer/hand-steps.ts";
+import { refusalLine } from "../../src/site/explorer/chart-drawer.ts";
 import { headOf, onward } from "../../src/site/shared/primer/hand-words.ts";
+import { EAR_OPEN } from "../../src/site/shared/primer/explorer-sheet.ts";
+import { wordsHold } from "../../src/site/shared/primer/judge.ts";
 import { parseTable } from "../../src/site/shared/table-address.ts";
 import { SLIDER_STEPS, STEPS, stepOf } from "../../test-support/hand-steps.ts";
 
@@ -267,6 +270,27 @@ test("PK30 the Explorer's turned-up corner is used at its press, whatever the Ch
   const ear = stepOf("explorer-dog-ear");
   assert.equal(sealWhen(ear, DESK), "use");
   assert.deepEqual(useWatches(ear), [{ event: "click", css: "#map .region-inset .dog-ear" }]);
+});
+
+// Blind spot: ids and classes in the pages are not exported as selectors, so these names are listed once; a new control that reports the table's state under another name, or the corner read through a selector with no "dog-ear" in it (by role or by position), passes. Direction: it passes while the step reads a word the reader's table sets.
+const TABLE_STATE_NAMES = /chart-drawer|pp-lay|pc-lay/;
+
+test("PK34 a step sealed by its outcome at an address that carries no table reads done whatever the reader's own table holds: it reads no word that reports the table's state, through any spelling of its selector, and its read of the turned-up corner, through any spelling, holds for every name the corner carries (Issue #1452)", () => {
+  const every = { touch: true, motion: true };
+  const hashOf = (at: string): string => (at.includes("#") ? at.slice(at.indexOf("#")) : "");
+  const free = STEPS.filter((s) => sealWhen(s, every) === "outcome" && parseTable(hashOf(s.at)) === null);
+  assert.ok(
+    free.some((s) => s.id === "explorer-anew"),
+    "the anew step is among the steps read",
+  );
+  const names = [EAR_OPEN, refusalLine("already"), refusalLine("full")];
+  for (const s of free)
+    for (const w of s.then ?? []) {
+      assert.ok(!TABLE_STATE_NAMES.test(w.css), `${s.id} reads ${w.css}, whose words report the reader's table`);
+      if (/dog-ear/.test(w.css))
+        for (const name of names)
+          assert.ok(wordsHold(name, w), `${s.id} does not read done on the corner named "${name}"`);
+    }
 });
 
 test("PK33 every commission's Try it opens a plain chart: its address carries no key but the seed (Issue #1258 ruling 7)", () => {
