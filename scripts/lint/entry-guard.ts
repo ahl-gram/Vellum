@@ -3,6 +3,8 @@ import { repoPath } from "./source-shape.ts";
 
 export const ARGV_PATH_READS: Readonly<Record<string, number>> = { "test-support/source-read-guard.ts": 1 };
 
+export const PROCESS_EXITS: Readonly<Record<string, number>> = { "scripts/shared/jev/cli.ts": 1 };
+
 type Shape = {
   readonly type: string;
   readonly computed?: boolean;
@@ -67,4 +69,16 @@ const noArgvEntryPath: Rule.RuleModule = {
   },
 };
 
-export default { rules: { "no-argv-entry-path": noArgvEntryPath } };
+const noProcessExit: Rule.RuleModule = {
+  meta: {
+    type: "problem",
+    messages: {
+      exit: "process.exit ends the process at once and drops what is still queued for stdout or stderr on a pipe, which cut the footgun selftest's output short on CI (Issue #1513): set process.exitCode and return, closing whatever would keep the process open; an exit the run needs is counted for its file in PROCESS_EXITS in scripts/lint/entry-guard.ts",
+      stale:
+        "{{file}} is counted {{tolerated}} exits in PROCESS_EXITS in scripts/lint/entry-guard.ts and makes {{seen}}, so the count leaves room for an exit nobody ruled: lower it, or delete the entry",
+    },
+  },
+  create: () => ({}),
+};
+
+export default { rules: { "no-argv-entry-path": noArgvEntryPath, "no-process-exit": noProcessExit } };
