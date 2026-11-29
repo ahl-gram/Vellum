@@ -6,7 +6,7 @@ import type { ArrivalRoom } from "./arrival.ts";
 import { inkChart, lightChart } from "./chart-ink.ts";
 import { holdAddress } from "./hold-address.ts";
 import { landing, stepAfter, stepBefore, type Aim } from "./walk.ts";
-import { buildDone, buildRow } from "./walk-row.ts";
+import { buildBack, buildDone, buildRow, buildTail } from "./walk-row.ts";
 import { SEALED, WALK_OPENING } from "./words.ts";
 
 const ONLY: ReadonlySet<string> = new Set(["touch", "motion"]);
@@ -85,11 +85,18 @@ export function bindPrimer(doc: Document = document): void {
   };
   const show = (step: string | null): void => {
     shown = step;
-    for (const el of [...primer.querySelectorAll(".now, .walk")]) {
-      if (el.classList.contains("walk")) el.remove();
-      else el.classList.remove("now");
+    for (const el of [...primer.querySelectorAll(".now, .walk, .walk-tail, .next > .walk-back")]) {
+      if (el.classList.contains("now")) el.classList.remove("now");
+      else el.remove();
     }
     primer.classList.toggle("room-end", step === null);
+    if (step === null && !primer.classList.contains("walk-end")) {
+      const body = rooms.find((r) => idOf(r) === openId)?.querySelector(".room-body");
+      if (body !== null && body !== undefined) {
+        const road = [...body.children].find((c) => c.classList.contains("next")) ?? body.appendChild(buildTail(doc));
+        road.prepend(buildBack(doc));
+      }
+    }
     const li = step === null ? null : doc.getElementById(step);
     const lesson = li?.closest("section.lesson") ?? null;
     const list = li?.closest("ol") ?? null;
@@ -114,7 +121,8 @@ export function bindPrimer(doc: Document = document): void {
     const next =
       primer.querySelector<HTMLElement>(`.walk ${same}`) ??
       primer.querySelector<HTMLElement>(".walk .walk-skip") ??
-      primer.querySelector<HTMLElement>("section.room:not(.folded) .room-body > .next a");
+      primer.querySelector<HTMLElement>("section.room:not(.folded) .room-body > .next a") ??
+      primer.querySelector<HTMLElement>("section.room:not(.folded) .room-body > .next > .walk-back");
     next?.focus({ preventScroll: true });
   };
   const land = (aim: Aim, top: boolean): void => {
@@ -157,14 +165,14 @@ export function bindPrimer(doc: Document = document): void {
 
   doc.addEventListener("click", (e) => {
     const el = e.target instanceof Element ? e.target : null;
-    const press = el?.closest(".walk button");
+    const press = el?.closest(".walk button, .next > .walk-back");
     if (press) {
       const room = arrival.find((r) => r.id === openId);
-      if (room === undefined || shown === null) return;
+      if (room === undefined) return;
       const kept = press === doc.activeElement;
       const skip = press.classList.contains("walk-skip");
       clearDone();
-      show(skip ? stepAfter(room, shown) : stepBefore(room, shown));
+      show(shown === null || !skip ? stepBefore(room, shown) : stepAfter(room, shown));
       if (kept) refocus(skip ? ".walk-skip" : ".walk-back");
       return;
     }

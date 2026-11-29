@@ -279,7 +279,39 @@ test("PB11 Back stands beside Skip on every step of a room but its first, a late
   assert.notEqual(document.querySelector(".walk .walk-back"), null);
 });
 
-test("PB10 Skip and Back keep the keyboard on the walk: the press used takes the focus in the new row, Skip where Back has gone at the room's first step, the room's road at its end, and a press that held no focus hands none (Issue #1392, review of PR #1496)", () => {
+test("PB21 a room's end keeps Back a step beside its road onward, and a press on it shows the room's last step again with its Done line gone; a room with no road shows Back a step alone at its end; the walk's end, where the closing stands, shows none (Issue #1258 ruling 4)", () => {
+  const { document, Event } = load("", "#a1", "a1");
+  const primer = document.querySelector(".primer")!;
+  const at = (selector: string): Element | null => document.querySelector(selector);
+  const now = (): string[] => [...document.querySelectorAll("li.now")].map((li) => li.id);
+  const press = (el: Element | null): void => void el?.dispatchEvent(new Event("click", { bubbles: true }));
+  assert.equal(primer.classList.contains("room-end"), true);
+  assert.equal(at(".walk-done") === null, false, "the end carries the Done line");
+  const back = at("#a-steps > .next > button.walk-back");
+  assert.ok(back !== null, "Back a step stands at the room's end");
+  assert.equal(back.textContent, "‹ Back a step");
+  assert.equal(back.nextElementSibling?.matches('a[href="#b"]'), true, "beside the room's road onward, before it");
+  press(back);
+  assert.deepEqual(now(), ["a2"], "the room's last step again");
+  assert.equal(primer.classList.contains("room-end"), false);
+  assert.equal(at(".walk-done") === null, true, "the Done line goes");
+  assert.equal(at(".next > .walk-back") === null, true, "Back a step leaves with the end");
+  press(at('.next a[href="#b"]'));
+  press(at(".walk-skip"));
+  press(at(".walk-skip"));
+  const tail = at("#b-steps > p.next.walk-tail");
+  assert.ok(tail !== null, "a room with no road: a row of its own at its end");
+  assert.equal(tail.children.length, 1, "holding one press");
+  assert.equal(tail.firstElementChild?.matches("button.walk-back"), true, "Back a step alone");
+  press(at("#b-steps > .next > .walk-back"));
+  assert.deepEqual(now(), ["b2"]);
+  assert.equal(at(".walk-tail") === null, true, "the end's row leaves with the end");
+  const all = load("", "", "a1,b1,b2");
+  assert.equal(all.document.querySelector(".primer")?.classList.contains("walk-end"), true);
+  assert.equal(all.document.querySelector(".walk-back") === null, true, "the walk's end shows no Back a step");
+});
+
+test("PB10 Skip and Back keep the keyboard on the walk: the press used takes the focus in the new row, Skip where Back has gone at the room's first step, the room's road at its end, Back a step at the end the last step's Back, and Back a step where a room's end has no road; and a press that held no focus hands none (Issue #1392, review of PR #1496; Issue #1258 ruling 4)", () => {
   const { document, Event, focused } = load("", "", "");
   const click = (el: Element | null): void => {
     el?.dispatchEvent(new Event("click", { bubbles: true }));
@@ -307,6 +339,20 @@ test("PB10 Skip and Back keep the keyboard on the walk: the press used takes the
     last()?.el.matches("section.room:not(.folded) .room-body > .next a"),
     true,
     "the room's road takes the focus",
+  );
+  click(hold(".next > .walk-back"));
+  assert.equal(
+    last()?.el.matches(".walk .walk-back"),
+    true,
+    "Back a step at the end hands the focus to the last step's Back",
+  );
+  click(document.querySelector('.next a[href="#b"]'));
+  click(hold(".walk-skip"));
+  click(hold(".walk-skip"));
+  assert.equal(
+    last()?.el.matches("section.room:not(.folded) .room-body > .next.walk-tail > .walk-back"),
+    true,
+    "Skip onto a room's end with no road hands the focus to its Back a step",
   );
 
   const fresh = load("", "", "");

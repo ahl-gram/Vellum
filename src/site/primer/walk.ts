@@ -54,4 +54,5 @@ const neighbour = (room: ArrivalRoom, id: string, by: 1 | -1): string | null => 
 
 export const stepAfter = (room: ArrivalRoom, id: string): string | null => neighbour(room, id, 1);
 
-export const stepBefore = (room: ArrivalRoom, id: string): string | null => neighbour(room, id, -1);
+export const stepBefore = (room: ArrivalRoom, id: string | null): string | null =>
+  id === null ? (room.steps.at(-1)?.id ?? null) : neighbour(room, id, -1);

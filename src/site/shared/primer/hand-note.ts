@@ -1,5 +1,5 @@
 import { stepAddress, type HandStep, type SealWhen } from "./hand-steps.ts";
-import { ASIDE, BACK, FROM, headOf, MARKS, NEXT_STEP, onward } from "./hand-words.ts";
+import { ASIDE, BACK, BACK_A_STEP, FROM, headOf, MARKS, NEXT_STEP, onward } from "./hand-words.ts";
 import { segmentsOf } from "./segments.ts";
 
 export const make = <K extends keyof HTMLElementTagNameMap>(
@@ -48,6 +48,11 @@ export function buildNote(doc: Document, step: HandStep, sealed: ReadonlySet<str
   const back = make(doc, "a", "primer-slip-back", BACK);
   back.setAttribute("href", `/primer/#${step.id}`);
   row.append(back);
+  if (step.back !== null) {
+    const prev = make(doc, "a", "primer-slip-prev", BACK_A_STEP);
+    prev.setAttribute("href", stepAddress(step.back.id, step.back.at));
+    row.append(prev);
+  }
   if (when === "never" && step.only !== null) row.append(make(doc, "span", "mark", MARKS[step.only]));
   if (step.next !== null) {
     const next = make(doc, "a", "primer-slip-next dim", NEXT_STEP);
