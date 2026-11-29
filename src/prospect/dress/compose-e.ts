@@ -11,6 +11,7 @@ import { createLettering, runBox, type Lettering } from "../letter/letter.ts";
 import { engraver, type Engraver } from "./burin.ts";
 import { LIFT, RISE_BOTTOM, skylineOf, type Box } from "./rise.ts";
 import { picture, type Picture } from "./rise-picture.ts";
+import type { HamletLayout } from "./hamlet.ts";
 import {
   banderole,
   cardinalWords,
@@ -35,6 +36,7 @@ export type PlateParts = {
   readonly key: ReadonlyArray<PlateKeyEntry>;
   readonly surroundings: Surroundings;
   readonly suffix: string;
+  readonly hamlet: HamletLayout | null;
   readonly widthPx?: number;
 };
 
@@ -93,6 +95,7 @@ export function engraveE(style: MapStyle, p: PlateParts): EngravedE {
     },
     { sky: fork("sky"), town: fork("town"), water: fork("water"), rise: fork("rise"), figures: fork("figures") },
     fork("beast"),
+    p.hamlet === null ? null : { layout: p.hamlet, rng: fork("hamlet"), input: p.input },
   );
   const towns = horizonTowns(e, letters, roadTowns, p.key, { ...pic.vignette, avoid });
   const furniture = [

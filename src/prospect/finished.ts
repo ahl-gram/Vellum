@@ -10,6 +10,7 @@ import { eraFor, plateCaption, type PlateCaption, type PlateEra } from "./captio
 import { plateKey, type PlateKeyEntry } from "./key.ts";
 import { NO_SURROUNDINGS, hamletSurroundings, plateSurroundings, type Surroundings } from "./surroundings.ts";
 import { engraveE, type EngravedE } from "./dress/compose-e.ts";
+import { hamletGeometry, hamletKeyEntries, layoutHamlet, withHamletKey } from "./dress/hamlet.ts";
 
 export type PlateOptions = {
   readonly idSuffix?: string;
@@ -26,13 +27,16 @@ type Engraving = EngravedE & {
 
 export function engravePlate(input: ProspectInput, style: MapStyle, year: number, opts: PlateOptions = {}): Engraving {
   const era = eraFor(input, year);
-  const g =
+  const drawn =
     era === "before-founding"
       ? composeProspect(input, { era: "before-founding" })
       : composeProspect(era === "ruined" ? input : { ...input, ruined: false });
+  const hamlet = era === "standing" && input.kind === "hamlet" ? layoutHamlet(input, drawn) : null;
+  const g = hamlet === null ? drawn : hamletGeometry(drawn, input, hamlet);
   const surroundings = opts.surroundings ?? NO_SURROUNDINGS;
-  const caption = plateCaption(input, g, era, year, surroundings.seaName);
-  const key = plateKey(g, { input, surroundings, era });
+  const caption = plateCaption(input, drawn, era, year, surroundings.seaName);
+  const today = plateKey(g, { input, surroundings, era });
+  const key = hamlet === null ? today : withHamletKey(today, hamletKeyEntries(hamlet));
   const suffix = opts.idSuffix ?? `${style.name}-${g.seed}-${subjectId(g.subject)}`;
   const engraved = engraveE(style, {
     input,
@@ -43,6 +47,7 @@ export function engravePlate(input: ProspectInput, style: MapStyle, year: number
     key,
     surroundings,
     suffix,
+    hamlet,
     ...(opts.widthPx === undefined ? {} : { widthPx: opts.widthPx }),
   });
   return { ...engraved, g, era, caption, key };

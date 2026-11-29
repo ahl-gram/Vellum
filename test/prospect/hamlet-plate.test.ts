@@ -48,7 +48,7 @@ test("HM5 a hamlet's households come down onto the near meadow with its byre and
   );
   const sea = engravePlate(seaHamlet, STYLES.antique, 1300).g;
   assert.equal(sea.water?.kind, "sea");
-  assert.equal(sea.water?.y0, layoutOf(seaHamlet).y + 5 - LIFT, "the water band is moved down to the shore");
+  assert.equal(sea.water.y0, layoutOf(seaHamlet).y + 5 - LIFT, "the water band is moved down to the shore");
   for (const kind of ["beachedHulls", "jetty", "nets"]) {
     assert.ok(!sea.foreground.some((f) => f.kind === kind), `the layer draws the ${kind}, so the geometry has none`);
   }
