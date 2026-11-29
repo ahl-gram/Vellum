@@ -9,7 +9,7 @@ import { chartFrame } from "../../src/site/primer/pictures.ts";
 import { datelineOf } from "../../src/site/primer/words.ts";
 import { LADDERS, seated } from "../../src/site/shared/primer/ladders.ts";
 import { CULTURES } from "../../src/society/names.ts";
-import { documentOf } from "../../test-support/built-dom.ts";
+import { documentOf, pageText } from "../../test-support/built-dom.ts";
 import { HAND_ROOMS } from "../../test-support/hand-steps.ts";
 import { br1Faults, br11Faults, br9Faults, cd55Faults } from "../../test-support/built-reads/explorer.ts";
 import { l13Faults, l14Faults, l15Faults, l16Faults, l17Faults } from "../../test-support/built-reads/home.ts";
@@ -257,6 +257,22 @@ test("home's Notice to Mariners is the mockup's stamp on the deep, decorative an
 
 test("home's corner hook is the share card's, line for line, broken where the card breaks it (from e2e L17)", () => {
   assert.deepEqual(l17Faults(documentOf(page("/"))), []);
+});
+
+// Reads the built pages only, which leaves out the Atlas at /atlas/ (buildAtlas writes it into generated/, outside this build) and the Print Room's downloadable copy of it: llms.txt keeps its Source on GitHub line by Alex's ruling (Issue #1503 comment 7248701605), the font licence served beside the faces names its authors' repository, and a link in any other file the site serves passes unseen, as does a GitHub or README string held in an attribute that is not an anchor's href, which sends no reader anywhere.
+test("no built page sends a reader to GitHub, or names its README, outside the Q & A's answer to how to make a map on your own machine (Alex, 2026-11-28, Issue #1503)", () => {
+  const pointers = [...built].flatMap(([route, html]) => {
+    const links = [...documentOf(html).querySelectorAll("a[href]")]
+      .filter((a) => /github\.com|readme/i.test(`${a.getAttribute("href")} ${a.textContent}`))
+      .map((a) => `${route}#${a.closest("p.a")?.previousElementSibling?.id ?? ""} ${a.getAttribute("href")}`);
+    const words = pageText(html).match(/github|readme/gi)?.length ?? 0;
+    return words > 0 ? [...links, `${route} words ${words}`] : links;
+  });
+  assert.deepEqual(pointers, [
+    "/faq/#how-do-i-make-a-map-on-my-own-machine https://github.com/ahl-gram/Vellum",
+    "/faq/#how-do-i-make-a-map-on-my-own-machine https://github.com/ahl-gram/Vellum#readme",
+    "/faq/ words 2",
+  ]);
 });
 
 test("the Hunt's skeleton in the built page: the stage holds the gesture box, the gesture box the transform target alone, the target the chart's own sheet alone; the box is a focusable application; no caption; the folio stands outside the stage after it, its first line the title (from e2e HG6)", () => {
