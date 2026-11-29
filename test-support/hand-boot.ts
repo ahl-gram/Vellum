@@ -3,6 +3,7 @@ import { parseHTML } from "linkedom";
 import type { HandStep } from "../src/site/shared/primer/hand-steps.ts";
 import { bootHand, type HandEnv } from "../src/site/shared/primer-hand.ts";
 import { FakeStore } from "./fake-store.ts";
+import { recordFocus } from "./focus-record.ts";
 import { STEPS } from "./hand-steps.ts";
 
 export function booted(
@@ -14,25 +15,33 @@ export function booted(
     readonly scroll?: HandEnv["scroll"];
     readonly pageWidth?: HandEnv["pageWidth"];
     readonly frame?: HandEnv["frame"];
+    readonly cancelFrame?: HandEnv["cancelFrame"];
   } = {},
 ) {
-  const { document, Event } = parseHTML(
+  const { document, Element, Event } = parseHTML(
     `<!doctype html><html><body>${chrome ? `<header class="chrome"></header>` : ""}${more.body ?? ""}</body></html>`,
   );
-  const [beforeHash = "", hash = ""] = address.split(/(?=#)/);
-  const q = beforeHash.indexOf("?");
-  const location = {
-    pathname: q === -1 ? beforeHash : beforeHash.slice(0, q),
-    search: q === -1 ? "" : beforeHash.slice(q),
-    hash,
+  const focused = recordFocus(document, Element);
+  const addressOf = (url: string): { pathname: string; search: string; hash: string } => {
+    const [beforeHash = "", hash = ""] = url.split(/(?=#)/);
+    const q = beforeHash.indexOf("?");
+    return {
+      pathname: q === -1 ? beforeHash : beforeHash.slice(0, q),
+      search: q === -1 ? "" : beforeHash.slice(q),
+      hash,
+    };
   };
+  const location = addressOf(address);
   const store = new FakeStore();
   const replaced: string[] = [];
   let fetched = 0;
   const env: HandEnv = {
     doc: document,
     location,
-    replace: (url) => void replaced.push(url),
+    replace: (url) => {
+      replaced.push(url);
+      Object.assign(location, addressOf(url));
+    },
     store: () => store,
     device: { touch: false, motion: false },
     fetchSteps: () => {
@@ -40,7 +49,7 @@ export function booted(
       return Promise.resolve(steps);
     },
     frame: more.frame ?? (() => 1),
-    cancelFrame: () => {},
+    cancelFrame: more.cancelFrame ?? (() => {}),
     scroll: more.scroll ?? (() => ({ x: 0, y: 0 })),
     pageWidth: more.pageWidth ?? (() => 1024),
   };
@@ -49,6 +58,8 @@ export function booted(
     Event,
     store,
     replaced,
+    location,
+    focused,
     fetched: () => fetched,
     run: () => bootHand(env),
   };
