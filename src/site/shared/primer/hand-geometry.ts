@@ -7,6 +7,7 @@ export const HAND_MARGIN = 4;
 export const NOTE_CAP = 620;
 export const NOTE_CLEAR = 24;
 export const STANDS_MIN = 2;
+export const RING_LINE = 5;
 
 export function ringBox(boxes: readonly Box[]): Box | null {
   const live = boxes.filter((b) => b.w >= STANDS_MIN && b.h >= STANDS_MIN);
@@ -16,6 +17,11 @@ export function ringBox(boxes: readonly Box[]): Box | null {
   const right = Math.max(...live.map((b) => b.x + b.w));
   const bottom = Math.max(...live.map((b) => b.y + b.h));
   return { x: left - RING_PAD, y: top - RING_PAD, w: right - left + 2 * RING_PAD, h: bottom - top + 2 * RING_PAD };
+}
+
+export function ringsOf(groups: readonly (readonly Box[])[]): Box[] {
+  const r = ringBox(groups.flat());
+  return r === null ? [] : [r];
 }
 
 export const handSpot = (ring: Box, glyph: { readonly h: number }): { x: number; y: number } => ({
