@@ -241,7 +241,10 @@ test("PK34 a step sealed by its outcome at an address that carries no table read
   const every = { touch: true, motion: true };
   const hashOf = (at: string): string => (at.includes("#") ? at.slice(at.indexOf("#")) : "");
   const free = STEPS.filter((s) => sealWhen(s, every) === "outcome" && parseTable(hashOf(s.at)) === null);
-  assert.ok(free.some((s) => s.id === "explorer-anew"), "the anew step is among the steps read");
+  assert.ok(
+    free.some((s) => s.id === "explorer-anew"),
+    "the anew step is among the steps read",
+  );
   const names = [EAR_OPEN, refusalLine("already"), refusalLine("full")];
   for (const s of free)
     for (const w of s.then ?? []) {
@@ -250,7 +253,8 @@ test("PK34 a step sealed by its outcome at an address that carries no table read
         `${s.id} reads ${w.css}, whose words count the reader's table`,
       );
       if (w.css === DOG_EAR)
-        for (const name of names) assert.ok(wordsHold(name, w), `${s.id} does not read done on the corner named "${name}"`);
+        for (const name of names)
+          assert.ok(wordsHold(name, w), `${s.id} does not read done on the corner named "${name}"`);
     }
 });
 
