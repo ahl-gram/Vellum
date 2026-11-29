@@ -178,7 +178,7 @@ const PROSPECT: ProspectJob = {
   view: "rise",
 };
 const BIRDSEYE: ProspectJob = { ...PROSPECT, view: "above" };
-const ATLAS: AtlasJob = { kind: "atlas", seed: 42, overrides: {}, width: 1500, bannerStyle: "ink" };
+const ATLAS: AtlasJob = { kind: "atlas", seed: 42, overrides: {}, width: 900, bannerStyle: "ink" };
 const DRAW: DrawJob = {
   kind: "draw",
   seed: 42,
