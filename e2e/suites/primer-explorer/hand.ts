@@ -15,7 +15,7 @@ import type { Payload, SuiteContext } from "../../types.ts";
 
 const DESK = { width: 1280, height: 800, deviceScaleFactor: 1, mobile: false } as const;
 const NARROW = { width: 1024, height: 768, deviceScaleFactor: 1, mobile: false } as const;
-// 2026-11-29, Issue #1258: at 1024 PH9's done row ends 0.013 px inside the note's 470.6 px content box and its sentence reads 470.625 px across it (the E and F planners' probes); half a pixel at scale 1 is the edge.
+// 2026-11-29, Issue #1258: at 1024 PH9's done row ends 0.013 px past the note's 470.6 px content box, inside the half pixel, and its sentence reads 470.625 px across it (the E and F planners' probes); half a pixel at scale 1 is the edge.
 const EDGE = 0.5;
 // 2026-11-28, Issue #1258: PH9's done sentence reads 1.23 of its line heights on one line, its seal standing proud of the line, and 9.0 squeezed under the note's grid before Issue #1385 (the E planner's probe).
 const ONE_LINE = 1.5;
@@ -249,7 +249,7 @@ export async function handChecks(ctx: SuiteContext): Promise<void> {
       "PH9 at 1024 the done note keeps its row and its sentence: every press of the row stands inside the note, and the sentence reads on one line or across the note",
       async () => {
         await ctx.send("Emulation.setDeviceMetricsOverride", NARROW);
-        // explorer-to-print's done sentence is squeezed to 49 px over nine lines at 1024 under the note's grid before Issue #1385 (the Issue #1258 E planner's probe), and its done row, with Back a step, is the Explorer's widest, its presses taking two lines at 1024, the cases PH9 needs.
+        // explorer-to-print's done sentence is squeezed to 49 px over nine lines at 1024 under the note's grid before Issue #1385 (the Issue #1258 E planner's probe), and its done row, with Back a step, is the Explorer's widest, the cases PH9 needs.
         const toPrint = handStep("explorer-to-print");
         await open(k, toPrint, "PH9");
         const fit = await k.settle(
