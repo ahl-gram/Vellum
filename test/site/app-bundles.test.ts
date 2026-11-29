@@ -315,6 +315,42 @@ test("no page downloads the plate's code before it draws a plate, and the page a
   checkWorkerReachesPlate(p, workers, rel, carrying, plateModules);
 });
 
+const BACKUP_COPY: ReadonlyArray<string> = [
+  "src/site/explorer/inline-jobs.ts",
+  "src/render/map-renderer.ts",
+  "src/render/place-manifest.ts",
+  "src/world/region.ts",
+  "src/site/explorer/serializable-atlas.ts",
+  "src/site/explorer/ribbon-job.ts",
+  "src/site/explorer/tour-job.ts",
+  "src/site/explorer/world-cache.ts",
+  "src/site/explorer/region-chain-cache.ts",
+];
+const MODULE = /^\/\/ (src\/\S+)$/gm;
+
+test("no page that runs its jobs in the worker downloads the backup copy of the engine when it opens, and each still reaches it on demand (Issue #809)", async () => {
+  const p = await press();
+  const rel = (f: string): string => relative(p.root, f);
+  const modulesIn = (files: Iterable<string>): Set<string> =>
+    new Set([...files].flatMap((f) => [...p.text(f).matchAll(MODULE)].map((m) => m[1]!)));
+  const spawning = p.twins.filter((twin) => spawned(p, reach(p, [twin], STATIC)).length > 0);
+  assert.ok(spawning.length > 0, "no page spawns the worker, so this guard reads nothing");
+  for (const twin of spawning) {
+    const atLoad = modulesIn(reach(p, [twin], STATIC));
+    assert.deepEqual(
+      BACKUP_COPY.filter((m) => atLoad.has(m)),
+      [],
+      `${rel(twin)} downloads the backup copy of the engine when it opens, though only a failed worker runs it`,
+    );
+    const onDemand = modulesIn(reach(p, [twin], ON_DEMAND));
+    assert.deepEqual(
+      BACKUP_COPY.filter((m) => !onDemand.has(m)),
+      [],
+      `${rel(twin)} cannot reach the backup copy even on demand, so a page whose worker fails draws nothing, or the press no longer marks its modules`,
+    );
+  }
+});
+
 test("no page's bundle carries the Primer's ladders: a room reads its step from the data file the build writes (Issue #1253)", async () => {
   const p = await press();
   const rel = (f: string): string => relative(p.root, f);
