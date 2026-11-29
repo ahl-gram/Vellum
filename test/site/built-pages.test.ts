@@ -6,7 +6,7 @@ import { join, relative } from "node:path";
 import { NAV_ITEMS } from "../../src/layouts/nav.ts";
 import { AFTERWARD, roomIdOf } from "../../src/site/primer/page.ts";
 import { chartFrame } from "../../src/site/primer/pictures.ts";
-import { datelineOf } from "../../src/site/primer/words.ts";
+import { CHART_TITLE, datelineOf } from "../../src/site/primer/words.ts";
 import { LADDERS, seated } from "../../src/site/shared/primer/ladders.ts";
 import { CULTURES } from "../../src/society/names.ts";
 import { documentOf, pageText } from "../../test-support/built-dom.ts";
@@ -17,6 +17,7 @@ import { pr36Faults } from "../../test-support/built-reads/print-room.ts";
 import {
   anchorFaults,
   chartFaults,
+  chartTitleFaults,
   datelineFaults,
   entryCountFaults,
   indexCountFaults,
@@ -147,6 +148,10 @@ test("BP-P7 the chart of lessons stands at the head of the Primer's sheet, befor
     steps: s.ladder.lessons.flatMap((l) => l.steps.map((st) => st.id)),
   }));
   assert.deepEqual(chartFaults(documentOf(page("/primer/")), taught), []);
+});
+
+test("BP-P8 the chart of lessons opens on its title, a heading over its drawing in the ruled words, and the drawing carries no title of its own (Alex, 2026-11-28, Issue #1258 comment 7249018551, ruling 10; the words, Issue #1155 comment 7136681098, Q7)", () => {
+  assert.deepEqual(chartTitleFaults(documentOf(page("/primer/")), CHART_TITLE), []);
 });
 
 test("BP-T1 every page whose room the Primer teaches carries one press on its own line straight after the head cluster's trail, opening that room on the Primer, and no other page carries one (Issue #1155 ruling 2 and N4; Issue #1254)", () => {

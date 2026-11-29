@@ -224,3 +224,20 @@ export function chartFaults(
   out.push(inked === 0 || `${inked} elements of the chart are inked before any script runs`);
   return faults(out);
 }
+
+export function chartTitleFaults(doc: Document, title: string): string[] {
+  const head = doc.querySelector(".primer > nav.col-head");
+  const first = head?.firstElementChild ?? null;
+  const drawing = head?.querySelector(".col-chart") ?? null;
+  const drawn = drawing === null ? 0 : [...drawing.querySelectorAll("text")].filter((t) => text(t) === title).length;
+  return faults([
+    head !== null || "the Primer has no chart of lessons",
+    first?.matches("h2.col-title") === true ||
+      `the chart of lessons opens on ${first === null ? "nothing" : first.tagName + "." + [...first.classList].join(".")}, not its title`,
+    text(first) === title || `the chart's first line reads ${JSON.stringify(text(first))}, not ${JSON.stringify(title)}`,
+    (first !== null && !first.hasAttribute("hidden") && !first.hasAttribute("aria-hidden")) ||
+      "the chart's title is hidden",
+    drawing !== null || "the chart of lessons holds no drawing",
+    drawn === 0 || `the drawing still carries the title ${drawn} time(s)`,
+  ]);
+}
