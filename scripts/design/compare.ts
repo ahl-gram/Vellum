@@ -125,21 +125,25 @@ const shown = (ae: number | null): string =>
   ae === null ? "-" : ae === Number.POSITIVE_INFINITY ? "size or layout differs" : String(ae);
 
 if (import.meta.main) {
-  let dirs: readonly [string, string, string];
+  let dirs: readonly [string, string, string] | null;
   try {
-    dirs = parseCompareArgs(process.argv.slice(2));
-    const unswept = dirs.filter((d) => !existsSync(join(d, "manifest.json")));
+    const parsed = parseCompareArgs(process.argv.slice(2));
+    const unswept = parsed.filter((d) => !existsSync(join(d, "manifest.json")));
     if (unswept.length > 0) throw new Error(`no manifest.json in ${unswept.join(", ")}: not a finished sweep`);
+    dirs = parsed;
   } catch (err) {
     console.error(err instanceof Error ? err.message : err);
-    process.exit(2);
+    dirs = null;
   }
-  const rows = compareSweeps(...dirs);
-  for (const r of rows)
-    console.log(
-      `${verdictOf(r).padEnd(9)} ${r.name}  control ${shown(r.control)}  branch ${shown(r.branch)}${r.errors.length > 0 ? `  ${r.errors.join(" | ")}` : ""}`,
-    );
-  const trusted = rows.filter((r) => ["same", "differs"].includes(verdictOf(r))).length;
-  console.log(`${rows.length} rows, ${trusted} trusted`);
-  process.exitCode = failed(rows) ? 1 : 0;
+  if (dirs === null) process.exitCode = 2;
+  else {
+    const rows = compareSweeps(...dirs);
+    for (const r of rows)
+      console.log(
+        `${verdictOf(r).padEnd(9)} ${r.name}  control ${shown(r.control)}  branch ${shown(r.branch)}${r.errors.length > 0 ? `  ${r.errors.join(" | ")}` : ""}`,
+      );
+    const trusted = rows.filter((r) => ["same", "differs"].includes(verdictOf(r))).length;
+    console.log(`${rows.length} rows, ${trusted} trusted`);
+    process.exitCode = failed(rows) ? 1 : 0;
+  }
 }

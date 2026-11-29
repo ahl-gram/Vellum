@@ -35,5 +35,5 @@ export const runHook = async <P>(decide: (payload: P) => Promise<Decision>): Pro
   } catch {
     /* a malformed payload or a missing SKILL.md fails open */
   }
-  process.exit(0);
+  process.exitCode = 0;
 };

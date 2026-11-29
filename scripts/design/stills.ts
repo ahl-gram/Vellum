@@ -43,7 +43,6 @@ if (import.meta.main) {
   const [from, to, ...names] = process.argv.slice(2);
   if (from === undefined || to === undefined) {
     console.error("usage: node scripts/design/stills.ts <from-dir> <stills-dir> [name ...]");
-    process.exit(2);
-  }
-  console.log(`${makeStills(from, to, names).length} stills in ${to}`);
+    process.exitCode = 2;
+  } else console.log(`${makeStills(from, to, names).length} stills in ${to}`);
 }

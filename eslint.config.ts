@@ -147,6 +147,7 @@ export default defineConfig(
       "vellum/package-import-declared": "error",
       "vellum/no-word-for-word-copy": ["error", { root: import.meta.dirname, roots: TS_ROOTS.map((glob) => glob.slice(0, glob.indexOf("/"))), accepted: ACCEPTED_COPIES }],
       "vellum/no-argv-entry-path": "error",
+      "vellum/no-process-exit": "error",
     },
   },
   {
