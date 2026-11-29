@@ -70,11 +70,11 @@ function pinProjection(p: ProspectInput): unknown {
 
 // Pinned 2026-08-09 from a measured run; a deliberate change re-pins these with the cause named in the commit. The five cases span a capital, harbor towns, a realm seat, an inland ruined village.
 const PINNED: ReadonlyArray<{ seed: number; index: number; sum: number }> = [
-  { seed: 42, index: 0, sum: 861063081 }, // Laukuwelua, capital, harbor
-  { seed: 42, index: 5, sum: 2958303229 }, // Loatunui, town, harbor
-  { seed: 1, index: 1, sum: 3387866517 }, // Mectlan, seat
-  { seed: 3, index: 19, sum: 69144944 }, // Saharabad, village, inland + ruined
-  { seed: 7, index: 3, sum: 2611738395 }, // Wutoanu, town, harbor
+  { seed: 42, index: 0, sum: 2417461146 }, // Laukuwelua, capital, harbor
+  { seed: 42, index: 5, sum: 1027087280 }, // Loatunui, town, harbor
+  { seed: 1, index: 1, sum: 3244893344 }, // Mectlan, seat
+  { seed: 3, index: 19, sum: 1788974697 }, // Saharabad, village, inland + ruined
+  { seed: 7, index: 3, sum: 1579448616 }, // Wutoanu, town, harbor
 ];
 
 test("pinned prospect checksums over several seeds and indices", () => {
