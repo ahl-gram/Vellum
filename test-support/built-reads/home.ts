@@ -151,7 +151,6 @@ const MARKERS = [
   "ten invented languages, one per culture",
   "Under the hood",
   "priority-flood",
-  "README",
 ];
 const HOW_KIDS = ["lf-card-close", "lf-card-verb", "lf-card-title", "lf-card-where", "lf-card-scroll"];
 
