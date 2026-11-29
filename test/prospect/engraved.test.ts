@@ -8,6 +8,7 @@ import { eraFor, plateCaption } from "../../src/prospect/caption.ts";
 import { plateKey } from "../../src/prospect/key.ts";
 import { plateSurroundings } from "../../src/prospect/surroundings.ts";
 import { engravedProspectPlate, prospectPlate } from "../../src/prospect/finished.ts";
+import { composeWorldProspect } from "../../src/prospect/plan-skyline.ts";
 
 const w42 = generateWorld(defaultRecipe(42));
 const present = w42.title.year;
@@ -18,7 +19,7 @@ test("the engraved plate is prospectPlate's bytes with the key, the era and the 
   const surroundings = plateSurroundings(w42, 0, present);
   assert.equal(e.svg, prospectPlate(w42, 0, STYLES.antique, present), "no ink of its own");
   assert.equal(e.era, "standing");
-  const g = composeProspect({ ...input, ruined: false });
+  const g = composeWorldProspect(w42, input, "standing");
   assert.deepEqual(
     e.key,
     plateKey(g, { input, surroundings, era: "standing" }),

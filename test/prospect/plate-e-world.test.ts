@@ -20,6 +20,7 @@ const engrave = (seed: number, index: number, year?: number) => {
   const w = worldFor(seed);
   return engravePlate(buildProspectInput(w, index), STYLES.antique, year ?? w.title.year, {
     surroundings: surroundingsOf(seed, index, year),
+    world: w,
   });
 };
 

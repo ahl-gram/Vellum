@@ -160,7 +160,7 @@ const EPS = 1e-6;
 
 type Interval = { readonly x0: number; readonly x1: number };
 
-function mergeIntervals(spans: Interval[]): Interval[] {
+export function mergeIntervals(spans: Interval[]): Interval[] {
   const sorted = [...spans].sort((a, b) => a.x0 - b.x0);
   const out: Interval[] = [];
   for (const s of sorted) {
@@ -174,7 +174,7 @@ function mergeIntervals(spans: Interval[]): Interval[] {
   return out;
 }
 
-function covered(cover: ReadonlyArray<Interval>, x0: number, x1: number): boolean {
+export function covered(cover: ReadonlyArray<Interval>, x0: number, x1: number): boolean {
   return cover.some((c) => x0 >= c.x0 - EPS && x1 <= c.x1 + EPS);
 }
 

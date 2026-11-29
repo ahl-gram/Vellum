@@ -20,7 +20,7 @@ type Tier = {
   readonly walled: boolean;
 };
 
-const TIERS: Record<ProspectKind, Tier> = {
+export const TIERS: Record<ProspectKind, Tier> = {
   capital: { n: 11, hMin: 16, hMax: 30, spires: 3, keepW: 34, walled: true },
   seat: { n: 9, hMin: 14, hMax: 25, spires: 2, keepW: 26, walled: true },
   town: { n: 9, hMin: 13, hMax: 23, spires: 2, keepW: 0, walled: true },
