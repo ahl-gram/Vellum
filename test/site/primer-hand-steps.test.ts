@@ -11,7 +11,7 @@ import {
 } from "../../src/site/shared/primer/hand-steps.ts";
 import { refusalLine } from "../../src/site/explorer/chart-drawer.ts";
 import { headOf, onward } from "../../src/site/shared/primer/hand-words.ts";
-import { DOG_EAR, EAR_OPEN } from "../../src/site/shared/primer/explorer-sheet.ts";
+import { EAR_OPEN } from "../../src/site/shared/primer/explorer-sheet.ts";
 import { wordsHold } from "../../src/site/shared/primer/judge.ts";
 import { parseTable } from "../../src/site/shared/table-address.ts";
 import { STEPS, stepOf } from "../../test-support/hand-steps.ts";
@@ -237,7 +237,10 @@ test("PK30 the Explorer's turned-up corner is used at its press, whatever the Ch
   assert.deepEqual(useWatches(ear), [{ event: "click", css: "#map .region-inset .dog-ear" }]);
 });
 
-test("PK34 a step sealed by its outcome at an address that carries no table reads done whatever the reader's own table holds: it reads neither the Drawer's tab nor its count, and its read of the turned-up corner holds for every name the corner carries (Issue #1452)", () => {
+// Blind spot: ids and classes in the pages are not exported as selectors, so these names are listed once; a new control that reports the table's state under another name passes. Direction: it passes while the step reads a word the reader's table sets.
+const TABLE_STATE_NAMES = /chart-drawer|pp-lay|pc-lay/;
+
+test("PK34 a step sealed by its outcome at an address that carries no table reads done whatever the reader's own table holds: it reads no word that reports the table's state, through any spelling of its selector, and its read of the turned-up corner, through any spelling, holds for every name the corner carries (Issue #1452)", () => {
   const every = { touch: true, motion: true };
   const hashOf = (at: string): string => (at.includes("#") ? at.slice(at.indexOf("#")) : "");
   const free = STEPS.filter((s) => sealWhen(s, every) === "outcome" && parseTable(hashOf(s.at)) === null);
@@ -248,11 +251,8 @@ test("PK34 a step sealed by its outcome at an address that carries no table read
   const names = [EAR_OPEN, refusalLine("already"), refusalLine("full")];
   for (const s of free)
     for (const w of s.then ?? []) {
-      assert.ok(
-        w.css !== "#chart-drawer-tab" && w.css !== "#chart-drawer-count",
-        `${s.id} reads ${w.css}, whose words count the reader's table`,
-      );
-      if (w.css === DOG_EAR)
+      assert.ok(!TABLE_STATE_NAMES.test(w.css), `${s.id} reads ${w.css}, whose words report the reader's table`);
+      if (/dog-ear/.test(w.css))
         for (const name of names)
           assert.ok(wordsHold(name, w), `${s.id} does not read done on the corner named "${name}"`);
     }
