@@ -7,6 +7,7 @@ import { WALK_OPENING } from "../../src/site/primer/words.ts";
 import { chartOfLessons, type ChartRoom } from "../../src/layouts/chart-of-lessons.ts";
 import { chartOfLessonsSvg } from "../../src/layouts/chart-of-lessons-svg.ts";
 import { FakeStore } from "../../test-support/fake-store.ts";
+import { recordFocus } from "../../test-support/focus-record.ts";
 
 const lesson = (id: string, steps: string): string => `<section class="lesson" id="${id}"><ol>${steps}</ol></section>`;
 const room = (id: string, steps: string, more = ""): string =>
@@ -36,20 +37,10 @@ function load(chart: string, hash: string, sealed: string) {
   const replaced: string[] = [];
   const timers: Array<() => void> = [];
   const listeners = new Map<string, Listener[]>();
-  const focused: Array<{ el: Element; opts: unknown }> = [];
   Element.prototype.scrollIntoView = function (this: Element) {
     scrolled.push(this.id);
   };
-  (Element.prototype as unknown as { focus: (opts?: unknown) => void }).focus = function (
-    this: Element,
-    opts?: unknown,
-  ) {
-    focused.push({ el: this, opts });
-  };
-  Object.defineProperty(document, "activeElement", {
-    configurable: true,
-    get: () => focused[focused.length - 1]?.el ?? null,
-  });
+  const focused = recordFocus(document, Element);
   const store = new FakeStore(sealed === "" ? {} : { [PRIMER_STORE_KEY]: sealed });
   const g = globalThis as unknown as Record<string, unknown>;
   const where = { hash, pathname: "/primer/", search: "" };
