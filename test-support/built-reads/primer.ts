@@ -242,3 +242,28 @@ export function chartTitleFaults(doc: Document, title: string): string[] {
     drawn === 0 || `the drawing still carries the title ${drawn} time(s)`,
   ]);
 }
+
+// Blind spot: a declaration that is present and loses in the cascade reads as held; the print PDF the plate reader renders is what sees it lose.
+export function chartTitlePrintFaults(sheet: string | null): string[] {
+  if (sheet === null) return ["the built chart sheet is not served"];
+  const at = sheet.indexOf("@media print");
+  if (at === -1) return ["the built chart sheet has no print block"];
+  const open = sheet.indexOf("{", at);
+  let depth = 0;
+  let close = -1;
+  for (let i = open; i < sheet.length && close === -1; i++) {
+    if (sheet[i] === "{") depth++;
+    else if (sheet[i] === "}" && --depth === 0) close = i;
+  }
+  if (close === -1) return ["the built chart sheet's print block never closes"];
+  const rules = [...sheet.slice(open + 1, close).matchAll(/([^{}]+)\{([^{}]*)\}/g)];
+  const held = rules.some(
+    ([, selectors, body]) =>
+      selectors!.split(",").some((s) => s.trim().split(/\s+/).pop() === ".col-title") &&
+      /(^|[;\s])break-after:\s*avoid\s*(;|$)/.test(body!),
+  );
+  return faults([
+    rules.length > 0 || "the built chart sheet's print block holds no flat rule to read",
+    held || "the print block does not keep .col-title with its chart (break-after: avoid)",
+  ]);
+}

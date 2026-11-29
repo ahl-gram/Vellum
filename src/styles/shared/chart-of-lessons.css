@@ -157,4 +157,7 @@
   .col-paper :is(.col-open, .col-next) {
     display: none;
   }
+  .col-head .col-title {
+    break-after: avoid;
+  }
 }
