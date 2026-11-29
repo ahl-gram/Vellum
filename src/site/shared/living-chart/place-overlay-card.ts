@@ -20,7 +20,7 @@ function makeLayPress(host: LayProspectHost, current: () => PlateTarget | null):
   }
   press.addEventListener("click", () => {
     const target = current();
-    if (target?.kind === "settlement") host.lay(target);
+    if (target !== null) host.lay(target);
   });
   return press;
 }
@@ -77,7 +77,7 @@ export function cardActs(
 }
 
 export function paintActs(acts: HTMLElement | null, place: Readonly<PlaceMark>): void {
-  acts?.style.setProperty("display", place.worldIdx === null ? "none" : "");
+  acts?.style.setProperty("display", plateTargetOf(place) === null ? "none" : "");
 }
 
 export function paintRoad(
@@ -85,9 +85,9 @@ export function paintRoad(
   place: Readonly<PlaceMark>,
   href: PlaceOverlayDeps["ribbonHref"],
 ): void {
+  if (pillEl) pillEl.style.display = place.roads && place.worldIdx !== null ? "" : "none";
   if (!pillEl || !href || place.worldIdx === null) return;
   pillEl.href = href(place.worldIdx);
-  pillEl.style.display = place.roads ? "" : "none";
 }
 
 export function fillCardInner(innerEl: HTMLElement, card: PlaceCard, acts: HTMLElement | null): void {

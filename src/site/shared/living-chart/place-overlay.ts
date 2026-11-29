@@ -152,18 +152,23 @@ export function createPlaceOverlay(deps: PlaceOverlayDeps) {
 
   function paintLay(target: PlateTarget | null): void {
     const press = placeOverlay && placeOverlay.layPress;
-    if (!press || !layProspect || target?.kind !== "settlement") return;
+    if (!press || !layProspect || target === null) return;
     const face = layProspect.state(target);
     press.textContent = face.label;
-    press.dataset["idx"] = String(target.index);
+    if (target.kind === "settlement") {
+      press.dataset["idx"] = String(target.index);
+      delete press.dataset["hamlet"];
+    } else {
+      press.dataset["hamlet"] = `${target.hamlet.ix}.${target.hamlet.iy}`;
+      delete press.dataset["idx"];
+    }
     press.classList.toggle("dim", face.refuses);
   }
 
   function paintRoads(place: Readonly<PlaceMark>): void {
     if (!placeOverlay) return;
     const target = plateTargetOf(place);
-    if (placeOverlay.prospectLink && target?.kind === "settlement")
-      placeOverlay.prospectLink.href = prospectHref!(target);
+    if (placeOverlay.prospectLink && target !== null) placeOverlay.prospectLink.href = prospectHref!(target);
     paintRoad(placeOverlay.ribbonLink, place, ribbonHref);
   }
 
