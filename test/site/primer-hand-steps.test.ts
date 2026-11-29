@@ -237,7 +237,7 @@ test("PK30 the Explorer's turned-up corner is used at its press, whatever the Ch
   assert.deepEqual(useWatches(ear), [{ event: "click", css: "#map .region-inset .dog-ear" }]);
 });
 
-// Blind spot: ids and classes in the pages are not exported as selectors, so these names are listed once; a new control that reports the table's state under another name passes. Direction: it passes while the step reads a word the reader's table sets.
+// Blind spot: ids and classes in the pages are not exported as selectors, so these names are listed once; a new control that reports the table's state under another name, or the corner read through a selector with no "dog-ear" in it (by role or by position), passes. Direction: it passes while the step reads a word the reader's table sets.
 const TABLE_STATE_NAMES = /chart-drawer|pp-lay|pc-lay/;
 
 test("PK34 a step sealed by its outcome at an address that carries no table reads done whatever the reader's own table holds: it reads no word that reports the table's state, through any spelling of its selector, and its read of the turned-up corner, through any spelling, holds for every name the corner carries (Issue #1452)", () => {
