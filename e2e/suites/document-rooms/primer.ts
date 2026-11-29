@@ -309,8 +309,8 @@ const HEAD: Payload<Head> = `(() => {
   };
 })()`;
 
-// 2026-11-26: the chart's top in the ruled a3 still at 1280x800, measured by the plate reader on the stills (Issue #1392 comment 7193973389).
-const A3_CHART_TOP = 593.8;
+// 2026-11-28: the chart's top at 1280x800 on a first visit under the opening and first-lesson words Alex ruled for Issue #1258 J2 (comment 7249474570), read by IX12's own read on the built page by the J2 planner's probe (593.8 under the earlier words, Issue #1392 comment 7193973389).
+const RULED_CHART_TOP = 540.6;
 
 export async function ix12HeadAway(k: DocRoomsKit): Promise<void> {
   const { evaluate, send, check, stable, goto } = k;
@@ -322,7 +322,7 @@ export async function ix12HeadAway(k: DocRoomsKit): Promise<void> {
   await mouseMove(send, rest.trail.x + 1, rest.trail.y);
   const home = await stable(HEAD, "primer-head-brought-back", { departed: (d) => d.ty !== rest.ty });
   check(
-    "IX12 on the Primer at rest the head cluster stands tucked away, its nav's ink above the window and its thin line's ink inside the band; a real mouse brought to rest on the thin line brings the nav's ink into the window over the band's ground, past the thin line's foot, and the step under it does not move; the chart of lessons stands at the ruled a3 still's 593.8 px, a clear gap under the walk's row (Issue #1392 D3, ruling of 2026-11-26)",
+    "IX12 on the Primer at rest the head cluster stands tucked away, its nav's ink above the window and its thin line's ink inside the band; a real mouse brought to rest on the thin line brings the nav's ink into the window over the band's ground, past the thin line's foot, and the step under it does not move; the chart of lessons stands at the ruled still's 540.6 px, a clear gap under the walk's row (Issue #1392 D3, ruling of 2026-11-26; Issue #1258 ruling 10)",
     rest.nav[1] <= 0 &&
       rest.where[0] >= 0 &&
       rest.where[1] <= rest.bandFoot &&
@@ -330,7 +330,7 @@ export async function ix12HeadAway(k: DocRoomsKit): Promise<void> {
       home.bandFoot >= home.where[1] &&
       home.stepTop === rest.stepTop &&
       rest.stepTop > 0 &&
-      Math.abs(rest.chartTop - A3_CHART_TOP) <= 1 &&
+      Math.abs(rest.chartTop - RULED_CHART_TOP) <= 1 &&
       home.chartTop === rest.chartTop,
     `rest ${JSON.stringify(rest)}; home ${JSON.stringify(home)}`,
   );
