@@ -1,7 +1,8 @@
 // The prospect job's engine glue, shared by ./worker.ts and the backup copy in ./inline-jobs.ts so the two transports cannot drift apart.
 import type { ProspectDress } from "../../prospect/dress/context.ts";
-import { engravedProspectPlate } from "../../prospect/finished.ts";
-import type { HamletPlace } from "../../society/hamlets.ts";
+import { engravedHamletPlate, engravedProspectPlate } from "../../prospect/finished.ts";
+import { hamletSiteOf } from "../../prospect/input.ts";
+import { hamletAt, type HamletPlace } from "../../society/hamlets.ts";
 import { engravedBirdseyePlate } from "../../prospect/birdseye/plate.ts";
 import { createRng } from "../../core/rng.ts";
 import { createLoreWriter } from "../../society/lore.ts";
@@ -56,8 +57,28 @@ const settlementNote = (world: World, s: NamedSettlement): string =>
   createLoreWriter(world, createRng(world.recipe.seed).fork("seed-of-the-day")).settlementNote(s);
 
 export function prospectResultFor(world: World, spec: ProspectSpec): ProspectPlateResult {
-  const index = resolveProspectIndex(world, spec.index);
   const year = spec.year ?? world.title.year;
+  const c = spec.hamlet === null ? null : hamletAt(world, spec.hamlet.ix, spec.hamlet.iy);
+  if (spec.hamlet !== null && c !== null) {
+    const plate = engravedHamletPlate(world, c, spec.hamlet, STYLES[spec.dress], year);
+    return {
+      svg: plate.svg,
+      name: c.name,
+      index: null,
+      hamlet: spec.hamlet,
+      year,
+      presentYear: world.title.year,
+      title: world.title.title,
+      era: plate.era,
+      epithet: plate.caption.epithet,
+      founded: c.founded,
+      key: plate.key.map(({ letter, label }) => ({ letter, label })),
+      note: settlementNote(world, hamletSiteOf(world, c, spec.hamlet)),
+      roads: false,
+      view: "rise",
+    };
+  }
+  const index = resolveProspectIndex(world, spec.hamlet === null ? spec.index : null);
   const s = world.settlements[index]!;
   const plate = (spec.view === "above" ? engravedBirdseyePlate : engravedProspectPlate)(
     world,
