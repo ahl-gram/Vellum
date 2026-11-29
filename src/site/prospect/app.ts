@@ -23,7 +23,7 @@ import { errorText } from "../shared/error-text.ts";
 import { parseProspectAddress, chartTarget, parseYear, ribbonTarget, viewHash, yearHash } from "./address.ts";
 import { overridesOfLand, oneOf, PLATE_VIEWS, type PlateView } from "../shared/address-grammar.ts";
 import { seedForDate } from "../../world/seed-of-the-day.ts";
-import { HAMLET_DRAWN } from "./note-lines.ts";
+import { HAMLET_DRAWN, HAMLET_GLOSS } from "./note-lines.ts";
 import { bindProspectRoom, showPlate, writeFolio, writeNote, type RoomFurniture } from "./seats.ts";
 import { $ } from "../shared/by-id.ts";
 import { nextObjectUrl } from "../shared/object-url.ts";
@@ -80,7 +80,10 @@ const furniture: RoomFurniture = {
 const sheet = bindProspectRoom(furniture);
 
 const addr = parseProspectAddress(location.hash);
-if (addr.hamlet !== null) furniture.noteWhere.textContent = HAMLET_DRAWN;
+if (addr.hamlet !== null) {
+  furniture.noteWhere.textContent = HAMLET_DRAWN;
+  furniture.gloss.textContent = HAMLET_GLOSS;
+}
 const written = await foundAddress(location.hash, pageFounder());
 if (written !== null)
   history.replaceState(null, "", "#" + writtenParams(new URLSearchParams(location.hash.slice(1)), written).toString());
