@@ -1,7 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { generateWorld, defaultRecipe } from "../../src/world/generate.ts";
-import { engravedProspectPlate, prospectPlate } from "../../src/prospect/finished.ts";
+import { engravedHamletPlate, engravedProspectPlate, prospectPlate } from "../../src/prospect/finished.ts";
+import { hamletAt } from "../../src/society/hamlets.ts";
 import { createRng } from "../../src/core/rng.ts";
 import { createLoreWriter } from "../../src/society/lore.ts";
 import { roadMask, roadReachable } from "../../src/itinerary/route.ts";
@@ -141,6 +142,34 @@ test("prospectResultFor says whether a road leaves the place: yes for a roaded t
     true,
     "the capital is the road network's root",
   );
+});
+
+test("J1 the prospect job draws a hamlet from its link as PR 1's plate, with its own note, no road and no view from above, and falls back to the capital where the lattice holds no hamlet (Issue #1200)", () => {
+  const hamlet = { ix: 35, iy: 19, sea: true, river: false };
+  const spec = { index: null, hamlet, dress: "antique", year: null, view: "above" } as const;
+  const res = prospectResultFor(world, spec);
+  assert.deepEqual(
+    [res.name, res.index, res.hamlet, res.founded, res.roads, res.view],
+    ["Poakoa", null, hamlet, 988, false, "rise"],
+  );
+  assert.equal(res.epithet, "a fisher hamlet upon the Great Woaku");
+  assert.equal(res.note, "A lantern in the last cottage is the only light on this shore.");
+  const drawn = engravedHamletPlate(world, hamletAt(world, 35, 19)!, hamlet, STYLES.antique, world.title.year);
+  assert.equal(res.svg, drawn.svg);
+
+  assert.equal(hamletAt(world, 0, 0), null, "premise: the lattice holds no hamlet at (0, 0)");
+  const empty = prospectResultFor(world, {
+    index: 3,
+    hamlet: { ix: 0, iy: 0, sea: false, river: false },
+    dress: "antique",
+    year: null,
+    view: "rise",
+  });
+  assert.deepEqual([empty.index, empty.hamlet, empty.name], [capital, null, world.settlements[capital]!.name]);
+  assert.notEqual(capital, 3, "premise: the capital is not the town the spec names");
+
+  const town = prospectResultFor(world, { index: 1, hamlet: null, dress: "antique", year: null, view: "rise" });
+  assert.equal(town.hamlet, null);
 });
 
 type Answer = { readonly id?: number; readonly ready?: boolean; readonly ok?: boolean; readonly error?: string };
