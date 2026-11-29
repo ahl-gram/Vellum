@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { LADDERS } from "../../src/site/shared/primer/ladders.ts";
 import {
   handStepFor,
+  type HandStep,
   sealWhen,
   stepAddress,
   stepIdOf,
@@ -99,24 +100,24 @@ test("PK6 sealWhen: a device step that cannot apply never, a step with nothing t
   for (const id of ["explorer-draw", "explorer-archipelago"]) assert.equal(sealWhen(stepOf(id), DESK), "outcome", id);
 });
 
-test("PK32 every step the room seals by its outcome names in its sentence each value its acts set, so a reader who does what it says can seal it (Issue #1258)", () => {
+test("PK32 every step the room seals by its outcome names in its sentence each value its acts set, choose or pick, so a reader who does what it says can seal it (Issue #1258)", () => {
   const wordsOf = (t: string): string =>
     ` ${t
       .split(/[^\p{L}\p{N}]+/u)
       .filter((w) => w !== "")
       .join(" ")} `;
-  // A commission is skipped: its islands are asked for and never checked (Issue #1258 ruling 7), so its sentence keeps "about forty" beside the 40 its act sets.
-  const swept = STEPS.filter(
-    (s) => s.kind !== "commission" && sealWhen(s, DESK) === "outcome" && s.do.some((a) => a.kind === "set"),
-  );
-  assert.ok(
-    swept.some((s) => s.id === "explorer-draw"),
-    "the sweep reads explorer-draw, whose sentence names the 42 it sets",
-  );
-  const unnamed = swept.flatMap((s) =>
+  const swept = STEPS.filter((s) => sealWhen(s, DESK) === "outcome");
+  const valuesOf = (s: HandStep): string[] =>
     s.do.flatMap((a) =>
-      a.kind === "set" && !wordsOf(s.act).includes(wordsOf(a.value)) ? [`${s.id} sets ${a.css} to ${a.value}`] : [],
-    ),
+      a.kind === "set" ? [a.value] : a.kind === "choose" ? [a.option] : a.kind === "pick" ? [a.text] : [],
+    );
+  for (const id of ["explorer-draw", "explorer-climate", "print-room-style"])
+    assert.ok(
+      swept.some((s) => s.id === id && valuesOf(s).length > 0),
+      `the sweep reads ${id}, which sets, chooses or picks a value`,
+    );
+  const unnamed = swept.flatMap((s) =>
+    valuesOf(s).flatMap((v) => (wordsOf(s.act).includes(wordsOf(v)) ? [] : [`${s.id} asks for ${v}`])),
   );
   assert.deepEqual(unnamed, []);
 });
