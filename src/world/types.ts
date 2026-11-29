@@ -13,6 +13,7 @@ import type { RealmsResult } from "../society/realms.ts";
 import type { Arms } from "../society/heraldry.ts";
 import type { History } from "../society/history.ts";
 import type { SeaBeast } from "../society/bestiary.ts";
+import type { HamletKey } from "../society/hamlets.ts";
 
 export type WorldRecipe = {
   readonly seed: number;
@@ -86,6 +87,7 @@ export type World = {
     readonly worldGridH?: number;
     readonly detail: number;
     readonly parentIdx: ReadonlyArray<number | null>;
+    readonly hamletKeys: ReadonlyArray<HamletKey | null>;
     /** 1 = genuine border-connected sea, 0 = land or an inland lake; a cropped region's own seaMask floods lakes as sea, so sea furniture reads THIS, not oceanDist. */
     readonly seaGate?: Uint8Array;
     /** Issue #423 the realm carry: the parent's grown realm outlines mapped into this window's grid coordinates, drawn by the realm layers in place of label-derived geometry. */

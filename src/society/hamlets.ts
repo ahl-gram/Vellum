@@ -197,6 +197,14 @@ export function placeHamlets(
   window: UvWindow,
   land: { readonly elev: Field; readonly seaLevel: number; readonly riverCells: Uint8Array },
 ): NamedSettlement[] {
+  return placeHamletsKeyed(world, window, land).map((p) => p.settlement);
+}
+
+export function placeHamletsKeyed(
+  world: World,
+  window: UvWindow,
+  land: { readonly elev: Field; readonly seaLevel: number; readonly riverCells: Uint8Array },
+): ReadonlyArray<{ readonly settlement: NamedSettlement; readonly ix: number; readonly iy: number }> {
   const candidates = hamletCandidates(world, window);
   if (candidates.length === 0) return [];
   const { elev, seaLevel, riverCells } = land;
@@ -207,13 +215,13 @@ export function placeHamlets(
 
   const radius = landSnapRadius(gridW, window, world.recipe.gridW);
 
-  const out: NamedSettlement[] = [];
+  const out: { settlement: NamedSettlement; ix: number; iy: number }[] = [];
   for (const c of candidates) {
     const gx = Math.round(((c.u - window.u0) / du) * (gridW - 1));
     const gy = Math.round(((c.v - window.v0) / dv) * (gridH - 1));
     const cell = snapToLand(elev, seaLevel, gx, gy, radius);
     if (cell === null) continue;
-    out.push({
+    const settlement: NamedSettlement = {
       x: cell.x,
       y: cell.y,
       kind: "hamlet",
@@ -223,7 +231,8 @@ export function placeHamlets(
       name: c.name,
       founded: c.founded,
       ruined: false,
-    });
+    };
+    out.push({ settlement, ix: c.ix, iy: c.iy });
   }
   return out;
 }
