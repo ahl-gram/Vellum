@@ -105,7 +105,10 @@ test("PK32 every step the room seals by its outcome names in its sentence each v
       .split(/[^\p{L}\p{N}]+/u)
       .filter((w) => w !== "")
       .join(" ")} `;
-  const swept = STEPS.filter((s) => sealWhen(s, DESK) === "outcome" && s.do.some((a) => a.kind === "set"));
+  // A commission is skipped: its islands are asked for and never checked (Issue #1258 ruling 7), so its sentence keeps "about forty" beside the 40 its act sets.
+  const swept = STEPS.filter(
+    (s) => s.kind !== "commission" && sealWhen(s, DESK) === "outcome" && s.do.some((a) => a.kind === "set"),
+  );
   assert.ok(
     swept.some((s) => s.id === "explorer-draw"),
     "the sweep reads explorer-draw, whose sentence names the 42 it sets",
