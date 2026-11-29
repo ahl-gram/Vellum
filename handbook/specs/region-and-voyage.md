@@ -96,7 +96,10 @@ about a rule, the rulebook wins.
   surface that quotes one quotes the close-up it read. Screen them on the PARENT grid, grow them on
   every window no larger than `HAMLET_MAX_WINDOW_UV` in `src/society/hamlets.ts`, a named size and
   never the deepest band read from `LOD_BANDS`, and append them after the projected settlements so
-  seats and roads stay valid.
+  seats and roads stay valid. A hamlet's lattice spot rides the region carry beside `parentIdx`
+  (`hamletKeys`, `generateRegionWorld` in `src/world/region.ts`), never a settlement, and names it
+  in a link: its plate is drawn from the main chart around that spot, with the water the close-up
+  the reader came from drew beside it (`buildHamletInput` in `src/prospect/input.ts`, Issue #1200).
   Never put one on a world sheet or on a seat, and never wire a road to one: a through road may pass
   a hamlet, but no road departs from or arrives at one.
 - **Below the hamlets, farmsteads and mills grow from band 5's window size**
