@@ -24,6 +24,7 @@ export const ONE_SHEET = "k-s.seed-42.style-antique.legend-1.arms-0.beasts-0.run
 export const LAID = `${SURVEYED}&table=${ONE_SHEET}`;
 const LAID_ITEMS = parseTableValue(ONE_SHEET);
 export const DOG_EAR = "#map .region-inset .dog-ear";
+export const EAR_OPEN = "lay this survey on the table";
 
 const TO_PRINT = `Take to ${roomOf("/print-room/")}`;
 const TO_JOURNAL = `Read the journal in ${roomOf("/reading-room/")}`;
@@ -73,7 +74,7 @@ export const SHEET_LESSONS: readonly Lesson[] = [
         at: AT,
         words: [aria("#zoom-in", "Draw nearer")],
         do: [{ kind: "repeat", css: "#zoom-in", until: DOG_EAR }],
-        then: [aria(DOG_EAR, "lay this survey on the table")],
+        then: [{ ...aria(DOG_EAR, "table"), match: "contains" }],
       },
       {
         id: "explorer-hold",
@@ -193,7 +194,7 @@ export const SHEET_LESSONS: readonly Lesson[] = [
         at: SURVEYED,
         first: [wait(DOG_EAR)],
         words: [],
-        relies: [aria(DOG_EAR, "lay this survey on the table")],
+        relies: [aria(DOG_EAR, EAR_OPEN)],
         do: [click(DOG_EAR)],
       },
       {
