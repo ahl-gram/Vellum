@@ -234,6 +234,25 @@ test("PK30 the Explorer's turned-up corner is used at its press, whatever the Ch
   assert.deepEqual(useWatches(ear), [{ event: "click", css: "#map .region-inset .dog-ear" }]);
 });
 
+test("PK33 every commission's Try it opens a plain chart: its address carries no key but the seed (Issue #1258 ruling 7)", () => {
+  const commissions = STEPS.filter((s) => s.kind === "commission");
+  assert.ok(
+    commissions.some((s) => s.id === "explorer-commission"),
+    "the Explorer's commission is among the steps read",
+  );
+  for (const s of commissions) {
+    const cut = s.at.indexOf("#");
+    const path = cut === -1 ? s.at : s.at.slice(0, cut);
+    const keys = cut === -1 ? [] : [...new URLSearchParams(s.at.slice(cut + 1)).keys()];
+    assert.ok(!path.includes("?"), `${s.id} opens with a query: ${s.at}`);
+    assert.deepEqual(
+      keys.filter((k) => k !== "seed"),
+      [],
+      s.id,
+    );
+  }
+});
+
 test("PK8 the note's words: the lesson and the place, and the press onward", () => {
   assert.equal(headOf("The Land", 2, 6), "The Land, step 2 of 6");
   assert.equal(onward("sizes"), "Next, sizes ›");
