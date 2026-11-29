@@ -224,3 +224,47 @@ export function chartFaults(
   out.push(inked === 0 || `${inked} elements of the chart are inked before any script runs`);
   return faults(out);
 }
+
+export function chartTitleFaults(doc: Document, title: string): string[] {
+  const head = doc.querySelector(".primer > nav.col-head");
+  const first = head?.firstElementChild ?? null;
+  const drawing = head?.querySelector(".col-chart") ?? null;
+  const drawn = drawing === null ? 0 : [...drawing.querySelectorAll("text")].filter((t) => text(t) === title).length;
+  return faults([
+    head !== null || "the Primer has no chart of lessons",
+    first?.matches("h2.col-title") === true ||
+      `the chart of lessons opens on ${first === null ? "nothing" : first.tagName + "." + [...first.classList].join(".")}, not its title`,
+    text(first) === title ||
+      `the chart's first line reads ${JSON.stringify(text(first))}, not ${JSON.stringify(title)}`,
+    (first !== null && !first.hasAttribute("hidden") && !first.hasAttribute("aria-hidden")) ||
+      "the chart's title is hidden",
+    drawing !== null || "the chart of lessons holds no drawing",
+    drawn === 0 || `the drawing still carries the title ${drawn} time(s)`,
+  ]);
+}
+
+// Blind spot: a declaration that is present and loses in the cascade reads as held; the print PDF the plate reader renders is what sees it lose.
+export function chartTitlePrintFaults(served: string | null): string[] {
+  if (served === null) return ["the built chart sheet is not served"];
+  const sheet = served.replace(/\/\*[\s\S]*?\*\//g, "");
+  const at = sheet.indexOf("@media print");
+  if (at === -1) return ["the built chart sheet has no print block"];
+  const open = sheet.indexOf("{", at);
+  let depth = 0;
+  let close = -1;
+  for (let i = open; i < sheet.length && close === -1; i++) {
+    if (sheet[i] === "{") depth++;
+    else if (sheet[i] === "}" && --depth === 0) close = i;
+  }
+  if (close === -1) return ["the built chart sheet's print block never closes"];
+  const rules = [...sheet.slice(open + 1, close).matchAll(/([^{}]+)\{([^{}]*)\}/g)];
+  const held = rules.some(
+    ([, selectors, body]) =>
+      selectors!.split(",").some((s) => s.trim().split(/\s+/).pop() === ".col-title") &&
+      /(^|[;\s])break-after:\s*avoid\s*(;|$)/.test(body!),
+  );
+  return faults([
+    rules.length > 0 || "the built chart sheet's print block holds no flat rule to read",
+    held || "the print block does not keep .col-title with its chart (break-after: avoid)",
+  ]);
+}
