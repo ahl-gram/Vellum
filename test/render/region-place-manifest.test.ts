@@ -3,6 +3,8 @@ import assert from "node:assert/strict";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
 import { generateRegionWorld, windowAround } from "../../src/world/region.ts";
 import { buildPlaceManifest, regionPlaceManifest } from "../../src/render/place-manifest.ts";
+import { plateTargetOf } from "../../src/site/shared/living-chart/place-overlay-card.ts";
+import type { UvWindow } from "../../src/terrain/heightfield.ts";
 import type { World } from "../../src/world/types.ts";
 
 const world = generateWorld(defaultRecipe(42, { gridW: 320, gridH: 240 }));
@@ -56,4 +58,48 @@ test("RP3 a close-up's road flag reads the main chart's network at the town's wo
       assert.equal(p.roads, worldM.places[p.worldIdx]!.roads, `${p.name} (world ${p.worldIdx}) road flag`);
     }
   }
+});
+
+const windowed = (window: UvWindow): World =>
+  generateRegionWorld(world, { window, gridW: 320, gridH: 240, title: "fixture", detail: true });
+const PAUKILUA3 = windowed({ u0: 0.34375, v0: 0.65625, u1: 0.46875, v1: 0.78125 });
+const LAMAHAI5 = windowed({ u0: 0.54296875, v0: 0.703125, u1: 0.57421875, v1: 0.734375 });
+const POAKOA_W = windowed({ u0: 0.453125, v0: 0.328125, u1: 0.578125, v1: 0.453125 });
+const POAKOA_E = windowed({ u0: 0.515625, v0: 0.375, u1: 0.640625, v1: 0.5 });
+
+test("PM2 a close-up's hamlet carries its lattice spot and the water that close-up drew; a town, a farmstead and a mill carry none (Issue #1200)", () => {
+  const kinds = new Set<string>();
+  for (const region of [PAUKILUA3, LAMAHAI5, POAKOA_W, POAKOA_E]) {
+    const places = buildPlaceManifest(region, 1500).places;
+    region.settlements.forEach((s, i) => {
+      kinds.add(s.kind);
+      const mark = places[i]!;
+      assert.equal(
+        mark.hamlet !== null,
+        s.kind === "hamlet",
+        `${s.name} (${s.kind}) names a hamlet exactly when it is one`,
+      );
+      if (mark.hamlet !== null) {
+        assert.deepEqual(mark.hamlet, { ...region.region!.hamletKeys[i]!, sea: s.harbor, river: s.onRiver });
+        assert.deepEqual(
+          plateTargetOf(mark),
+          { kind: "hamlet", hamlet: mark.hamlet },
+          `${s.name}'s card opens its hamlet`,
+        );
+      } else if (mark.worldIdx !== null) {
+        assert.deepEqual(
+          plateTargetOf(mark),
+          { kind: "settlement", index: mark.worldIdx },
+          `${s.name}'s card opens its town`,
+        );
+      } else {
+        assert.equal(plateTargetOf(mark), null, `${s.name} (${s.kind}) opens nothing`);
+      }
+    });
+  }
+  for (const kind of ["hamlet", "farmstead", "mill"]) assert.ok(kinds.has(kind), `${kind} stood in a fixture`);
+  const poakoa = (region: World) => buildPlaceManifest(region, 1500).places.find((p) => p.name === "Poakoa")!.hamlet!;
+  assert.deepEqual([poakoa(POAKOA_W).ix, poakoa(POAKOA_W).iy], [35, 19]);
+  assert.equal(poakoa(POAKOA_W).sea, false, "Poakoa inland on the western close-up");
+  assert.equal(poakoa(POAKOA_E).sea, true, "Poakoa by the sea on the eastern one");
 });
