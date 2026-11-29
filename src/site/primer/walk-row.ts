@@ -8,6 +8,10 @@ const press = (doc: Document, className: string, words: string): HTMLButtonEleme
   return button;
 };
 
+export const buildBack = (doc: Document): HTMLButtonElement => press(doc, "walk-back", BACK_A_STEP);
+
+export const buildTail = (doc: Document): HTMLElement => make(doc, "p", "next walk-tail");
+
 export function buildRow(
   doc: Document,
   lesson: string,
@@ -24,7 +28,7 @@ export function buildRow(
     dots.append(dot);
   }
   row.append(
-    ...(first ? [] : [press(doc, "walk-back", BACK_A_STEP)]),
+    ...(first ? [] : [buildBack(doc)]),
     make(doc, "span", "walk-of", headOf(lesson, siblings.indexOf(at) + 1, siblings.length)),
     dots,
     press(doc, "walk-skip", SKIP_THIS_STEP),
