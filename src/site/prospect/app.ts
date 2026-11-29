@@ -23,6 +23,7 @@ import { errorText } from "../shared/error-text.ts";
 import { parseProspectAddress, chartTarget, parseYear, ribbonTarget, viewHash, yearHash } from "./address.ts";
 import { overridesOfLand, oneOf, PLATE_VIEWS, type PlateView } from "../shared/address-grammar.ts";
 import { seedForDate } from "../../world/seed-of-the-day.ts";
+import { HAMLET_DRAWN } from "./note-lines.ts";
 import { bindProspectRoom, showPlate, writeFolio, writeNote, type RoomFurniture } from "./seats.ts";
 import { $ } from "../shared/by-id.ts";
 import { nextObjectUrl } from "../shared/object-url.ts";
@@ -68,6 +69,7 @@ const furniture: RoomFurniture = {
   noteTitle: $("note-title"),
   noteWhere: document.querySelector<HTMLElement>("#note .card-where")!,
   noteProse: $("pp-note"),
+  gloss: document.querySelector<HTMLElement>("#note .era-gloss")!,
   keyHead: $("pp-key-head"),
   key: $("pp-key"),
   era: $("pp-era"),
@@ -78,6 +80,7 @@ const furniture: RoomFurniture = {
 const sheet = bindProspectRoom(furniture);
 
 const addr = parseProspectAddress(location.hash);
+if (addr.hamlet !== null) furniture.noteWhere.textContent = HAMLET_DRAWN;
 const written = await foundAddress(location.hash, pageFounder());
 if (written !== null)
   history.replaceState(null, "", "#" + writtenParams(new URLSearchParams(location.hash.slice(1)), written).toString());
@@ -204,6 +207,7 @@ function draw(year: number | null, writeAddress: boolean): void {
         view: res.view,
       };
       paintView();
+      viewSwitch.style.display = res.hamlet === null ? "" : "none";
       // AFTER `last`, never before it: the press files what `last` names, and painted a beat early it reads the previous plate or none at all.
       paintLay();
       void bootHandOnce();
@@ -225,6 +229,7 @@ yearForm.addEventListener("submit", (e) => {
   draw(year, true);
 });
 
+const viewSwitch = $("pp-view");
 const viewPresses = [...document.querySelectorAll<HTMLButtonElement>("#pp-view [data-view]")];
 
 function paintView(): void {

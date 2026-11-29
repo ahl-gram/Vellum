@@ -3,7 +3,7 @@ import type { Room } from "../shared/room.ts";
 import { bindZoomRoom } from "../shared/zoom-room.ts";
 import { contentsRow } from "../shared/contents-row.ts";
 import { PLATE_W, PLATE_H } from "../../prospect/geometry.ts";
-import { eraLine, plateName, prospectTitle, subLine, whereLine } from "./note-lines.ts";
+import { HAMLET_GLOSS, eraLine, plateName, prospectTitle, subLine, whereLine } from "./note-lines.ts";
 import type { PlateDress, ProspectPlateResult } from "../explorer/prospect-job.ts";
 
 export interface RoomFurniture {
@@ -15,6 +15,7 @@ export interface RoomFurniture {
   readonly noteTitle: HTMLElement;
   readonly noteWhere: HTMLElement;
   readonly noteProse: HTMLElement;
+  readonly gloss: HTMLElement;
   readonly keyHead: HTMLElement;
   readonly key: HTMLElement;
   readonly era: HTMLElement;
@@ -66,4 +67,5 @@ export function writeNote(roomEls: RoomFurniture, res: Facts): void {
   roomEls.key.replaceChildren(...res.key.map((k) => row(k.letter, k.label)));
   roomEls.keyHead.hidden = res.key.length === 0;
   roomEls.era.textContent = eraLine(res);
+  if (res.hamlet !== null) roomEls.gloss.textContent = HAMLET_GLOSS;
 }
