@@ -72,7 +72,7 @@ export const SHEET_LESSONS: readonly Lesson[] = [
         at: AT,
         words: [aria("#zoom-in", "Draw nearer")],
         do: [{ kind: "repeat", css: "#zoom-in", until: DOG_EAR }],
-        then: [aria(DOG_EAR, "lay this survey on the table")],
+        then: [{ ...aria(DOG_EAR, "table"), match: "contains" }],
       },
       {
         id: "explorer-hold",
