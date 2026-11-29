@@ -3,6 +3,7 @@ import type { MapStyle } from "../../render/style.ts";
 import { createRng } from "../../core/rng.ts";
 import { VIEW_X0, VIEW_X1, type ProspectGeometry } from "../geometry.ts";
 import type { ProspectInput } from "../input.ts";
+import { subjectGrain, subjectStream } from "../subject.ts";
 import type { PlateCaption, PlateEra } from "../caption.ts";
 import type { PlateKeyEntry } from "../key.ts";
 import type { Surroundings } from "../surroundings.ts";
@@ -10,6 +11,7 @@ import { createLettering, runBox, type Lettering } from "../letter/letter.ts";
 import { engraver, type Engraver } from "./burin.ts";
 import { LIFT, RISE_BOTTOM, skylineOf, type Box } from "./rise.ts";
 import { picture, type Picture } from "./rise-picture.ts";
+import type { HamletLayout } from "./hamlet.ts";
 import {
   banderole,
   cardinalWords,
@@ -34,6 +36,7 @@ export type PlateParts = {
   readonly key: ReadonlyArray<PlateKeyEntry>;
   readonly surroundings: Surroundings;
   readonly suffix: string;
+  readonly hamlet: HamletLayout | null;
   readonly widthPx?: number;
 };
 
@@ -73,7 +76,7 @@ function fixedFurniture(p: PlateParts, e: Engraver, letters: Lettering, standing
 export function engraveE(style: MapStyle, p: PlateParts): EngravedE {
   const e = engraver(style);
   const letters = createLettering(p.suffix);
-  const fork = (name: string) => createRng(p.g.seed).fork(`prospect:${p.g.index}:e:${name}`);
+  const fork = (name: string) => createRng(p.g.seed).fork(`prospect:${subjectStream(p.g.subject)}:e:${name}`);
   const standing = p.era !== "before-founding";
   const { cartouche, medals, key, margin, tagClear } = fixedFurniture(p, e, letters, standing);
   const avoid = [...cartouche, ...medals, ...key, ...margin].flatMap((i) => i.boxes);
@@ -92,6 +95,7 @@ export function engraveE(style: MapStyle, p: PlateParts): EngravedE {
     },
     { sky: fork("sky"), town: fork("town"), water: fork("water"), rise: fork("rise"), figures: fork("figures") },
     fork("beast"),
+    p.hamlet === null ? null : { layout: p.hamlet, rng: fork("hamlet"), input: p.input },
   );
   const towns = horizonTowns(e, letters, roadTowns, p.key, { ...pic.vignette, avoid });
   const furniture = [
@@ -108,7 +112,7 @@ export function engraveE(style: MapStyle, p: PlateParts): EngravedE {
     label: `The prospect of ${p.input.name}, chart ${p.input.seed}`,
     e,
     letters,
-    grain: (p.g.seed * 31 + p.g.index * 7) % 9973,
+    grain: (p.g.seed * 31 + subjectGrain(p.g.subject)) % 9973,
     picture: pic.nodes,
     furniture,
   });

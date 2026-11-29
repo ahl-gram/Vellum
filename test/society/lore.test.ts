@@ -5,6 +5,9 @@ import {
   AROMATIC_GOODS,
   CAPITAL_NOTES,
   createLoreWriter,
+  HAMLET_INLAND_NOTES,
+  HAMLET_RIVER_NOTES,
+  HAMLET_SEA_NOTES,
   HARBOR_NOTES,
   INLAND_NOTES,
   RIVER_NOTES,
@@ -133,5 +136,25 @@ test("the capital's note is drawn from its own register", () => {
     if (!template.includes("%")) {
       assert.ok(!note.includes(template), `capital reused a harbor line: ${template}`);
     }
+  }
+});
+
+function hamlet(i: number, harbor: boolean, onRiver: boolean): NamedSettlement {
+  return { x: i % 64, y: 1, kind: "hamlet", harbor, onRiver, name: `H${i}` } as unknown as NamedSettlement;
+}
+
+const matchesOne = (note: string, list: ReadonlyArray<string>): boolean =>
+  list.some((t) => new RegExp(`^${t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/%[ac]/g, ".+")}$`).test(note));
+
+test("HM3 a hamlet's note is drawn from the hamlet's own lists by its water, never a town's (Issue #1200)", () => {
+  const writer = createLoreWriter(stubWorld("oromi"), createRng(7).fork("lore"));
+  for (let i = 0; i < 30; i++) {
+    const sea = writer.settlementNote(hamlet(i, true, false));
+    const river = writer.settlementNote(hamlet(i, false, true));
+    const inland = writer.settlementNote(hamlet(i, false, false));
+    assert.ok(matchesOne(sea, HAMLET_SEA_NOTES), `a sea hamlet's note is from its list: ${sea}`);
+    assert.ok(matchesOne(river, HAMLET_RIVER_NOTES), `a river hamlet's note is from its list: ${river}`);
+    assert.ok(matchesOne(inland, HAMLET_INLAND_NOTES), `an inland hamlet's note is from its list: ${inland}`);
+    assert.ok(matchesOne(writer.settlementNote(harbor(i)), HARBOR_NOTES), "a town's harbour still draws its own list");
   }
 });

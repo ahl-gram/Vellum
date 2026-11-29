@@ -60,6 +60,8 @@ test("the epithet register keys on tier, realm, and drawn features", () => {
     [{ kind: "village", onRiver: true }, "a village at the weir"],
     [{ kind: "village", harbor: true }, "a fisher village of the strand"],
     [{ kind: "hamlet" }, "a hamlet of the open fields"],
+    [{ kind: "hamlet", harbor: true }, "a fisher hamlet upon the sea"],
+    [{ kind: "hamlet", onRiver: true }, "a hamlet at the ford"],
     [
       { kind: "town", foreground: bandOf(["temperateForest", FOREGROUND_SAMPLES]) },
       "a market town under the greenwood",
@@ -108,7 +110,7 @@ function crowdedGeometry(): ProspectGeometry {
   const gate: Mass = { form: "tower", x: 120, w: 12, h: 22, base: 228, raise: 0, broken: false };
   return {
     seed: 1,
-    index: 0,
+    subject: { kind: "settlement", index: 0 },
     ground: { base: 232, rise: 0, line: [] },
     ridge: null,
     water: { kind: "river", y0: 238, y1: 276 },
@@ -251,8 +253,8 @@ test("the key panel renders when entries exist and is omitted when empty", () =>
     1300,
   );
   assert.ok(keyed.includes('aria-label="1. The Keep"'), "the panel numbers the keep");
-  const bare = finishedPlateSvg(makeInput({ kind: "hamlet", realmName: null }), STYLES.antique, 1300);
-  assert.ok(!/aria-label="1\. /.test(bare), "a hamlet with nothing to key draws no panel");
+  const bare = finishedPlateSvg(makeInput({ kind: "village", realmName: null }), STYLES.antique, 1300);
+  assert.ok(!/aria-label="1\. /.test(bare), "a village with nothing to key draws no panel");
 });
 
 test("a very long name shrinks its title and its cartouche stays inside the inner frame, while a name that fits keeps the round's full title size", () => {
@@ -310,7 +312,7 @@ const SURROUNDED: Surroundings = {
   realmProclaimed: true,
 };
 
-// Re-pinned 2026-10-06 for E (Issue #754), and the river village's two on 2026-11-10 when its door took the townscape's path (Issue #1314): armless synthetic fixtures only (the arms spend render/layers/heraldry, whose charges carry libm ancestry), so these bytes cannot drift across platforms. A deliberate plate change re-pins these with the cause named in the commit.
+// Re-pinned 2026-10-06 for E (Issue #754), and the river village's two on 2026-11-10 when its door took the townscape's path (Issue #1314), the hamlet's two on 2026-11-29 when it was drawn as a hamlet, the sea and river hamlets' added beside them (Issue #1200): armless synthetic fixtures only (the arms spend render/layers/heraldry, whose charges carry libm ancestry), so these bytes cannot drift across platforms. A deliberate plate change re-pins these with the cause named in the commit.
 const PINNED: ReadonlyArray<{ name: string; year: number; style: "antique" | "ink"; sum: number }> = [
   { name: "harborCapital", year: 1300, style: "antique", sum: 1782288422 },
   { name: "harborCapital", year: 1300, style: "ink", sum: 1277032137 },
@@ -319,8 +321,12 @@ const PINNED: ReadonlyArray<{ name: string; year: number; style: "antique" | "in
   { name: "ruinedTown", year: 1120, style: "ink", sum: 699834108 },
   { name: "riverVillage", year: 1300, style: "antique", sum: 1677082508 },
   { name: "riverVillage", year: 1300, style: "ink", sum: 763815528 },
-  { name: "fieldsHamlet", year: 1300, style: "antique", sum: 1603591529 },
-  { name: "fieldsHamlet", year: 1300, style: "ink", sum: 2085009582 },
+  { name: "fieldsHamlet", year: 1300, style: "antique", sum: 1553998372 },
+  { name: "fieldsHamlet", year: 1300, style: "ink", sum: 4116109862 },
+  { name: "seaHamlet", year: 1300, style: "antique", sum: 1595532950 },
+  { name: "seaHamlet", year: 1300, style: "ink", sum: 2044449017 },
+  { name: "riverHamlet", year: 1300, style: "antique", sum: 784568204 },
+  { name: "riverHamlet", year: 1300, style: "ink", sum: 3574159613 },
   { name: "drownedVillage", year: 1300, style: "antique", sum: 3771020040 },
   { name: "drownedVillage", year: 1300, style: "ink", sum: 2915606114 },
 ];
@@ -334,6 +340,14 @@ test("finished plates are byte-pinned across the eras and the dresses", () => {
     ruinedTown: { input: makeInput({ ruined: true, ruinedYear: 1150 }), surroundings: undefined },
     riverVillage: { input: makeInput({ kind: "village", onRiver: true }), surroundings: undefined },
     fieldsHamlet: { input: makeInput({ kind: "hamlet" }), surroundings: undefined },
+    seaHamlet: {
+      input: makeInput({ kind: "hamlet", harbor: true, subject: { kind: "hamlet", ix: 35, iy: 19 } }),
+      surroundings: undefined,
+    },
+    riverHamlet: {
+      input: makeInput({ kind: "hamlet", onRiver: true, subject: { kind: "hamlet", ix: 24, iy: 35 } }),
+      surroundings: undefined,
+    },
     drownedVillage: {
       input: makeInput({ kind: "village", ruined: true, foreground: bandOf(["marsh", FOREGROUND_SAMPLES]) }),
       surroundings: undefined,

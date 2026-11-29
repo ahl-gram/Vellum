@@ -2,6 +2,7 @@ import type { World } from "../../world/types.ts";
 import { createRng } from "../../core/rng.ts";
 import { r3 } from "../../core/math.ts";
 import type { ProspectInput } from "../input.ts";
+import { settlementIndexOf } from "../subject.ts";
 import { eraFor } from "../caption.ts";
 import type { PlateKeyEntry } from "../key.ts";
 import type { Surroundings } from "../surroundings.ts";
@@ -29,17 +30,18 @@ export function composeBirdseye(
   surroundings: Surroundings,
 ): BirdseyeGeometry {
   const era = eraFor(input, year);
-  const plan = planTown(world, input.index);
+  const index = settlementIndexOf(input.subject, "a bird's-eye");
+  const plan = planTown(world, index);
   const kind = input.kind;
   if (kind === "hamlet")
     throw new RangeError(`a bird's-eye is drawn for a capital, seat, town or village, not ${input.name}`);
-  const s = world.settlements[input.index]!;
+  const s = world.settlements[index]!;
   const w = buildWindow(world, { x: s.x, y: s.y }, input.view);
   const to = projector(world, w);
   const town = townLayer(world, w, plan, kind, era);
   const scatter = scatterIn(
     w,
-    createRng(input.seed).fork(`prospect:${input.index}:c:land`),
+    createRng(input.seed).fork(`prospect:${index}:c:land`),
     town === null ? 0 : plan.radius,
     town?.keepOut ?? [],
   );
@@ -65,7 +67,7 @@ export function composeBirdseye(
         });
   return quantized({
     seed: input.seed,
-    index: input.index,
+    index,
     kind,
     era,
     strips: landStrips(w),
@@ -77,13 +79,7 @@ export function composeBirdseye(
     scatter,
     town,
     harbour: harbourOf(world, w, plan, kind, era),
-    neighbours: neighboursIn(
-      world,
-      w,
-      input.index,
-      year,
-      createRng(input.seed).fork(`prospect:${input.index}:c:neighbours`),
-    ),
+    neighbours: neighboursIn(world, w, index, year, createRng(input.seed).fork(`prospect:${index}:c:neighbours`)),
     seaName: sea === null ? null : { text: sea.toUpperCase(), bands: seaBands(w, seaRise(sea.toUpperCase())) },
     key,
   });

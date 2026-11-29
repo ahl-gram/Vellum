@@ -100,6 +100,41 @@ const CAPITAL_DETAILS = [
   "Petitioners throng its steps on court days.",
 ];
 
+export const HAMLET_SEA_NOTES = [
+  "Its boats are drawn up on the shingle above the tide line.",
+  "Nets hang drying between the cottages and the water.",
+  "Its few hearths smell of %a and the sea.",
+  "When the boats are out, someone always keeps watch from the strand.",
+  "A lantern in the last cottage is the only light on this shore.",
+  "Driftwood is gathered after every storm and stacked against the walls.",
+  "The gulls know when the boats come in before the children do.",
+  "The catch is salted here and carried inland on foot.",
+  "The spring tides come up to the doorsteps.",
+];
+
+export const HAMLET_RIVER_NOTES = [
+  "Stepping stones cross the shallows when the river runs low.",
+  "Washing is beaten on the flat stones below the cottages.",
+  "Eel traps hang from the alders along its bank.",
+  "A punt is kept for anyone who needs the far side.",
+  "The spring flood reaches the byre door most years.",
+  "Osiers cut from the bank are woven into baskets by the fire.",
+  "A heron fishes the reach, and nobody grudges it.",
+  "Its cottages smell of %a and river mist.",
+];
+
+export const HAMLET_INLAND_NOTES = [
+  "A handful of households share one well and one oven.",
+  "Little happens here, which suits its people well.",
+  "Its geese warn of strangers long before its dogs do.",
+  "Its cottages smell of %a and woodsmoke.",
+  "Every hand turns out at harvest, and the children glean after.",
+  "One hedge, older than the realm, divides its two best fields.",
+  "Travellers seldom come this way, and those who do are fed.",
+  "Its sheep know the way home better than its shepherd does.",
+  "The nearest market is a long morning's walk away.",
+];
+
 const REALM_MOODS = [
   "keeps its own counsel",
   "pays its tithes late",
@@ -173,6 +208,8 @@ function settlementNoteFor(kit: NoteKit, s: NamedSettlement): string {
   if (s.kind === "capital") {
     parts.push(freshPick(CAPITAL_NOTES));
     parts.push(fill(freshPick(CAPITAL_DETAILS)));
+  } else if (s.kind === "hamlet") {
+    parts.push(fill(freshPick(s.harbor ? HAMLET_SEA_NOTES : s.onRiver ? HAMLET_RIVER_NOTES : HAMLET_INLAND_NOTES)));
   } else if (s.harbor) {
     parts.push(fill(freshPick(HARBOR_NOTES)));
   } else if (s.onRiver) {

@@ -4,6 +4,7 @@ import { createRng } from "../../core/rng.ts";
 import { clamp } from "../../core/math.ts";
 import { PLATE_H, PLATE_W, VIEW_X0, VIEW_X1 } from "../geometry.ts";
 import type { ProspectInput } from "../input.ts";
+import { settlementIndexOf } from "../subject.ts";
 import type { PlateCaption } from "../caption.ts";
 import type { Surroundings } from "../surroundings.ts";
 import { createLettering, runBox, type Lettering, type RunSpec } from "../letter/letter.ts";
@@ -106,7 +107,8 @@ export function engraveC(style: MapStyle, p: PlateCParts): EngravedC {
   const era = g.era;
   const e = engraver(style);
   const letters = createLettering(p.suffix);
-  const fork = (name: string) => createRng(p.input.seed).fork(`prospect:${p.input.index}:c:${name}`);
+  const index = settlementIndexOf(p.input.subject, "a bird's-eye");
+  const fork = (name: string) => createRng(p.input.seed).fork(`prospect:${index}:c:${name}`);
   const standing = era !== "before-founding";
   const tags = g.key.flatMap((k) =>
     k.x === null || k.y === null
@@ -184,7 +186,7 @@ export function engraveC(style: MapStyle, p: PlateCParts): EngravedC {
     label: `The bird's-eye of ${p.input.name}, chart ${p.input.seed}`,
     e,
     letters,
-    grain: (p.input.seed * 31 + p.input.index * 7) % 9973,
+    grain: (p.input.seed * 31 + index * 7) % 9973,
     picture,
     furniture,
   });

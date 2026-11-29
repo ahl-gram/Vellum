@@ -25,7 +25,7 @@ const LABEL: Record<Rank, string> = {
 };
 
 const MAX_FEATURES = 4;
-const MAX_ENTRIES = 8;
+export const MAX_ENTRIES = 8;
 
 type Draft = {
   readonly label: string;
