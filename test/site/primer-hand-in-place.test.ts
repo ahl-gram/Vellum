@@ -217,7 +217,7 @@ test("PK45 once every press a step opens with is done, its control and a wait af
   );
 });
 
-test("PK46 a Next that moves the hand in place never reaches the room's own outside-click handling: the Explorer's pinned town card stays open across the three card steps, and an ordinary click outside it still closes it (Issue #1258 ruling 5; its pull request's rulings, comment 7258621258)", async () => {
+test("PK46 a Next that moves the hand in place never reaches the room's own outside-click handling: the Explorer's pinned town card stays open across the three card steps, pressed by the mouse or by the keyboard, and an ordinary click outside it still closes it (Issue #1258 ruling 5; its pull request's rulings, comment 7258621258)", async () => {
   const { manifest } = await realWorld();
   const { lc, mount } = await barlessHost({ prospectHref: (idx) => `/prospect/#i=${idx}` });
   lc.buildPlaceOverlay(manifest);
@@ -229,17 +229,22 @@ test("PK46 a Next that moves the hand in place never reaches the room's own outs
     armed.hits[0]!.fire("mouseenter", { clientX: -100, clientY: -100 });
     armed.hits[0]!.fire("click", { detail: 1, clientX: -100, clientY: -100 });
   };
-  const b = roomBooted("explorer-card");
-  await b.run();
-  b.document.addEventListener("click", (e) => lc.onDocClick(e as unknown as MouseEvent));
-  pin();
-  assert.equal(card.hidden, false, "the precondition: the press pins the card");
-  b.document.body.dispatchEvent(new b.Event("click", { bubbles: true, cancelable: true }));
-  assert.equal(card.hidden, true, "the witness: a click outside the card closes it through the same handler");
-  pin();
-  for (const id of ["explorer-view-prospect", "explorer-take-road", "explorer-lay-prospect"]) {
-    press(b, "a.primer-slip-next");
-    assert.equal(title(b), headOfStep(id), `Next moves in place onto ${id}`);
-    assert.equal(card.hidden, false, `the card is still open on ${id}`);
+  for (const detail of [0, 1]) {
+    const b = roomBooted("explorer-card");
+    await b.run();
+    b.document.addEventListener("click", (e) => lc.onDocClick(e as unknown as MouseEvent));
+    const outside = (): void =>
+      void b.document.body.dispatchEvent(new b.Event("click", { bubbles: true, cancelable: true }));
+    if (!card.hidden) outside();
+    pin();
+    assert.equal(card.hidden, false, "the precondition: the press pins the card");
+    outside();
+    assert.equal(card.hidden, true, "the witness: a click outside the card closes it through the same handler");
+    pin();
+    for (const id of ["explorer-view-prospect", "explorer-take-road", "explorer-lay-prospect"]) {
+      press(b, "a.primer-slip-next", { detail });
+      assert.equal(title(b), headOfStep(id), `Next moves in place onto ${id}`);
+      assert.equal(card.hidden, false, `the card is still open on ${id}, pressed with detail ${detail}`);
+    }
   }
 });
