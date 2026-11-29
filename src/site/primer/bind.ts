@@ -135,7 +135,7 @@ export function bindPrimer(doc: Document = document): void {
         buildDone(
           doc,
           done.querySelector(".num")?.textContent.trim() ?? "",
-          done.querySelector(".act")?.textContent.trim() ?? "",
+          done.querySelector(".see")?.textContent.trim() ?? "",
         ),
       );
     }

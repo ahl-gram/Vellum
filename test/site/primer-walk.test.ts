@@ -77,11 +77,11 @@ test("PW6 the row counts the step in the hand's own words, dots its lesson as th
   assert.notEqual(first.querySelector(".walk-skip"), null);
 });
 
-test("PW7 the Done line carries the step's seal and its act (Issue #1392 D5)", () => {
+test("PW7 the Done line carries the step's seal and the sentence it is given (Issue #1392 D5; Issue #1258 ruling 2)", () => {
   const { document } = parseHTML("<!doctype html><html><body></body></html>");
-  const line = buildDone(document, "5", "A new row has come.");
+  const line = buildDone(document, "5", "Some isles swell and others stay small.");
   assert.equal(line.querySelector(".primer-seal")?.textContent, "5");
-  assert.equal(line.textContent, "5Done: A new row has come.");
+  assert.equal(line.textContent, "5Done: Some isles swell and others stay small.");
 });
 
 function held(hash: string) {

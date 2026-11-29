@@ -13,7 +13,7 @@ const room = (id: string, steps: string, more = ""): string =>
   `<section class="room"><div class="room-head"><h2 id="${id}">${id}</h2></div>` +
   `<div class="room-body" id="${id}-steps">${lesson(`${id}-one`, steps)}${more}</div></section>`;
 const step = (id: string, only = ""): string =>
-  `<li class="step" id="${id}"${only === "" ? "" : ` data-only="${only}"`}><span class="num">1</span><p class="act">Press ${id}</p></li>`;
+  `<li class="step" id="${id}"${only === "" ? "" : ` data-only="${only}"`}><span class="num">1</span><p class="act">Press ${id}</p><p class="see">Saw ${id}</p></li>`;
 const pageOf = (chart: string): string =>
   `<div class="primer">${chart}<div class="opening"><p class="lede">l</p><p>was</p></div>${room("a", step("a1") + step("a2", "touch"), '<p class="next"><a href="#b">b</a></p>')}` +
   room("b", step("b1"), lesson("b-two", step("b2"))) +
@@ -262,9 +262,9 @@ test("PB8 the page walks: its first step alone and its lesson marked, the chart 
   assert.equal(document.querySelector("li.now"), null);
 });
 
-test("PB9 a hash naming a sealed step lands past it with a Done line holding its seal and act, at the room's end where nothing is left, and asks the window for its top (Issue #1392 D5, C6, C14)", () => {
+test("PB9 a hash naming a sealed step lands past it with a Done line holding its seal and what it did, at the room's end where nothing is left, and asks the window for its top (Issue #1392 D5, C6, C14; Issue #1258 ruling 2)", () => {
   const got = bound("#a1", "a1");
-  assert.equal(got.document.querySelector(".walk-done")?.textContent, "1Done: Press a1");
+  assert.equal(got.document.querySelector(".walk-done")?.textContent, "1Done: Saw a1");
   assert.equal(got.document.querySelector(".primer")?.classList.contains("room-end"), true);
   assert.deepEqual(got.tops, [[0, 0]]);
 });
@@ -340,7 +340,7 @@ test("PB12 the browser's Back to the page it kept reads the seals again: the ste
   assert.equal(done(), null);
   assert.equal(document.querySelector("#a1")?.classList.contains("sealed"), false, "a first showing reads nothing");
   shown(true);
-  assert.equal(done(), "1Done: Press a1");
+  assert.equal(done(), "1Done: Saw a1");
   assert.equal(document.querySelector(".primer")?.classList.contains("room-end"), true);
   assert.equal(document.querySelector("#a1")?.classList.contains("sealed"), true);
   assert.deepEqual(tops[tops.length - 1], [0, 0]);
