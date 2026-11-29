@@ -91,6 +91,10 @@ export function watchOutcome(doc: Document, step: HandStep, done: () => void): (
   return stop;
 }
 
+export function watchRoad(_doc: Document, _step: HandStep, _pressed: (road: Element) => void): () => void {
+  return () => {};
+}
+
 const matches = (e: Event, watch: UseWatch): boolean => {
   const target = e.target as Element | null;
   if (typeof target?.closest !== "function") return false;

@@ -80,7 +80,7 @@ test("PK5 handSteps places every step once in ladder order, with its lesson, its
   assert.deepEqual(JSON.parse(JSON.stringify(STEPS)), STEPS);
 });
 
-test("PK6 sealWhen: a device step that cannot apply never, a step with nothing to see on arrival, a play step, a commission with no outcome and a step with an act and no outcome on use, any other step on its outcome", () => {
+test("PK6 sealWhen: a device step that cannot apply never, a step with nothing to see on arrival, a play step, a commission with no outcome and a step with an act and no outcome on use, a road step at its road's press, any other step on its outcome", () => {
   const hand = stepOf("explorer-in-hand");
   assert.equal(sealWhen(hand, { touch: false, motion: true }), "never");
   assert.equal(sealWhen(hand, { touch: true, motion: true }), "arrival");
@@ -96,7 +96,7 @@ test("PK6 sealWhen: a device step that cannot apply never, a step with nothing t
     "arrival",
     "a touch step on a touch device with motion off",
   );
-  assert.equal(sealWhen(stepOf("explorer-to-print"), DESK), "arrival");
+  assert.equal(sealWhen(stepOf("explorer-to-print"), DESK), "road");
   for (const id of ["explorer-dice", "explorer-enter", "explorer-theme", "writing-room-commission"])
     assert.equal(sealWhen(stepOf(id), DESK), "use", id);
   for (const id of SLIDER_STEPS) assert.equal(sealWhen(stepOf(id), DESK), "use", id);
@@ -182,11 +182,11 @@ test("PK7 useWatches maps each act to the event a reader's use sends", () => {
   assert.deepEqual(useWatches(stepOf("writing-room-commission")), [{ event: "change", css: "#wr-line" }]);
 });
 
-test("PK20 the Reading Room's steps are used as M3 rules: Play at its press, the pace at 2× or 4×, the ages at a change of its bar, and the read step at the dice, Enter in the seed box or Read; the Journal and the road are sealed on arrival (Issue #1253 pull request 3)", () => {
+test("PK20 the Reading Room's steps are used as M3 rules: Play at its press, the pace at 2× or 4×, the ages at a change of its bar, and the read step at the dice, Enter in the seed box or Read; the Journal on arrival, and the road at its press (Issue #1253 pull request 3; Issue #1258 ruling 1)", () => {
   for (const id of ["reading-room-play", "reading-room-pace", "reading-room-ages", "reading-room-read"])
     assert.equal(sealWhen(stepOf(id), DESK), "use", id);
-  for (const id of ["reading-room-journal", "reading-room-road"])
-    assert.equal(sealWhen(stepOf(id), DESK), "arrival", id);
+  assert.equal(sealWhen(stepOf("reading-room-journal"), DESK), "arrival", "reading-room-journal");
+  assert.equal(sealWhen(stepOf("reading-room-road"), DESK), "road", "reading-room-road");
   assert.deepEqual(useWatches(stepOf("reading-room-play")), [{ event: "click", css: ".rf-play" }]);
   assert.deepEqual(useWatches(stepOf("reading-room-pace")), [
     { event: "click", css: '.rf-pace [data-pace="2"]' },
@@ -200,12 +200,12 @@ test("PK20 the Reading Room's steps are used as M3 rules: Play at its press, the
   ]);
 });
 
-test("PK21 the Print Room's presses are used as ruling E1 has it: the thumbnail step at a thumbnail, the keep step at Print or Download, the impression at Desk and the road at Ribbon; the proof, the style and the binding on their outcome, and the road back on arrival (Issue #1253 pull request 4)", () => {
+test("PK21 the Print Room's presses are used as ruling E1 has it: the thumbnail step at a thumbnail, the keep step at Print or Download, the impression at Desk and the road at Ribbon; the proof, the style and the binding on their outcome, and the road back at its press (Issue #1253 pull request 4; Issue #1258 ruling 1)", () => {
   for (const id of ["print-room-turn", "print-room-keep", "print-room-impression", "print-room-road"])
     assert.equal(sealWhen(stepOf(id), DESK), "use", id);
   for (const id of ["print-room-pull", "print-room-style", "print-room-bind"])
     assert.equal(sealWhen(stepOf(id), DESK), "outcome", id);
-  assert.equal(sealWhen(stepOf("print-room-back"), DESK), "arrival", "print-room-back");
+  assert.equal(sealWhen(stepOf("print-room-back"), DESK), "road", "print-room-back");
   assert.deepEqual(useWatches(stepOf("print-room-turn")), [{ event: "click", css: "#pr-contents .thumb" }]);
   assert.deepEqual(useWatches(stepOf("print-room-keep")), [
     { event: "click", css: "#pr-print" },
@@ -215,39 +215,43 @@ test("PK21 the Print Room's presses are used as ruling E1 has it: the thumbnail 
   assert.deepEqual(useWatches(stepOf("print-room-road")), [{ event: "click", css: '[data-poster="ribbon"]' }]);
 });
 
-test("PK23 the Prospect's steps are used as rulings E1 and P1 A have them: the lay step at its press whatever the table holds; the year step on its outcome; the engraver's note and the road on arrival (Issue #1253 pull request 5)", () => {
+test("PK23 the Prospect's steps are used as rulings E1 and P1 A have them: the lay step at its press whatever the table holds; the year step on its outcome; the engraver's note on arrival, and the road at its press (Issue #1253 pull request 5; Issue #1258 ruling 1)", () => {
   assert.equal(sealWhen(stepOf("prospect-lay"), DESK), "use", "prospect-lay");
   assert.equal(sealWhen(stepOf("prospect-year"), DESK), "outcome", "prospect-year");
-  for (const id of ["prospect-note", "prospect-road"]) assert.equal(sealWhen(stepOf(id), DESK), "arrival", id);
+  assert.equal(sealWhen(stepOf("prospect-note"), DESK), "arrival", "prospect-note");
+  assert.equal(sealWhen(stepOf("prospect-road"), DESK), "road", "prospect-road");
   assert.deepEqual(useWatches(stepOf("prospect-lay")), [{ event: "click", css: "#pp-lay" }]);
 });
 
-test("PK24 the Ribbon's steps are used as rulings E1 and P1 A have them: bound for at a change of its list, whichever town, and the row step at a row's press; Turn about on its outcome; the pill and the road's end on arrival (Issue #1253 pull request 6)", () => {
+test("PK24 the Ribbon's steps are used as rulings E1 and P1 A have them: bound for at a change of its list, whichever town, and the row step at a row's press; Turn about on its outcome; the pill and the road's end at their press (Issue #1253 pull request 6; Issue #1258 ruling 1)", () => {
   for (const id of ["ribbon-bound-for", "ribbon-lean"]) assert.equal(sealWhen(stepOf(id), DESK), "use", id);
   assert.equal(sealWhen(stepOf("ribbon-turn-about"), DESK), "outcome", "ribbon-turn-about");
-  for (const id of ["ribbon-pill", "ribbon-end"]) assert.equal(sealWhen(stepOf(id), DESK), "arrival", id);
+  for (const id of ["ribbon-pill", "ribbon-end"]) assert.equal(sealWhen(stepOf(id), DESK), "road", id);
   assert.deepEqual(useWatches(stepOf("ribbon-bound-for")), [{ event: "change", css: "#rb-to" }]);
   assert.deepEqual(useWatches(stepOf("ribbon-lean")), [{ event: "click", css: "#rb-itinerary .lean" }]);
 });
 
-test("PK25 Today's steps are used as rulings E1 and P1 A, and pull request 7's Q1 and Q2, have them: the sounding at a click on the chart whatever it answers, and Share at its press; the survey notes, Draft dispatch and the road on arrival (Issue #1253 pull request 7)", () => {
+test("PK25 Today's steps are used as rulings E1 and P1 A, and pull request 7's Q1 and Q2, have them: the sounding at a click on the chart whatever it answers, and Share at its press; the survey notes and Draft dispatch on arrival, and the road at its press (Issue #1253 pull request 7; Issue #1258 ruling 1)", () => {
   for (const id of ["seed-of-the-day-sound", "seed-of-the-day-share"])
     assert.equal(sealWhen(stepOf(id), DESK), "use", id);
-  for (const id of ["seed-of-the-day-notes", "seed-of-the-day-dispatch", "seed-of-the-day-to-explorer"])
+  for (const id of ["seed-of-the-day-notes", "seed-of-the-day-dispatch"])
     assert.equal(sealWhen(stepOf(id), DESK), "arrival", id);
+  assert.equal(sealWhen(stepOf("seed-of-the-day-to-explorer"), DESK), "road", "seed-of-the-day-to-explorer");
   assert.deepEqual(useWatches(stepOf("seed-of-the-day-sound")), [{ event: "click", css: "#map svg" }]);
   assert.deepEqual(useWatches(stepOf("seed-of-the-day-share")), [{ event: "click", css: "#share" }]);
 });
 
-test("PK26 the Gallery's steps are sealed on arrival as ruling N2 has it: the open step a road to another room, the read step one with nothing to see (Issue #1253 pull request 8)", () => {
-  for (const id of ["gallery-look", "gallery-open"]) assert.equal(sealWhen(stepOf(id), DESK), "arrival", id);
+test("PK26 the Gallery's read step, one with nothing to see, is sealed on arrival as ruling N2 has it, and its open step, a road to another room, at the press of a plate (Issue #1253 pull request 8; Issue #1258 ruling 1)", () => {
+  assert.equal(sealWhen(stepOf("gallery-look"), DESK), "arrival", "gallery-look");
+  assert.equal(sealWhen(stepOf("gallery-open"), DESK), "road", "gallery-open");
 });
 
-test("PK27 the Portfolio's steps are used as rulings E1 and P1 A, and pull request 9's Q1 and Q2, have them: the turned-up corner, Bring up The Next Sheet and Download The Engraving at their press; the bare table, the road to the Portfolio and the address to copy on arrival (Issue #1253 pull request 9)", () => {
+test("PK27 the Portfolio's steps are used as rulings E1 and P1 A, and pull request 9's Q1 and Q2, have them: the turned-up corner, Bring up The Next Sheet and Download The Engraving at their press; the bare table and the address to copy on arrival, and the road to the Portfolio at its press (Issue #1253 pull request 9; Issue #1258 ruling 1)", () => {
   for (const id of ["explorer-portfolio-turn-down", "explorer-portfolio-next", "explorer-portfolio-download"])
     assert.equal(sealWhen(stepOf(id), DESK), "use", id);
-  for (const id of ["explorer-portfolio-bare", "explorer-portfolio-take", "explorer-portfolio-keep"])
+  for (const id of ["explorer-portfolio-bare", "explorer-portfolio-keep"])
     assert.equal(sealWhen(stepOf(id), DESK), "arrival", id);
+  assert.equal(sealWhen(stepOf("explorer-portfolio-take"), DESK), "road", "explorer-portfolio-take");
   assert.deepEqual(useWatches(stepOf("explorer-portfolio-turn-down")), [
     { event: "click", css: "#map .region-inset .dog-ear" },
   ]);

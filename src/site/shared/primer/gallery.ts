@@ -22,6 +22,7 @@ export const GALLERY: Ladder = {
         },
         {
           id: "gallery-open",
+          leaves: ".grid figure a",
           act: "Press any plate that catches your eye.",
           see: "Its world opens in the Explorer, at its own seed.",
           at: AT,

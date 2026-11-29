@@ -50,6 +50,7 @@ export const READING_ROOM: Ladder = {
         },
         {
           id: "reading-room-road",
+          leaves: ".journal-dock .cr-road",
           act: `On a road leg's row in the Journal, press {${ROAD_TAKE}} once the voyage has reached it.`,
           see: `It asks ${ROAD_ASK} first; then the Wayfarer's Ribbon unrolls that road.`,
           at: AT,
