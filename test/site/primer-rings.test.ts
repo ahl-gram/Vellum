@@ -5,7 +5,7 @@ import { resolve } from "node:path";
 import { RING_LINE, ringsOf } from "../../src/site/shared/primer/hand-geometry.ts";
 import { stepAddress } from "../../src/site/shared/primer/hand-steps.ts";
 import type { Box } from "../../src/site/shared/primer/judge.ts";
-import { booted, rect } from "../../test-support/hand-boot.ts";
+import { booted, placeAt, rect } from "../../test-support/hand-boot.ts";
 import { STEPS, stepOf } from "../../test-support/hand-steps.ts";
 
 const box = (x: number, y: number, w: number, h: number): Box => ({ x, y, w, h });
@@ -51,11 +51,7 @@ test("PK39 bootHand draws a ring for each control a step names with the manicule
     const frames: (() => void)[] = [];
     const step = stepOf(id);
     const b = booted(stepAddress(id, step.at), STEPS, true, { body, frame: (fn) => frames.push(fn) });
-    const at = (css: string, r: DOMRect): void => {
-      const el = b.document.querySelector(css);
-      assert.ok(el !== null, css);
-      el.getBoundingClientRect = () => r;
-    };
+    const at = (css: string, r: DOMRect): void => placeAt(b.document, css, r);
     for (const [css, r] of Object.entries(boxes)) at(css, r);
     await b.run();
     frames.shift()?.();

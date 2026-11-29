@@ -1,3 +1,4 @@
+import assert from "node:assert/strict";
 import { parseHTML } from "linkedom";
 import type { HandStep } from "../src/site/shared/primer/hand-steps.ts";
 import { bootHand, type HandEnv } from "../src/site/shared/primer-hand.ts";
@@ -55,3 +56,9 @@ export function booted(
 
 export const rect = (left: number, top: number, width: number, height: number): DOMRect =>
   ({ left, top, width, height, x: left, y: top, right: left + width, bottom: top + height }) as DOMRect;
+
+export function placeAt(document: Document, css: string, r: DOMRect): void {
+  const el = document.querySelector(css);
+  assert.ok(el !== null, css);
+  el.getBoundingClientRect = () => r;
+}

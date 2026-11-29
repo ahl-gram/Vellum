@@ -7,7 +7,7 @@ import { buildNote, markDone } from "../../src/site/shared/primer/hand-note.ts";
 import { stepAddress } from "../../src/site/shared/primer/hand-steps.ts";
 import { PRIMER_STORE_KEY } from "../../src/site/shared/primer/seals.ts";
 import type { HandEnv } from "../../src/site/shared/primer-hand.ts";
-import { booted, rect } from "../../test-support/hand-boot.ts";
+import { booted, placeAt, rect } from "../../test-support/hand-boot.ts";
 import { HAND_ROOMS, SLIDER_STEPS, STEPS, stepOf } from "../../test-support/hand-steps.ts";
 
 const noteOf = (
@@ -255,11 +255,7 @@ test("PK22 a named control that is greyed does not stand, so the ring holds the 
       body: `<button id="pr-bind">Bind the atlas</button><button id="pr-print" ${grey}>Print</button><button id="pr-download" ${grey}>Download</button>`,
       frame: (fn) => frames.push(fn),
     });
-    const at = (css: string, r: DOMRect): void => {
-      const el = b.document.querySelector(css);
-      assert.ok(el !== null, css);
-      el.getBoundingClientRect = () => r;
-    };
+    const at = (css: string, r: DOMRect): void => placeAt(b.document, css, r);
     at("#pr-bind", rect(900, 360, 120, 35));
     at("#pr-print", rect(900, 650, 60, 35));
     at("#pr-download", rect(970, 650, 80, 35));
