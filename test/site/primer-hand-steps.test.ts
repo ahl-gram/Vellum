@@ -107,11 +107,21 @@ test("PK32 every step the room seals by its outcome names in its sentence each v
       .filter((w) => w !== "")
       .join(" ")} `;
   const swept = STEPS.filter((s) => sealWhen(s, DESK) === "outcome");
+  // Issue #1258 ruling 7: the commission's island count is asked for and not checked, so its sentence says "about forty" and its set is the one value this sweep does not read.
+  const ASKED_NOT_CHECKED = new Set(["explorer-commission #islands"]);
   const valuesOf = (s: HandStep): string[] =>
     s.do.flatMap((a) =>
-      a.kind === "set" ? [a.value] : a.kind === "choose" ? [a.option] : a.kind === "pick" ? [a.text] : [],
+      ASKED_NOT_CHECKED.has(`${s.id} ${a.css}`)
+        ? []
+        : a.kind === "set"
+          ? [a.value]
+          : a.kind === "choose"
+            ? [a.option]
+            : a.kind === "pick"
+              ? [a.text]
+              : [],
     );
-  for (const id of ["explorer-draw", "explorer-climate", "explorer-shape"])
+  for (const id of ["explorer-draw", "explorer-climate", "explorer-shape", "explorer-commission"])
     assert.ok(
       swept.some((s) => s.id === id && valuesOf(s).length > 0),
       `the sweep reads ${id}, which sets, chooses or picks a value`,
