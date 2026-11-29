@@ -7,7 +7,6 @@ import { chartOfLessonsSvg } from "../../src/layouts/chart-of-lessons-svg.ts";
 import { primerPage } from "../../src/site/primer/page.ts";
 import type { ArrivalRoom } from "../../src/site/primer/arrival.ts";
 import { inkChart, lightChart } from "../../src/site/primer/chart-ink.ts";
-import { CHART_TITLE } from "../../src/site/primer/words.ts";
 
 const rooms = primerPage().rooms;
 const arrival: ArrivalRoom[] = rooms.map((r) => ({
@@ -24,7 +23,7 @@ const room = (id: string): ArrivalRoom => {
 const desktop = { touch: false, motion: true };
 
 const chartOf = (): Element => {
-  const html = `<!doctype html><html><body>${chartOfLessonsSvg(chartOfLessons(rooms), CHART_TITLE)}</body></html>`;
+  const html = `<!doctype html><html><body>${chartOfLessonsSvg(chartOfLessons(rooms))}</body></html>`;
   const chart = parseHTML(html).document.querySelector(".col-chart");
   assert.ok(chart, "the chart is in the markup");
   return chart;
