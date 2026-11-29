@@ -259,7 +259,7 @@ test("home's corner hook is the share card's, line for line, broken where the ca
   assert.deepEqual(l17Faults(documentOf(page("/"))), []);
 });
 
-// Reads the built pages only: llms.txt keeps its Source on GitHub line by Alex's ruling (Issue #1503 comment 7248701605), the font licence served beside the faces names its authors' repository, and a link in any other file the site serves passes unseen.
+// Reads the built pages only: llms.txt keeps its Source on GitHub line by Alex's ruling (Issue #1503 comment 7248701605), the font licence served beside the faces names its authors' repository, and a link in any other file the site serves passes unseen, as does a GitHub or README string held in an attribute that is not an anchor's href, which sends no reader anywhere.
 test("no built page sends a reader to GitHub, or names its README, outside the Q & A's answer to how to make a map on your own machine (Alex, 2026-11-28, Issue #1503)", () => {
   const pointers = [...built].flatMap(([route, html]) => {
     const links = [...documentOf(html).querySelectorAll("a[href]")]
