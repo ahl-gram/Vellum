@@ -162,7 +162,8 @@ function hamletAtPoint(
 }
 
 export function hamletAt(world: World, ix: number, iy: number): HamletCandidate | null {
-  return null;
+  if (!Number.isInteger(ix) || !Number.isInteger(iy) || ix < 0 || iy < 0) return null;
+  return hamletAtPoint(world, hamletGround(world), worldNameSet(world), ix, iy);
 }
 
 export function hamletSpotAt(
