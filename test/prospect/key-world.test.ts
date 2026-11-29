@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { buildProspectInput } from "../../src/prospect/input.ts";
-import { composeProspect } from "../../src/prospect/compose.ts";
+import { composeWorldProspect } from "../../src/prospect/plan-skyline.ts";
 import { eraFor } from "../../src/prospect/caption.ts";
 import { plateKey } from "../../src/prospect/key.ts";
 import { plateSurroundings } from "../../src/prospect/surroundings.ts";
@@ -12,10 +12,7 @@ function keyOf(seed: number, index: number, year?: number): string[] {
   const y = year ?? w.title.year;
   const input = buildProspectInput(w, index);
   const era = eraFor(input, y);
-  const g =
-    era === "before-founding"
-      ? composeProspect(input, { era })
-      : composeProspect(era === "ruined" ? input : { ...input, ruined: false });
+  const g = composeWorldProspect(w, input, era);
   return plateKey(g, { input, surroundings: plateSurroundings(w, index, y), era }).map(
     (k) => `${k.letter}. ${k.label}`,
   );
