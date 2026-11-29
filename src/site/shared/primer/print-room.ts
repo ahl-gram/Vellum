@@ -126,6 +126,7 @@ export const PRINT_ROOM: Ladder = {
         },
         {
           id: "print-room-back",
+          leaves: "#pr-explorer",
           act: `Press {Back to ${roomOf("/explorer/")}}.`,
           see: "The Explorer opens on the same world.",
           at: AT,

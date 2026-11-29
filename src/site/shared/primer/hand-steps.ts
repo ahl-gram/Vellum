@@ -27,6 +27,7 @@ export interface HandStep {
   readonly then: readonly Words[] | null;
   readonly only: Only | null;
   readonly kind: "play" | "commission" | null;
+  readonly leaves: string | null;
   readonly lesson: string;
   readonly n: number;
   readonly of: number;
@@ -56,6 +57,7 @@ export function handSteps(ladders: readonly Ladder[]): readonly HandStep[] {
           then: step.then ?? null,
           only: step.only ?? null,
           kind: step.kind ?? null,
+          leaves: step.leaves ?? null,
           lesson: lesson.title,
           n: i + 1,
           of: lesson.steps.length,
@@ -78,6 +80,9 @@ export function stepIdOf(search: string): string | null {
 export const handStepFor = (steps: readonly HandStep[], id: string, route: string): HandStep | null =>
   steps.find((s) => s.id === id && s.route === route) ?? null;
 
+export const roadStep = (steps: readonly HandStep[], id: string): HandStep | null =>
+  steps.find((s) => s.id === id && s.leaves !== null) ?? null;
+
 export function stepAddress(id: string, at: string): string {
   const cut = at.indexOf("#");
   const path = cut === -1 ? at : at.slice(0, cut);
@@ -96,10 +101,11 @@ export function withoutStep(path: string, search: string, hash: string): string 
 
 export const movesInPlace = (from: HandStep, to: HandStep): boolean => to.at === from.at && to.first.length > 0;
 
-export type SealWhen = "never" | "arrival" | "use" | "outcome";
+export type SealWhen = "never" | "arrival" | "use" | "outcome" | "road";
 
 export function sealWhen(step: HandStep, device: Device): SealWhen {
   if (!applies(step.only ?? undefined, device)) return "never";
+  if (step.leaves !== null) return "road";
   if (step.kind === "commission" && step.then !== null) return "outcome";
   if (step.kind !== null || (step.do.length > 0 && step.then === null)) return "use";
   return step.then === null ? "arrival" : "outcome";

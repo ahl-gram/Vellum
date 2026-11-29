@@ -5,7 +5,7 @@ import { movesInPlace, sealWhen, stepAddress } from "../../src/site/shared/prime
 import { headOf } from "../../src/site/shared/primer/hand-words.ts";
 import { LADDERS } from "../../src/site/shared/primer/ladders.ts";
 import { PRIMER_STORE_KEY } from "../../src/site/shared/primer/seals.ts";
-import { booted, placeAt, rect } from "../../test-support/hand-boot.ts";
+import { booted, placeAt, press, rect } from "../../test-support/hand-boot.ts";
 import { barlessHost, realWorld } from "../../test-support/living-chart-hosts.ts";
 import { armShow } from "../../test-support/living-chart-no-bar-card-fixtures.ts";
 import { STEPS, stepOf } from "../../test-support/hand-steps.ts";
@@ -38,12 +38,6 @@ function atlasBooted(id: string, steps: typeof STEPS = STEPS) {
   return { ...b, frames, tick };
 }
 type Booted = ReturnType<typeof booted>;
-const press = (b: Pick<Booted, "document" | "Event">, css: string, init: Record<string, unknown> = {}) => {
-  const e = new b.Event("click", { bubbles: true, cancelable: true });
-  for (const [k, v] of Object.entries(init)) Object.defineProperty(e, k, { value: v });
-  b.document.querySelector(css)?.dispatchEvent(e);
-  return e;
-};
 const title = (b: Pick<Booted, "document">): string | null | undefined =>
   b.document.querySelector(".primer-slip-title")?.textContent;
 const headOfStep = (id: string): string => {
@@ -145,24 +139,24 @@ test("PK43 a Next that moves in place keeps the page: the press is kept from the
     );
     assert.equal(m.fetched(), 1, `${said}: from the steps already fetched`);
   }
-  const arrivals = MOVES.filter(([, to]) => sealWhen(to, { touch: false, motion: false }) === "arrival");
+  const roads = MOVES.filter(([, to]) => sealWhen(to, { touch: false, motion: false }) === "road");
   assert.deepEqual(
-    arrivals.map(([, to]) => to.id),
+    roads.map(([, to]) => to.id),
     ["explorer-view-prospect", "explorer-take-road", "explorer-to-portfolio", "writing-room-explore-it"],
-    "the moves onto a step that seals the moment it mounts",
+    "the moves onto a road step",
   );
-  for (const [from, to] of arrivals) {
+  for (const [from, to] of roads) {
     const m = roomBooted(from.id);
     await m.run();
     const booting = m.replaced.length;
     press(m, "a.primer-slip-next");
     assert.deepEqual(
       m.replaced.slice(booting),
-      [stepAddress(to.id, from.at), from.at],
-      `${to.id}: its key is written, then dropped at once by its own seal`,
+      [stepAddress(to.id, from.at)],
+      `${to.id}: its key is written and stays until its road is pressed`,
     );
-    assert.ok(m.store.held[PRIMER_STORE_KEY]?.includes(to.id), `${to.id}: sealed on mount`);
-    assert.equal(m.document.querySelectorAll(".primer-slip").length, 1, `${to.id}: one note after its seal`);
+    assert.equal(m.store.held[PRIMER_STORE_KEY]?.includes(to.id) ?? false, false, `${to.id}: not sealed on mount`);
+    assert.equal(m.document.querySelectorAll(".primer-slip").length, 1, `${to.id}: one note`);
   }
 });
 

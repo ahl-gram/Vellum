@@ -208,11 +208,11 @@ test("PK37 every step's done note says what it did, its own what-you-will-see se
   }
 });
 
-test("PK14 bootHand drops the key with the hash kept once the step is done, writes the seal, and leaves an address with no key, an unknown key or a key for another room alone", async () => {
-  const done = booted("/explorer/?step=explorer-to-print#seed=42");
+test("PK14 bootHand drops the key with the hash kept once the step is done, writes the seal, and leaves an address with no key, an unknown key or a key for another room's step that no road carries alone", async () => {
+  const done = booted("/prospect/?step=prospect-note#seed=42&i=0");
   await done.run();
-  assert.equal(done.store.held[PRIMER_STORE_KEY], "explorer-to-print");
-  assert.equal(done.replaced.at(-1), "/explorer/#seed=42");
+  assert.equal(done.store.held[PRIMER_STORE_KEY], "prospect-note");
+  assert.equal(done.replaced.at(-1), "/prospect/#seed=42&i=0");
   assert.ok(
     done.document.querySelector("header.chrome > aside.primer-slip") !== null,
     "the note is the head's last child",

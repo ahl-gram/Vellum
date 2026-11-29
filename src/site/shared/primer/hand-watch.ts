@@ -91,6 +91,27 @@ export function watchOutcome(doc: Document, step: HandStep, done: () => void): (
   return stop;
 }
 
+export const apart = (e: MouseEvent): boolean => e.button > 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey;
+
+export function watchRoad(doc: Document, step: HandStep, pressed: (road: Element) => void): () => void {
+  const css = step.leaves;
+  const listener = (e: Event): void => {
+    const m = e as MouseEvent;
+    if (css === null || e.defaultPrevented) return;
+    const target = e.target as Element | null;
+    const road = typeof target?.closest === "function" ? target.closest(css) : null;
+    if (road === null) return;
+    if (road.matches("a[href]") && apart(m)) return;
+    stop();
+    pressed(road);
+  };
+  doc.addEventListener("click", listener);
+  function stop(): void {
+    doc.removeEventListener("click", listener);
+  }
+  return stop;
+}
+
 const matches = (e: Event, watch: UseWatch): boolean => {
   const target = e.target as Element | null;
   if (typeof target?.closest !== "function") return false;

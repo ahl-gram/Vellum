@@ -1,4 +1,5 @@
 // The Chart Table's drawer: binds its elements, its cuttings and its road to the table state src/site/explorer/chart-drawer.ts computes.
+import { roadOut } from "../shared/primer/hand-road.ts";
 import { emitTable, tableHash, type TableItem } from "../shared/table-address.ts";
 import {
   countLine,
@@ -427,7 +428,10 @@ export function bindChartDrawer(drawerEls: ChartDrawerEls, deps: ChartDrawerDeps
   drawerEls.shut.addEventListener("click", () => setOpen(false, true));
   drawerEls.road.addEventListener("click", () => {
     if (items().length === 0) return;
-    window.location.href = `./portfolio/${tableHash(window.location.hash, emitTable(items()))}`;
+    window.location.href = roadOut(
+      drawerEls.road,
+      `./portfolio/${tableHash(window.location.hash, emitTable(items()))}`,
+    );
   });
 
   return { lay, reveal, receiving, restore, state, isFull, holds };

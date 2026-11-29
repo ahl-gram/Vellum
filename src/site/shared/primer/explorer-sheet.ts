@@ -128,6 +128,7 @@ export const SHEET_LESSONS: readonly Lesson[] = [
       },
       {
         id: "explorer-view-prospect",
+        leaves: "#place-card .pc-prospect",
         act: `On the card, press {${PROSPECT_ON_CARD}}.`,
         see: "The Prospect opens: the town engraved side-on, from its own ground.",
         at: AT,
@@ -136,6 +137,7 @@ export const SHEET_LESSONS: readonly Lesson[] = [
       },
       {
         id: "explorer-take-road",
+        leaves: "#place-card .pc-ribbon",
         act: `Or press {${ROAD_ON_CARD}}.`,
         see: "The Wayfarer's Ribbon unrolls the road from the town.",
         at: AT,
@@ -168,6 +170,7 @@ export const SHEET_LESSONS: readonly Lesson[] = [
       },
       {
         id: "explorer-to-print",
+        leaves: "#order-plates",
         act: `Press {${TO_PRINT}} to take this world home.`,
         see: "The Print Room opens with your world on its desk.",
         at: AT,
@@ -175,6 +178,7 @@ export const SHEET_LESSONS: readonly Lesson[] = [
       },
       {
         id: "explorer-to-journal",
+        leaves: "#journal-link",
         act: `Press {${TO_JOURNAL}} to watch it live.`,
         see: "The Reading Room opens on the same world.",
         at: AT,
@@ -208,6 +212,7 @@ export const SHEET_LESSONS: readonly Lesson[] = [
       },
       {
         id: "explorer-to-portfolio",
+        leaves: "#table-road",
         act: `Press {${TO_PORTFOLIO}}.`,
         see: "The Portfolio opens with every sheet you laid, ready to take home.",
         at: LAID,
