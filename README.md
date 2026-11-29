@@ -20,12 +20,13 @@ them unfold, and printing them.
 
 ## Same seed, same world
 
-Every chart is reproducible from the seed printed in its corner: the same seed
-always draws the same world, down to the last coastline. Each stage of a world
-is a pure function of the stage before it, and every random choice comes from
-its own labeled fork of the seed, so adding a stage never reshuffles the
-others. The [Q & A](https://www.vellumworlds.com/faq/) covers how a world is
-built, the styles it is drawn in, and how to reproduce a chart you saved.
+Every chart is reproducible: the same seed and settings always draw the same
+world, down to the last coastline. The seed is printed in the chart's corner.
+Each stage of a world is a pure function of the stage before it, and every
+random choice comes from its own labeled fork of the seed, so adding a stage
+never reshuffles the others. The [Q & A](https://www.vellumworlds.com/faq/)
+covers how a world is built, the styles it is drawn in, and how to reproduce a
+chart you saved.
 
 ## Run it locally
 
