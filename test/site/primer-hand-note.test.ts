@@ -50,6 +50,19 @@ test("PK11 ringBox wraps the standing boxes grown by six pixels, handSpot stands
     ringTargets(stepOf("explorer-dog-ear"), () => true),
     [DOG_EAR],
   );
+  const two: HandStep = {
+    ...prospect,
+    words: [],
+    first: [
+      { kind: "click", css: "#a" },
+      { kind: "click", css: "#b" },
+    ],
+  };
+  assert.deepEqual(
+    ringTargets(two, () => true),
+    ["#a"],
+    "of two standing opening acts, the first",
+  );
 });
 
 test("PK36 a step whose opening act waits for a control rings it once it shows and only then, the turned-up corner on both corner steps, and a wait after another act is never ringed, so the Print Room's ring steps away from its thumbnails while the atlas binds again (Issue #1258 ruling 6)", () => {
