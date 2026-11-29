@@ -208,6 +208,8 @@ function settlementNoteFor(kit: NoteKit, s: NamedSettlement): string {
   if (s.kind === "capital") {
     parts.push(freshPick(CAPITAL_NOTES));
     parts.push(fill(freshPick(CAPITAL_DETAILS)));
+  } else if (s.kind === "hamlet") {
+    parts.push(fill(freshPick(s.harbor ? HAMLET_SEA_NOTES : s.onRiver ? HAMLET_RIVER_NOTES : HAMLET_INLAND_NOTES)));
   } else if (s.harbor) {
     parts.push(fill(freshPick(HARBOR_NOTES)));
   } else if (s.onRiver) {

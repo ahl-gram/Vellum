@@ -109,12 +109,16 @@ export function hamletSiteOf(world: World, c: HamletCandidate, place: HamletPlac
 }
 
 export function landBehind(world: World, s: Site, band: ReadonlyArray<BiomeName>): ReadonlyArray<BiomeName> {
-  return band;
+  const land = band.filter((b) => b !== "ocean" && b !== "beach");
+  if (land.length > 0) return land;
+  const own = biomeAt(world, s.x, s.y);
+  return own === "ocean" || own === "beach" ? ["grassland"] : [own];
 }
 
 export function buildHamletInput(world: World, c: HamletCandidate, place: HamletPlace): ProspectInput {
-  const site = hamletSiteOf(world, c, { ...place, sea: false, river: false });
-  return inputAt(world, site, { kind: "hamlet", ix: place.ix, iy: place.iy }, "hamlet", null);
+  const site = hamletSiteOf(world, c, place);
+  const input = inputAt(world, site, { kind: "hamlet", ix: place.ix, iy: place.iy }, "hamlet", null);
+  return place.sea || place.river ? input : { ...input, foreground: landBehind(world, site, input.foreground) };
 }
 
 function inputAt(
