@@ -8,11 +8,13 @@ import { eraFor, plateCaption, type PlateCaption, type PlateEra } from "./captio
 import { plateKey, type PlateKeyEntry } from "./key.ts";
 import { NO_SURROUNDINGS, plateSurroundings, type Surroundings } from "./surroundings.ts";
 import { engraveE, type EngravedE } from "./dress/compose-e.ts";
+import { composeWorldProspect } from "./plan-skyline.ts";
 
 export type PlateOptions = {
   readonly idSuffix?: string;
   readonly surroundings?: Surroundings;
   readonly widthPx?: number;
+  readonly world?: World;
 };
 
 type Engraving = EngravedE & {
@@ -25,9 +27,11 @@ type Engraving = EngravedE & {
 export function engravePlate(input: ProspectInput, style: MapStyle, year: number, opts: PlateOptions = {}): Engraving {
   const era = eraFor(input, year);
   const g =
-    era === "before-founding"
-      ? composeProspect(input, { era: "before-founding" })
-      : composeProspect(era === "ruined" ? input : { ...input, ruined: false });
+    opts.world !== undefined
+      ? composeWorldProspect(opts.world, input, era)
+      : era === "before-founding"
+        ? composeProspect(input, { era: "before-founding" })
+        : composeProspect(era === "ruined" ? input : { ...input, ruined: false });
   const surroundings = opts.surroundings ?? NO_SURROUNDINGS;
   const caption = plateCaption(input, g, era, year, surroundings.seaName);
   const key = plateKey(g, { input, surroundings, era });
@@ -70,6 +74,7 @@ function engraveProspect(
 export function engravedProspectPlate(world: World, index: number, style: MapStyle, year: number): EngravedProspect {
   return engraveProspect(buildProspectInput(world, index), style, year, {
     surroundings: plateSurroundings(world, index, year),
+    world,
   });
 }
 
@@ -80,6 +85,7 @@ export function finishedPlateSvg(input: ProspectInput, style: MapStyle, year: nu
 export function prospectPlate(world: World, index: number, style: MapStyle, year: number, widthPx?: number): string {
   return finishedPlateSvg(buildProspectInput(world, index), style, year, {
     surroundings: plateSurroundings(world, index, year),
+    world,
     ...(widthPx === undefined ? {} : { widthPx }),
   });
 }
