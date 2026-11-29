@@ -91,7 +91,7 @@ test("PK13 done, the note shows the seal with the step's number beside what the 
     text(note.querySelector(".primer-slip-said span")),
     "The sea fills with isles, and the readout says about how many. A few may touch or sink, so the count is never exact.",
   );
-  assert.equal(note.querySelector(".primer-slip-done") === null, true, "the row carries no word done");
+  assert.equal(/done/i.test(text(note.querySelector(".primer-slip-row"))), false, "the row carries no word done");
   const next = note.querySelector("a.primer-slip-next");
   assert.equal(text(next), "Next, sizes ›");
   assert.equal(next?.className, "primer-slip-next go");
