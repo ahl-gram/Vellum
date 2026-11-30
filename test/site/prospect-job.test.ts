@@ -214,6 +214,7 @@ const PROSPECT: ProspectJob = {
   view: "rise",
 };
 const BIRDSEYE: ProspectJob = { ...PROSPECT, view: "above" };
+const PLAN: ProspectJob = { ...PROSPECT, view: "plan" };
 const ATLAS: AtlasJob = { kind: "atlas", seed: 42, overrides: {}, width: 900, bannerStyle: "ink" };
 const DRAW: DrawJob = {
   kind: "draw",
@@ -286,7 +287,7 @@ const tourFrom = (drawn: DrawResult): TourJob => ({
 test("the worker and the backup copy answer every kind of job alike, byte for byte (Issue #801, Issue #809)", async () => {
   await theWorker();
   const drawn = await runJob(DRAW);
-  for (const job of [PROSPECT, BIRDSEYE, ATLAS, DRAW, REGION, RIBBON, tourFrom(drawn)]) {
+  for (const job of [PROSPECT, BIRDSEYE, PLAN, ATLAS, DRAW, REGION, RIBBON, tourFrom(drawn)]) {
     const { id, answered } = post(job);
     assert.deepEqual(
       await answered,

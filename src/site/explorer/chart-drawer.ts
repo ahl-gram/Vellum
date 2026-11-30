@@ -19,6 +19,7 @@ import type { RenderOptions } from "../../render/map-renderer.ts";
 import type { StyleName } from "../../render/style.ts";
 import type { PlateTarget } from "../../render/place-manifest.ts";
 import type { ProspectJob, RegionJob, RegionResult, ProspectResult } from "./worker-client.ts";
+import type { PlateView } from "../shared/address-grammar.ts";
 
 const sameSheet = (a: TableItem, b: TableItem): boolean => emitTable([a]) === emitTable([b]);
 
@@ -128,10 +129,11 @@ export function sheetsThatLeft(
 const DRESS: Record<string, string> = { antique: "antique", ink: "pen & ink" };
 const dressOf = (style: string): string => DRESS[style] ?? style;
 export const placeholderTitle = (item: TableItem): string => `Chart \u2116 ${item.seed}`;
+const VIEW_NOUN: Readonly<Record<PlateView, string>> = { rise: "a prospect", above: "a bird's-eye", plan: "a plan" };
 export function subOf(item: TableItem): string {
   if (item.kind === "prospect") {
     const dress = dressOf(plateDressFor(item.style));
-    const what = item.view === "above" ? "a bird's-eye" : "a prospect";
+    const what = VIEW_NOUN[item.view];
     return item.year === null ? `${what}, ${dress}` : `${what}, ${dress}, ${item.year}`;
   }
   return `band ${item.rung}, ${dressOf(item.style)}`;

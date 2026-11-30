@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { composeAtlas, prospectPlates, ribbonPlates } from "../../src/atlas/compose.ts";
 import { RIBBON_H, RIBBON_W } from "../../src/itinerary/finished.ts";
 import { birdseyePlate } from "../../src/prospect/birdseye/plate.ts";
+import { planPlate } from "../../src/prospect/plan-view/plate.ts";
 import { prospectPlate } from "../../src/prospect/finished.ts";
 import { renderMap } from "../../src/render/map-renderer.ts";
 import { recipeFromSvg } from "../../src/render/recipe-meta.ts";
@@ -110,7 +111,7 @@ test("#412 the atlas carries the capital's prospect at the present year", () => 
   const world = generateWorld(defaultRecipe(42));
   const atlas = composeAtlas(world);
 
-  assert.equal(atlas.prospects.length, 2);
+  assert.equal(atlas.prospects.length, 3);
   const plate = atlas.prospects[0]!;
   const capital = world.settlements.findIndex((s) => s.kind === "capital");
   assert.ok(capital >= 0, "fixture should have a capital");
@@ -123,7 +124,7 @@ test("#755 the atlas carries the capital from above, after its prospect, at the 
   const world = generateWorld(defaultRecipe(42));
   const atlas = composeAtlas(world);
   const capital = world.settlements.findIndex((s) => s.kind === "capital");
-  assert.equal(atlas.prospects.length, 2);
+  assert.equal(atlas.prospects.length, 3);
   const plate = atlas.prospects[1]!;
   assert.equal(plate.key, "birdseye-capital");
   assert.equal(plate.title, `The Bird's-eye of ${world.settlements[capital]!.name}`);
@@ -154,6 +155,36 @@ test("#755 the capital from above reads the world's own present year", () => {
   assert.notEqual(
     birdseyePlate(early, capital, STYLES.antique, 400, 1500),
     birdseyePlate(world, capital, STYLES.antique, world.title.year, 1500),
+    "year 400 predates the founding, so its plate must differ from the present one",
+  );
+});
+
+test("#1492 the capital in plan is the prospect row's third plate, after the bird's-eye, at the present year", () => {
+  const world = generateWorld(defaultRecipe(42));
+  const capital = world.settlements.findIndex((s) => s.kind === "capital");
+  const row = prospectPlates(world, "antique", 1500);
+  assert.deepEqual(
+    row.map((p) => p.key),
+    ["prospect-capital", "birdseye-capital", "plan-capital"],
+  );
+  assert.equal(row[2]!.title, `The Plan of ${world.settlements[capital]!.name}`);
+  assert.equal(row[2]!.svg, planPlate(world, capital, STYLES.antique, world.title.year, 1500));
+});
+
+test("#1492 the capital in plan wears the banners' dress, at the atlas's width", () => {
+  const world = generateWorld(defaultRecipe(42));
+  const capital = world.settlements.findIndex((s) => s.kind === "capital");
+  assert.equal(prospectPlates(world, "ink", 750)[2]?.svg, planPlate(world, capital, STYLES.ink, world.title.year, 750));
+});
+
+test("#1492 the capital in plan reads the world's own present year", () => {
+  const world = generateWorld(defaultRecipe(42));
+  const capital = world.settlements.findIndex((s) => s.kind === "capital");
+  const early = { ...world, title: { ...world.title, year: 400 } };
+  assert.equal(prospectPlates(early, "antique", 1500)[2]?.svg, planPlate(early, capital, STYLES.antique, 400, 1500));
+  assert.notEqual(
+    planPlate(early, capital, STYLES.antique, 400, 1500),
+    planPlate(world, capital, STYLES.antique, world.title.year, 1500),
     "year 400 predates the founding, so its plate must differ from the present one",
   );
 });
@@ -194,7 +225,7 @@ test("#412 the composer reads the world's own present year, not a fixed one", ()
   const early = { ...world, title: { ...world.title, year: 400 } };
 
   const plates = prospectPlates(early, "antique", 1500);
-  assert.equal(plates.length, 2);
+  assert.equal(plates.length, 3);
   assert.equal(plates[0]!.svg, prospectPlate(early, capital, STYLES.antique, 400, 1500));
   assert.notEqual(
     plates[0]!.svg,
@@ -333,6 +364,6 @@ test("a single-realm world (city-state) still composes a banner and a survey", (
 
   assert.match(atlas.hero.svg, /^<svg/);
   assert.ok(atlas.regions.length >= 1, "the capital environs at least");
-  assert.equal(atlas.prospects.length, 2, "the capital's prospect and the capital from above");
+  assert.equal(atlas.prospects.length, 3, "the capital's prospect, the capital from above and the capital in plan");
   assert.match(atlas.bannersHtml, /Banners of the Realms/);
 });
