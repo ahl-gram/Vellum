@@ -32,10 +32,10 @@ const NAME_DRAWS = 12;
 export const SHORE_REDRAWS = 24;
 
 const SHORE_ENDINGS: Readonly<Record<string, readonly string[]>> = {
-  thalassic: [],
-  norden: [],
-  tsuren: [],
-  oromi: [],
+  thalassic: ["haven", "port", "mar", "cove"],
+  norden: ["vik", "fjord"],
+  tsuren: ["saki"],
+  oromi: ["lua"],
 };
 
 function readsAsShore(name: string, culture: Culture): boolean {
