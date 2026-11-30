@@ -1,0 +1,638 @@
+[
+ {
+  "file": "rise-capital-laukuwelua-antique.svg",
+  "bytes": 224249,
+  "ms": 141
+ },
+ {
+  "file": "bird-capital-laukuwelua-antique.svg",
+  "bytes": 482611,
+  "ms": 133
+ },
+ {
+  "file": "plan-a-capital-laukuwelua-antique.svg",
+  "bytes": 205101,
+  "ms": 217,
+  "houseBytes": 13269,
+  "corner": "top-left",
+  "keyCrowd": 59,
+  "bottomRightCrowd": 125,
+  "seaNamed": false,
+  "era": "standing",
+  "houses": 278
+ },
+ {
+  "file": "plan-b-capital-laukuwelua-antique.svg",
+  "bytes": 239247,
+  "ms": 201,
+  "houseBytes": 13209,
+  "corner": "top-left",
+  "keyCrowd": 59,
+  "bottomRightCrowd": 125,
+  "seaNamed": false,
+  "era": "standing",
+  "houses": 278
+ },
+ {
+  "file": "rise-capital-laukuwelua-ink.svg",
+  "bytes": 224104,
+  "ms": 109
+ },
+ {
+  "file": "bird-capital-laukuwelua-ink.svg",
+  "bytes": 520336,
+  "ms": 135
+ },
+ {
+  "file": "plan-a-capital-laukuwelua-ink.svg",
+  "bytes": 218996,
+  "ms": 216,
+  "houseBytes": 13272,
+  "corner": "top-left",
+  "keyCrowd": 59,
+  "bottomRightCrowd": 125,
+  "seaNamed": false,
+  "era": "standing",
+  "houses": 278
+ },
+ {
+  "file": "plan-b-capital-laukuwelua-ink.svg",
+  "bytes": 232929,
+  "ms": 233,
+  "houseBytes": 13209,
+  "corner": "top-left",
+  "keyCrowd": 59,
+  "bottomRightCrowd": 125,
+  "seaNamed": false,
+  "era": "standing",
+  "houses": 278
+ },
+ {
+  "file": "rise-capital-grurgthohold-antique.svg",
+  "bytes": 226871,
+  "ms": 79
+ },
+ {
+  "file": "bird-capital-grurgthohold-antique.svg",
+  "bytes": 446565,
+  "ms": 87
+ },
+ {
+  "file": "plan-a-capital-grurgthohold-antique.svg",
+  "bytes": 216784,
+  "ms": 182,
+  "houseBytes": 9523,
+  "corner": "bottom-right",
+  "keyCrowd": 2,
+  "bottomRightCrowd": 2,
+  "seaNamed": false,
+  "era": "standing",
+  "houses": 198
+ },
+ {
+  "file": "plan-b-capital-grurgthohold-antique.svg",
+  "bytes": 267436,
+  "ms": 163,
+  "houseBytes": 9463,
+  "corner": "bottom-right",
+  "keyCrowd": 2,
+  "bottomRightCrowd": 2,
+  "seaNamed": false,
+  "era": "standing",
+  "houses": 198
+ },
+ {
+  "file": "rise-capital-grurgthohold-ink.svg",
+  "bytes": 227114,
+  "ms": 70
+ },
+ {
+  "file": "bird-capital-grurgthohold-ink.svg",
+  "bytes": 472433,
+  "ms": 85
+ },
+ {
+  "file": "plan-a-capital-grurgthohold-ink.svg",
+  "bytes": 233832,
+  "ms": 174,
+  "houseBytes": 9526,
+  "corner": "bottom-right",
+  "keyCrowd": 2,
+  "bottomRightCrowd": 2,
+  "seaNamed": false,
+  "era": "standing",
+  "houses": 198
+ },
+ {
+  "file": "plan-b-capital-grurgthohold-ink.svg",
+  "bytes": 266895,
+  "ms": 173,
+  "houseBytes": 9463,
+  "corner": "bottom-right",
+  "keyCrowd": 2,
+  "bottomRightCrowd": 2,
+  "seaNamed": false,
+  "era": "standing",
+  "houses": 198
+ },
+ {
+  "file": "rise-seat-mectlan-antique.svg",
+  "bytes": 189431,
+  "ms": 78
+ },
+ {
+  "file": "bird-seat-mectlan-antique.svg",
+  "bytes": 395660,
+  "ms": 80
+ },
+ {
+  "file": "plan-a-seat-mectlan-antique.svg",
+  "bytes": 203844,
+  "ms": 149,
+  "houseBytes": 11097,
+  "corner": "bottom-right",
+  "keyCrowd": 54,
+  "bottomRightCrowd": 54,
+  "seaNamed": false,
+  "era": "standing",
+  "houses": 232
+ },
+ {
+  "file": "plan-b-seat-mectlan-antique.svg",
+  "bytes": 276338,
+  "ms": 153,
+  "houseBytes": 11037,
+  "corner": "bottom-right",
+  "keyCrowd": 54,
+  "bottomRightCrowd": 54,
+  "seaNamed": false,
+  "era": "standing",
+  "houses": 232
+ },
+ {
+  "file": "rise-seat-mectlan-ink.svg",
+  "bytes": 189973,
+  "ms": 71
+ },
+ {
+  "file": "bird-seat-mectlan-ink.svg",
+  "bytes": 424162,
+  "ms": 83
+ },
+ {
+  "file": "plan-a-seat-mectlan-ink.svg",
+  "bytes": 215326,
+  "ms": 154,
+  "houseBytes": 11100,
+  "corner": "bottom-right",
+  "keyCrowd": 54,
+  "bottomRightCrowd": 54,
+  "seaNamed": false,
+  "era": "standing",
+  "houses": 232
+ },
+ {
+  "file": "plan-b-seat-mectlan-ink.svg",
+  "bytes": 267651,
+  "ms": 158,
+  "houseBytes": 11037,
+  "corner": "bottom-right",
+  "keyCrowd": 54,
+  "bottomRightCrowd": 54,
+  "seaNamed": false,
+  "era": "standing",
+  "houses": 232
+ },
+ {
+  "file": "rise-town-tau-antique.svg",
+  "bytes": 196212,
+  "ms": 28
+ },
+ {
+  "file": "bird-town-tau-antique.svg",
+  "bytes": 331470,
+  "ms": 31
+ },
+ {
+  "file": "plan-a-town-tau-antique.svg",
+  "bytes": 191963,
+  "ms": 78,
+  "houseBytes": 6093,
+  "corner": "top-right",
+  "keyCrowd": 1,
+  "bottomRightCrowd": 48,
+  "seaNamed": true,
+  "era": "standing",
+  "houses": 126
+ },
+ {
+  "file": "plan-b-town-tau-antique.svg",
+  "bytes": 250264,
+  "ms": 80,
+  "houseBytes": 6033,
+  "corner": "top-right",
+  "keyCrowd": 1,
+  "bottomRightCrowd": 48,
+  "seaNamed": true,
+  "era": "standing",
+  "houses": 126
+ },
+ {
+  "file": "rise-town-tau-ink.svg",
+  "bytes": 196555,
+  "ms": 23
+ },
+ {
+  "file": "bird-town-tau-ink.svg",
+  "bytes": 346324,
+  "ms": 29
+ },
+ {
+  "file": "plan-a-town-tau-ink.svg",
+  "bytes": 193988,
+  "ms": 76,
+  "houseBytes": 6096,
+  "corner": "top-right",
+  "keyCrowd": 1,
+  "bottomRightCrowd": 48,
+  "seaNamed": true,
+  "era": "standing",
+  "houses": 126
+ },
+ {
+  "file": "plan-b-town-tau-ink.svg",
+  "bytes": 240518,
+  "ms": 81,
+  "houseBytes": 6033,
+  "corner": "top-right",
+  "keyCrowd": 1,
+  "bottomRightCrowd": 48,
+  "seaNamed": true,
+  "era": "standing",
+  "houses": 126
+ },
+ {
+  "file": "rise-village-lokai-antique.svg",
+  "bytes": 152154,
+  "ms": 5
+ },
+ {
+  "file": "bird-village-lokai-antique.svg",
+  "bytes": 295214,
+  "ms": 9
+ },
+ {
+  "file": "plan-a-village-lokai-antique.svg",
+  "bytes": 135513,
+  "ms": 13,
+  "houseBytes": 1049,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": true,
+  "era": "standing",
+  "houses": 20
+ },
+ {
+  "file": "plan-b-village-lokai-antique.svg",
+  "bytes": 184356,
+  "ms": 14,
+  "houseBytes": 989,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": true,
+  "era": "standing",
+  "houses": 20
+ },
+ {
+  "file": "rise-village-lokai-ink.svg",
+  "bytes": 150945,
+  "ms": 5
+ },
+ {
+  "file": "bird-village-lokai-ink.svg",
+  "bytes": 295133,
+  "ms": 8
+ },
+ {
+  "file": "plan-a-village-lokai-ink.svg",
+  "bytes": 136040,
+  "ms": 13,
+  "houseBytes": 1052,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": true,
+  "era": "standing",
+  "houses": 20
+ },
+ {
+  "file": "plan-b-village-lokai-ink.svg",
+  "bytes": 182400,
+  "ms": 13,
+  "houseBytes": 989,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": true,
+  "era": "standing",
+  "houses": 20
+ },
+ {
+  "file": "rise-village-haireno-antique.svg",
+  "bytes": 141859,
+  "ms": 4
+ },
+ {
+  "file": "bird-village-haireno-antique.svg",
+  "bytes": 181167,
+  "ms": 6
+ },
+ {
+  "file": "plan-a-village-haireno-antique.svg",
+  "bytes": 120180,
+  "ms": 10,
+  "houseBytes": 1010,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": true,
+  "era": "standing",
+  "houses": 19
+ },
+ {
+  "file": "plan-b-village-haireno-antique.svg",
+  "bytes": 163591,
+  "ms": 10,
+  "houseBytes": 950,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": true,
+  "era": "standing",
+  "houses": 19
+ },
+ {
+  "file": "rise-village-haireno-ink.svg",
+  "bytes": 140366,
+  "ms": 4
+ },
+ {
+  "file": "bird-village-haireno-ink.svg",
+  "bytes": 181306,
+  "ms": 6
+ },
+ {
+  "file": "plan-a-village-haireno-ink.svg",
+  "bytes": 119698,
+  "ms": 10,
+  "houseBytes": 1013,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": true,
+  "era": "standing",
+  "houses": 19
+ },
+ {
+  "file": "plan-b-village-haireno-ink.svg",
+  "bytes": 161196,
+  "ms": 10,
+  "houseBytes": 950,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": true,
+  "era": "standing",
+  "houses": 19
+ },
+ {
+  "file": "rise-village-voorea-antique.svg",
+  "bytes": 129665,
+  "ms": 6
+ },
+ {
+  "file": "bird-village-voorea-antique.svg",
+  "bytes": 275961,
+  "ms": 10
+ },
+ {
+  "file": "plan-a-village-voorea-antique.svg",
+  "bytes": 137916,
+  "ms": 26,
+  "houseBytes": 1382,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": false,
+  "era": "standing",
+  "houses": 27
+ },
+ {
+  "file": "plan-b-village-voorea-antique.svg",
+  "bytes": 188939,
+  "ms": 24,
+  "houseBytes": 1322,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": false,
+  "era": "standing",
+  "houses": 27
+ },
+ {
+  "file": "rise-village-voorea-ink.svg",
+  "bytes": 129469,
+  "ms": 5
+ },
+ {
+  "file": "bird-village-voorea-ink.svg",
+  "bytes": 276196,
+  "ms": 9
+ },
+ {
+  "file": "plan-a-village-voorea-ink.svg",
+  "bytes": 139080,
+  "ms": 23,
+  "houseBytes": 1385,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": false,
+  "era": "standing",
+  "houses": 27
+ },
+ {
+  "file": "plan-b-village-voorea-ink.svg",
+  "bytes": 185760,
+  "ms": 22,
+  "houseBytes": 1322,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": false,
+  "era": "standing",
+  "houses": 27
+ },
+ {
+  "file": "rise-ruin-homaitani-antique.svg",
+  "bytes": 110737,
+  "ms": 2
+ },
+ {
+  "file": "bird-ruin-homaitani-antique.svg",
+  "bytes": 198656,
+  "ms": 6
+ },
+ {
+  "file": "plan-a-ruin-homaitani-antique.svg",
+  "bytes": 137478,
+  "ms": 70,
+  "houseBytes": 291,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": false,
+  "era": "ruined",
+  "houses": 4
+ },
+ {
+  "file": "plan-b-ruin-homaitani-antique.svg",
+  "bytes": 203542,
+  "ms": 70,
+  "houseBytes": 231,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": false,
+  "era": "ruined",
+  "houses": 4
+ },
+ {
+  "file": "rise-ruin-homaitani-ink.svg",
+  "bytes": 109792,
+  "ms": 2
+ },
+ {
+  "file": "bird-ruin-homaitani-ink.svg",
+  "bytes": 193765,
+  "ms": 5
+ },
+ {
+  "file": "plan-a-ruin-homaitani-ink.svg",
+  "bytes": 131293,
+  "ms": 62,
+  "houseBytes": 294,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": false,
+  "era": "ruined",
+  "houses": 4
+ },
+ {
+  "file": "plan-b-ruin-homaitani-ink.svg",
+  "bytes": 196114,
+  "ms": 62,
+  "houseBytes": 231,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": false,
+  "era": "ruined",
+  "houses": 4
+ },
+ {
+  "file": "rise-capital-laukuwelua-an400-antique.svg",
+  "bytes": 94987,
+  "ms": 2
+ },
+ {
+  "file": "bird-capital-laukuwelua-an400-antique.svg",
+  "bytes": 219427,
+  "ms": 132
+ },
+ {
+  "file": "plan-a-capital-laukuwelua-an400-antique.svg",
+  "bytes": 152408,
+  "ms": 186,
+  "houseBytes": 0,
+  "corner": null,
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": true,
+  "era": "before-founding",
+  "houses": 0
+ },
+ {
+  "file": "plan-b-capital-laukuwelua-an400-antique.svg",
+  "bytes": 181073,
+  "ms": 184,
+  "houseBytes": 0,
+  "corner": null,
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": true,
+  "era": "before-founding",
+  "houses": 0
+ },
+ {
+  "file": "rise-capital-laukuwelua-an400-ink.svg",
+  "bytes": 93957,
+  "ms": 2
+ },
+ {
+  "file": "bird-capital-laukuwelua-an400-ink.svg",
+  "bytes": 215084,
+  "ms": 126
+ },
+ {
+  "file": "plan-a-capital-laukuwelua-an400-ink.svg",
+  "bytes": 143689,
+  "ms": 181,
+  "houseBytes": 0,
+  "corner": null,
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": true,
+  "era": "before-founding",
+  "houses": 0
+ },
+ {
+  "file": "plan-b-capital-laukuwelua-an400-ink.svg",
+  "bytes": 172354,
+  "ms": 182,
+  "houseBytes": 0,
+  "corner": null,
+  "keyCrowd": 0,
+  "bottomRightCrowd": 0,
+  "seaNamed": true,
+  "era": "before-founding",
+  "houses": 0
+ },
+ {
+  "file": "plan-a-turned-capital-laukuwelua-antique.svg",
+  "bytes": 227728,
+  "ms": 222,
+  "corner": "bottom-left",
+  "keyCrowd": 72,
+  "seaNamed": false
+ },
+ {
+  "file": "plan-a-turned-capital-grurgthohold-antique.svg",
+  "bytes": 231493,
+  "ms": 198,
+  "corner": "bottom-right",
+  "keyCrowd": 2,
+  "seaNamed": false
+ },
+ {
+  "file": "plan-a-turned-town-tau-antique.svg",
+  "bytes": 199172,
+  "ms": 104,
+  "corner": "bottom-right",
+  "keyCrowd": 0,
+  "seaNamed": false
+ }
+]

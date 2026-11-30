@@ -1,0 +1,11 @@
+import { readFileSync, writeFileSync } from "node:fs";
+import { shootAll, type Shot } from "../../../scripts/design/shoot.ts";
+const all: Shot[] = JSON.parse(readFileSync("/Users/ahl/CodeProjects/Vellum/out/1492/sheets/shots-room.json", "utf8"));
+const lay = all.find((s) => s.out.endsWith("table-lay.png"))!;
+const dr = all.find((s) => s.out.endsWith("table-drawer-plan-a.png"))!;
+const names = ["Laukuwelua","Grurgthohold","Mectlan","Tau","Lokai","Haireno","Voorea","Homaitani","Aeleiglade","Gwiehollow","Taumoanui","Gwiewen","Nolotatuhold"];
+const script = dr.script!.replace(/return true; \}\)\(\)$/, `const b = document.querySelector(".cuttings li.prospect .label b"); const out = []; for (const n of ${JSON.stringify(names)}) { b.textContent = "The Plan of " + n; out.push([n, b.scrollWidth > b.clientWidth + 0.5, Math.round(b.clientWidth), Math.round(b.scrollWidth)]); } window.__names = out; return true; })()`);
+const shot = { ...dr, script, probe: "JSON.stringify(window.__names)", out: "/Users/ahl/CodeProjects/Vellum/out/1492/plate-read/.scratch/lab.png" };
+const res = await shootAll([{ ...lay, out: "/Users/ahl/CodeProjects/Vellum/out/1492/plate-read/.scratch/lay.png" }, shot], { site: "/Users/ahl/CodeProjects/Vellum/.claude/worktrees/design-1492/dist" });
+writeFileSync("/Users/ahl/CodeProjects/Vellum/out/1492/plate-read/label-probe.json", res[1]!.probe!);
+console.log(res[1]!.probe);

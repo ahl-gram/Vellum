@@ -1,0 +1,6394 @@
+[
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fbird-capital-grurgthohold-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/bird-capital-grurgthohold-antique.svg",
+   "n": 1673,
+   "spillCount": 185,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.38",
+     "x0": 19.8,
+     "y0": 101.5,
+     "x1": 482.4,
+     "y1": 287.5,
+     "out": 3.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fbird-capital-laukuwelua-an400-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/bird-capital-laukuwelua-an400-antique.svg",
+   "n": 501,
+   "spillCount": 50,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fbird-capital-laukuwelua-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/bird-capital-laukuwelua-antique.svg",
+   "n": 1893,
+   "spillCount": 199,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fbird-ruin-homaitani-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/bird-ruin-homaitani-antique.svg",
+   "n": 354,
+   "spillCount": 17,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 520,
+     "y1": 100,
+     "out": 100
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fbird-seat-mectlan-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/bird-seat-mectlan-antique.svg",
+   "n": 1443,
+   "spillCount": 131,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fbird-town-tau-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/bird-town-tau-antique.svg",
+   "n": 948,
+   "spillCount": 85,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#e3d7b3",
+     "sw": "0.6",
+     "x0": 23,
+     "y0": 92.7,
+     "x1": 497,
+     "y1": 119.5,
+     "out": 7.3
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#e3d7b3",
+     "sw": "0.6",
+     "x0": 23,
+     "y0": 95.8,
+     "x1": 497,
+     "y1": 123.2,
+     "out": 4.2
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#e3d7b3",
+     "sw": "0.6",
+     "x0": 23,
+     "y0": 98.5,
+     "x1": 497,
+     "y1": 127.9,
+     "out": 1.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.38",
+     "x0": 33.1,
+     "y0": 98.7,
+     "x1": 490.8,
+     "y1": 290.8,
+     "out": 1.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fbird-village-haireno-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/bird-village-haireno-antique.svg",
+   "n": 302,
+   "spillCount": 22,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.45",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fbird-village-lokai-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/bird-village-lokai-antique.svg",
+   "n": 841,
+   "spillCount": 103,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fbird-village-voorea-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/bird-village-voorea-antique.svg",
+   "n": 739,
+   "spillCount": 126,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#e3d7b3",
+     "sw": "0.6",
+     "x0": 23,
+     "y0": 95.9,
+     "x1": 497,
+     "y1": 119.5,
+     "out": 4.1
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#e3d7b3",
+     "sw": "0.6",
+     "x0": 23,
+     "y0": 99,
+     "x1": 497,
+     "y1": 122.9,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "#6f9460",
+     "stroke": "#4a3826",
+     "sw": "0.8",
+     "x0": 41.4,
+     "y0": 98.9,
+     "x1": 43.1,
+     "y1": 101.7,
+     "out": 1.1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "#6f9460",
+     "stroke": "#4a3826",
+     "sw": "0.8",
+     "x0": 72.1,
+     "y0": 99,
+     "x1": 73.9,
+     "y1": 101.9,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "#6f9460",
+     "stroke": "#4a3826",
+     "sw": "0.8",
+     "x0": 83.2,
+     "y0": 98.4,
+     "x1": 85.2,
+     "y1": 101.7,
+     "out": 1.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "#6f9460",
+     "stroke": "#4a3826",
+     "sw": "0.8",
+     "x0": 98.1,
+     "y0": 98.6,
+     "x1": 99.9,
+     "y1": 101.4,
+     "out": 1.4
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-capital-grurgthohold-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-capital-grurgthohold-antique.svg",
+   "n": 61,
+   "spillCount": 10,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "#6f9460",
+     "stroke": "#4a3826",
+     "sw": "0.45",
+     "x0": 18.4,
+     "y0": 94.7,
+     "x1": 491.7,
+     "y1": 344,
+     "out": 5.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.5",
+     "x0": 21.6,
+     "y0": 97.4,
+     "x1": 492,
+     "y1": 343.8,
+     "out": 2.6
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 520,
+     "y1": 100,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 350,
+     "x1": 520,
+     "y1": 384,
+     "out": 34
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 23,
+     "y1": 384,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 497,
+     "y0": 0,
+     "x1": 520,
+     "y1": 384,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "2",
+     "x0": 10,
+     "y0": 10,
+     "x1": 510,
+     "y1": 374,
+     "out": 90
+    },
+    {
+     "tag": "rect",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.7",
+     "x0": 14,
+     "y0": 14,
+     "x1": 506,
+     "y1": 370,
+     "out": 86
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-capital-grurgthohold-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-capital-grurgthohold-ink.svg",
+   "n": 105,
+   "spillCount": 10,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.35",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.45",
+     "x0": 18.4,
+     "y0": 94.7,
+     "x1": 491.7,
+     "y1": 344,
+     "out": 5.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.5",
+     "x0": 21.6,
+     "y0": 97.4,
+     "x1": 492,
+     "y1": 343.8,
+     "out": 2.6
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 520,
+     "y1": 100,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 350,
+     "x1": 520,
+     "y1": 384,
+     "out": 34
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 23,
+     "y1": 384,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 497,
+     "y0": 0,
+     "x1": 520,
+     "y1": 384,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "2",
+     "x0": 10,
+     "y0": 10,
+     "x1": 510,
+     "y1": 374,
+     "out": 90
+    },
+    {
+     "tag": "rect",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.7",
+     "x0": 14,
+     "y0": 14,
+     "x1": 506,
+     "y1": 370,
+     "out": 86
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-capital-laukuwelua-an400-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-capital-laukuwelua-an400-antique.svg",
+   "n": 185,
+   "spillCount": 20,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 247.3,
+     "y0": 99,
+     "x1": 259.6,
+     "y1": 104.2,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 247.6,
+     "y0": 99,
+     "x1": 259.4,
+     "y1": 104.2,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 267.9,
+     "y0": 96.2,
+     "x1": 277,
+     "y1": 100.7,
+     "out": 3.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 267.9,
+     "y0": 96.7,
+     "x1": 277,
+     "y1": 100.1,
+     "out": 3.3
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 279,
+     "y0": 95.4,
+     "x1": 290.2,
+     "y1": 99.4,
+     "out": 4.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 279.1,
+     "y0": 96.1,
+     "x1": 290.1,
+     "y1": 99.4,
+     "out": 3.9
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 322,
+     "y0": 95.5,
+     "x1": 334.5,
+     "y1": 100.9,
+     "out": 4.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 322.3,
+     "y0": 95.5,
+     "x1": 334.1,
+     "y1": 100.9,
+     "out": 4.5
+    },
+    {
+     "tag": "path",
+     "fill": "#6f9460",
+     "stroke": "#4a3826",
+     "sw": "0.45",
+     "x0": 94.3,
+     "y0": 94.5,
+     "x1": 343.2,
+     "y1": 346.8,
+     "out": 5.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.5",
+     "x0": 97.1,
+     "y0": 97.5,
+     "x1": 343.4,
+     "y1": 346.6,
+     "out": 2.5
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-capital-laukuwelua-an400-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-capital-laukuwelua-an400-ink.svg",
+   "n": 100,
+   "spillCount": 17,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.35",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 247.6,
+     "y0": 99,
+     "x1": 259.4,
+     "y1": 104.2,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 267.9,
+     "y0": 96.7,
+     "x1": 277,
+     "y1": 100.1,
+     "out": 3.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 279.1,
+     "y0": 96.1,
+     "x1": 290.1,
+     "y1": 99.4,
+     "out": 3.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 322.3,
+     "y0": 95.5,
+     "x1": 334.1,
+     "y1": 100.9,
+     "out": 4.5
+    },
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.45",
+     "x0": 94.3,
+     "y0": 94.5,
+     "x1": 343.2,
+     "y1": 346.8,
+     "out": 5.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.5",
+     "x0": 97.1,
+     "y0": 97.5,
+     "x1": 343.4,
+     "y1": 346.6,
+     "out": 2.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "7.2",
+     "x0": 148.4,
+     "y0": 206.4,
+     "x1": 297.2,
+     "y1": 373.8,
+     "out": 23.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#faf7ef",
+     "sw": "6",
+     "x0": 148.4,
+     "y0": 206.4,
+     "x1": 297.2,
+     "y1": 373.8,
+     "out": 23.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "6",
+     "x0": 148.4,
+     "y0": 206.4,
+     "x1": 297.2,
+     "y1": 373.8,
+     "out": 23.8
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 520,
+     "y1": 100,
+     "out": 100
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-capital-laukuwelua-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-capital-laukuwelua-antique.svg",
+   "n": 148,
+   "spillCount": 20,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 247.3,
+     "y0": 99,
+     "x1": 259.6,
+     "y1": 104.2,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 247.6,
+     "y0": 99,
+     "x1": 259.4,
+     "y1": 104.2,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 267.9,
+     "y0": 96.2,
+     "x1": 277,
+     "y1": 100.7,
+     "out": 3.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 267.9,
+     "y0": 96.7,
+     "x1": 277,
+     "y1": 100.1,
+     "out": 3.3
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 279,
+     "y0": 95.4,
+     "x1": 290.2,
+     "y1": 99.4,
+     "out": 4.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 279.1,
+     "y0": 96.1,
+     "x1": 290.1,
+     "y1": 99.4,
+     "out": 3.9
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 322,
+     "y0": 95.5,
+     "x1": 334.5,
+     "y1": 100.9,
+     "out": 4.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 322.3,
+     "y0": 95.5,
+     "x1": 334.1,
+     "y1": 100.9,
+     "out": 4.5
+    },
+    {
+     "tag": "path",
+     "fill": "#6f9460",
+     "stroke": "#4a3826",
+     "sw": "0.45",
+     "x0": 94.3,
+     "y0": 94.5,
+     "x1": 349.4,
+     "y1": 346.4,
+     "out": 5.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.5",
+     "x0": 97.1,
+     "y0": 97.5,
+     "x1": 349.7,
+     "y1": 345.8,
+     "out": 2.5
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-capital-laukuwelua-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-capital-laukuwelua-ink.svg",
+   "n": 143,
+   "spillCount": 17,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.35",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 247.6,
+     "y0": 99,
+     "x1": 259.4,
+     "y1": 104.2,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 267.9,
+     "y0": 96.7,
+     "x1": 277,
+     "y1": 100.1,
+     "out": 3.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 279.1,
+     "y0": 96.1,
+     "x1": 290.1,
+     "y1": 99.4,
+     "out": 3.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 322.3,
+     "y0": 95.5,
+     "x1": 334.1,
+     "y1": 100.9,
+     "out": 4.5
+    },
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.45",
+     "x0": 94.3,
+     "y0": 94.5,
+     "x1": 349.4,
+     "y1": 346.4,
+     "out": 5.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.5",
+     "x0": 97.1,
+     "y0": 97.5,
+     "x1": 349.7,
+     "y1": 345.8,
+     "out": 2.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "7.2",
+     "x0": 148.4,
+     "y0": 206.4,
+     "x1": 297.2,
+     "y1": 373.8,
+     "out": 23.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#faf7ef",
+     "sw": "6",
+     "x0": 148.4,
+     "y0": 206.4,
+     "x1": 297.2,
+     "y1": 373.8,
+     "out": 23.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "6",
+     "x0": 148.4,
+     "y0": 206.4,
+     "x1": 297.2,
+     "y1": 373.8,
+     "out": 23.8
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 520,
+     "y1": 100,
+     "out": 100
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-ruin-homaitani-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-ruin-homaitani-antique.svg",
+   "n": 172,
+   "spillCount": 45,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 35.7,
+     "y0": 94.5,
+     "x1": 55.9,
+     "y1": 103.8,
+     "out": 5.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 35.7,
+     "y0": 94.5,
+     "x1": 55.8,
+     "y1": 103.8,
+     "out": 5.5
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 122.1,
+     "y0": 95.7,
+     "x1": 137.3,
+     "y1": 107,
+     "out": 4.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 122.2,
+     "y0": 96.2,
+     "x1": 137.1,
+     "y1": 107,
+     "out": 3.8
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 149.9,
+     "y0": 90.1,
+     "x1": 173.3,
+     "y1": 100,
+     "out": 9.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 150.1,
+     "y0": 90.1,
+     "x1": 172.9,
+     "y1": 100,
+     "out": 9.9
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 368.3,
+     "y0": 93.5,
+     "x1": 393.1,
+     "y1": 104.6,
+     "out": 6.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 368.4,
+     "y0": 93.5,
+     "x1": 392.9,
+     "y1": 104.6,
+     "out": 6.5
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 395.8,
+     "y0": 90.3,
+     "x1": 410.5,
+     "y1": 102.3,
+     "out": 9.7
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 395.8,
+     "y0": 90.3,
+     "x1": 410.5,
+     "y1": 102.3,
+     "out": 9.7
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-ruin-homaitani-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-ruin-homaitani-ink.svg",
+   "n": 96,
+   "spillCount": 30,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.35",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 35.7,
+     "y0": 94.5,
+     "x1": 55.8,
+     "y1": 103.8,
+     "out": 5.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 122.2,
+     "y0": 96.2,
+     "x1": 137.1,
+     "y1": 107,
+     "out": 3.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 150.1,
+     "y0": 90.1,
+     "x1": 172.9,
+     "y1": 100,
+     "out": 9.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 368.4,
+     "y0": 93.5,
+     "x1": 392.9,
+     "y1": 104.6,
+     "out": 6.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 395.8,
+     "y0": 90.3,
+     "x1": 410.5,
+     "y1": 102.3,
+     "out": 9.7
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 403.6,
+     "y0": 92.8,
+     "x1": 426.7,
+     "y1": 101.4,
+     "out": 7.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 429,
+     "y0": 91.6,
+     "x1": 450.5,
+     "y1": 103.6,
+     "out": 8.4
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 448.6,
+     "y0": 90.9,
+     "x1": 468.6,
+     "y1": 102.6,
+     "out": 9.1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 12.3,
+     "y0": 111.4,
+     "x1": 28.5,
+     "y1": 122.3,
+     "out": 10.7
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 14.7,
+     "y0": 153.2,
+     "x1": 32.6,
+     "y1": 162.5,
+     "out": 8.3
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-seat-mectlan-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-seat-mectlan-antique.svg",
+   "n": 209,
+   "spillCount": 38,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 10.4,
+     "y0": -24.6,
+     "x1": 509.6,
+     "y1": 474.6,
+     "out": 124.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 10.4,
+     "y0": -24.6,
+     "x1": 509.6,
+     "y1": 474.6,
+     "out": 124.6
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 124.3,
+     "y0": 96.3,
+     "x1": 137.3,
+     "y1": 100.7,
+     "out": 3.7
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 124.5,
+     "y0": 96.3,
+     "x1": 137,
+     "y1": 100.7,
+     "out": 3.7
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 146.9,
+     "y0": 93.9,
+     "x1": 159.5,
+     "y1": 100.2,
+     "out": 6.1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 147.1,
+     "y0": 93.9,
+     "x1": 159.3,
+     "y1": 100.2,
+     "out": 6.1
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 187.2,
+     "y0": 95.1,
+     "x1": 199.8,
+     "y1": 101,
+     "out": 4.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 187.4,
+     "y0": 95.1,
+     "x1": 199.5,
+     "y1": 101,
+     "out": 4.9
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 209.6,
+     "y0": 97,
+     "x1": 220.7,
+     "y1": 102.6,
+     "out": 3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 209.7,
+     "y0": 97,
+     "x1": 220.5,
+     "y1": 102.6,
+     "out": 3
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 237.9,
+     "y0": 96.9,
+     "x1": 247.3,
+     "y1": 102.9,
+     "out": 3.1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 238.3,
+     "y0": 96.9,
+     "x1": 246.9,
+     "y1": 102.9,
+     "out": 3.1
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-seat-mectlan-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-seat-mectlan-ink.svg",
+   "n": 168,
+   "spillCount": 23,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 10.4,
+     "y0": -24.6,
+     "x1": 509.6,
+     "y1": 474.6,
+     "out": 124.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.35",
+     "x0": 10.4,
+     "y0": -24.6,
+     "x1": 509.6,
+     "y1": 474.6,
+     "out": 124.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 124.5,
+     "y0": 96.3,
+     "x1": 137,
+     "y1": 100.7,
+     "out": 3.7
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 147.1,
+     "y0": 93.9,
+     "x1": 159.3,
+     "y1": 100.2,
+     "out": 6.1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 187.4,
+     "y0": 95.1,
+     "x1": 199.5,
+     "y1": 101,
+     "out": 4.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 209.7,
+     "y0": 97,
+     "x1": 220.5,
+     "y1": 102.6,
+     "out": 3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 238.3,
+     "y0": 96.9,
+     "x1": 246.9,
+     "y1": 102.9,
+     "out": 3.1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 253.8,
+     "y0": 97.3,
+     "x1": 266.7,
+     "y1": 101.2,
+     "out": 2.7
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 266.6,
+     "y0": 94.5,
+     "x1": 277.4,
+     "y1": 100,
+     "out": 5.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 281.1,
+     "y0": 99,
+     "x1": 291.2,
+     "y1": 103.5,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 289,
+     "y0": 97.8,
+     "x1": 299.5,
+     "y1": 102.2,
+     "out": 2.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 352.3,
+     "y0": 94.8,
+     "x1": 360.9,
+     "y1": 99.7,
+     "out": 5.2
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-town-tau-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-town-tau-antique.svg",
+   "n": 230,
+   "spillCount": 30,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 7.7,
+     "y0": -27.3,
+     "x1": 512.3,
+     "y1": 477.3,
+     "out": 127.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 7.7,
+     "y0": -27.3,
+     "x1": 512.3,
+     "y1": 477.3,
+     "out": 127.3
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 55,
+     "y0": 97.7,
+     "x1": 68.8,
+     "y1": 105.5,
+     "out": 2.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 55.1,
+     "y0": 97.7,
+     "x1": 68.7,
+     "y1": 105.5,
+     "out": 2.3
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 69.2,
+     "y0": 93.3,
+     "x1": 84.8,
+     "y1": 100.4,
+     "out": 6.7
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 69.3,
+     "y0": 93.6,
+     "x1": 84.6,
+     "y1": 100.4,
+     "out": 6.4
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 79.8,
+     "y0": 97.4,
+     "x1": 91.2,
+     "y1": 102.5,
+     "out": 2.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 79.8,
+     "y0": 97.6,
+     "x1": 91.2,
+     "y1": 102.4,
+     "out": 2.4
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 108.7,
+     "y0": 95.7,
+     "x1": 124.2,
+     "y1": 102.4,
+     "out": 4.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 108.7,
+     "y0": 95.7,
+     "x1": 124.2,
+     "y1": 102.2,
+     "out": 4.3
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 223.6,
+     "y0": 94.8,
+     "x1": 236.7,
+     "y1": 102.7,
+     "out": 5.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 223.7,
+     "y0": 94.8,
+     "x1": 236.6,
+     "y1": 102.7,
+     "out": 5.2
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-town-tau-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-town-tau-ink.svg",
+   "n": 156,
+   "spillCount": 22,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 7.7,
+     "y0": -27.3,
+     "x1": 512.3,
+     "y1": 477.3,
+     "out": 127.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.35",
+     "x0": 7.7,
+     "y0": -27.3,
+     "x1": 512.3,
+     "y1": 477.3,
+     "out": 127.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 55.1,
+     "y0": 97.7,
+     "x1": 68.7,
+     "y1": 105.5,
+     "out": 2.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 69.3,
+     "y0": 93.6,
+     "x1": 84.6,
+     "y1": 100.4,
+     "out": 6.4
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 79.8,
+     "y0": 97.6,
+     "x1": 91.2,
+     "y1": 102.4,
+     "out": 2.4
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 108.7,
+     "y0": 95.7,
+     "x1": 124.2,
+     "y1": 102.2,
+     "out": 4.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 223.7,
+     "y0": 94.8,
+     "x1": 236.6,
+     "y1": 102.7,
+     "out": 5.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 239.7,
+     "y0": 93.4,
+     "x1": 251.1,
+     "y1": 100.1,
+     "out": 6.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 19.5,
+     "y0": 217.8,
+     "x1": 33.9,
+     "y1": 223.4,
+     "out": 3.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 184.4,
+     "y0": 346.6,
+     "x1": 194.1,
+     "y1": 353.8,
+     "out": 3.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 442.8,
+     "y0": 342.7,
+     "x1": 457.3,
+     "y1": 351.5,
+     "out": 1.5
+    },
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.45",
+     "x0": 18.1,
+     "y0": 188.5,
+     "x1": 479.2,
+     "y1": 354.7,
+     "out": 4.9
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-village-haireno-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-village-haireno-antique.svg",
+   "n": 43,
+   "spillCount": 13,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 42.2,
+     "y0": 186.8,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 181.7,
+     "y0": 227.5,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 487.1,
+     "y0": 323.4,
+     "x1": 502.4,
+     "y1": 333.4,
+     "out": 5.4
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 487.2,
+     "y0": 323.4,
+     "x1": 502.2,
+     "y1": 333.4,
+     "out": 5.2
+    },
+    {
+     "tag": "path",
+     "fill": "#f2e8cf",
+     "stroke": "none",
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "12.7",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#c6d6d0",
+     "sw": "11.5",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 520,
+     "y1": 100,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 350,
+     "x1": 520,
+     "y1": 384,
+     "out": 34
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 23,
+     "y1": 384,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 497,
+     "y0": 0,
+     "x1": 520,
+     "y1": 384,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "2",
+     "x0": 10,
+     "y0": 10,
+     "x1": 510,
+     "y1": 374,
+     "out": 90
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-village-haireno-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-village-haireno-ink.svg",
+   "n": 34,
+   "spillCount": 13,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 42.2,
+     "y0": 186.8,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.35",
+     "x0": 181.7,
+     "y0": 227.5,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 487.2,
+     "y0": 323.4,
+     "x1": 502.2,
+     "y1": 333.4,
+     "out": 5.2
+    },
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "none",
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "12.7",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#faf7ef",
+     "sw": "11.5",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "11.5",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 520,
+     "y1": 100,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 350,
+     "x1": 520,
+     "y1": 384,
+     "out": 34
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 23,
+     "y1": 384,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 497,
+     "y0": 0,
+     "x1": 520,
+     "y1": 384,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "2",
+     "x0": 10,
+     "y0": 10,
+     "x1": 510,
+     "y1": 374,
+     "out": 90
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-village-lokai-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-village-lokai-antique.svg",
+   "n": 55,
+   "spillCount": 21,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 360.7,
+     "y0": 97.2,
+     "x1": 377,
+     "y1": 106.2,
+     "out": 2.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 360.7,
+     "y0": 97.2,
+     "x1": 376.9,
+     "y1": 106.2,
+     "out": 2.8
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 410.7,
+     "y0": 90.5,
+     "x1": 429.9,
+     "y1": 100.1,
+     "out": 9.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 410.9,
+     "y0": 90.5,
+     "x1": 429.7,
+     "y1": 100.1,
+     "out": 9.5
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 421.9,
+     "y0": 97.5,
+     "x1": 439.9,
+     "y1": 104.9,
+     "out": 2.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 422.2,
+     "y0": 97.5,
+     "x1": 439.7,
+     "y1": 104.9,
+     "out": 2.5
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 438.8,
+     "y0": 96.1,
+     "x1": 461.1,
+     "y1": 106.1,
+     "out": 3.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 438.8,
+     "y0": 96.1,
+     "x1": 461.1,
+     "y1": 106.1,
+     "out": 3.9
+    },
+    {
+     "tag": "path",
+     "fill": "#6f9460",
+     "stroke": "#4a3826",
+     "sw": "0.45",
+     "x0": 271.2,
+     "y0": 95.1,
+     "x1": 500.5,
+     "y1": 344,
+     "out": 4.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.5",
+     "x0": 277.4,
+     "y0": 100.2,
+     "x1": 501.3,
+     "y1": 343,
+     "out": 4.3
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-village-lokai-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-village-lokai-ink.svg",
+   "n": 40,
+   "spillCount": 17,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.35",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 360.7,
+     "y0": 97.2,
+     "x1": 376.9,
+     "y1": 106.2,
+     "out": 2.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 410.9,
+     "y0": 90.5,
+     "x1": 429.7,
+     "y1": 100.1,
+     "out": 9.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 422.2,
+     "y0": 97.5,
+     "x1": 439.7,
+     "y1": 104.9,
+     "out": 2.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 438.8,
+     "y0": 96.1,
+     "x1": 461.1,
+     "y1": 106.1,
+     "out": 3.9
+    },
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.45",
+     "x0": 271.2,
+     "y0": 95.1,
+     "x1": 500.5,
+     "y1": 344,
+     "out": 4.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.5",
+     "x0": 277.4,
+     "y0": 100.2,
+     "x1": 501.3,
+     "y1": 343,
+     "out": 4.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "5",
+     "x0": -63.3,
+     "y0": -529.3,
+     "x1": 367.8,
+     "y1": 2739.4,
+     "out": 2389.4
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#faf7ef",
+     "sw": "3.2",
+     "x0": -63.3,
+     "y0": -529.3,
+     "x1": 367.8,
+     "y1": 2739.4,
+     "out": 2389.4
+    },
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "none",
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 520,
+     "y1": 100,
+     "out": 100
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-village-voorea-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-village-voorea-antique.svg",
+   "n": 83,
+   "spillCount": 27,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.35",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 26.6,
+     "y0": 90.5,
+     "x1": 45.1,
+     "y1": 99.2,
+     "out": 9.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 26.7,
+     "y0": 90.5,
+     "x1": 45.1,
+     "y1": 99.2,
+     "out": 9.5
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 478.4,
+     "y0": 97.8,
+     "x1": 500.3,
+     "y1": 107.3,
+     "out": 3.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 478.6,
+     "y0": 97.8,
+     "x1": 500.2,
+     "y1": 107.3,
+     "out": 3.2
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 483,
+     "y0": 128.2,
+     "x1": 497.9,
+     "y1": 137.4,
+     "out": 0.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 483,
+     "y0": 128.4,
+     "x1": 497.9,
+     "y1": 137.4,
+     "out": 0.9
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 8.1,
+     "y0": 153.9,
+     "x1": 30.4,
+     "y1": 163.3,
+     "out": 14.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 8.2,
+     "y0": 153.9,
+     "x1": 30.3,
+     "y1": 163.3,
+     "out": 14.8
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 15.7,
+     "y0": 206.7,
+     "x1": 35,
+     "y1": 218.8,
+     "out": 7.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 15.8,
+     "y0": 206.7,
+     "x1": 34.9,
+     "y1": 218.8,
+     "out": 7.2
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-a-village-voorea-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-village-voorea-ink.svg",
+   "n": 54,
+   "spillCount": 19,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.35",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 26.7,
+     "y0": 90.5,
+     "x1": 45.1,
+     "y1": 99.2,
+     "out": 9.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 478.6,
+     "y0": 97.8,
+     "x1": 500.2,
+     "y1": 107.3,
+     "out": 3.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 483,
+     "y0": 128.4,
+     "x1": 497.9,
+     "y1": 137.4,
+     "out": 0.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 8.2,
+     "y0": 153.9,
+     "x1": 30.3,
+     "y1": 163.3,
+     "out": 14.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 15.8,
+     "y0": 206.7,
+     "x1": 34.9,
+     "y1": 218.8,
+     "out": 7.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 17.1,
+     "y0": 288.3,
+     "x1": 35.3,
+     "y1": 299.3,
+     "out": 5.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 11.6,
+     "y0": 308.8,
+     "x1": 26.3,
+     "y1": 316.4,
+     "out": 11.4
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 8.2,
+     "y0": 326.2,
+     "x1": 29.5,
+     "y1": 335.9,
+     "out": 14.8
+    },
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.45",
+     "x0": 57.5,
+     "y0": 92.9,
+     "x1": 495,
+     "y1": 342.4,
+     "out": 7.1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.5",
+     "x0": 64.3,
+     "y0": 97,
+     "x1": 495.7,
+     "y1": 342.2,
+     "out": 3
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-capital-grurgthohold-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-capital-grurgthohold-antique.svg",
+   "n": 107,
+   "spillCount": 10,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 22.8,
+     "y0": 99.8,
+     "x1": 496.7,
+     "y1": 352.1,
+     "out": 2.1
+    },
+    {
+     "tag": "path",
+     "fill": "#6f9460",
+     "stroke": "#4a3826",
+     "sw": "0.45",
+     "x0": 18.4,
+     "y0": 94.7,
+     "x1": 491.7,
+     "y1": 344,
+     "out": 5.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.5",
+     "x0": 21.6,
+     "y0": 97.4,
+     "x1": 492,
+     "y1": 343.8,
+     "out": 2.6
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 520,
+     "y1": 100,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 350,
+     "x1": 520,
+     "y1": 384,
+     "out": 34
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 23,
+     "y1": 384,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 497,
+     "y0": 0,
+     "x1": 520,
+     "y1": 384,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "2",
+     "x0": 10,
+     "y0": 10,
+     "x1": 510,
+     "y1": 374,
+     "out": 90
+    },
+    {
+     "tag": "rect",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.7",
+     "x0": 14,
+     "y0": 14,
+     "x1": 506,
+     "y1": 370,
+     "out": 86
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-capital-grurgthohold-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-capital-grurgthohold-ink.svg",
+   "n": 105,
+   "spillCount": 10,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.4",
+     "x0": 22.8,
+     "y0": 99.8,
+     "x1": 496.7,
+     "y1": 352.1,
+     "out": 2.1
+    },
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.45",
+     "x0": 18.4,
+     "y0": 94.7,
+     "x1": 491.7,
+     "y1": 344,
+     "out": 5.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.5",
+     "x0": 21.6,
+     "y0": 97.4,
+     "x1": 492,
+     "y1": 343.8,
+     "out": 2.6
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 520,
+     "y1": 100,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 350,
+     "x1": 520,
+     "y1": 384,
+     "out": 34
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 23,
+     "y1": 384,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 497,
+     "y0": 0,
+     "x1": 520,
+     "y1": 384,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "2",
+     "x0": 10,
+     "y0": 10,
+     "x1": 510,
+     "y1": 374,
+     "out": 90
+    },
+    {
+     "tag": "rect",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.7",
+     "x0": 14,
+     "y0": 14,
+     "x1": 506,
+     "y1": 370,
+     "out": 86
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-capital-laukuwelua-an400-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-capital-laukuwelua-an400-antique.svg",
+   "n": 185,
+   "spillCount": 20,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 24.8,
+     "y0": 100.3,
+     "x1": 496.6,
+     "y1": 351.2,
+     "out": 1.2
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 247.3,
+     "y0": 99,
+     "x1": 259.6,
+     "y1": 104.2,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 247.6,
+     "y0": 99,
+     "x1": 259.4,
+     "y1": 104.2,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 267.9,
+     "y0": 96.2,
+     "x1": 277,
+     "y1": 100.7,
+     "out": 3.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 267.9,
+     "y0": 96.7,
+     "x1": 277,
+     "y1": 100.1,
+     "out": 3.3
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 279,
+     "y0": 95.4,
+     "x1": 290.2,
+     "y1": 99.4,
+     "out": 4.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 279.1,
+     "y0": 96.1,
+     "x1": 290.1,
+     "y1": 99.4,
+     "out": 3.9
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 322,
+     "y0": 95.5,
+     "x1": 334.5,
+     "y1": 100.9,
+     "out": 4.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 322.3,
+     "y0": 95.5,
+     "x1": 334.1,
+     "y1": 100.9,
+     "out": 4.5
+    },
+    {
+     "tag": "path",
+     "fill": "#6f9460",
+     "stroke": "#4a3826",
+     "sw": "0.45",
+     "x0": 94.3,
+     "y0": 94.5,
+     "x1": 343.2,
+     "y1": 346.8,
+     "out": 5.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.5",
+     "x0": 97.1,
+     "y0": 97.5,
+     "x1": 343.4,
+     "y1": 346.6,
+     "out": 2.5
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-capital-laukuwelua-an400-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-capital-laukuwelua-an400-ink.svg",
+   "n": 100,
+   "spillCount": 17,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.4",
+     "x0": 24.8,
+     "y0": 100.3,
+     "x1": 496.6,
+     "y1": 351.2,
+     "out": 1.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 247.6,
+     "y0": 99,
+     "x1": 259.4,
+     "y1": 104.2,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 267.9,
+     "y0": 96.7,
+     "x1": 277,
+     "y1": 100.1,
+     "out": 3.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 279.1,
+     "y0": 96.1,
+     "x1": 290.1,
+     "y1": 99.4,
+     "out": 3.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 322.3,
+     "y0": 95.5,
+     "x1": 334.1,
+     "y1": 100.9,
+     "out": 4.5
+    },
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.45",
+     "x0": 94.3,
+     "y0": 94.5,
+     "x1": 343.2,
+     "y1": 346.8,
+     "out": 5.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.5",
+     "x0": 97.1,
+     "y0": 97.5,
+     "x1": 343.4,
+     "y1": 346.6,
+     "out": 2.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "7.2",
+     "x0": 148.4,
+     "y0": 206.4,
+     "x1": 297.2,
+     "y1": 373.8,
+     "out": 23.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#faf7ef",
+     "sw": "6",
+     "x0": 148.4,
+     "y0": 206.4,
+     "x1": 297.2,
+     "y1": 373.8,
+     "out": 23.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "6",
+     "x0": 148.4,
+     "y0": 206.4,
+     "x1": 297.2,
+     "y1": 373.8,
+     "out": 23.8
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 520,
+     "y1": 100,
+     "out": 100
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-capital-laukuwelua-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-capital-laukuwelua-antique.svg",
+   "n": 198,
+   "spillCount": 20,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 24.8,
+     "y0": 100.3,
+     "x1": 496.6,
+     "y1": 351.2,
+     "out": 1.2
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 247.3,
+     "y0": 99,
+     "x1": 259.6,
+     "y1": 104.2,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 247.6,
+     "y0": 99,
+     "x1": 259.4,
+     "y1": 104.2,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 267.9,
+     "y0": 96.2,
+     "x1": 277,
+     "y1": 100.7,
+     "out": 3.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 267.9,
+     "y0": 96.7,
+     "x1": 277,
+     "y1": 100.1,
+     "out": 3.3
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 279,
+     "y0": 95.4,
+     "x1": 290.2,
+     "y1": 99.4,
+     "out": 4.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 279.1,
+     "y0": 96.1,
+     "x1": 290.1,
+     "y1": 99.4,
+     "out": 3.9
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 322,
+     "y0": 95.5,
+     "x1": 334.5,
+     "y1": 100.9,
+     "out": 4.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 322.3,
+     "y0": 95.5,
+     "x1": 334.1,
+     "y1": 100.9,
+     "out": 4.5
+    },
+    {
+     "tag": "path",
+     "fill": "#6f9460",
+     "stroke": "#4a3826",
+     "sw": "0.45",
+     "x0": 94.3,
+     "y0": 94.5,
+     "x1": 349.4,
+     "y1": 346.4,
+     "out": 5.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.5",
+     "x0": 97.1,
+     "y0": 97.5,
+     "x1": 349.7,
+     "y1": 345.8,
+     "out": 2.5
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-capital-laukuwelua-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-capital-laukuwelua-ink.svg",
+   "n": 145,
+   "spillCount": 17,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 12.4,
+     "y0": -22.6,
+     "x1": 507.6,
+     "y1": 472.6,
+     "out": 122.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.4",
+     "x0": 24.8,
+     "y0": 100.3,
+     "x1": 496.6,
+     "y1": 351.2,
+     "out": 1.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 247.6,
+     "y0": 99,
+     "x1": 259.4,
+     "y1": 104.2,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 267.9,
+     "y0": 96.7,
+     "x1": 277,
+     "y1": 100.1,
+     "out": 3.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 279.1,
+     "y0": 96.1,
+     "x1": 290.1,
+     "y1": 99.4,
+     "out": 3.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 322.3,
+     "y0": 95.5,
+     "x1": 334.1,
+     "y1": 100.9,
+     "out": 4.5
+    },
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.45",
+     "x0": 94.3,
+     "y0": 94.5,
+     "x1": 349.4,
+     "y1": 346.4,
+     "out": 5.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.5",
+     "x0": 97.1,
+     "y0": 97.5,
+     "x1": 349.7,
+     "y1": 345.8,
+     "out": 2.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "7.2",
+     "x0": 148.4,
+     "y0": 206.4,
+     "x1": 297.2,
+     "y1": 373.8,
+     "out": 23.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#faf7ef",
+     "sw": "6",
+     "x0": 148.4,
+     "y0": 206.4,
+     "x1": 297.2,
+     "y1": 373.8,
+     "out": 23.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "6",
+     "x0": 148.4,
+     "y0": 206.4,
+     "x1": 297.2,
+     "y1": 373.8,
+     "out": 23.8
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 520,
+     "y1": 100,
+     "out": 100
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-ruin-homaitani-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-ruin-homaitani-antique.svg",
+   "n": 173,
+   "spillCount": 45,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 24.1,
+     "y0": 101.8,
+     "x1": 496.9,
+     "y1": 350.8,
+     "out": 0.8
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 35.7,
+     "y0": 94.5,
+     "x1": 55.9,
+     "y1": 103.8,
+     "out": 5.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 35.7,
+     "y0": 94.5,
+     "x1": 55.8,
+     "y1": 103.8,
+     "out": 5.5
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 122.1,
+     "y0": 95.7,
+     "x1": 137.3,
+     "y1": 107,
+     "out": 4.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 122.2,
+     "y0": 96.2,
+     "x1": 137.1,
+     "y1": 107,
+     "out": 3.8
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 149.9,
+     "y0": 90.1,
+     "x1": 173.3,
+     "y1": 100,
+     "out": 9.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 150.1,
+     "y0": 90.1,
+     "x1": 172.9,
+     "y1": 100,
+     "out": 9.9
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 368.3,
+     "y0": 93.5,
+     "x1": 393.1,
+     "y1": 104.6,
+     "out": 6.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 368.4,
+     "y0": 93.5,
+     "x1": 392.9,
+     "y1": 104.6,
+     "out": 6.5
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 395.8,
+     "y0": 90.3,
+     "x1": 410.5,
+     "y1": 102.3,
+     "out": 9.7
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 395.8,
+     "y0": 90.3,
+     "x1": 410.5,
+     "y1": 102.3,
+     "out": 9.7
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-ruin-homaitani-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-ruin-homaitani-ink.svg",
+   "n": 96,
+   "spillCount": 30,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.4",
+     "x0": 24.1,
+     "y0": 101.8,
+     "x1": 496.9,
+     "y1": 350.8,
+     "out": 0.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 35.7,
+     "y0": 94.5,
+     "x1": 55.8,
+     "y1": 103.8,
+     "out": 5.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 122.2,
+     "y0": 96.2,
+     "x1": 137.1,
+     "y1": 107,
+     "out": 3.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 150.1,
+     "y0": 90.1,
+     "x1": 172.9,
+     "y1": 100,
+     "out": 9.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 368.4,
+     "y0": 93.5,
+     "x1": 392.9,
+     "y1": 104.6,
+     "out": 6.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 395.8,
+     "y0": 90.3,
+     "x1": 410.5,
+     "y1": 102.3,
+     "out": 9.7
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 403.6,
+     "y0": 92.8,
+     "x1": 426.7,
+     "y1": 101.4,
+     "out": 7.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 429,
+     "y0": 91.6,
+     "x1": 450.5,
+     "y1": 103.6,
+     "out": 8.4
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 448.6,
+     "y0": 90.9,
+     "x1": 468.6,
+     "y1": 102.6,
+     "out": 9.1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 12.3,
+     "y0": 111.4,
+     "x1": 28.5,
+     "y1": 122.3,
+     "out": 10.7
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 14.7,
+     "y0": 153.2,
+     "x1": 32.6,
+     "y1": 162.5,
+     "out": 8.3
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-seat-mectlan-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-seat-mectlan-antique.svg",
+   "n": 255,
+   "spillCount": 38,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 10.4,
+     "y0": -24.6,
+     "x1": 509.6,
+     "y1": 474.6,
+     "out": 124.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 22.8,
+     "y0": 100,
+     "x1": 497.3,
+     "y1": 351.3,
+     "out": 1.3
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 124.3,
+     "y0": 96.3,
+     "x1": 137.3,
+     "y1": 100.7,
+     "out": 3.7
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 124.5,
+     "y0": 96.3,
+     "x1": 137,
+     "y1": 100.7,
+     "out": 3.7
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 146.9,
+     "y0": 93.9,
+     "x1": 159.5,
+     "y1": 100.2,
+     "out": 6.1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 147.1,
+     "y0": 93.9,
+     "x1": 159.3,
+     "y1": 100.2,
+     "out": 6.1
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 187.2,
+     "y0": 95.1,
+     "x1": 199.8,
+     "y1": 101,
+     "out": 4.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 187.4,
+     "y0": 95.1,
+     "x1": 199.5,
+     "y1": 101,
+     "out": 4.9
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 209.6,
+     "y0": 97,
+     "x1": 220.7,
+     "y1": 102.6,
+     "out": 3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 209.7,
+     "y0": 97,
+     "x1": 220.5,
+     "y1": 102.6,
+     "out": 3
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 237.9,
+     "y0": 96.9,
+     "x1": 247.3,
+     "y1": 102.9,
+     "out": 3.1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 238.3,
+     "y0": 96.9,
+     "x1": 246.9,
+     "y1": 102.9,
+     "out": 3.1
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-seat-mectlan-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-seat-mectlan-ink.svg",
+   "n": 168,
+   "spillCount": 23,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 10.4,
+     "y0": -24.6,
+     "x1": 509.6,
+     "y1": 474.6,
+     "out": 124.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.4",
+     "x0": 22.8,
+     "y0": 100,
+     "x1": 497.3,
+     "y1": 351.3,
+     "out": 1.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 124.5,
+     "y0": 96.3,
+     "x1": 137,
+     "y1": 100.7,
+     "out": 3.7
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 147.1,
+     "y0": 93.9,
+     "x1": 159.3,
+     "y1": 100.2,
+     "out": 6.1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 187.4,
+     "y0": 95.1,
+     "x1": 199.5,
+     "y1": 101,
+     "out": 4.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 209.7,
+     "y0": 97,
+     "x1": 220.5,
+     "y1": 102.6,
+     "out": 3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 238.3,
+     "y0": 96.9,
+     "x1": 246.9,
+     "y1": 102.9,
+     "out": 3.1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 253.8,
+     "y0": 97.3,
+     "x1": 266.7,
+     "y1": 101.2,
+     "out": 2.7
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 266.6,
+     "y0": 94.5,
+     "x1": 277.4,
+     "y1": 100,
+     "out": 5.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 281.1,
+     "y0": 99,
+     "x1": 291.2,
+     "y1": 103.5,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 289,
+     "y0": 97.8,
+     "x1": 299.5,
+     "y1": 102.2,
+     "out": 2.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 352.3,
+     "y0": 94.8,
+     "x1": 360.9,
+     "y1": 99.7,
+     "out": 5.2
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-town-tau-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-town-tau-antique.svg",
+   "n": 252,
+   "spillCount": 30,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 7.7,
+     "y0": -27.3,
+     "x1": 512.3,
+     "y1": 477.3,
+     "out": 127.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 23.3,
+     "y0": 100.7,
+     "x1": 496.4,
+     "y1": 350.8,
+     "out": 0.8
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 55,
+     "y0": 97.7,
+     "x1": 68.8,
+     "y1": 105.5,
+     "out": 2.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 55.1,
+     "y0": 97.7,
+     "x1": 68.7,
+     "y1": 105.5,
+     "out": 2.3
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 69.2,
+     "y0": 93.3,
+     "x1": 84.8,
+     "y1": 100.4,
+     "out": 6.7
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 69.3,
+     "y0": 93.6,
+     "x1": 84.6,
+     "y1": 100.4,
+     "out": 6.4
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 79.8,
+     "y0": 97.4,
+     "x1": 91.2,
+     "y1": 102.5,
+     "out": 2.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 79.8,
+     "y0": 97.6,
+     "x1": 91.2,
+     "y1": 102.4,
+     "out": 2.4
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 108.7,
+     "y0": 95.7,
+     "x1": 124.2,
+     "y1": 102.4,
+     "out": 4.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 108.7,
+     "y0": 95.7,
+     "x1": 124.2,
+     "y1": 102.2,
+     "out": 4.3
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 223.6,
+     "y0": 94.8,
+     "x1": 236.7,
+     "y1": 102.7,
+     "out": 5.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 223.7,
+     "y0": 94.8,
+     "x1": 236.6,
+     "y1": 102.7,
+     "out": 5.2
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-town-tau-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-town-tau-ink.svg",
+   "n": 157,
+   "spillCount": 22,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 7.7,
+     "y0": -27.3,
+     "x1": 512.3,
+     "y1": 477.3,
+     "out": 127.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.4",
+     "x0": 23.3,
+     "y0": 100.7,
+     "x1": 496.4,
+     "y1": 350.8,
+     "out": 0.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 55.1,
+     "y0": 97.7,
+     "x1": 68.7,
+     "y1": 105.5,
+     "out": 2.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 69.3,
+     "y0": 93.6,
+     "x1": 84.6,
+     "y1": 100.4,
+     "out": 6.4
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 79.8,
+     "y0": 97.6,
+     "x1": 91.2,
+     "y1": 102.4,
+     "out": 2.4
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 108.7,
+     "y0": 95.7,
+     "x1": 124.2,
+     "y1": 102.2,
+     "out": 4.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 223.7,
+     "y0": 94.8,
+     "x1": 236.6,
+     "y1": 102.7,
+     "out": 5.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 239.7,
+     "y0": 93.4,
+     "x1": 251.1,
+     "y1": 100.1,
+     "out": 6.6
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 19.5,
+     "y0": 217.8,
+     "x1": 33.9,
+     "y1": 223.4,
+     "out": 3.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 184.4,
+     "y0": 346.6,
+     "x1": 194.1,
+     "y1": 353.8,
+     "out": 3.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 442.8,
+     "y0": 342.7,
+     "x1": 457.3,
+     "y1": 351.5,
+     "out": 1.5
+    },
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.45",
+     "x0": 18.1,
+     "y0": 188.5,
+     "x1": 479.2,
+     "y1": 354.7,
+     "out": 4.9
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-village-haireno-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-village-haireno-antique.svg",
+   "n": 45,
+   "spillCount": 13,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 42.2,
+     "y0": 186.8,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 56,
+     "y0": 188.9,
+     "x1": 495.9,
+     "y1": 351,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 487.1,
+     "y0": 323.4,
+     "x1": 502.4,
+     "y1": 333.4,
+     "out": 5.4
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 487.2,
+     "y0": 323.4,
+     "x1": 502.2,
+     "y1": 333.4,
+     "out": 5.2
+    },
+    {
+     "tag": "path",
+     "fill": "#f2e8cf",
+     "stroke": "none",
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "12.7",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#c6d6d0",
+     "sw": "11.5",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 520,
+     "y1": 100,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 350,
+     "x1": 520,
+     "y1": 384,
+     "out": 34
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 23,
+     "y1": 384,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#f2e8cf",
+     "stroke": null,
+     "sw": null,
+     "x0": 497,
+     "y0": 0,
+     "x1": 520,
+     "y1": 384,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "2",
+     "x0": 10,
+     "y0": 10,
+     "x1": 510,
+     "y1": 374,
+     "out": 90
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-village-haireno-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-village-haireno-ink.svg",
+   "n": 34,
+   "spillCount": 13,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 42.2,
+     "y0": 186.8,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.4",
+     "x0": 56,
+     "y0": 188.9,
+     "x1": 495.9,
+     "y1": 351,
+     "out": 1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 487.2,
+     "y0": 323.4,
+     "x1": 502.2,
+     "y1": 333.4,
+     "out": 5.2
+    },
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "none",
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "12.7",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#faf7ef",
+     "sw": "11.5",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "11.5",
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 520,
+     "y1": 100,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 350,
+     "x1": 520,
+     "y1": 384,
+     "out": 34
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 23,
+     "y1": 384,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 497,
+     "y0": 0,
+     "x1": 520,
+     "y1": 384,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "2",
+     "x0": 10,
+     "y0": 10,
+     "x1": 510,
+     "y1": 374,
+     "out": 90
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-village-lokai-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-village-lokai-antique.svg",
+   "n": 57,
+   "spillCount": 21,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 46,
+     "y0": 101.1,
+     "x1": 496.4,
+     "y1": 351.1,
+     "out": 1.1
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 360.7,
+     "y0": 97.2,
+     "x1": 377,
+     "y1": 106.2,
+     "out": 2.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 360.7,
+     "y0": 97.2,
+     "x1": 376.9,
+     "y1": 106.2,
+     "out": 2.8
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 410.7,
+     "y0": 90.5,
+     "x1": 429.9,
+     "y1": 100.1,
+     "out": 9.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 410.9,
+     "y0": 90.5,
+     "x1": 429.7,
+     "y1": 100.1,
+     "out": 9.5
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 421.9,
+     "y0": 97.5,
+     "x1": 439.9,
+     "y1": 104.9,
+     "out": 2.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 422.2,
+     "y0": 97.5,
+     "x1": 439.7,
+     "y1": 104.9,
+     "out": 2.5
+    },
+    {
+     "tag": "path",
+     "fill": "#b9c98f",
+     "stroke": "none",
+     "sw": null,
+     "x0": 438.8,
+     "y0": 96.1,
+     "x1": 461.1,
+     "y1": 106.1,
+     "out": 3.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 438.8,
+     "y0": 96.1,
+     "x1": 461.1,
+     "y1": 106.1,
+     "out": 3.9
+    },
+    {
+     "tag": "path",
+     "fill": "#6f9460",
+     "stroke": "#4a3826",
+     "sw": "0.45",
+     "x0": 271.2,
+     "y0": 95.1,
+     "x1": 500.5,
+     "y1": 344,
+     "out": 4.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.5",
+     "x0": 277.4,
+     "y0": 100.2,
+     "x1": 501.3,
+     "y1": 343,
+     "out": 4.3
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-village-lokai-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-village-lokai-ink.svg",
+   "n": 40,
+   "spillCount": 17,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.4",
+     "x0": 46,
+     "y0": 101.1,
+     "x1": 496.4,
+     "y1": 351.1,
+     "out": 1.1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 360.7,
+     "y0": 97.2,
+     "x1": 376.9,
+     "y1": 106.2,
+     "out": 2.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 410.9,
+     "y0": 90.5,
+     "x1": 429.7,
+     "y1": 100.1,
+     "out": 9.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 422.2,
+     "y0": 97.5,
+     "x1": 439.7,
+     "y1": 104.9,
+     "out": 2.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 438.8,
+     "y0": 96.1,
+     "x1": 461.1,
+     "y1": 106.1,
+     "out": 3.9
+    },
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.45",
+     "x0": 271.2,
+     "y0": 95.1,
+     "x1": 500.5,
+     "y1": 344,
+     "out": 4.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.5",
+     "x0": 277.4,
+     "y0": 100.2,
+     "x1": 501.3,
+     "y1": 343,
+     "out": 4.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "5",
+     "x0": -63.3,
+     "y0": -529.3,
+     "x1": 367.8,
+     "y1": 2739.4,
+     "out": 2389.4
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#faf7ef",
+     "sw": "3.2",
+     "x0": -63.3,
+     "y0": -529.3,
+     "x1": 367.8,
+     "y1": 2739.4,
+     "out": 2389.4
+    },
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "none",
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 0,
+     "y1": 0,
+     "out": 100
+    },
+    {
+     "tag": "rect",
+     "fill": "#faf7ef",
+     "stroke": null,
+     "sw": null,
+     "x0": 0,
+     "y0": 0,
+     "x1": 520,
+     "y1": 100,
+     "out": 100
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-village-voorea-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-village-voorea-antique.svg",
+   "n": 86,
+   "spillCount": 27,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "#4a3826",
+     "sw": "0.9",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.4",
+     "x0": 23.9,
+     "y0": 101,
+     "x1": 496.5,
+     "y1": 350.9,
+     "out": 0.9
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 26.6,
+     "y0": 90.5,
+     "x1": 45.1,
+     "y1": 99.2,
+     "out": 9.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 26.7,
+     "y0": 90.5,
+     "x1": 45.1,
+     "y1": 99.2,
+     "out": 9.5
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 478.4,
+     "y0": 97.8,
+     "x1": 500.3,
+     "y1": 107.3,
+     "out": 3.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 478.6,
+     "y0": 97.8,
+     "x1": 500.2,
+     "y1": 107.3,
+     "out": 3.2
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 483,
+     "y0": 128.2,
+     "x1": 497.9,
+     "y1": 137.4,
+     "out": 0.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 483,
+     "y0": 128.4,
+     "x1": 497.9,
+     "y1": 137.4,
+     "out": 0.9
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 8.1,
+     "y0": 153.9,
+     "x1": 30.4,
+     "y1": 163.3,
+     "out": 14.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 8.2,
+     "y0": 153.9,
+     "x1": 30.3,
+     "y1": 163.3,
+     "out": 14.8
+    },
+    {
+     "tag": "path",
+     "fill": "#e3d7b3",
+     "stroke": "none",
+     "sw": null,
+     "x0": 15.7,
+     "y0": 206.7,
+     "x1": 35,
+     "y1": 218.8,
+     "out": 7.3
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#4a3826",
+     "sw": "0.3",
+     "x0": 15.8,
+     "y0": 206.7,
+     "x1": 34.9,
+     "y1": 218.8,
+     "out": 7.2
+    }
+   ]
+  }
+ },
+ {
+  "f": "http://127.0.0.1:50101/plate-read/probe4.html?f=stills%2Fplan-b-village-voorea-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-village-voorea-ink.svg",
+   "n": 54,
+   "spillCount": 19,
+   "spill": [
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.9",
+     "x0": 1.8,
+     "y0": -33.2,
+     "x1": 518.2,
+     "y1": 483.2,
+     "out": 133.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.4",
+     "x0": 23.9,
+     "y0": 101,
+     "x1": 496.5,
+     "y1": 350.9,
+     "out": 0.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 26.7,
+     "y0": 90.5,
+     "x1": 45.1,
+     "y1": 99.2,
+     "out": 9.5
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 478.6,
+     "y0": 97.8,
+     "x1": 500.2,
+     "y1": 107.3,
+     "out": 3.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 483,
+     "y0": 128.4,
+     "x1": 497.9,
+     "y1": 137.4,
+     "out": 0.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 8.2,
+     "y0": 153.9,
+     "x1": 30.3,
+     "y1": 163.3,
+     "out": 14.8
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 15.8,
+     "y0": 206.7,
+     "x1": 34.9,
+     "y1": 218.8,
+     "out": 7.2
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 17.1,
+     "y0": 288.3,
+     "x1": 35.3,
+     "y1": 299.3,
+     "out": 5.9
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 11.6,
+     "y0": 308.8,
+     "x1": 26.3,
+     "y1": 316.4,
+     "out": 11.4
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.3",
+     "x0": 8.2,
+     "y0": 326.2,
+     "x1": 29.5,
+     "y1": 335.9,
+     "out": 14.8
+    },
+    {
+     "tag": "path",
+     "fill": "#faf7ef",
+     "stroke": "#241c10",
+     "sw": "0.45",
+     "x0": 57.5,
+     "y0": 92.9,
+     "x1": 495,
+     "y1": 342.4,
+     "out": 7.1
+    },
+    {
+     "tag": "path",
+     "fill": "none",
+     "stroke": "#241c10",
+     "sw": "0.5",
+     "x0": 64.3,
+     "y0": 97,
+     "x1": 495.7,
+     "y1": 342.2,
+     "out": 3
+    }
+   ]
+  }
+ }
+]

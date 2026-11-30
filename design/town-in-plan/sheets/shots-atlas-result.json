@@ -1,0 +1,38 @@
+[
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/atlas-control-prospect-row.png",
+  "url": "http://127.0.0.1:65408/out/1492/atlas/today/index.html",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 7300,
+   "clientWidth": 1280
+  },
+  "probe": "1280",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/atlas-plan-a-prospect-row.png",
+  "url": "http://127.0.0.1:65408/out/1492/atlas/plan-a/index.html",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 7300,
+   "clientWidth": 1280
+  },
+  "probe": "1280",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/atlas-plan-b-prospect-row.png",
+  "url": "http://127.0.0.1:65408/out/1492/atlas/plan-b/index.html",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 7300,
+   "clientWidth": 1280
+  },
+  "probe": "1280",
+  "http4xx": [],
+  "consoleErrors": []
+ }
+]

@@ -1,0 +1,133 @@
+[
+ {
+  "url": "/out/1492/plate-read/small-antique.html",
+  "width": 700,
+  "height": 1100,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/plate-read/stills/small-antique-1x.png",
+  "waitMs": 1200,
+  "clip": {
+   "x": 0,
+   "y": 0,
+   "width": 700,
+   "height": 1100
+  }
+ },
+ {
+  "url": "/out/1492/plate-read/small-antique.html",
+  "width": 700,
+  "height": 1100,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/plate-read/stills/small-antique-3x.png",
+  "waitMs": 1200,
+  "clip": {
+   "x": 0,
+   "y": 0,
+   "width": 700,
+   "height": 500,
+   "scale": 3
+  }
+ },
+ {
+  "url": "/out/1492/plate-read/small-ink.html",
+  "width": 700,
+  "height": 1100,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/plate-read/stills/small-ink-1x.png",
+  "waitMs": 1200,
+  "clip": {
+   "x": 0,
+   "y": 0,
+   "width": 700,
+   "height": 1100
+  }
+ },
+ {
+  "url": "/out/1492/plate-read/small-ink.html",
+  "width": 700,
+  "height": 1100,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/plate-read/stills/small-ink-3x.png",
+  "waitMs": 1200,
+  "clip": {
+   "x": 0,
+   "y": 0,
+   "width": 700,
+   "height": 500,
+   "scale": 3
+  }
+ },
+ {
+  "url": "/out/1492/plate-read/drawer-occlusion.html",
+  "width": 700,
+  "height": 1100,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/plate-read/stills/drawer-occlusion-1x.png",
+  "waitMs": 1200,
+  "clip": {
+   "x": 0,
+   "y": 0,
+   "width": 700,
+   "height": 1100
+  }
+ },
+ {
+  "url": "/out/1492/plate-read/drawer-occlusion.html",
+  "width": 700,
+  "height": 1100,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/plate-read/stills/drawer-occlusion-3x.png",
+  "waitMs": 1200,
+  "clip": {
+   "x": 0,
+   "y": 0,
+   "width": 620,
+   "height": 500,
+   "scale": 3
+  }
+ },
+ {
+  "url": "/out/1492/plate-read/voorea-numerals.html",
+  "width": 700,
+  "height": 1010,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/plate-read/stills/voorea-numerals-1x.png",
+  "waitMs": 1200,
+  "clip": {
+   "x": 250,
+   "y": 240,
+   "width": 160,
+   "height": 110,
+   "scale": 1
+  }
+ },
+ {
+  "url": "/out/1492/plate-read/voorea-numerals.html",
+  "width": 700,
+  "height": 1010,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/plate-read/stills/voorea-numerals-4x.png",
+  "waitMs": 1200,
+  "clip": {
+   "x": 250,
+   "y": 240,
+   "width": 160,
+   "height": 110,
+   "scale": 4
+  }
+ },
+ {
+  "url": "/out/1492/plate-read/voorea-numerals.html",
+  "width": 700,
+  "height": 1010,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/plate-read/stills/voorea-vs-control-room-size.png",
+  "waitMs": 1200,
+  "clip": {
+   "x": 0,
+   "y": 0,
+   "width": 700,
+   "height": 1010
+  }
+ }
+]

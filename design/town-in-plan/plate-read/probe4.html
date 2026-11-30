@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0"><div id="h"></div>
+<script>
+const q = new URLSearchParams(location.search); window.__r = null;
+(async () => {
+  const f = q.get("f"); const txt = await (await fetch("/" + f)).text();
+  const h = document.getElementById("h"); h.innerHTML = txt; const svg = h.querySelector("svg"); svg.style.width = "520px"; svg.style.height = "384px"; svg.style.display = "block";
+  const W = { x0: 23, x1: 497, y0: 100, y1: 350 };
+  const spill = []; let n = 0;
+  svg.querySelectorAll("path,rect,circle,ellipse,line,polyline,polygon,use").forEach((e) => {
+    if (e.closest("defs") || e.closest("g[aria-label]") || e.closest("clipPath") || e.closest('[class^="pt-"],[class^="pc-"],[class^="pd-"],[class^="pk-"],[class^="pm-"],.vellum-arms')) return;
+    const b = e.getBoundingClientRect(); const s = svg.getBoundingClientRect(); const x0 = b.x - s.x, y0 = b.y - s.y, x1 = x0 + b.width, y1 = y0 + b.height;
+    if (b.width >= 519 && b.height >= 383) return; n++;
+    const out = Math.max(W.x0 - x0, x1 - W.x1, W.y0 - y0, y1 - W.y1);
+    if (out > 0.6 && !(x0 >= W.x0 - 0.6 && x1 <= W.x1 + 0.6 && y0 >= W.y0 - 0.6 && y1 <= W.y1 + 0.6 && false)) spill.push({ tag: e.tagName, fill: e.getAttribute("fill"), stroke: e.getAttribute("stroke"), sw: e.getAttribute("stroke-width"), x0: +x0.toFixed(1), y0: +y0.toFixed(1), x1: +x1.toFixed(1), y1: +y1.toFixed(1), out: +out.toFixed(1) });
+  });
+  window.__r = { f, n, spillCount: spill.length, spill: spill.slice(0, 12) };
+})().catch((e) => { window.__r = { error: String(e) }; });
+</script>

@@ -1,0 +1,28 @@
+## seeds 1 to 40 and 42, every place: 1051 places
+A antique: heaviest 236.2 KB (seed 16 index 0, Aeleiglade, capital); mean 142.2 KB; heaviest with no house standing 225.3 KB (seed 16 index 0, Aeleiglade); slowest 241 ms (seed 29 index 0); key moved off the bird's-eye's corner at 343; key over any of the plan's marks at 313 (at the bird's-eye's corner it would be 426); sea named on water at 792 of 1004 harbour places
+A ink: heaviest 240.4 KB (seed 16 index 0, Aeleiglade, capital); mean 144.6 KB; heaviest with no house standing 229.5 KB (seed 16 index 0, Aeleiglade); slowest 239 ms (seed 29 index 0); key moved off the bird's-eye's corner at 343; key over any of the plan's marks at 313 (at the bird's-eye's corner it would be 426); sea named on water at 792 of 1004 harbour places
+B antique: heaviest 287.3 KB (seed 37 index 8, Poa, seat); mean 189.9 KB; heaviest with no house standing 281.5 KB (seed 37 index 8, Poa); slowest 249 ms (seed 29 index 0); key moved off the bird's-eye's corner at 343; key over any of the plan's marks at 313 (at the bird's-eye's corner it would be 426); sea named on water at 792 of 1004 harbour places
+B ink: heaviest 271.5 KB (seed 37 index 2, Taumoanui, town); mean 186.4 KB; heaviest with no house standing 269.1 KB (seed 28 index 22, Thrark); slowest 239 ms (seed 29 index 0); key moved off the bird's-eye's corner at 343; key over any of the plan's marks at 313 (at the bird's-eye's corner it would be 426); sea named on water at 792 of 1004 harbour places
+## capitals of seeds 43 to 300: 258 places
+A antique: heaviest 250.7 KB (seed 78 index 0, Gwiehollow, capital); mean 192.9 KB; heaviest with no house standing 235.7 KB (seed 78 index 0, Gwiehollow); slowest 253 ms (seed 68 index 0); key moved off the bird's-eye's corner at 190; key over any of the plan's marks at 223 (at the bird's-eye's corner it would be 247); sea named on water at 146 of 258 harbour places
+A ink: heaviest 268.5 KB (seed 78 index 0, Gwiehollow, capital); mean 203.3 KB; heaviest with no house standing 253.5 KB (seed 78 index 0, Gwiehollow); slowest 259 ms (seed 122 index 0); key moved off the bird's-eye's corner at 190; key over any of the plan's marks at 223 (at the bird's-eye's corner it would be 247); sea named on water at 146 of 258 harbour places
+B antique: heaviest 303.7 KB (seed 146 index 0, Gwiewen, capital); mean 224.4 KB; heaviest with no house standing 291.1 KB (seed 146 index 0, Gwiewen); slowest 250 ms (seed 68 index 0); key moved off the bird's-eye's corner at 190; key over any of the plan's marks at 223 (at the bird's-eye's corner it would be 247); sea named on water at 146 of 258 harbour places
+B ink: heaviest 295.8 KB (seed 78 index 0, Gwiehollow, capital); mean 219.4 KB; heaviest with no house standing 280.8 KB (seed 78 index 0, Gwiehollow); slowest 249 ms (seed 68 index 0); key moved off the bird's-eye's corner at 190; key over any of the plan's marks at 223 (at the bird's-eye's corner it would be 247); sea named on water at 146 of 258 harbour places
+bird's-eye antique: thins its houses at 1 of 258 capitals (seed 78 share 0.85)
+bird's-eye ink: thins its houses at 7 of 258 capitals (seed 61 share 0.95, seed 78 share 0.7, seed 149 share 0.9, seed 181 share 0.95, seed 241 share 0.95, seed 248 share 0.95, seed 279 share 0.95)
+time capital a-antique: median 143 ms, max 241 ms over 41
+time capital a-ink: median 141 ms, max 239 ms over 41
+time capital b-antique: median 142 ms, max 249 ms over 41
+time capital b-ink: median 142 ms, max 239 ms over 41
+time seat a-antique: median 61 ms, max 160 ms over 85
+time seat a-ink: median 60 ms, max 163 ms over 85
+time seat b-antique: median 61 ms, max 159 ms over 85
+time seat b-ink: median 60 ms, max 160 ms over 85
+time town a-antique: median 54 ms, max 135 ms over 274
+time town a-ink: median 54 ms, max 133 ms over 274
+time town b-antique: median 54 ms, max 132 ms over 274
+time town b-ink: median 54 ms, max 133 ms over 274
+time village a-antique: median 17 ms, max 105 ms over 651
+time village a-ink: median 17 ms, max 107 ms over 651
+time village b-antique: median 17 ms, max 108 ms over 651
+time village b-ink: median 17 ms, max 107 ms over 651
