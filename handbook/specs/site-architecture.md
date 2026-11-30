@@ -59,7 +59,7 @@ symbol and path so the reader goes and looks.
   without a card is not an oversight, and How It Works is a pip and no mode.
 - **A reading page is cheap and a working page is not.** A reading page is the `.astro` file plus,
   if it is a room, its `NAV_ITEMS` entry or its seat in `ROUTE_CHILDREN`, its name in
-  `ROUTE_NAMES`, its place on the chart of the atelier (`PLACES` in `src/layouts/atelier-chart.ts`, which `test/site/atelier-chart.test.ts` reds without), and its own sheet. A working page that mounts a bundle owes
+  `ROUTE_NAMES`, its place on the chart of the atelier (`PLACES` in `src/layouts/atelier-chart.ts`, which `test/site/atelier-chart.test.ts` reds without), its line in the onboarding book's tour of the rooms (`handbook/book/index.md`, which `test/repo/book.test.ts` reds without), and its own sheet. A working page that mounts a bundle owes
   all of that plus its entry in `BUNDLE_ENTRIES` (`scripts/build/build-app-bundles.ts`), whose
   twin the press writes into the build-output folder, and its own
   e2e suite, which then joins the suite order, the runner's map, a lane and that lane's measured
@@ -442,6 +442,19 @@ precisely, because a token that falls outside it looks identical at the point of
   committed rather than rebuilt is the rulebook's rule and is not restated here. A deploy whose
   publish step fails is redeployed by starting a fresh run of the workflow on demand, never by
   re-running the failed run.
+- **The onboarding book is a second Astro project, and nothing the site ships builds it.** `npm run book`
+  builds it through `scripts/book/main.ts` from its own root, `handbook/book/`, which holds its
+  `astro.config.ts`, its `content.config.ts` and the guide's pages, into `out/book/`, and serves it;
+  `npm run book -- build` builds it alone. It reads its pages where they stand (`bookPages` in
+  `scripts/book/pages.ts`): the guide and every spec under `handbook/specs/`, so an edit reaches the book
+  at its next build and nothing is copied into it. Its dress takes the faces from `design/kit/fonts.css`
+  and the colours from `SITE_PALETTE` in `src/atlas/palette.ts` (`bookCss` in `scripts/book/house.ts`),
+  so neither is written twice. Neither the site's build nor any browser check reads the book's folder,
+  and nothing in CI or the deploy builds the book, so `handbook/book/` stays a doc to `isDoc`; the unit
+  suite reads it (`test/repo/book.test.ts`), and the test "the deploy carries no page of the onboarding
+  book, which only npm run book builds (Issue #1548)" in `test/site/built-pages.test.ts` holds that the
+  site's build carries none of it. Keep it off the deployed site: putting it there is Alex's ruling to
+  make (Issue #1548).
 
 ---
 

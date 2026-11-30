@@ -62,4 +62,4 @@ attribution required.
 
 ## For contributors
 
-Want to dig in? The project's guides live in [`handbook/specs/`](handbook/specs/). Start there.
+Want to dig in? The project's guides live in [`handbook/specs/`](handbook/specs/), and `npm run book` builds them, with a guide to start from, into a book you can browse and search.
