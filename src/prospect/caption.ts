@@ -24,6 +24,7 @@ const HABITAT: Record<Treatment, string> = {
   pines: "under the pinewood",
   palms: "under the palms",
   strand: "of the strand",
+  sands: "of the sands",
   marsh: "of the fens",
   scrub: "of the bare hills",
 };
