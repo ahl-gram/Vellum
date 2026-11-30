@@ -53,7 +53,7 @@ async function b2bBackupOrder({ evaluate, check }: SuiteContext): Promise<void> 
     fetchedCarries: string[];
   }>(
     `(async()=>{const chunks=()=>performance.getEntriesByType("resource").map((e)=>new URL(e.name).pathname).filter((p)=>p.startsWith("/explorer/chunks/"));const before=chunks();const order=[];` +
-      `const p=window.__vellumRunJob({kind:"prospect",seed:42,overrides:{},index:1,hamlet:null,dress:"antique",year:null}).then(()=>order.push("prospect"));` +
+      `const p=window.__vellumRunJob({kind:"prospect",seed:42,overrides:{},index:1,hamlet:null,dress:"antique",year:null,view:"rise"}).then(()=>order.push("prospect"));` +
       `const d=window.__vellumRunJob({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}}).then(()=>order.push("draw"));` +
       `await Promise.all([p,d]);const fetched=chunks().filter((c)=>!before.includes(c));` +
       `const {ROMAN}=await import("./engine/prospect/letter/face-roman.js");const outline=Object.values(ROMAN.glyphs).map((g)=>g[5]).reduce((a,b)=>b.length>a.length?b:a);` +
