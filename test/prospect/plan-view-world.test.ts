@@ -10,7 +10,7 @@ import { VIEW_X0, VIEW_X1 } from "../../src/prospect/geometry.ts";
 import { VIEW_BOTTOM, VIEW_TOP } from "../../src/prospect/birdseye/window.ts";
 import { planTown } from "../../src/prospect/town-plan/plan.ts";
 import { composeBirdseye } from "../../src/prospect/birdseye/compose.ts";
-import { inView, planFrame } from "../../src/prospect/plan-view/frame.ts";
+import { planFrame } from "../../src/prospect/plan-view/frame.ts";
 import { composePlan } from "../../src/prospect/plan-view/compose.ts";
 import { engravePlan, planPlate } from "../../src/prospect/plan-view/plate.ts";
 import { meets, places } from "../../test-support/plate-places.ts";
@@ -189,7 +189,13 @@ test("every ship a plan stands rides on water and keeps twelve units inside the 
         const g = F.from(ship);
         const where = `seed ${seed} index ${p.index}`;
         assert.ok(sampleBilinear(p.w.elev, g.x, g.y) <= p.w.seaLevel, `${where}: a ship rides on land`);
-        assert.ok(inView(ship, -11.99), `${where}: a ship stands within twelve units of the frame`);
+        assert.ok(
+          ship.x >= VIEW_X0 + 11.99 &&
+            ship.x <= VIEW_X1 - 11.99 &&
+            ship.y >= VIEW_TOP + 11.99 &&
+            ship.y <= VIEW_BOTTOM - 11.99,
+          `${where}: a ship stands within twelve units of the frame`,
+        );
       }
     }
   }
