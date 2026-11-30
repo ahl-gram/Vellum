@@ -22,7 +22,7 @@ export function townGround(world: World, centre: PlanPoint, wall: ReadonlyArray<
 
 type Draft = { readonly key: number; readonly lean: number; readonly item: TownItem };
 
-function bridgeDirection(world: World, at: PlanPoint): PlanPoint {
+export function bridgeDirection(world: World, at: PlanPoint): PlanPoint {
   let t: PlanPoint = { x: 1, y: 0 };
   let best = Infinity;
   for (const r of world.rivers) {
@@ -39,7 +39,7 @@ function bridgeDirection(world: World, at: PlanPoint): PlanPoint {
   return t;
 }
 
-function wallOf(plan: TownPlan, to: (g: PlanPoint) => Pt): NonNullable<BirdseyeTown["wall"]> | null {
+export function wallOf(plan: TownPlan, to: (g: PlanPoint) => Pt): NonNullable<BirdseyeTown["wall"]> | null {
   const wall = plan.wall;
   if (wall === null) return null;
   const towers: PlanPoint[] = [];
