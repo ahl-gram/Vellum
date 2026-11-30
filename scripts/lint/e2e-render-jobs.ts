@@ -15,9 +15,16 @@ const e2eRenderJobTyped: Rule.RuleModule = {
         "a render job is not written as text inside a page script, where the type checker never reads it: build it in Node as a typed job and send it as ${jobText(job)} (jobText in e2e/support/render-jobs.ts, Issue #1545)",
     },
   },
-  create() {
-    void JOB_TEXT;
-    return {};
+  create(context) {
+    const judge = (node: Rule.Node, text: string | null | undefined): void => {
+      if (typeof text === "string" && JOB_TEXT.test(text)) context.report({ node, messageId: "found" });
+    };
+    return {
+      Literal: (node) => {
+        if (typeof node.value === "string") judge(node, node.value);
+      },
+      TemplateElement: (node) => judge(node, node.value.cooked),
+    };
   },
 };
 
