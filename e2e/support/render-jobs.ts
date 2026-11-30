@@ -1,7 +1,7 @@
-import type { AtlasJob, DrawJob } from "../../src/site/explorer/worker-client.ts";
+import type { AtlasJob, DrawJob, RenderJob } from "../../src/site/explorer/worker-client.ts";
 import type { WorldRecipe } from "../../src/world/types.ts";
 
-export const jobText = (job: unknown): string => JSON.stringify(job);
+export const jobText = (job: RenderJob): string => JSON.stringify(job);
 
 export const chartDraw = (seed: number, overrides: Partial<WorldRecipe> = {}): DrawJob => ({
   kind: "draw",
