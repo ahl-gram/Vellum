@@ -14,20 +14,13 @@ import type { Pt } from "../../src/prospect/geometry.ts";
 import { SAMPLE_STEP, SY } from "../../src/prospect/birdseye/window.ts";
 import { COAST_WIDTH } from "../../src/prospect/dress/birdseye-land.ts";
 import { KEY_ENTRIES, gateTown, planKey, withinKey, type KeyDraft } from "../../src/prospect/birdseye/names.ts";
+import { meets, places } from "../../test-support/plate-places.ts";
 import { firstTownsByRoad } from "../../test-support/road-walk.ts";
 import { worldFor } from "../../test-support/seed-worlds.ts";
 
 const SEEDS = [1, 7, 42] as const;
 // 2026-11-26: every wall vertex of seeds 1 to 40 and 42 swept at 184d7079; the lowest stands 1.421e-4 below the sea (seed 20 index 1, a seat, as Issue #793 call 10 records), so 0.001 leaves seven times that.
 const WALL_SINK = 0.001;
-
-const places = (seed: number) => {
-  const w = worldFor(seed);
-  return w.settlements.flatMap((_, index) => {
-    const input = buildProspectInput(w, index);
-    return input.kind === "hamlet" ? [] : [{ w, index, input, year: w.title.year }];
-  });
-};
 
 const bird = (p: ReturnType<typeof places>[number], year = p.year) =>
   composeBirdseye(p.w, p.input, year, plateSurroundings(p.w, p.index, year));
@@ -144,9 +137,6 @@ test("gates whose roads reach one town share one line of the key, reading Gates,
     "Pen's key names Mectlan once, as Gates, at its first gate, then Tzi",
   );
 });
-
-const meets = (a: Box, b: Box): boolean =>
-  Math.min(a.x1, b.x1) > Math.max(a.x0, b.x0) && Math.min(a.y1, b.y1) > Math.max(a.y0, b.y0);
 
 const touches = (a: Pt, c: Pt, b: Box): boolean => {
   if (Math.max(a.x, c.x) < b.x0 || Math.min(a.x, c.x) > b.x1 || Math.max(a.y, c.y) < b.y0 || Math.min(a.y, c.y) > b.y1)

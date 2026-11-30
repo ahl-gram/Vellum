@@ -47,7 +47,16 @@ export type CBoxes = {
 };
 export type EngravedC = { readonly node: SvgNode; readonly boxes: CBoxes };
 
-const apart = (a: Box, b: Box): boolean => a.x1 <= b.x0 || b.x1 <= a.x0 || a.y1 <= b.y0 || b.y1 <= a.y0;
+export const apart = (a: Box, b: Box): boolean => a.x1 <= b.x0 || b.x1 <= a.x0 || a.y1 <= b.y0 || b.y1 <= a.y0;
+
+export const seaNameSpec = (e: Engraver, text: string, x: number, y: number): RunSpec => ({
+  text,
+  x,
+  y,
+  ...SEA_NAME_RUN,
+  fill: e.ink,
+  opacity: 0.8,
+});
 
 const padded = (b: { x0: number; x1: number; top: number; bottom: number }, by: number): Box => ({
   x0: b.x0 - by,
@@ -79,8 +88,7 @@ function neighbourNames(e: Engraver, letters: Lettering, g: BirdseyeGeometry) {
 function seaNameAt(e: Engraver, letters: Lettering, g: BirdseyeGeometry, avoid: ReadonlyArray<Box>) {
   if (g.seaName === null) return null;
   const { text, bands } = g.seaName;
-  const spec = (x: number, y: number): RunSpec => ({ text, x, y, ...SEA_NAME_RUN, fill: e.ink, opacity: 0.8 });
-  const whole = runBox(spec(0, 0));
+  const whole = runBox(seaNameSpec(e, text, 0, 0));
   const half = (whole.x1 - whole.x0) / 2;
   const col = SAMPLE_STEP * SX;
   for (const band of bands) {
@@ -91,11 +99,14 @@ function seaNameAt(e: Engraver, letters: Lettering, g: BirdseyeGeometry, avoid: 
     for (let k = 0; mid + k * col <= hi || mid - k * col >= lo; k++) {
       for (const x of k === 0 ? [mid] : [mid + k * col, mid - k * col]) {
         if (x < lo || x > hi) continue;
-        const box = runBox(spec(x, band.y));
+        const box = runBox(seaNameSpec(e, text, x, band.y));
         if (box.x0 < band.x0 || box.x1 > band.x1) continue;
         const clear = padded(box, 2);
         if (avoid.every((a) => apart(clear, a)))
-          return { node: letters.run(spec(x, band.y)), box: { x0: box.x0, x1: box.x1, y0: box.top, y1: box.bottom } };
+          return {
+            node: letters.run(seaNameSpec(e, text, x, band.y)),
+            box: { x0: box.x0, x1: box.x1, y0: box.top, y1: box.bottom },
+          };
       }
     }
   }
