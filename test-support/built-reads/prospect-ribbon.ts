@@ -94,8 +94,9 @@ export function pb12Faults(doc: Document): string[] {
         "The view",
         ["BUTTON", "button", "rise", "true", "from the rise"],
         ["BUTTON", "button", "above", "false", "from above"],
+        ["BUTTON", "button", "plan", "false", "in plan"],
       ],
-    ) || "the view's pair, a labelled group of two presses, the rise lit",
+    ) || "the view's three presses, a labelled group, the rise lit",
     same([text(q("#pp-key-head")), text(q(".era-gloss"))], ["The key to the plate", ERA_GLOSS]) ||
       "the key's head and the era gloss",
     (same(kids(q(".pp-file")), ["BUTTON#pp-lay.pp-lay", "P#pp-lay-count.pp-lay-count"]) &&

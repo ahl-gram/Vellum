@@ -3,6 +3,7 @@ import { ribbonPlate } from "../itinerary/finished.ts";
 import { defaultJourney } from "../itinerary/route.ts";
 import { plateDressFor } from "../prospect/dress/context.ts";
 import { birdseyePlate } from "../prospect/birdseye/plate.ts";
+import { planPlate } from "../prospect/plan-view/plate.ts";
 import { prospectPlate } from "../prospect/finished.ts";
 import { renderMap } from "../render/map-renderer.ts";
 import { armsSvgDocument, paletteForStyle } from "../render/layers/heraldry.ts";
@@ -200,6 +201,11 @@ export function prospectPlates(world: World, bannerStyle: StyleName, width: numb
       key: "birdseye-capital",
       title: `The Bird's-eye of ${name}`,
       svg: birdseyePlate(world, capital, dress, world.title.year, width),
+    },
+    {
+      key: "plan-capital",
+      title: `The Plan of ${name}`,
+      svg: planPlate(world, capital, dress, world.title.year, width),
     },
   ];
 }
