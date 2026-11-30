@@ -53,6 +53,12 @@ export interface ProspectPlateResult {
   readonly view: PlateView;
 }
 
+const ENGRAVE: Readonly<Record<PlateView, typeof engravedProspectPlate>> = {
+  rise: engravedProspectPlate,
+  above: engravedBirdseyePlate,
+  plan: engravedProspectPlate,
+};
+
 const settlementNote = (world: World, s: NamedSettlement): string =>
   createLoreWriter(world, createRng(world.recipe.seed).fork("seed-of-the-day")).settlementNote(s);
 
@@ -80,12 +86,7 @@ export function prospectResultFor(world: World, spec: ProspectSpec): ProspectPla
   }
   const index = resolveProspectIndex(world, spec.hamlet === null ? spec.index : null);
   const s = world.settlements[index]!;
-  const plate = (spec.view === "above" ? engravedBirdseyePlate : engravedProspectPlate)(
-    world,
-    index,
-    STYLES[spec.dress],
-    year,
-  );
+  const plate = ENGRAVE[spec.view](world, index, STYLES[spec.dress], year);
   return {
     svg: plate.svg,
     name: s.name,

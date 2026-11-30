@@ -137,7 +137,16 @@ test("TS8 the device holds the table in the ONE grammar, byte for byte (#634)", 
   const fake = new FakeStore();
   const items = [
     ...fill(2),
-    { kind: "prospect", seed: 42, overrides: {}, style: "antique", index: 3, hamlet: null, year: 1059 } as TableItem,
+    {
+      kind: "prospect",
+      seed: 42,
+      overrides: {},
+      style: "antique",
+      index: 3,
+      hamlet: null,
+      year: 1059,
+      view: "rise",
+    } as TableItem,
   ];
   writeStoredTable(asStorage(fake), items);
   assert.equal(emitTable(readStoredTable(asStorage(fake)) ?? []), emitTable(items));
