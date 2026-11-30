@@ -90,8 +90,11 @@ about a rule, the rulebook wins.
   sit on a coastline, so no border on a coast holds by construction.
 - **A region's hamlets are grown on a FIXED world-space lattice**, each point forked off the seed by
   its cell indices alone, so existence, spot and name are independent of the window and of the order
-  the reader interacted. Its `harbor` and `onRiver` flags are read where it is drawn, from the
-  close-up's own water and every river it draws beside the hamlet's cell (`placeHamlets` in
+  the reader interacted. Never give a hamlet a name that ends in a word its tongue uses for the shore
+  (`SHORE_ENDINGS` in `src/society/hamlets.ts`), since nothing seats a hamlet there and its water is
+  read only where it is drawn: `hamletName` draws such a name again from the spot's own stream, so the
+  rule renames a spot and never empties it. Its `harbor` and `onRiver` flags are read where it is
+  drawn, from the close-up's own water and every river it draws beside the hamlet's cell (`placeHamlets` in
   `src/society/hamlets.ts`), so like a mill they can differ between two overlapping windows, and a
   surface that quotes one quotes the close-up it read. Screen them on the PARENT grid, grow them on
   every window no larger than `HAMLET_MAX_WINDOW_UV` in `src/society/hamlets.ts`, a named size and
@@ -106,8 +109,9 @@ about a rule, the rulebook wins.
   (`FARMSTEAD_MAX_WINDOW_UV` in `src/society/farmsteads.ts`), on their own fixed world-space
   lattice, each point forked off the seed by its lattice indices alone and spaced from the world's
   towns' places in the world and from the hamlets' spots by world-space tests alone, so a mark's
-  existence, its world-space spot, its name and its founding year never depend on the window. Each is
-  placed on the nearest cell within the snap's reach whose ground under its whole mark is land, a
+  existence, its world-space spot, its name and its founding year never depend on the window. They are named by
+  `hamletName` in `src/society/hamlets.ts`, so no farmstead or mill takes a shore ending either. Each
+  is placed on the nearest cell within the snap's reach whose ground under its whole mark is land, a
   block of whole cells round it that holds its mark at the largest size a close-up draws it (`snapToStandingLand` in `src/world/snap-to-land.ts` with
   `MARK_FOOTPRINT` in `src/society/farmsteads.ts`), so its mark stands on land cells; one with no such
   cell is not placed. A harbour town seated on the close-up's shore is drawn away from its place in
