@@ -1,0 +1,266 @@
+[
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-control-rise-capital-laukuwelua-antique.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=42&i=0",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"folio\":\"The Prospect of Laukuwelua · Chart № 42\",\"sub\":\"The Isle of Rahai · once called Haitani\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"true\",\"x\":923,\"y\":287,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"false\",\"x\":1033,\"y\":287,\"w\":93,\"h\":28}],\"group\":{\"x\":923,\"y\":287,\"w\":299,\"h\":28},\"slip\":{\"x\":896,\"y\":147,\"w\":352,\"h\":631},\"plate\":{\"x\":74,\"y\":187,\"w\":678,\"h\":500},\"key\":[\"1The Keep\",\"2The Quay\",\"3The Mole\",\"4The Great Woaku\",\"5The Waters of Lalo\",\"6The road to Haireno\",\"7The road to Nanawotani\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-control-above-capital-laukuwelua-antique.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=42&i=0&view=above",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"folio\":\"The Bird's-eye of Laukuwelua · Chart № 42\",\"sub\":\"The Isle of Rahai · once called Haitani\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"false\",\"x\":923,\"y\":287,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"true\",\"x\":1033,\"y\":287,\"w\":93,\"h\":28}],\"group\":{\"x\":923,\"y\":287,\"w\":299,\"h\":28},\"slip\":{\"x\":896,\"y\":147,\"w\":352,\"h\":631},\"plate\":{\"x\":74,\"y\":187,\"w\":678,\"h\":500},\"key\":[\"1The Keep\",\"2The Great Church\",\"3The Market\",\"4The Bridges\",\"5The Quay\",\"6The Pong Gate\",\"7The Noloatatani Gate\",\"8The Great Woaku\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-plan-a-capital-laukuwelua-antique.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=42&i=0&view=above",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"folio\":\"The Plan of Laukuwelua · Chart № 42\",\"sub\":\"The Isle of Rahai · once called Haitani\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"false\",\"x\":923,\"y\":287,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"false\",\"x\":1033,\"y\":287,\"w\":93,\"h\":28},{\"words\":\"in plan\",\"pressed\":\"true\",\"x\":1126,\"y\":287,\"w\":68,\"h\":28}],\"group\":{\"x\":923,\"y\":287,\"w\":299,\"h\":28},\"slip\":{\"x\":896,\"y\":147,\"w\":352,\"h\":631},\"plate\":{\"x\":74,\"y\":187,\"w\":678,\"h\":500},\"key\":[\"1The Keep\",\"2The Great Church\",\"3The Market\",\"4The Bridges\",\"5The Quay\",\"6The Pong Gate\",\"7The Noloatatani Gate\",\"8The Great Woaku\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-plan-b-capital-laukuwelua-antique.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=42&i=0&view=above",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"folio\":\"The Plan of Laukuwelua · Chart № 42\",\"sub\":\"The Isle of Rahai · once called Haitani\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"false\",\"x\":923,\"y\":287,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"false\",\"x\":1033,\"y\":287,\"w\":93,\"h\":28},{\"words\":\"in plan\",\"pressed\":\"true\",\"x\":1126,\"y\":287,\"w\":68,\"h\":28}],\"group\":{\"x\":923,\"y\":287,\"w\":299,\"h\":28},\"slip\":{\"x\":896,\"y\":147,\"w\":352,\"h\":631},\"plate\":{\"x\":74,\"y\":187,\"w\":678,\"h\":500},\"key\":[\"1The Keep\",\"2The Great Church\",\"3The Market\",\"4The Bridges\",\"5The Quay\",\"6The Pong Gate\",\"7The Noloatatani Gate\",\"8The Great Woaku\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-control-rise-capital-laukuwelua-ink.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=42&i=0&style=ink",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"folio\":\"The Prospect of Laukuwelua · Chart № 42\",\"sub\":\"The Isle of Rahai · once called Haitani\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"true\",\"x\":923,\"y\":287,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"false\",\"x\":1033,\"y\":287,\"w\":93,\"h\":28}],\"group\":{\"x\":923,\"y\":287,\"w\":299,\"h\":28},\"slip\":{\"x\":896,\"y\":147,\"w\":352,\"h\":631},\"plate\":{\"x\":74,\"y\":187,\"w\":678,\"h\":500},\"key\":[\"1The Keep\",\"2The Quay\",\"3The Mole\",\"4The Great Woaku\",\"5The Waters of Lalo\",\"6The road to Haireno\",\"7The road to Nanawotani\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-control-above-capital-laukuwelua-ink.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=42&i=0&view=above&style=ink",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"folio\":\"The Bird's-eye of Laukuwelua · Chart № 42\",\"sub\":\"The Isle of Rahai · once called Haitani\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"false\",\"x\":923,\"y\":287,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"true\",\"x\":1033,\"y\":287,\"w\":93,\"h\":28}],\"group\":{\"x\":923,\"y\":287,\"w\":299,\"h\":28},\"slip\":{\"x\":896,\"y\":147,\"w\":352,\"h\":631},\"plate\":{\"x\":74,\"y\":187,\"w\":678,\"h\":500},\"key\":[\"1The Keep\",\"2The Great Church\",\"3The Market\",\"4The Bridges\",\"5The Quay\",\"6The Pong Gate\",\"7The Noloatatani Gate\",\"8The Great Woaku\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-plan-a-capital-laukuwelua-ink.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=42&i=0&view=above&style=ink",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"folio\":\"The Plan of Laukuwelua · Chart № 42\",\"sub\":\"The Isle of Rahai · once called Haitani\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"false\",\"x\":923,\"y\":287,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"false\",\"x\":1033,\"y\":287,\"w\":93,\"h\":28},{\"words\":\"in plan\",\"pressed\":\"true\",\"x\":1126,\"y\":287,\"w\":68,\"h\":28}],\"group\":{\"x\":923,\"y\":287,\"w\":299,\"h\":28},\"slip\":{\"x\":896,\"y\":147,\"w\":352,\"h\":631},\"plate\":{\"x\":74,\"y\":187,\"w\":678,\"h\":500},\"key\":[\"1The Keep\",\"2The Great Church\",\"3The Market\",\"4The Bridges\",\"5The Quay\",\"6The Pong Gate\",\"7The Noloatatani Gate\",\"8The Great Woaku\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-plan-b-capital-laukuwelua-ink.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=42&i=0&view=above&style=ink",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"folio\":\"The Plan of Laukuwelua · Chart № 42\",\"sub\":\"The Isle of Rahai · once called Haitani\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"false\",\"x\":923,\"y\":287,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"false\",\"x\":1033,\"y\":287,\"w\":93,\"h\":28},{\"words\":\"in plan\",\"pressed\":\"true\",\"x\":1126,\"y\":287,\"w\":68,\"h\":28}],\"group\":{\"x\":923,\"y\":287,\"w\":299,\"h\":28},\"slip\":{\"x\":896,\"y\":147,\"w\":352,\"h\":631},\"plate\":{\"x\":74,\"y\":187,\"w\":678,\"h\":500},\"key\":[\"1The Keep\",\"2The Great Church\",\"3The Market\",\"4The Bridges\",\"5The Quay\",\"6The Pong Gate\",\"7The Noloatatani Gate\",\"8The Great Woaku\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-crop-presses-control-above-capital-laukuwelua-antique.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=42&i=0&view=above",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"folio\":\"The Bird's-eye of Laukuwelua · Chart № 42\",\"sub\":\"The Isle of Rahai · once called Haitani\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"false\",\"x\":923,\"y\":287,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"true\",\"x\":1033,\"y\":287,\"w\":93,\"h\":28}],\"group\":{\"x\":923,\"y\":287,\"w\":299,\"h\":28},\"slip\":{\"x\":896,\"y\":147,\"w\":352,\"h\":631},\"plate\":{\"x\":74,\"y\":187,\"w\":678,\"h\":500},\"key\":[\"1The Keep\",\"2The Great Church\",\"3The Market\",\"4The Bridges\",\"5The Quay\",\"6The Pong Gate\",\"7The Noloatatani Gate\",\"8The Great Woaku\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-crop-presses-plan-a-capital-laukuwelua-antique.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=42&i=0&view=above",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"folio\":\"The Plan of Laukuwelua · Chart № 42\",\"sub\":\"The Isle of Rahai · once called Haitani\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"false\",\"x\":923,\"y\":287,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"false\",\"x\":1033,\"y\":287,\"w\":93,\"h\":28},{\"words\":\"in plan\",\"pressed\":\"true\",\"x\":1126,\"y\":287,\"w\":68,\"h\":28}],\"group\":{\"x\":923,\"y\":287,\"w\":299,\"h\":28},\"slip\":{\"x\":896,\"y\":147,\"w\":352,\"h\":631},\"plate\":{\"x\":74,\"y\":187,\"w\":678,\"h\":500},\"key\":[\"1The Keep\",\"2The Great Church\",\"3The Market\",\"4The Bridges\",\"5The Quay\",\"6The Pong Gate\",\"7The Noloatatani Gate\",\"8The Great Woaku\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-crop-presses-plan-b-capital-laukuwelua-antique.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=42&i=0&view=above",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"folio\":\"The Plan of Laukuwelua · Chart № 42\",\"sub\":\"The Isle of Rahai · once called Haitani\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"false\",\"x\":923,\"y\":287,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"false\",\"x\":1033,\"y\":287,\"w\":93,\"h\":28},{\"words\":\"in plan\",\"pressed\":\"true\",\"x\":1126,\"y\":287,\"w\":68,\"h\":28}],\"group\":{\"x\":923,\"y\":287,\"w\":299,\"h\":28},\"slip\":{\"x\":896,\"y\":147,\"w\":352,\"h\":631},\"plate\":{\"x\":74,\"y\":187,\"w\":678,\"h\":500},\"key\":[\"1The Keep\",\"2The Great Church\",\"3The Market\",\"4The Bridges\",\"5The Quay\",\"6The Pong Gate\",\"7The Noloatatani Gate\",\"8The Great Woaku\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-crop-plate-control-above-capital-laukuwelua-antique.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=42&i=0&view=above",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"folio\":\"The Bird's-eye of Laukuwelua · Chart № 42\",\"sub\":\"The Isle of Rahai · once called Haitani\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"false\",\"x\":923,\"y\":287,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"true\",\"x\":1033,\"y\":287,\"w\":93,\"h\":28}],\"group\":{\"x\":923,\"y\":287,\"w\":299,\"h\":28},\"slip\":{\"x\":896,\"y\":147,\"w\":352,\"h\":631},\"plate\":{\"x\":74,\"y\":187,\"w\":678,\"h\":500},\"key\":[\"1The Keep\",\"2The Great Church\",\"3The Market\",\"4The Bridges\",\"5The Quay\",\"6The Pong Gate\",\"7The Noloatatani Gate\",\"8The Great Woaku\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-crop-plate-plan-a-capital-laukuwelua-antique.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=42&i=0&view=above",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"folio\":\"The Plan of Laukuwelua · Chart № 42\",\"sub\":\"The Isle of Rahai · once called Haitani\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"false\",\"x\":923,\"y\":287,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"false\",\"x\":1033,\"y\":287,\"w\":93,\"h\":28},{\"words\":\"in plan\",\"pressed\":\"true\",\"x\":1126,\"y\":287,\"w\":68,\"h\":28}],\"group\":{\"x\":923,\"y\":287,\"w\":299,\"h\":28},\"slip\":{\"x\":896,\"y\":147,\"w\":352,\"h\":631},\"plate\":{\"x\":74,\"y\":187,\"w\":678,\"h\":500},\"key\":[\"1The Keep\",\"2The Great Church\",\"3The Market\",\"4The Bridges\",\"5The Quay\",\"6The Pong Gate\",\"7The Noloatatani Gate\",\"8The Great Woaku\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-crop-plate-plan-b-capital-laukuwelua-antique.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=42&i=0&view=above",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"folio\":\"The Plan of Laukuwelua · Chart № 42\",\"sub\":\"The Isle of Rahai · once called Haitani\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"false\",\"x\":923,\"y\":287,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"false\",\"x\":1033,\"y\":287,\"w\":93,\"h\":28},{\"words\":\"in plan\",\"pressed\":\"true\",\"x\":1126,\"y\":287,\"w\":68,\"h\":28}],\"group\":{\"x\":923,\"y\":287,\"w\":299,\"h\":28},\"slip\":{\"x\":896,\"y\":147,\"w\":352,\"h\":631},\"plate\":{\"x\":74,\"y\":187,\"w\":678,\"h\":500},\"key\":[\"1The Keep\",\"2The Great Church\",\"3The Market\",\"4The Bridges\",\"5The Quay\",\"6The Pong Gate\",\"7The Noloatatani Gate\",\"8The Great Woaku\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-control-above-village-voorea-antique.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=26&i=22&view=above",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"folio\":\"The Bird's-eye of Voorea · Chart № 26\",\"sub\":\"The Realm of Seatheas · drawn from above, as a bird sees the town and its country\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"false\",\"x\":923,\"y\":270,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"true\",\"x\":1033,\"y\":270,\"w\":93,\"h\":28}],\"group\":{\"x\":923,\"y\":270,\"w\":299,\"h\":28},\"slip\":{\"x\":896,\"y\":147,\"w\":352,\"h\":562},\"plate\":{\"x\":74,\"y\":187,\"w\":678,\"h\":500},\"key\":[\"1The Chapel\",\"2The Green\",\"3The Bridge\",\"4The Matali Run\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-plan-a-village-voorea-antique.png",
+  "url": "http://127.0.0.1:50800/prospect/#seed=26&i=22&view=above",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"folio\":\"The Plan of Voorea · Chart № 26\",\"sub\":\"The Realm of Seatheas · drawn in plan, as a surveyor lays the town on paper\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"false\",\"x\":923,\"y\":270,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"false\",\"x\":1033,\"y\":270,\"w\":93,\"h\":28},{\"words\":\"in plan\",\"pressed\":\"true\",\"x\":1126,\"y\":270,\"w\":68,\"h\":28}],\"group\":{\"x\":923,\"y\":270,\"w\":299,\"h\":28},\"slip\":{\"x\":896,\"y\":147,\"w\":352,\"h\":562},\"plate\":{\"x\":74,\"y\":187,\"w\":678,\"h\":500},\"key\":[\"1The Chapel\",\"2The Green\",\"3The Bridge\",\"4The Matali Run\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/room-1024-plan-a-capital-laukuwelua-antique.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=42&i=0&view=above",
+  "viewport": {
+   "innerWidth": 1024,
+   "innerHeight": 768,
+   "clientWidth": 1024
+  },
+  "probe": "{\"scrollWidth\":1024,\"folio\":\"The Plan of Laukuwelua · Chart № 42\",\"sub\":\"The Isle of Rahai · once called Haitani\",\"presses\":[{\"words\":\"from the rise\",\"pressed\":\"false\",\"x\":667,\"y\":287,\"w\":111,\"h\":28},{\"words\":\"from above\",\"pressed\":\"false\",\"x\":777,\"y\":287,\"w\":93,\"h\":28},{\"words\":\"in plan\",\"pressed\":\"true\",\"x\":870,\"y\":287,\"w\":68,\"h\":28}],\"group\":{\"x\":667,\"y\":287,\"w\":299,\"h\":28},\"slip\":{\"x\":640,\"y\":147,\"w\":352,\"h\":599},\"plate\":{\"x\":12,\"y\":187,\"w\":545,\"h\":402},\"key\":[\"1The Keep\",\"2The Great Church\",\"3The Market\",\"4The Bridges\",\"5The Quay\",\"6The Pong Gate\",\"7The Noloatatani Gate\",\"8The Great Woaku\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/table-lay.png",
+  "url": "http://127.0.0.1:49199/prospect/#seed=42&i=0&view=above",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"count\":\"one sheet laid · room for five more\",\"keys\":[\"vellum.table.v1\"]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/portfolio-control.png",
+  "url": "http://127.0.0.1:49199/explorer/portfolio/",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"sheet\":{\"x\":100,\"y\":165,\"w\":624,\"h\":461},\"thumbs\":[{\"w\":73.6,\"h\":54.9}]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/portfolio-plan-a.png",
+  "url": "http://127.0.0.1:49199/explorer/portfolio/",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"sheet\":{\"x\":100,\"y\":165,\"w\":624,\"h\":461},\"thumbs\":[{\"w\":73.6,\"h\":54.9}]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/portfolio-crop-row-control.png",
+  "url": "http://127.0.0.1:49199/explorer/portfolio/",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"sheet\":{\"x\":100,\"y\":165,\"w\":624,\"h\":461},\"thumbs\":[{\"w\":73.6,\"h\":54.9}]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/portfolio-crop-row-plan-a.png",
+  "url": "http://127.0.0.1:49199/explorer/portfolio/",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"sheet\":{\"x\":100,\"y\":165,\"w\":624,\"h\":461},\"thumbs\":[{\"w\":73.6,\"h\":54.9}]}",
+  "http4xx": [],
+  "consoleErrors": []
+ }
+]

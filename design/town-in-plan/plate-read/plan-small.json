@@ -1,0 +1,3070 @@
+[
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-capital-grurgthohold-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-capital-grurgthohold-antique.svg",
+   "town": {
+    "x": 169.10000610351562,
+    "y": 129.5,
+    "w": 187.69998168945312,
+    "h": 154.70001220703125,
+    "fill": "#c9553a"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 187.7,
+      "h": 154.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      188,
+      171,
+      144
+     ],
+     "meanRing": [
+      194,
+      188,
+      163
+     ],
+     "townVsRingContrast": 1.18,
+     "darkFracInTown": 0.195
+    },
+    "678": {
+     "townPx": {
+      "w": 244.7,
+      "h": 201.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      188,
+      171,
+      144
+     ],
+     "meanRing": [
+      194,
+      188,
+      163
+     ],
+     "townVsRingContrast": 1.17,
+     "darkFracInTown": 0.209
+    },
+    "155.5": {
+     "townPx": {
+      "w": 56.1,
+      "h": 46.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      187,
+      169,
+      142
+     ],
+     "meanRing": [
+      194,
+      188,
+      162
+     ],
+     "townVsRingContrast": 1.2,
+     "darkFracInTown": 0.079
+    },
+    "73.6": {
+     "townPx": {
+      "w": 26.6,
+      "h": 21.9,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      184,
+      168,
+      139
+     ],
+     "meanRing": [
+      194,
+      185,
+      157
+     ],
+     "townVsRingContrast": 1.19,
+     "darkFracInTown": 0.005
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-capital-grurgthohold-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-capital-grurgthohold-ink.svg",
+   "town": {
+    "x": 169.10000610351562,
+    "y": 129.5,
+    "w": 187.69998168945312,
+    "h": 154.70001220703125,
+    "fill": "#241c10"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 187.7,
+      "h": 154.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      191,
+      186,
+      177
+     ],
+     "meanRing": [
+      222,
+      218,
+      209
+     ],
+     "townVsRingContrast": 1.38,
+     "darkFracInTown": 0.222
+    },
+    "678": {
+     "townPx": {
+      "w": 244.7,
+      "h": 201.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      191,
+      187,
+      177
+     ],
+     "meanRing": [
+      222,
+      218,
+      210
+     ],
+     "townVsRingContrast": 1.38,
+     "darkFracInTown": 0.231
+    },
+    "155.5": {
+     "townPx": {
+      "w": 56.1,
+      "h": 46.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      190,
+      185,
+      176
+     ],
+     "meanRing": [
+      223,
+      219,
+      210
+     ],
+     "townVsRingContrast": 1.41,
+     "darkFracInTown": 0.163
+    },
+    "73.6": {
+     "townPx": {
+      "w": 26.6,
+      "h": 21.9,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      190,
+      186,
+      177
+     ],
+     "meanRing": [
+      220,
+      216,
+      208
+     ],
+     "townVsRingContrast": 1.36,
+     "darkFracInTown": 0.079
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-capital-laukuwelua-an400-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-capital-laukuwelua-an400-antique.svg",
+   "town": null,
+   "sizes": {
+    "520": {
+     "townPx": null
+    },
+    "678": {
+     "townPx": null
+    },
+    "155.5": {
+     "townPx": null
+    },
+    "73.6": {
+     "townPx": null
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-capital-laukuwelua-an400-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-capital-laukuwelua-an400-ink.svg",
+   "town": null,
+   "sizes": {
+    "520": {
+     "townPx": null
+    },
+    "678": {
+     "townPx": null
+    },
+    "155.5": {
+     "townPx": null
+    },
+    "73.6": {
+     "townPx": null
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-capital-laukuwelua-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-capital-laukuwelua-antique.svg",
+   "town": {
+    "x": 162.60000610351562,
+    "y": 122.5999984741211,
+    "w": 193,
+    "h": 200.10000610351562,
+    "fill": "#c9553a"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 193,
+      "h": 200.1,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      190,
+      170,
+      142
+     ],
+     "meanRing": [
+      206,
+      196,
+      167
+     ],
+     "townVsRingContrast": 1.29,
+     "darkFracInTown": 0.213
+    },
+    "678": {
+     "townPx": {
+      "w": 251.6,
+      "h": 260.9,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      190,
+      171,
+      142
+     ],
+     "meanRing": [
+      206,
+      196,
+      168
+     ],
+     "townVsRingContrast": 1.29,
+     "darkFracInTown": 0.23
+    },
+    "155.5": {
+     "townPx": {
+      "w": 57.7,
+      "h": 59.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      186,
+      168,
+      139
+     ],
+     "meanRing": [
+      201,
+      191,
+      162
+     ],
+     "townVsRingContrast": 1.27,
+     "darkFracInTown": 0.089
+    },
+    "73.6": {
+     "townPx": {
+      "w": 27.3,
+      "h": 28.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      185,
+      166,
+      136
+     ],
+     "meanRing": [
+      200,
+      190,
+      160
+     ],
+     "townVsRingContrast": 1.27,
+     "darkFracInTown": 0.003
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-capital-laukuwelua-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-capital-laukuwelua-ink.svg",
+   "town": {
+    "x": 162.60000610351562,
+    "y": 122.5999984741211,
+    "w": 193,
+    "h": 200.10000610351562,
+    "fill": "#241c10"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 193,
+      "h": 200.1,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      189,
+      185,
+      176
+     ],
+     "meanRing": [
+      230,
+      226,
+      218
+     ],
+     "townVsRingContrast": 1.52,
+     "darkFracInTown": 0.239
+    },
+    "678": {
+     "townPx": {
+      "w": 251.6,
+      "h": 260.9,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      190,
+      185,
+      176
+     ],
+     "meanRing": [
+      230,
+      227,
+      218
+     ],
+     "townVsRingContrast": 1.52,
+     "darkFracInTown": 0.25
+    },
+    "155.5": {
+     "townPx": {
+      "w": 57.7,
+      "h": 59.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      189,
+      184,
+      175
+     ],
+     "meanRing": [
+      229,
+      225,
+      217
+     ],
+     "townVsRingContrast": 1.52,
+     "darkFracInTown": 0.169
+    },
+    "73.6": {
+     "townPx": {
+      "w": 27.3,
+      "h": 28.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      189,
+      185,
+      175
+     ],
+     "meanRing": [
+      227,
+      224,
+      216
+     ],
+     "townVsRingContrast": 1.49,
+     "darkFracInTown": 0.079
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-ruin-homaitani-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-ruin-homaitani-antique.svg",
+   "town": {
+    "x": 212.6999969482422,
+    "y": 204,
+    "w": 65.00001525878906,
+    "h": 38.600006103515625,
+    "fill": "#c9553a"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 65,
+      "h": 38.6,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      189,
+      169,
+      130
+     ],
+     "meanRing": [
+      207,
+      197,
+      167
+     ],
+     "townVsRingContrast": 1.33,
+     "darkFracInTown": 0.183
+    },
+    "678": {
+     "townPx": {
+      "w": 84.8,
+      "h": 50.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      190,
+      170,
+      131
+     ],
+     "meanRing": [
+      207,
+      197,
+      167
+     ],
+     "townVsRingContrast": 1.31,
+     "darkFracInTown": 0.197
+    },
+    "155.5": {
+     "townPx": {
+      "w": 19.4,
+      "h": 11.5,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      190,
+      170,
+      132
+     ],
+     "meanRing": [
+      206,
+      196,
+      165
+     ],
+     "townVsRingContrast": 1.3,
+     "darkFracInTown": 0.105
+    },
+    "73.6": {
+     "townPx": {
+      "w": 9.2,
+      "h": 5.5,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      194,
+      176,
+      138
+     ],
+     "meanRing": [
+      205,
+      194,
+      164
+     ],
+     "townVsRingContrast": 1.2,
+     "darkFracInTown": 0
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-ruin-homaitani-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-ruin-homaitani-ink.svg",
+   "town": {
+    "x": 212.6999969482422,
+    "y": 204,
+    "w": 65.00001525878906,
+    "h": 38.600006103515625,
+    "fill": "#241c10"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 65,
+      "h": 38.6,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      198,
+      194,
+      185
+     ],
+     "meanRing": [
+      240,
+      237,
+      229
+     ],
+     "townVsRingContrast": 1.52,
+     "darkFracInTown": 0.192
+    },
+    "678": {
+     "townPx": {
+      "w": 84.8,
+      "h": 50.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      199,
+      195,
+      186
+     ],
+     "meanRing": [
+      240,
+      236,
+      228
+     ],
+     "townVsRingContrast": 1.49,
+     "darkFracInTown": 0.206
+    },
+    "155.5": {
+     "townPx": {
+      "w": 19.4,
+      "h": 11.5,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      200,
+      196,
+      187
+     ],
+     "meanRing": [
+      238,
+      234,
+      226
+     ],
+     "townVsRingContrast": 1.46,
+     "darkFracInTown": 0.158
+    },
+    "73.6": {
+     "townPx": {
+      "w": 9.2,
+      "h": 5.5,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      210,
+      207,
+      197
+     ],
+     "meanRing": [
+      236,
+      233,
+      225
+     ],
+     "townVsRingContrast": 1.29,
+     "darkFracInTown": 0.067
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-seat-mectlan-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-seat-mectlan-antique.svg",
+   "town": {
+    "x": 172.3000030517578,
+    "y": 137.39999389648438,
+    "w": 179.1999969482422,
+    "h": 176.10000610351562,
+    "fill": "#c9553a"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 179.2,
+      "h": 176.1,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      195,
+      168,
+      136
+     ],
+     "meanRing": [
+      208,
+      196,
+      165
+     ],
+     "townVsRingContrast": 1.31,
+     "darkFracInTown": 0.262
+    },
+    "678": {
+     "townPx": {
+      "w": 233.6,
+      "h": 229.6,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      195,
+      168,
+      136
+     ],
+     "meanRing": [
+      208,
+      196,
+      165
+     ],
+     "townVsRingContrast": 1.31,
+     "darkFracInTown": 0.285
+    },
+    "155.5": {
+     "townPx": {
+      "w": 53.6,
+      "h": 52.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      193,
+      166,
+      133
+     ],
+     "meanRing": [
+      204,
+      192,
+      161
+     ],
+     "townVsRingContrast": 1.28,
+     "darkFracInTown": 0.135
+    },
+    "73.6": {
+     "townPx": {
+      "w": 25.4,
+      "h": 24.9,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      192,
+      165,
+      131
+     ],
+     "meanRing": [
+      204,
+      192,
+      160
+     ],
+     "townVsRingContrast": 1.3,
+     "darkFracInTown": 0.01
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-seat-mectlan-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-seat-mectlan-ink.svg",
+   "town": {
+    "x": 172.3000030517578,
+    "y": 137.39999389648438,
+    "w": 179.1999969482422,
+    "h": 176.10000610351562,
+    "fill": "#241c10"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 179.2,
+      "h": 176.1,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      185,
+      180,
+      171
+     ],
+     "meanRing": [
+      230,
+      226,
+      218
+     ],
+     "townVsRingContrast": 1.59,
+     "darkFracInTown": 0.293
+    },
+    "678": {
+     "townPx": {
+      "w": 233.6,
+      "h": 229.6,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      185,
+      180,
+      171
+     ],
+     "meanRing": [
+      230,
+      226,
+      218
+     ],
+     "townVsRingContrast": 1.59,
+     "darkFracInTown": 0.307
+    },
+    "155.5": {
+     "townPx": {
+      "w": 53.6,
+      "h": 52.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      185,
+      180,
+      170
+     ],
+     "meanRing": [
+      229,
+      225,
+      217
+     ],
+     "townVsRingContrast": 1.59,
+     "darkFracInTown": 0.239
+    },
+    "73.6": {
+     "townPx": {
+      "w": 25.4,
+      "h": 24.9,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      186,
+      182,
+      172
+     ],
+     "meanRing": [
+      230,
+      226,
+      218
+     ],
+     "townVsRingContrast": 1.57,
+     "darkFracInTown": 0.137
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-town-tau-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-town-tau-antique.svg",
+   "town": {
+    "x": 170,
+    "y": 137.6999969482422,
+    "w": 170.60000610351562,
+    "h": 176.6999969482422,
+    "fill": "#c9553a"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 170.6,
+      "h": 176.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      186,
+      164,
+      137
+     ],
+     "meanRing": [
+      200,
+      193,
+      165
+     ],
+     "townVsRingContrast": 1.32,
+     "darkFracInTown": 0.248
+    },
+    "678": {
+     "townPx": {
+      "w": 222.4,
+      "h": 230.4,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      186,
+      164,
+      137
+     ],
+     "meanRing": [
+      200,
+      193,
+      165
+     ],
+     "townVsRingContrast": 1.32,
+     "darkFracInTown": 0.268
+    },
+    "155.5": {
+     "townPx": {
+      "w": 51,
+      "h": 52.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      183,
+      163,
+      135
+     ],
+     "meanRing": [
+      193,
+      188,
+      163
+     ],
+     "townVsRingContrast": 1.28,
+     "darkFracInTown": 0.126
+    },
+    "73.6": {
+     "townPx": {
+      "w": 24.1,
+      "h": 25,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      182,
+      163,
+      134
+     ],
+     "meanRing": [
+      195,
+      188,
+      161
+     ],
+     "townVsRingContrast": 1.29,
+     "darkFracInTown": 0.025
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-town-tau-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-town-tau-ink.svg",
+   "town": {
+    "x": 170,
+    "y": 137.6999969482422,
+    "w": 170.60000610351562,
+    "h": 176.6999969482422,
+    "fill": "#241c10"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 170.6,
+      "h": 176.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      183,
+      179,
+      169
+     ],
+     "meanRing": [
+      227,
+      223,
+      215
+     ],
+     "townVsRingContrast": 1.58,
+     "darkFracInTown": 0.274
+    },
+    "678": {
+     "townPx": {
+      "w": 222.4,
+      "h": 230.4,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      183,
+      178,
+      169
+     ],
+     "meanRing": [
+      227,
+      223,
+      215
+     ],
+     "townVsRingContrast": 1.58,
+     "darkFracInTown": 0.284
+    },
+    "155.5": {
+     "townPx": {
+      "w": 51,
+      "h": 52.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      183,
+      178,
+      169
+     ],
+     "meanRing": [
+      226,
+      222,
+      213
+     ],
+     "townVsRingContrast": 1.56,
+     "darkFracInTown": 0.225
+    },
+    "73.6": {
+     "townPx": {
+      "w": 24.1,
+      "h": 25,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      185,
+      181,
+      171
+     ],
+     "meanRing": [
+      225,
+      222,
+      214
+     ],
+     "townVsRingContrast": 1.52,
+     "darkFracInTown": 0.163
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-village-haireno-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-village-haireno-antique.svg",
+   "town": {
+    "x": 241.60000610351562,
+    "y": 207,
+    "w": 101.5,
+    "h": 70.79998779296875,
+    "fill": "#c9553a"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 101.5,
+      "h": 70.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      199,
+      167,
+      133
+     ],
+     "meanRing": [
+      216,
+      204,
+      169
+     ],
+     "townVsRingContrast": 1.41,
+     "darkFracInTown": 0.273
+    },
+    "678": {
+     "townPx": {
+      "w": 132.3,
+      "h": 92.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      199,
+      167,
+      133
+     ],
+     "meanRing": [
+      216,
+      204,
+      169
+     ],
+     "townVsRingContrast": 1.41,
+     "darkFracInTown": 0.285
+    },
+    "155.5": {
+     "townPx": {
+      "w": 30.4,
+      "h": 21.2,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      199,
+      168,
+      134
+     ],
+     "meanRing": [
+      215,
+      203,
+      169
+     ],
+     "townVsRingContrast": 1.38,
+     "darkFracInTown": 0.195
+    },
+    "73.6": {
+     "townPx": {
+      "w": 14.4,
+      "h": 10,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      200,
+      170,
+      135
+     ],
+     "meanRing": [
+      213,
+      200,
+      166
+     ],
+     "townVsRingContrast": 1.32,
+     "darkFracInTown": 0.107
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-village-haireno-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-village-haireno-ink.svg",
+   "town": {
+    "x": 241.60000610351562,
+    "y": 207,
+    "w": 101.5,
+    "h": 70.79998779296875,
+    "fill": "#241c10"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 101.5,
+      "h": 70.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      191,
+      187,
+      178
+     ],
+     "meanRing": [
+      247,
+      244,
+      236
+     ],
+     "townVsRingContrast": 1.73,
+     "darkFracInTown": 0.294
+    },
+    "678": {
+     "townPx": {
+      "w": 132.3,
+      "h": 92.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      191,
+      187,
+      178
+     ],
+     "meanRing": [
+      247,
+      244,
+      236
+     ],
+     "townVsRingContrast": 1.73,
+     "darkFracInTown": 0.299
+    },
+    "155.5": {
+     "townPx": {
+      "w": 30.4,
+      "h": 21.2,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      194,
+      189,
+      180
+     ],
+     "meanRing": [
+      245,
+      242,
+      234
+     ],
+     "townVsRingContrast": 1.67,
+     "darkFracInTown": 0.26
+    },
+    "73.6": {
+     "townPx": {
+      "w": 14.4,
+      "h": 10,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      197,
+      193,
+      183
+     ],
+     "meanRing": [
+      241,
+      238,
+      230
+     ],
+     "townVsRingContrast": 1.55,
+     "darkFracInTown": 0.221
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-village-lokai-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-village-lokai-antique.svg",
+   "town": {
+    "x": 241.5,
+    "y": 148.10000610351562,
+    "w": 71.29998779296875,
+    "h": 96.09999084472656,
+    "fill": "#c9553a"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 71.3,
+      "h": 96.1,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      198,
+      166,
+      132
+     ],
+     "meanRing": [
+      214,
+      202,
+      169
+     ],
+     "townVsRingContrast": 1.4,
+     "darkFracInTown": 0.27
+    },
+    "678": {
+     "townPx": {
+      "w": 93,
+      "h": 125.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      198,
+      166,
+      132
+     ],
+     "meanRing": [
+      214,
+      202,
+      169
+     ],
+     "townVsRingContrast": 1.4,
+     "darkFracInTown": 0.283
+    },
+    "155.5": {
+     "townPx": {
+      "w": 21.3,
+      "h": 28.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      197,
+      166,
+      132
+     ],
+     "meanRing": [
+      212,
+      200,
+      167
+     ],
+     "townVsRingContrast": 1.37,
+     "darkFracInTown": 0.211
+    },
+    "73.6": {
+     "townPx": {
+      "w": 10.1,
+      "h": 13.6,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      199,
+      171,
+      136
+     ],
+     "meanRing": [
+      208,
+      197,
+      166
+     ],
+     "townVsRingContrast": 1.28,
+     "darkFracInTown": 0.138
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-village-lokai-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-village-lokai-ink.svg",
+   "town": {
+    "x": 241.5,
+    "y": 148.10000610351562,
+    "w": 71.29998779296875,
+    "h": 96.09999084472656,
+    "fill": "#241c10"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 71.3,
+      "h": 96.1,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      192,
+      188,
+      178
+     ],
+     "meanRing": [
+      244,
+      241,
+      233
+     ],
+     "townVsRingContrast": 1.69,
+     "darkFracInTown": 0.29
+    },
+    "678": {
+     "townPx": {
+      "w": 93,
+      "h": 125.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      192,
+      187,
+      178
+     ],
+     "meanRing": [
+      244,
+      241,
+      233
+     ],
+     "townVsRingContrast": 1.69,
+     "darkFracInTown": 0.299
+    },
+    "155.5": {
+     "townPx": {
+      "w": 21.3,
+      "h": 28.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      193,
+      188,
+      179
+     ],
+     "meanRing": [
+      241,
+      238,
+      229
+     ],
+     "townVsRingContrast": 1.63,
+     "darkFracInTown": 0.277
+    },
+    "73.6": {
+     "townPx": {
+      "w": 10.1,
+      "h": 13.6,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      199,
+      195,
+      186
+     ],
+     "meanRing": [
+      232,
+      228,
+      220
+     ],
+     "townVsRingContrast": 1.38,
+     "darkFracInTown": 0.208
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-village-voorea-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-village-voorea-antique.svg",
+   "town": {
+    "x": 179.1999969482422,
+    "y": 143.5,
+    "w": 99.40000915527344,
+    "h": 129.79998779296875,
+    "fill": "#c9553a"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 99.4,
+      "h": 129.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      198,
+      172,
+      140
+     ],
+     "meanRing": [
+      210,
+      200,
+      169
+     ],
+     "townVsRingContrast": 1.3,
+     "darkFracInTown": 0.224
+    },
+    "678": {
+     "townPx": {
+      "w": 129.6,
+      "h": 169.2,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      198,
+      172,
+      140
+     ],
+     "meanRing": [
+      210,
+      200,
+      169
+     ],
+     "townVsRingContrast": 1.3,
+     "darkFracInTown": 0.238
+    },
+    "155.5": {
+     "townPx": {
+      "w": 29.7,
+      "h": 38.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      197,
+      171,
+      139
+     ],
+     "meanRing": [
+      209,
+      199,
+      167
+     ],
+     "townVsRingContrast": 1.3,
+     "darkFracInTown": 0.156
+    },
+    "73.6": {
+     "townPx": {
+      "w": 14.1,
+      "h": 18.4,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      196,
+      172,
+      139
+     ],
+     "meanRing": [
+      207,
+      196,
+      165
+     ],
+     "townVsRingContrast": 1.26,
+     "darkFracInTown": 0.075
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-a-village-voorea-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-a-village-voorea-ink.svg",
+   "town": {
+    "x": 179.1999969482422,
+    "y": 143.5,
+    "w": 99.40000915527344,
+    "h": 129.79998779296875,
+    "fill": "#241c10"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 99.4,
+      "h": 129.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      196,
+      192,
+      183
+     ],
+     "meanRing": [
+      241,
+      237,
+      229
+     ],
+     "townVsRingContrast": 1.55,
+     "darkFracInTown": 0.236
+    },
+    "678": {
+     "townPx": {
+      "w": 129.6,
+      "h": 169.2,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      197,
+      192,
+      183
+     ],
+     "meanRing": [
+      241,
+      237,
+      229
+     ],
+     "townVsRingContrast": 1.55,
+     "darkFracInTown": 0.246
+    },
+    "155.5": {
+     "townPx": {
+      "w": 29.7,
+      "h": 38.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      197,
+      192,
+      183
+     ],
+     "meanRing": [
+      239,
+      236,
+      228
+     ],
+     "townVsRingContrast": 1.54,
+     "darkFracInTown": 0.201
+    },
+    "73.6": {
+     "townPx": {
+      "w": 14.1,
+      "h": 18.4,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      198,
+      194,
+      184
+     ],
+     "meanRing": [
+      236,
+      232,
+      224
+     ],
+     "townVsRingContrast": 1.46,
+     "darkFracInTown": 0.171
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-capital-grurgthohold-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-capital-grurgthohold-antique.svg",
+   "town": {
+    "x": 169.10000610351562,
+    "y": 129.5,
+    "w": 187.69998168945312,
+    "h": 154.70001220703125,
+    "fill": "#4a3826"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 187.7,
+      "h": 154.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      177,
+      169,
+      149
+     ],
+     "meanRing": [
+      187,
+      180,
+      156
+     ],
+     "townVsRingContrast": 1.13,
+     "darkFracInTown": 0.223
+    },
+    "678": {
+     "townPx": {
+      "w": 244.7,
+      "h": 201.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      177,
+      169,
+      149
+     ],
+     "meanRing": [
+      187,
+      180,
+      156
+     ],
+     "townVsRingContrast": 1.13,
+     "darkFracInTown": 0.225
+    },
+    "155.5": {
+     "townPx": {
+      "w": 56.1,
+      "h": 46.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      177,
+      168,
+      148
+     ],
+     "meanRing": [
+      187,
+      180,
+      156
+     ],
+     "townVsRingContrast": 1.14,
+     "darkFracInTown": 0.181
+    },
+    "73.6": {
+     "townPx": {
+      "w": 26.6,
+      "h": 21.9,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      176,
+      167,
+      146
+     ],
+     "meanRing": [
+      186,
+      176,
+      149
+     ],
+     "townVsRingContrast": 1.11,
+     "darkFracInTown": 0.099
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-capital-grurgthohold-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-capital-grurgthohold-ink.svg",
+   "town": {
+    "x": 169.10000610351562,
+    "y": 129.5,
+    "w": 187.69998168945312,
+    "h": 154.70001220703125,
+    "fill": "#241c10"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 187.7,
+      "h": 154.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      183,
+      178,
+      169
+     ],
+     "meanRing": [
+      210,
+      206,
+      197
+     ],
+     "townVsRingContrast": 1.34,
+     "darkFracInTown": 0.233
+    },
+    "678": {
+     "townPx": {
+      "w": 244.7,
+      "h": 201.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      183,
+      178,
+      169
+     ],
+     "meanRing": [
+      210,
+      206,
+      197
+     ],
+     "townVsRingContrast": 1.34,
+     "darkFracInTown": 0.235
+    },
+    "155.5": {
+     "townPx": {
+      "w": 56.1,
+      "h": 46.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      183,
+      178,
+      169
+     ],
+     "meanRing": [
+      212,
+      207,
+      199
+     ],
+     "townVsRingContrast": 1.36,
+     "darkFracInTown": 0.216
+    },
+    "73.6": {
+     "townPx": {
+      "w": 26.6,
+      "h": 21.9,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      183,
+      179,
+      170
+     ],
+     "meanRing": [
+      206,
+      202,
+      194
+     ],
+     "townVsRingContrast": 1.28,
+     "darkFracInTown": 0.154
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-capital-laukuwelua-an400-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-capital-laukuwelua-an400-antique.svg",
+   "town": null,
+   "sizes": {
+    "520": {
+     "townPx": null
+    },
+    "678": {
+     "townPx": null
+    },
+    "155.5": {
+     "townPx": null
+    },
+    "73.6": {
+     "townPx": null
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-capital-laukuwelua-an400-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-capital-laukuwelua-an400-ink.svg",
+   "town": null,
+   "sizes": {
+    "520": {
+     "townPx": null
+    },
+    "678": {
+     "townPx": null
+    },
+    "155.5": {
+     "townPx": null
+    },
+    "73.6": {
+     "townPx": null
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-capital-laukuwelua-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-capital-laukuwelua-antique.svg",
+   "town": {
+    "x": 162.60000610351562,
+    "y": 122.5999984741211,
+    "w": 193,
+    "h": 200.10000610351562,
+    "fill": "#4a3826"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 193,
+      "h": 200.1,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      177,
+      167,
+      146
+     ],
+     "meanRing": [
+      200,
+      190,
+      162
+     ],
+     "townVsRingContrast": 1.29,
+     "darkFracInTown": 0.244
+    },
+    "678": {
+     "townPx": {
+      "w": 251.6,
+      "h": 260.9,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      177,
+      167,
+      146
+     ],
+     "meanRing": [
+      200,
+      190,
+      162
+     ],
+     "townVsRingContrast": 1.29,
+     "darkFracInTown": 0.25
+    },
+    "155.5": {
+     "townPx": {
+      "w": 57.7,
+      "h": 59.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      175,
+      165,
+      144
+     ],
+     "meanRing": [
+      195,
+      186,
+      157
+     ],
+     "townVsRingContrast": 1.25,
+     "darkFracInTown": 0.207
+    },
+    "73.6": {
+     "townPx": {
+      "w": 27.3,
+      "h": 28.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      175,
+      165,
+      143
+     ],
+     "meanRing": [
+      194,
+      184,
+      155
+     ],
+     "townVsRingContrast": 1.23,
+     "darkFracInTown": 0.107
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-capital-laukuwelua-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-capital-laukuwelua-ink.svg",
+   "town": {
+    "x": 162.60000610351562,
+    "y": 122.5999984741211,
+    "w": 193,
+    "h": 200.10000610351562,
+    "fill": "#241c10"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 193,
+      "h": 200.1,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      181,
+      176,
+      166
+     ],
+     "meanRing": [
+      222,
+      218,
+      210
+     ],
+     "townVsRingContrast": 1.55,
+     "darkFracInTown": 0.256
+    },
+    "678": {
+     "townPx": {
+      "w": 251.6,
+      "h": 260.9,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      180,
+      176,
+      166
+     ],
+     "meanRing": [
+      222,
+      218,
+      210
+     ],
+     "townVsRingContrast": 1.56,
+     "darkFracInTown": 0.26
+    },
+    "155.5": {
+     "townPx": {
+      "w": 57.7,
+      "h": 59.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      181,
+      176,
+      167
+     ],
+     "meanRing": [
+      221,
+      217,
+      208
+     ],
+     "townVsRingContrast": 1.54,
+     "darkFracInTown": 0.236
+    },
+    "73.6": {
+     "townPx": {
+      "w": 27.3,
+      "h": 28.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      181,
+      177,
+      168
+     ],
+     "meanRing": [
+      219,
+      215,
+      207
+     ],
+     "townVsRingContrast": 1.5,
+     "darkFracInTown": 0.169
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-ruin-homaitani-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-ruin-homaitani-antique.svg",
+   "town": {
+    "x": 212.6999969482422,
+    "y": 204,
+    "w": 65.00001525878906,
+    "h": 38.600006103515625,
+    "fill": "#4a3826"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 65,
+      "h": 38.6,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      184,
+      170,
+      143
+     ],
+     "meanRing": [
+      205,
+      195,
+      165
+     ],
+     "townVsRingContrast": 1.3,
+     "darkFracInTown": 0.189
+    },
+    "678": {
+     "townPx": {
+      "w": 84.8,
+      "h": 50.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      185,
+      171,
+      144
+     ],
+     "meanRing": [
+      205,
+      195,
+      165
+     ],
+     "townVsRingContrast": 1.28,
+     "darkFracInTown": 0.188
+    },
+    "155.5": {
+     "townPx": {
+      "w": 19.4,
+      "h": 11.5,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      184,
+      170,
+      143
+     ],
+     "meanRing": [
+      203,
+      192,
+      163
+     ],
+     "townVsRingContrast": 1.26,
+     "darkFracInTown": 0.182
+    },
+    "73.6": {
+     "townPx": {
+      "w": 9.2,
+      "h": 5.5,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      188,
+      175,
+      146
+     ],
+     "meanRing": [
+      201,
+      190,
+      160
+     ],
+     "townVsRingContrast": 1.18,
+     "darkFracInTown": 0.089
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-ruin-homaitani-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-ruin-homaitani-ink.svg",
+   "town": {
+    "x": 212.6999969482422,
+    "y": 204,
+    "w": 65.00001525878906,
+    "h": 38.600006103515625,
+    "fill": "#241c10"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 65,
+      "h": 38.6,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      191,
+      186,
+      177
+     ],
+     "meanRing": [
+      237,
+      233,
+      225
+     ],
+     "townVsRingContrast": 1.59,
+     "darkFracInTown": 0.191
+    },
+    "678": {
+     "townPx": {
+      "w": 84.8,
+      "h": 50.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      192,
+      188,
+      179
+     ],
+     "meanRing": [
+      236,
+      233,
+      225
+     ],
+     "townVsRingContrast": 1.56,
+     "darkFracInTown": 0.195
+    },
+    "155.5": {
+     "townPx": {
+      "w": 19.4,
+      "h": 11.5,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      192,
+      187,
+      178
+     ],
+     "meanRing": [
+      233,
+      229,
+      221
+     ],
+     "townVsRingContrast": 1.52,
+     "darkFracInTown": 0.191
+    },
+    "73.6": {
+     "townPx": {
+      "w": 9.2,
+      "h": 5.5,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      201,
+      196,
+      188
+     ],
+     "meanRing": [
+      230,
+      227,
+      219
+     ],
+     "townVsRingContrast": 1.35,
+     "darkFracInTown": 0.111
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-seat-mectlan-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-seat-mectlan-antique.svg",
+   "town": {
+    "x": 172.3000030517578,
+    "y": 137.39999389648438,
+    "w": 179.1999969482422,
+    "h": 176.10000610351562,
+    "fill": "#4a3826"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 179.2,
+      "h": 176.1,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      178,
+      165,
+      142
+     ],
+     "meanRing": [
+      198,
+      185,
+      156
+     ],
+     "townVsRingContrast": 1.26,
+     "darkFracInTown": 0.285
+    },
+    "678": {
+     "townPx": {
+      "w": 233.6,
+      "h": 229.6,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      178,
+      165,
+      142
+     ],
+     "meanRing": [
+      198,
+      186,
+      156
+     ],
+     "townVsRingContrast": 1.26,
+     "darkFracInTown": 0.293
+    },
+    "155.5": {
+     "townPx": {
+      "w": 53.6,
+      "h": 52.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      177,
+      164,
+      140
+     ],
+     "meanRing": [
+      195,
+      182,
+      152
+     ],
+     "townVsRingContrast": 1.23,
+     "darkFracInTown": 0.255
+    },
+    "73.6": {
+     "townPx": {
+      "w": 25.4,
+      "h": 24.9,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      177,
+      164,
+      140
+     ],
+     "meanRing": [
+      194,
+      181,
+      150
+     ],
+     "townVsRingContrast": 1.22,
+     "darkFracInTown": 0.165
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-seat-mectlan-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-seat-mectlan-ink.svg",
+   "town": {
+    "x": 172.3000030517578,
+    "y": 137.39999389648438,
+    "w": 179.1999969482422,
+    "h": 176.10000610351562,
+    "fill": "#241c10"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 179.2,
+      "h": 176.1,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      175,
+      170,
+      160
+     ],
+     "meanRing": [
+      214,
+      210,
+      201
+     ],
+     "townVsRingContrast": 1.53,
+     "darkFracInTown": 0.298
+    },
+    "678": {
+     "townPx": {
+      "w": 233.6,
+      "h": 229.6,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      175,
+      170,
+      160
+     ],
+     "meanRing": [
+      214,
+      210,
+      201
+     ],
+     "townVsRingContrast": 1.54,
+     "darkFracInTown": 0.305
+    },
+    "155.5": {
+     "townPx": {
+      "w": 53.6,
+      "h": 52.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      175,
+      170,
+      161
+     ],
+     "meanRing": [
+      214,
+      210,
+      202
+     ],
+     "townVsRingContrast": 1.54,
+     "darkFracInTown": 0.287
+    },
+    "73.6": {
+     "townPx": {
+      "w": 25.4,
+      "h": 24.9,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      176,
+      171,
+      162
+     ],
+     "meanRing": [
+      214,
+      210,
+      202
+     ],
+     "townVsRingContrast": 1.51,
+     "darkFracInTown": 0.228
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-town-tau-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-town-tau-antique.svg",
+   "town": {
+    "x": 170,
+    "y": 137.6999969482422,
+    "w": 170.60000610351562,
+    "h": 176.6999969482422,
+    "fill": "#4a3826"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 170.6,
+      "h": 176.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      168,
+      159,
+      139
+     ],
+     "meanRing": [
+      193,
+      186,
+      159
+     ],
+     "townVsRingContrast": 1.35,
+     "darkFracInTown": 0.286
+    },
+    "678": {
+     "townPx": {
+      "w": 222.4,
+      "h": 230.4,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      168,
+      159,
+      139
+     ],
+     "meanRing": [
+      193,
+      186,
+      159
+     ],
+     "townVsRingContrast": 1.35,
+     "darkFracInTown": 0.294
+    },
+    "155.5": {
+     "townPx": {
+      "w": 51,
+      "h": 52.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      167,
+      158,
+      138
+     ],
+     "meanRing": [
+      186,
+      181,
+      157
+     ],
+     "townVsRingContrast": 1.29,
+     "darkFracInTown": 0.255
+    },
+    "73.6": {
+     "townPx": {
+      "w": 24.1,
+      "h": 25,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      168,
+      160,
+      139
+     ],
+     "meanRing": [
+      187,
+      180,
+      153
+     ],
+     "townVsRingContrast": 1.25,
+     "darkFracInTown": 0.207
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-town-tau-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-town-tau-ink.svg",
+   "town": {
+    "x": 170,
+    "y": 137.6999969482422,
+    "w": 170.60000610351562,
+    "h": 176.6999969482422,
+    "fill": "#241c10"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 170.6,
+      "h": 176.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      170,
+      165,
+      156
+     ],
+     "meanRing": [
+      217,
+      213,
+      204
+     ],
+     "townVsRingContrast": 1.67,
+     "darkFracInTown": 0.299
+    },
+    "678": {
+     "townPx": {
+      "w": 222.4,
+      "h": 230.4,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      170,
+      165,
+      156
+     ],
+     "meanRing": [
+      216,
+      213,
+      204
+     ],
+     "townVsRingContrast": 1.66,
+     "darkFracInTown": 0.303
+    },
+    "155.5": {
+     "townPx": {
+      "w": 51,
+      "h": 52.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      171,
+      166,
+      157
+     ],
+     "meanRing": [
+      215,
+      211,
+      202
+     ],
+     "townVsRingContrast": 1.62,
+     "darkFracInTown": 0.283
+    },
+    "73.6": {
+     "townPx": {
+      "w": 24.1,
+      "h": 25,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      174,
+      170,
+      161
+     ],
+     "meanRing": [
+      212,
+      209,
+      201
+     ],
+     "townVsRingContrast": 1.52,
+     "darkFracInTown": 0.25
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-village-haireno-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-village-haireno-antique.svg",
+   "town": {
+    "x": 241.60000610351562,
+    "y": 207,
+    "w": 101.5,
+    "h": 70.79998779296875,
+    "fill": "#4a3826"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 101.5,
+      "h": 70.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      174,
+      160,
+      131
+     ],
+     "meanRing": [
+      212,
+      200,
+      166
+     ],
+     "townVsRingContrast": 1.55,
+     "darkFracInTown": 0.283
+    },
+    "678": {
+     "townPx": {
+      "w": 132.3,
+      "h": 92.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      174,
+      160,
+      132
+     ],
+     "meanRing": [
+      212,
+      200,
+      166
+     ],
+     "townVsRingContrast": 1.54,
+     "darkFracInTown": 0.286
+    },
+    "155.5": {
+     "townPx": {
+      "w": 30.4,
+      "h": 21.2,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      175,
+      160,
+      132
+     ],
+     "meanRing": [
+      209,
+      197,
+      163
+     ],
+     "townVsRingContrast": 1.49,
+     "darkFracInTown": 0.262
+    },
+    "73.6": {
+     "townPx": {
+      "w": 14.4,
+      "h": 10,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      176,
+      162,
+      132
+     ],
+     "meanRing": [
+      204,
+      191,
+      157
+     ],
+     "townVsRingContrast": 1.38,
+     "darkFracInTown": 0.257
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-village-haireno-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-village-haireno-ink.svg",
+   "town": {
+    "x": 241.60000610351562,
+    "y": 207,
+    "w": 101.5,
+    "h": 70.79998779296875,
+    "fill": "#241c10"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 101.5,
+      "h": 70.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      179,
+      174,
+      165
+     ],
+     "meanRing": [
+      241,
+      237,
+      229
+     ],
+     "townVsRingContrast": 1.89,
+     "darkFracInTown": 0.288
+    },
+    "678": {
+     "townPx": {
+      "w": 132.3,
+      "h": 92.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      180,
+      175,
+      166
+     ],
+     "meanRing": [
+      241,
+      238,
+      230
+     ],
+     "townVsRingContrast": 1.88,
+     "darkFracInTown": 0.29
+    },
+    "155.5": {
+     "townPx": {
+      "w": 30.4,
+      "h": 21.2,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      180,
+      175,
+      166
+     ],
+     "meanRing": [
+      237,
+      233,
+      225
+     ],
+     "townVsRingContrast": 1.79,
+     "darkFracInTown": 0.276
+    },
+    "73.6": {
+     "townPx": {
+      "w": 14.4,
+      "h": 10,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      182,
+      178,
+      169
+     ],
+     "meanRing": [
+      228,
+      225,
+      217
+     ],
+     "townVsRingContrast": 1.62,
+     "darkFracInTown": 0.293
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-village-lokai-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-village-lokai-antique.svg",
+   "town": {
+    "x": 241.5,
+    "y": 148.10000610351562,
+    "w": 71.29998779296875,
+    "h": 96.09999084472656,
+    "fill": "#4a3826"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 71.3,
+      "h": 96.1,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      174,
+      160,
+      132
+     ],
+     "meanRing": [
+      212,
+      200,
+      167
+     ],
+     "townVsRingContrast": 1.55,
+     "darkFracInTown": 0.283
+    },
+    "678": {
+     "townPx": {
+      "w": 93,
+      "h": 125.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      175,
+      160,
+      132
+     ],
+     "meanRing": [
+      212,
+      200,
+      167
+     ],
+     "townVsRingContrast": 1.54,
+     "darkFracInTown": 0.288
+    },
+    "155.5": {
+     "townPx": {
+      "w": 21.3,
+      "h": 28.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      174,
+      160,
+      131
+     ],
+     "meanRing": [
+      209,
+      197,
+      164
+     ],
+     "townVsRingContrast": 1.51,
+     "darkFracInTown": 0.277
+    },
+    "73.6": {
+     "townPx": {
+      "w": 10.1,
+      "h": 13.6,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      178,
+      163,
+      134
+     ],
+     "meanRing": [
+      205,
+      195,
+      165
+     ],
+     "townVsRingContrast": 1.4,
+     "darkFracInTown": 0.254
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-village-lokai-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-village-lokai-ink.svg",
+   "town": {
+    "x": 241.5,
+    "y": 148.10000610351562,
+    "w": 71.29998779296875,
+    "h": 96.09999084472656,
+    "fill": "#241c10"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 71.3,
+      "h": 96.1,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      180,
+      176,
+      166
+     ],
+     "meanRing": [
+      241,
+      238,
+      229
+     ],
+     "townVsRingContrast": 1.86,
+     "darkFracInTown": 0.287
+    },
+    "678": {
+     "townPx": {
+      "w": 93,
+      "h": 125.3,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      181,
+      176,
+      167
+     ],
+     "meanRing": [
+      241,
+      237,
+      229
+     ],
+     "townVsRingContrast": 1.85,
+     "darkFracInTown": 0.292
+    },
+    "155.5": {
+     "townPx": {
+      "w": 21.3,
+      "h": 28.7,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      180,
+      175,
+      166
+     ],
+     "meanRing": [
+      237,
+      233,
+      225
+     ],
+     "townVsRingContrast": 1.8,
+     "darkFracInTown": 0.296
+    },
+    "73.6": {
+     "townPx": {
+      "w": 10.1,
+      "h": 13.6,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      185,
+      181,
+      172
+     ],
+     "meanRing": [
+      228,
+      224,
+      216
+     ],
+     "townVsRingContrast": 1.55,
+     "darkFracInTown": 0.269
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-village-voorea-antique.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-village-voorea-antique.svg",
+   "town": {
+    "x": 179.1999969482422,
+    "y": 143.5,
+    "w": 99.40000915527344,
+    "h": 129.79998779296875,
+    "fill": "#4a3826"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 99.4,
+      "h": 129.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      181,
+      169,
+      142
+     ],
+     "meanRing": [
+      209,
+      200,
+      168
+     ],
+     "townVsRingContrast": 1.39,
+     "darkFracInTown": 0.227
+    },
+    "678": {
+     "townPx": {
+      "w": 129.6,
+      "h": 169.2,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      181,
+      169,
+      142
+     ],
+     "meanRing": [
+      210,
+      200,
+      168
+     ],
+     "townVsRingContrast": 1.38,
+     "darkFracInTown": 0.235
+    },
+    "155.5": {
+     "townPx": {
+      "w": 29.7,
+      "h": 38.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      181,
+      169,
+      142
+     ],
+     "meanRing": [
+      208,
+      198,
+      166
+     ],
+     "townVsRingContrast": 1.37,
+     "darkFracInTown": 0.2
+    },
+    "73.6": {
+     "townPx": {
+      "w": 14.1,
+      "h": 18.4,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      181,
+      170,
+      142
+     ],
+     "meanRing": [
+      205,
+      195,
+      163
+     ],
+     "townVsRingContrast": 1.31,
+     "darkFracInTown": 0.187
+    }
+   }
+  }
+ },
+ {
+  "f": "http://127.0.0.1:49883/plate-read/probe3.html?f=stills%2Fplan-b-village-voorea-ink.svg",
+  "err": [],
+  "x4": [],
+  "r": {
+   "f": "stills/plan-b-village-voorea-ink.svg",
+   "town": {
+    "x": 179.1999969482422,
+    "y": 143.5,
+    "w": 99.40000915527344,
+    "h": 129.79998779296875,
+    "fill": "#241c10"
+   },
+   "sizes": {
+    "520": {
+     "townPx": {
+      "w": 99.4,
+      "h": 129.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      189,
+      185,
+      176
+     ],
+     "meanRing": [
+      240,
+      236,
+      228
+     ],
+     "townVsRingContrast": 1.66,
+     "darkFracInTown": 0.231
+    },
+    "678": {
+     "townPx": {
+      "w": 129.6,
+      "h": 169.2,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      190,
+      185,
+      176
+     ],
+     "meanRing": [
+      240,
+      236,
+      228
+     ],
+     "townVsRingContrast": 1.66,
+     "darkFracInTown": 0.237
+    },
+    "155.5": {
+     "townPx": {
+      "w": 29.7,
+      "h": 38.8,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      190,
+      185,
+      176
+     ],
+     "meanRing": [
+      238,
+      235,
+      226
+     ],
+     "townVsRingContrast": 1.63,
+     "darkFracInTown": 0.216
+    },
+    "73.6": {
+     "townPx": {
+      "w": 14.1,
+      "h": 18.4,
+      "houseMedianPx": null
+     },
+     "meanInside": [
+      191,
+      186,
+      177
+     ],
+     "meanRing": [
+      233,
+      229,
+      221
+     ],
+     "townVsRingContrast": 1.54,
+     "darkFracInTown": 0.206
+    }
+   }
+  }
+ }
+]

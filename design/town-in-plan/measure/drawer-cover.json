@@ -1,0 +1,47 @@
+[
+ {
+  "name": "Laukuwelua",
+  "band": {
+   "x0": 32,
+   "x1": 535,
+   "top": 304.3
+  },
+  "planHouses": 278,
+  "planUnder": 20,
+  "planLowest": 322.7,
+  "planWallUnder": 28,
+  "planNumeralsUnder": 2,
+  "birdHouses": 278,
+  "birdUnder": 0
+ },
+ {
+  "name": "Mectlan",
+  "band": {
+   "x0": 23,
+   "x1": 465,
+   "top": 304.9
+  },
+  "planHouses": 232,
+  "planUnder": 3,
+  "planLowest": 313.5,
+  "planWallUnder": 21,
+  "planNumeralsUnder": 0,
+  "birdHouses": 232,
+  "birdUnder": 0
+ },
+ {
+  "name": "Tau",
+  "band": {
+   "x0": 24,
+   "x1": 376,
+   "top": 313.8
+  },
+  "planHouses": 126,
+  "planUnder": 0,
+  "planLowest": 314.4,
+  "planWallUnder": 6,
+  "planNumeralsUnder": 0,
+  "birdHouses": 126,
+  "birdUnder": 0
+ }
+]

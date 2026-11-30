@@ -1,0 +1,310 @@
+[
+ {
+  "slug": "capital-laukuwelua",
+  "houses": 278,
+  "numerals": 7,
+  "firstPass": {
+   "corner": "top-left",
+   "houses": 8,
+   "numerals": 0,
+   "seaNamed": false,
+   "bottomRight": {
+    "houses": 17,
+    "numerals": 1
+   }
+  },
+  "clearest": {
+   "corner": "bottom-right",
+   "houses": 17,
+   "numerals": 1,
+   "seaNamed": true
+  },
+  "bottomRight": {
+   "houses": 17,
+   "numerals": 1,
+   "seaNamed": true,
+   "seaDropped": false
+  },
+  "seaAlikeInBothArms": true
+ },
+ {
+  "slug": "capital-grurgthohold",
+  "houses": 198,
+  "numerals": 7,
+  "firstPass": {
+   "corner": "bottom-right",
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": false,
+   "bottomRight": {
+    "houses": 0,
+    "numerals": 0
+   }
+  },
+  "clearest": {
+   "corner": "bottom-right",
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": false
+  },
+  "bottomRight": {
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": false,
+   "seaDropped": false
+  },
+  "seaAlikeInBothArms": true
+ },
+ {
+  "slug": "seat-mectlan",
+  "houses": 232,
+  "numerals": 6,
+  "firstPass": {
+   "corner": "bottom-right",
+   "houses": 8,
+   "numerals": 0,
+   "seaNamed": false,
+   "bottomRight": {
+    "houses": 8,
+    "numerals": 0
+   }
+  },
+  "clearest": {
+   "corner": "bottom-right",
+   "houses": 8,
+   "numerals": 0,
+   "seaNamed": false
+  },
+  "bottomRight": {
+   "houses": 8,
+   "numerals": 0,
+   "seaNamed": false,
+   "seaDropped": false
+  },
+  "seaAlikeInBothArms": true
+ },
+ {
+  "slug": "town-tau",
+  "houses": 126,
+  "numerals": 7,
+  "firstPass": {
+   "corner": "top-right",
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": true,
+   "bottomRight": {
+    "houses": 8,
+    "numerals": 1
+   }
+  },
+  "clearest": {
+   "corner": "top-left",
+   "houses": 9,
+   "numerals": 0,
+   "seaNamed": true
+  },
+  "bottomRight": {
+   "houses": 8,
+   "numerals": 1,
+   "seaNamed": true,
+   "seaDropped": false
+  },
+  "seaAlikeInBothArms": true
+ },
+ {
+  "slug": "village-lokai",
+  "houses": 20,
+  "numerals": 2,
+  "firstPass": {
+   "corner": "bottom-right",
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": true,
+   "bottomRight": {
+    "houses": 0,
+    "numerals": 0
+   }
+  },
+  "clearest": {
+   "corner": "bottom-right",
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": true
+  },
+  "bottomRight": {
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": true,
+   "seaDropped": false
+  },
+  "seaAlikeInBothArms": true
+ },
+ {
+  "slug": "village-haireno",
+  "houses": 19,
+  "numerals": 2,
+  "firstPass": {
+   "corner": "bottom-right",
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": true,
+   "bottomRight": {
+    "houses": 0,
+    "numerals": 0
+   }
+  },
+  "clearest": {
+   "corner": "bottom-right",
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": true
+  },
+  "bottomRight": {
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": true,
+   "seaDropped": false
+  },
+  "seaAlikeInBothArms": true
+ },
+ {
+  "slug": "village-voorea",
+  "houses": 27,
+  "numerals": 3,
+  "firstPass": {
+   "corner": "bottom-right",
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": false,
+   "bottomRight": {
+    "houses": 0,
+    "numerals": 0
+   }
+  },
+  "clearest": {
+   "corner": "bottom-right",
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": false
+  },
+  "bottomRight": {
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": false,
+   "seaDropped": false
+  },
+  "seaAlikeInBothArms": true
+ },
+ {
+  "slug": "ruin-homaitani",
+  "houses": 4,
+  "numerals": 0,
+  "firstPass": {
+   "corner": "bottom-right",
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": false,
+   "bottomRight": {
+    "houses": 0,
+    "numerals": 0
+   }
+  },
+  "clearest": {
+   "corner": "bottom-right",
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": false
+  },
+  "bottomRight": {
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": false,
+   "seaDropped": false
+  },
+  "seaAlikeInBothArms": true
+ },
+ {
+  "slug": "capital-laukuwelua-an400",
+  "houses": 0,
+  "numerals": 0,
+  "firstPass": {
+   "corner": null,
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": true,
+   "bottomRight": {
+    "houses": 0,
+    "numerals": 0
+   }
+  },
+  "clearest": {
+   "corner": null,
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": true
+  },
+  "bottomRight": {
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": true,
+   "seaDropped": false
+  },
+  "seaAlikeInBothArms": true
+ },
+ {
+  "slug": "census-capital-gru",
+  "houses": 199,
+  "numerals": 7,
+  "firstPass": {
+   "corner": "top-right",
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": false,
+   "bottomRight": {
+    "houses": 18,
+    "numerals": 0
+   }
+  },
+  "clearest": {
+   "corner": "top-right",
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": false
+  },
+  "bottomRight": {
+   "houses": 18,
+   "numerals": 0,
+   "seaNamed": false,
+   "seaDropped": false
+  },
+  "seaAlikeInBothArms": true
+ },
+ {
+  "slug": "census-capital-luachipec",
+  "houses": 181,
+  "numerals": 6,
+  "firstPass": {
+   "corner": "bottom-left",
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": true,
+   "bottomRight": {
+    "houses": 24,
+    "numerals": 1
+   }
+  },
+  "clearest": {
+   "corner": "bottom-left",
+   "houses": 0,
+   "numerals": 0,
+   "seaNamed": true
+  },
+  "bottomRight": {
+   "houses": 24,
+   "numerals": 1,
+   "seaNamed": true,
+   "seaDropped": false
+  },
+  "seaAlikeInBothArms": true
+ }
+]

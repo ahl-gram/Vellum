@@ -1,0 +1,47 @@
+[
+ {
+  "url": "/out/1492/atlas/today/index.html",
+  "width": 1280,
+  "height": 7300,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/atlas-control-prospect-row.png",
+  "waitMs": 2500,
+  "probe": "document.documentElement.scrollWidth",
+  "clip": {
+   "x": 80,
+   "y": 4500,
+   "width": 1120,
+   "height": 1800
+  }
+ },
+ {
+  "url": "/out/1492/atlas/plan-a/index.html",
+  "width": 1280,
+  "height": 7300,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/atlas-plan-a-prospect-row.png",
+  "waitMs": 2500,
+  "probe": "document.documentElement.scrollWidth",
+  "clip": {
+   "x": 80,
+   "y": 5420,
+   "width": 1120,
+   "height": 1730
+  }
+ },
+ {
+  "url": "/out/1492/atlas/plan-b/index.html",
+  "width": 1280,
+  "height": 7300,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/atlas-plan-b-prospect-row.png",
+  "waitMs": 2500,
+  "probe": "document.documentElement.scrollWidth",
+  "clip": {
+   "x": 80,
+   "y": 5420,
+   "width": 1120,
+   "height": 1730
+  }
+ }
+]

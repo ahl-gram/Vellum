@@ -1,0 +1,37 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0"><div id="h"></div>
+<script>
+const q = new URLSearchParams(location.search); window.__r = null;
+(async () => {
+  const f = q.get("f"); const txt = await (await fetch("/" + f)).text();
+  const h = document.getElementById("h"); h.innerHTML = txt; const svg = h.querySelector("svg");
+  const lum = (c) => { const g = (v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }; return 0.2126 * g(c[0]) + 0.7152 * g(c[1]) + 0.0722 * g(c[2]); };
+  const cr = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+  const isBird = /bird-|rise-/.test(f);
+  // houses: elements filled with the roof colour (or ink-mass colour)
+  const roofFills = ["#c9553a", "#4a3826", "#241c10"];
+  const cands = [...svg.querySelectorAll("path")].filter((e) => !e.closest("defs") && !e.closest("g[aria-label]") && roofFills.includes(e.getAttribute("fill")) && e.getAttribute("fill-rule") !== "evenodd");
+  svg.style.width = "520px"; svg.style.height = "384px"; svg.style.display = "block";
+  const boxes = cands.map((e) => { const b = e.getBBox(); return { x: b.x, y: b.y, w: b.width, h: b.height, fill: e.getAttribute("fill"), n: (e.getAttribute("d") || "").length }; }).filter((b) => b.w < 400 && b.h < 400);
+  // plan houses path = the longest; for the bird's-eye the union of the roof-red elements
+  let town = null;
+  if (boxes.length) { const pool = isBird ? boxes.filter((b) => b.fill === "#c9553a") : [boxes.sort((a, b) => b.n - a.n)[0]]; if (pool.length) { const x0 = Math.min(...pool.map((b) => b.x)), y0 = Math.min(...pool.map((b) => b.y)), x1 = Math.max(...pool.map((b) => b.x + b.w)), y1 = Math.max(...pool.map((b) => b.y + b.h)); town = { x: x0, y: y0, w: x1 - x0, h: y1 - y0, fill: pool[0].fill }; } }
+  const out = { f, town, sizes: {} };
+  const toImg = (xml) => new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => rej(new Error("img")); im.src = URL.createObjectURL(new Blob([xml], { type: "image/svg+xml" })); });
+  for (const W of [678, 520, 155.5, 73.6]) {
+    const k = W / 520; const c = svg.cloneNode(true); c.setAttribute("width", W); c.setAttribute("height", W * 384 / 520); c.removeAttribute("style");
+    const cv = document.createElement("canvas"); cv.width = Math.round(W); cv.height = Math.round(W * 384 / 520); const cx = cv.getContext("2d", { willReadFrequently: true });
+    cx.drawImage(await toImg(new XMLSerializer().serializeToString(c)), 0, 0, cv.width, cv.height);
+    const res = { townPx: town ? { w: +(town.w * k).toFixed(1), h: +(town.h * k).toFixed(1), houseMedianPx: null } : null };
+    if (town) {
+      const mean = (x0, y0, x1, y1, skip) => { const d = cx.getImageData(0, 0, cv.width, cv.height).data; let r = 0, g = 0, b = 0, n = 0; for (let y = Math.max(0, Math.floor(y0)); y < Math.min(cv.height, y1); y++) for (let x = Math.max(0, Math.floor(x0)); x < Math.min(cv.width, x1); x++) { if (skip && x >= skip[0] && x < skip[2] && y >= skip[1] && y < skip[3]) continue; const i = (y * cv.width + x) * 4; r += d[i]; g += d[i + 1]; b += d[i + 2]; n++; } return [r / n, g / n, b / n, n]; };
+      const inn = mean(town.x * k, town.y * k, (town.x + town.w) * k, (town.y + town.h) * k);
+      const pad = 12 * k; const ring = mean(town.x * k - pad, town.y * k - pad, (town.x + town.w) * k + pad, (town.y + town.h) * k + pad, [town.x * k, town.y * k, (town.x + town.w) * k, (town.y + town.h) * k]);
+      res.meanInside = inn.slice(0, 3).map(Math.round); res.meanRing = ring.slice(0, 3).map(Math.round); res.townVsRingContrast = +cr(inn, ring).toFixed(2);
+      // dark/red pixel fraction inside town bbox
+      const d = cx.getImageData(Math.max(0, Math.floor(town.x * k)), Math.max(0, Math.floor(town.y * k)), Math.max(1, Math.floor(town.w * k)), Math.max(1, Math.floor(town.h * k))).data; let dk = 0, np = d.length / 4; for (let i = 0; i < d.length; i += 4) if (lum([d[i], d[i + 1], d[i + 2]]) < 0.2) dk++; res.darkFracInTown = +(dk / np).toFixed(3);
+    }
+    out.sizes[W] = res;
+  }
+  window.__r = out;
+})().catch((e) => { window.__r = { error: String(e) }; });
+</script>

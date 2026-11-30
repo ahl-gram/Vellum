@@ -1,0 +1,14 @@
+import { readFileSync, writeFileSync } from "node:fs";
+import { shootAll, type Shot } from "../../../scripts/design/shoot.ts";
+const all: Shot[] = JSON.parse(readFileSync("/Users/ahl/CodeProjects/Vellum/out/1492/sheets/shots-room.json", "utf8"));
+const want = ["room-control-above-capital-laukuwelua-antique.png","room-plan-a-capital-laukuwelua-antique.png","room-plan-b-capital-laukuwelua-antique.png","room-control-above-capital-laukuwelua-ink.png","room-plan-a-capital-laukuwelua-ink.png","room-plan-b-capital-laukuwelua-ink.png","room-control-above-village-voorea-antique.png","room-plan-a-village-voorea-antique.png","room-1024-plan-a-capital-laukuwelua-antique.png","table-lay.png","table-drawer-control.png","table-drawer-plan-a.png","portfolio-control.png","portfolio-plan-a.png"];
+const PROBE = `JSON.stringify((() => { const R = (e) => { if (!e) return null; const r = e.getBoundingClientRect(); return { x: +r.x.toFixed(1), y: +r.y.toFixed(1), w: +r.width.toFixed(1), h: +r.height.toFixed(1) }; };
+const de = document.documentElement; const note = document.getElementById("note"); const nr = note ? note.getBoundingClientRect() : null;
+const over = nr ? [...note.querySelectorAll("*")].filter((e) => { const r = e.getBoundingClientRect(); return r.width > 0 && (r.right > nr.right + 0.5 || r.left < nr.left - 0.5); }).map((e) => e.tagName + "#" + e.id + "." + e.className).slice(0, 8) : null;
+const btn = [...document.querySelectorAll("#pp-view button")].map((b) => ({ w: b.textContent, r: R(b), clip: b.scrollWidth > b.clientWidth })); const plate = document.getElementById("pp-plate");
+const lab = document.querySelector(".cuttings li.prospect .label"); const img = document.querySelector(".cuttings li.prospect img"); const off = document.querySelector(".cuttings li.prospect .off");
+const thumb = document.querySelector(".contents .thumb");
+return { doc: { sw: de.scrollWidth, cw: de.clientWidth, sh: de.scrollHeight, ih: innerHeight, vw: innerWidth }, note: note ? { r: R(note), sh: note.scrollHeight, ch: note.clientHeight, ov: getComputedStyle(note).overflowY } : null, over, btn, plate: R(plate), plateNat: plate ? [plate.naturalWidth, plate.naturalHeight] : null, folio: document.getElementById("folio-title")?.textContent, lab: R(lab), labText: lab ? lab.innerText : null, img: R(img), off: R(off), thumb: R(thumb), foot: R(document.getElementById("folio-title")) }; })())`;
+const shots = all.filter((s) => want.includes(s.out.split("/").pop()!)).map((s) => ({ ...s, probe: PROBE, out: "/Users/ahl/CodeProjects/Vellum/out/1492/plate-read/.scratch/" + s.out.split("/").pop() }));
+const res = await shootAll(shots, { site: "/Users/ahl/CodeProjects/Vellum/.claude/worktrees/design-1492/dist" });
+writeFileSync("/Users/ahl/CodeProjects/Vellum/out/1492/plate-read/room-probe.json", JSON.stringify(res.map((r) => ({ o: r.out.split("/").pop(), vp: r.viewport, err: r.consoleErrors, x4: r.http4xx, p: JSON.parse(r.probe ?? "null") })), null, 1));

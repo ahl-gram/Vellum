@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Issue #1492 plate viewer</title>
+<style>html,body{margin:0;background:#2b2118}img{display:block}</style></head>
+<body><img id="p" alt="">
+<script>
+const q = new URLSearchParams(location.search);
+const img = document.getElementById("p");
+img.style.width = (q.get("w") || "1040") + "px";
+img.src = "../stills/" + q.get("f");
+</script></body></html>
