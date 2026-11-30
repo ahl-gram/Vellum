@@ -1,11 +1,14 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { createRng } from "../../src/core/rng.ts";
 import { STYLES } from "../../src/render/style.ts";
 import { composeProspect } from "../../src/prospect/compose.ts";
 import { engravePlate } from "../../src/prospect/finished.ts";
-import { layoutHamlet } from "../../src/prospect/dress/hamlet.ts";
+import { treatmentFor } from "../../src/prospect/foreground.ts";
+import { engraver } from "../../src/prospect/dress/burin.ts";
+import { hamletLayer, layoutHamlet } from "../../src/prospect/dress/hamlet.ts";
 import { LIFT } from "../../src/prospect/dress/rise.ts";
-import { bandOf, makeInput } from "../../test-support/prospect-fixtures.ts";
+import { band, bandOf, makeInput } from "../../test-support/prospect-fixtures.ts";
 
 const fieldsHamlet = makeInput({ kind: "hamlet" });
 const seaHamlet = makeInput({ kind: "hamlet", harbor: true, subject: { kind: "hamlet", ix: 35, iy: 19 } });
@@ -87,4 +90,22 @@ test("a hamlet whose ground reads as the strand plants no tree in its foreground
     );
     assert.ok(!g.foreground.some((f) => f.kind === "trees"), `no tree stands on the strand of the hamlet ${name}`);
   }
+});
+
+test("a hamlet plants no tree clump beside its households on the strand, the sands or the bare hills, and plants them on the fields (Issues #1525, #1540)", () => {
+  const layerNodes = (b: "beach" | "desert" | "tundra" | "grassland"): number => {
+    const input = makeInput({ kind: "hamlet", foreground: band(b) });
+    return hamletLayer(engraver(STYLES.antique), createRng(7), input, layoutOf(input)).nodes.length;
+  };
+  assert.deepEqual(
+    [treatmentFor(band("beach")), treatmentFor(band("desert")), treatmentFor(band("tundra"))],
+    ["strand", "sands", "scrub"],
+    "the premise: beach reads the strand, desert the sands, tundra the scrub",
+  );
+  assert.ok(
+    layerNodes("grassland") > layerNodes("tundra"),
+    "the witness: a hamlet of the fields plants its clumps where one of the bare hills plants none",
+  );
+  assert.equal(layerNodes("beach"), layerNodes("tundra"), "a hamlet of the strand plants none");
+  assert.equal(layerNodes("desert"), layerNodes("tundra"), "a hamlet of the sands plants none");
 });

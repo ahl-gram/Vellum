@@ -13,7 +13,7 @@ import {
   type XYS,
 } from "./geometry.ts";
 
-export type Treatment = "fields" | "forest" | "pines" | "palms" | "strand" | "marsh" | "scrub";
+export type Treatment = "fields" | "forest" | "pines" | "palms" | "strand" | "sands" | "marsh" | "scrub";
 
 const TREATMENT_OF: Record<BiomeName, Treatment | null> = {
   ocean: null,
@@ -34,7 +34,7 @@ const TREATMENT_OF: Record<BiomeName, Treatment | null> = {
   snow: "scrub",
 };
 
-const PRIORITY: ReadonlyArray<Treatment> = ["marsh", "forest", "pines", "palms", "strand", "scrub", "fields"];
+const PRIORITY: ReadonlyArray<Treatment> = ["marsh", "forest", "pines", "palms", "strand", "sands", "scrub", "fields"];
 
 export function treatmentFor(band: ReadonlyArray<BiomeName>): Treatment {
   const counts = new Map<Treatment, number>();
@@ -188,6 +188,8 @@ export function composeLandDressing(
       return palmsDressing(cx, base, rng);
     case "strand":
       return strandDressing(base, rng);
+    case "sands":
+      return [];
     case "marsh":
       return marshDressing(kind, base, rng, opts);
     case "scrub":
