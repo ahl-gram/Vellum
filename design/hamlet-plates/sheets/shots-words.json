@@ -1,0 +1,12 @@
+[
+ {
+  "url": "/out/1200-round/sheets/words.html",
+  "width": 1600,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-words.png",
+  "waitMs": 900,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ }
+]

@@ -1,0 +1,1907 @@
+[
+ {
+  "url": "/out/1200-round/sheets/42-kaki.html",
+  "width": 1648,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-42-kaki.png",
+  "waitMs": 900,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-kaki.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-kaki-control-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 132,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-kaki.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-kaki-control-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 44,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-kaki.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-kaki-control-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 536,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-kaki.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-kaki-a-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 940,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-kaki.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-kaki-a-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 852,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-kaki.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-kaki-a-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1344,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-kaki.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-kaki-b-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1748,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-kaki.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-kaki-b-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 1660,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-kaki.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-kaki-b-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 2152,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/42-taumotai.html",
+  "width": 1648,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-42-taumotai.png",
+  "waitMs": 900,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-taumotai.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-taumotai-control-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 132,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-taumotai.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-taumotai-control-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 44,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-taumotai.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-taumotai-control-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 536,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-taumotai.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-taumotai-a-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 940,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-taumotai.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-taumotai-a-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 852,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-taumotai.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-taumotai-a-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1344,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-taumotai.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-taumotai-b-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1748,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-taumotai.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-taumotai-b-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 1660,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-taumotai.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-taumotai-b-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 2152,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/42-poakoa-loatunui.html",
+  "width": 1648,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-42-poakoa-loatunui.png",
+  "waitMs": 900,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-loatunui.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-loatunui-control-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 132,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-loatunui.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-loatunui-control-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 44,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-loatunui.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-loatunui-control-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 536,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-loatunui.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-loatunui-a-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 940,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-loatunui.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-loatunui-a-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 852,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-loatunui.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-loatunui-a-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1344,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-loatunui.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-loatunui-b-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1748,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-loatunui.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-loatunui-b-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 1660,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-loatunui.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-loatunui-b-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 2152,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/42-poakoa-laukuwelua.html",
+  "width": 1648,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-42-poakoa-laukuwelua.png",
+  "waitMs": 900,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-laukuwelua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-laukuwelua-control-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 132,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-laukuwelua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-laukuwelua-control-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 44,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-laukuwelua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-laukuwelua-control-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 536,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-laukuwelua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-laukuwelua-a-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 940,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-laukuwelua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-laukuwelua-a-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 852,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-laukuwelua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-laukuwelua-a-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1344,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-laukuwelua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-laukuwelua-b-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1748,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-laukuwelua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-laukuwelua-b-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 1660,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-poakoa-laukuwelua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-poakoa-laukuwelua-b-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 2152,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/7-woapua.html",
+  "width": 1648,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-7-woapua.png",
+  "waitMs": 900,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-woapua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-woapua-control-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 132,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-woapua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-woapua-control-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 44,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-woapua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-woapua-control-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 536,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-woapua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-woapua-a-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 940,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-woapua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-woapua-a-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 852,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-woapua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-woapua-a-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1344,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-woapua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-woapua-b-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1748,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-woapua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-woapua-b-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 1660,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-woapua.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-woapua-b-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 2152,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/15-valgu.html",
+  "width": 1648,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-15-valgu.png",
+  "waitMs": 900,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-valgu.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-valgu-control-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 132,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-valgu.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-valgu-control-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 44,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-valgu.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-valgu-control-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 536,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-valgu.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-valgu-a-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 940,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-valgu.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-valgu-a-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 852,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-valgu.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-valgu-a-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1344,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-valgu.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-valgu-b-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1748,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-valgu.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-valgu-b-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 1660,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-valgu.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-valgu-b-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 2152,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/42-raukona.html",
+  "width": 1648,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-42-raukona.png",
+  "waitMs": 900,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-raukona.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-raukona-control-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 132,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-raukona.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-raukona-control-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 44,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-raukona.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-raukona-control-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 536,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-raukona.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-raukona-a-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 940,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-raukona.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-raukona-a-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 852,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-raukona.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-raukona-a-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1344,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-raukona.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-raukona-b-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1748,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-raukona.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-raukona-b-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 1660,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-42-raukona.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-42-raukona-b-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 2152,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/2-bren.html",
+  "width": 1648,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-2-bren.png",
+  "waitMs": 900,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-2-bren.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-2-bren-control-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 132,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-2-bren.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-2-bren-control-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 44,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-2-bren.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-2-bren-control-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 536,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-2-bren.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-2-bren-a-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 940,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-2-bren.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-2-bren-a-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 852,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-2-bren.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-2-bren-a-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1344,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-2-bren.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-2-bren-b-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1748,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-2-bren.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-2-bren-b-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 1660,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-2-bren.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-2-bren-b-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 2152,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/26-talethi.html",
+  "width": 1648,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-26-talethi.png",
+  "waitMs": 900,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-26-talethi.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-26-talethi-control-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 132,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-26-talethi.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-26-talethi-control-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 44,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-26-talethi.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-26-talethi-control-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 536,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-26-talethi.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-26-talethi-a-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 940,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-26-talethi.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-26-talethi-a-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 852,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-26-talethi.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-26-talethi-a-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1344,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-26-talethi.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-26-talethi-b-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1748,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-26-talethi.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-26-talethi-b-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 1660,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-26-talethi.html",
+  "width": 600,
+  "height": 2444,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-26-talethi-b-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 2152,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/15-vlarvladov.html",
+  "width": 2188,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-15-vlarvladov.png",
+  "waitMs": 900,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-control-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 132,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-control-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 44,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-control-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 536,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-a-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 940,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-a-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 852,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-a-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1344,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-a-fields-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1748,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-a-fields-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 1660,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-a-fields-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 2152,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-a-land-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 2556,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-a-land-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 2468,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-a-land-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 2960,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-b-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 3364,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-b-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 3276,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-b-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 3768,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-b-fields-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 4172,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-b-fields-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 4084,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-b-fields-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 4576,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-b-land-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 4980,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-b-land-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 4892,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-15-vlarvladov.html",
+  "width": 600,
+  "height": 5676,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-15-vlarvladov-b-land-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 5384,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/7-mamupau.html",
+  "width": 2188,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-7-mamupau.png",
+  "waitMs": 900,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-mamupau.html",
+  "width": 600,
+  "height": 4060,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-mamupau-control-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 132,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-mamupau.html",
+  "width": 600,
+  "height": 4060,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-mamupau-control-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 44,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-mamupau.html",
+  "width": 600,
+  "height": 4060,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-mamupau-control-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 536,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-mamupau.html",
+  "width": 600,
+  "height": 4060,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-mamupau-a-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 940,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-mamupau.html",
+  "width": 600,
+  "height": 4060,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-mamupau-a-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 852,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-mamupau.html",
+  "width": 600,
+  "height": 4060,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-mamupau-a-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1344,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-mamupau.html",
+  "width": 600,
+  "height": 4060,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-mamupau-a-fields-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 1748,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-mamupau.html",
+  "width": 600,
+  "height": 4060,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-mamupau-a-fields-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 1660,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-mamupau.html",
+  "width": 600,
+  "height": 4060,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-mamupau-a-fields-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 2152,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-mamupau.html",
+  "width": 600,
+  "height": 4060,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-mamupau-b-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 2556,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-mamupau.html",
+  "width": 600,
+  "height": 4060,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-mamupau-b-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 2468,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-mamupau.html",
+  "width": 600,
+  "height": 4060,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-mamupau-b-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 2960,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-mamupau.html",
+  "width": 600,
+  "height": 4060,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-mamupau-b-fields-antique-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 3364,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-mamupau.html",
+  "width": 600,
+  "height": 4060,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-mamupau-b-fields-antique-words.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 120,
+   "y": 3276,
+   "width": 320,
+   "height": 86,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/crop-7-mamupau.html",
+  "width": 600,
+  "height": 4060,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/crop2x-7-mamupau-b-fields-ink-hamlet.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 170,
+   "y": 3768,
+   "width": 350,
+   "height": 160,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1200-round/sheets/overview.html",
+  "width": 1340,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-overview.png",
+  "waitMs": 1200,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1200-round/sheets/strand.html",
+  "width": 1740,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-strand.png",
+  "waitMs": 1200,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1200-round/sheets/small-sizes.html",
+  "width": 900,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-small-sizes.png",
+  "waitMs": 1200,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1200-round/sheets/words.html",
+  "width": 1600,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-words.png",
+  "waitMs": 900,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ }
+]
