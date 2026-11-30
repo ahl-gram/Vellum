@@ -1,0 +1,14 @@
+## seeds 1 to 40 and 42: 1051 places, 1050 with a key
+first pass (key first, by plan marks): covers a house at 126, 10 or more at 4, 585 houses in all; covers a key number at 22; the sea named at 792
+redraw, clearest corner: covers a house at 214, 10 or more at 8, 1001 houses in all; covers a key number at 36; the sea named at 822
+redraw, bottom right: covers a house at 303, 10 or more at 58, 2066 houses in all; covers a key number at 84; the sea named at 822
+redraw: the clearest corner is not bottom right at 255; it covers fewer houses and numbers than bottom right at 219, more at 0
+key numbers meeting another's haloed box: at 103 plates seated north-east alone (109 pairs), at 0 seated by the redraw's rule (0 pairs)
+houses under the drawer's band (plate y past 297.6, the one-sheet drawer, the full width): at 396 of 1051 plates; at most 39 houses, at most 0.400 of a plate's houses
+## capitals of seeds 43 to 300: 258 places, 258 with a key
+first pass (key first, by plan marks): covers a house at 94, 10 or more at 29, 740 houses in all; covers a key number at 27; the sea named at 146
+redraw, clearest corner: covers a house at 151, 10 or more at 46, 1141 houses in all; covers a key number at 48; the sea named at 169
+redraw, bottom right: covers a house at 196, 10 or more at 124, 2270 houses in all; covers a key number at 80; the sea named at 169
+redraw: the clearest corner is not bottom right at 147; it covers fewer houses and numbers than bottom right at 139, more at 0
+key numbers meeting another's haloed box: at 23 plates seated north-east alone (24 pairs), at 0 seated by the redraw's rule (0 pairs)
+houses under the drawer's band (plate y past 297.6, the one-sheet drawer, the full width): at 221 of 258 plates; at most 34 houses, at most 0.215 of a plate's houses

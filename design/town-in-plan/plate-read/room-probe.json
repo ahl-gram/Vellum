@@ -1,0 +1,996 @@
+[
+ {
+  "o": "room-control-above-capital-laukuwelua-antique.png",
+  "vp": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "err": [],
+  "x4": [],
+  "p": {
+   "doc": {
+    "sw": 1280,
+    "cw": 1280,
+    "sh": 800,
+    "ih": 800,
+    "vw": 1280
+   },
+   "note": {
+    "r": {
+     "x": 896,
+     "y": 146.7,
+     "w": 352,
+     "h": 631.3
+    },
+    "sh": 629,
+    "ch": 629,
+    "ov": "visible"
+   },
+   "over": [],
+   "btn": [
+    {
+     "w": "from the rise",
+     "r": {
+      "x": 922.6,
+      "y": 287,
+      "w": 110.5,
+      "h": 27.8
+     },
+     "clip": false
+    },
+    {
+     "w": "from above",
+     "r": {
+      "x": 1033.1,
+      "y": 287,
+      "w": 92.8,
+      "h": 27.8
+     },
+     "clip": false
+    }
+   ],
+   "plate": {
+    "x": 73.5,
+    "y": 187,
+    "w": 677.6,
+    "h": 500.4
+   },
+   "plateNat": [
+    520,
+    384
+   ],
+   "folio": "The Bird's-eye of Laukuwelua · Chart № 42",
+   "lab": null,
+   "labText": null,
+   "img": null,
+   "off": null,
+   "thumb": null,
+   "foot": {
+    "x": 25.6,
+    "y": 723.7,
+    "w": 373.8,
+    "h": 18
+   }
+  }
+ },
+ {
+  "o": "room-plan-a-capital-laukuwelua-antique.png",
+  "vp": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "err": [],
+  "x4": [],
+  "p": {
+   "doc": {
+    "sw": 1280,
+    "cw": 1280,
+    "sh": 800,
+    "ih": 800,
+    "vw": 1280
+   },
+   "note": {
+    "r": {
+     "x": 896,
+     "y": 146.7,
+     "w": 352,
+     "h": 631.3
+    },
+    "sh": 629,
+    "ch": 629,
+    "ov": "visible"
+   },
+   "over": [],
+   "btn": [
+    {
+     "w": "from the rise",
+     "r": {
+      "x": 922.6,
+      "y": 287,
+      "w": 110.5,
+      "h": 27.8
+     },
+     "clip": false
+    },
+    {
+     "w": "from above",
+     "r": {
+      "x": 1033.1,
+      "y": 287,
+      "w": 92.8,
+      "h": 27.8
+     },
+     "clip": false
+    },
+    {
+     "w": "in plan",
+     "r": {
+      "x": 1125.9,
+      "y": 287,
+      "w": 68.3,
+      "h": 27.8
+     },
+     "clip": false
+    }
+   ],
+   "plate": {
+    "x": 73.5,
+    "y": 187,
+    "w": 677.6,
+    "h": 500.4
+   },
+   "plateNat": [
+    520,
+    384
+   ],
+   "folio": "The Plan of Laukuwelua · Chart № 42",
+   "lab": null,
+   "labText": null,
+   "img": null,
+   "off": null,
+   "thumb": null,
+   "foot": {
+    "x": 25.6,
+    "y": 723.7,
+    "w": 324.4,
+    "h": 18
+   }
+  }
+ },
+ {
+  "o": "room-plan-b-capital-laukuwelua-antique.png",
+  "vp": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "err": [],
+  "x4": [],
+  "p": {
+   "doc": {
+    "sw": 1280,
+    "cw": 1280,
+    "sh": 800,
+    "ih": 800,
+    "vw": 1280
+   },
+   "note": {
+    "r": {
+     "x": 896,
+     "y": 146.7,
+     "w": 352,
+     "h": 631.3
+    },
+    "sh": 629,
+    "ch": 629,
+    "ov": "visible"
+   },
+   "over": [],
+   "btn": [
+    {
+     "w": "from the rise",
+     "r": {
+      "x": 922.6,
+      "y": 287,
+      "w": 110.5,
+      "h": 27.8
+     },
+     "clip": false
+    },
+    {
+     "w": "from above",
+     "r": {
+      "x": 1033.1,
+      "y": 287,
+      "w": 92.8,
+      "h": 27.8
+     },
+     "clip": false
+    },
+    {
+     "w": "in plan",
+     "r": {
+      "x": 1125.9,
+      "y": 287,
+      "w": 68.3,
+      "h": 27.8
+     },
+     "clip": false
+    }
+   ],
+   "plate": {
+    "x": 73.5,
+    "y": 187,
+    "w": 677.6,
+    "h": 500.4
+   },
+   "plateNat": [
+    520,
+    384
+   ],
+   "folio": "The Plan of Laukuwelua · Chart № 42",
+   "lab": null,
+   "labText": null,
+   "img": null,
+   "off": null,
+   "thumb": null,
+   "foot": {
+    "x": 25.6,
+    "y": 723.7,
+    "w": 324.4,
+    "h": 18
+   }
+  }
+ },
+ {
+  "o": "room-control-above-capital-laukuwelua-ink.png",
+  "vp": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "err": [],
+  "x4": [],
+  "p": {
+   "doc": {
+    "sw": 1280,
+    "cw": 1280,
+    "sh": 800,
+    "ih": 800,
+    "vw": 1280
+   },
+   "note": {
+    "r": {
+     "x": 896,
+     "y": 146.7,
+     "w": 352,
+     "h": 631.3
+    },
+    "sh": 629,
+    "ch": 629,
+    "ov": "visible"
+   },
+   "over": [],
+   "btn": [
+    {
+     "w": "from the rise",
+     "r": {
+      "x": 922.6,
+      "y": 287,
+      "w": 110.5,
+      "h": 27.8
+     },
+     "clip": false
+    },
+    {
+     "w": "from above",
+     "r": {
+      "x": 1033.1,
+      "y": 287,
+      "w": 92.8,
+      "h": 27.8
+     },
+     "clip": false
+    }
+   ],
+   "plate": {
+    "x": 73.5,
+    "y": 187,
+    "w": 677.6,
+    "h": 500.4
+   },
+   "plateNat": [
+    520,
+    384
+   ],
+   "folio": "The Bird's-eye of Laukuwelua · Chart № 42",
+   "lab": null,
+   "labText": null,
+   "img": null,
+   "off": null,
+   "thumb": null,
+   "foot": {
+    "x": 25.6,
+    "y": 723.7,
+    "w": 373.8,
+    "h": 18
+   }
+  }
+ },
+ {
+  "o": "room-plan-a-capital-laukuwelua-ink.png",
+  "vp": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "err": [],
+  "x4": [],
+  "p": {
+   "doc": {
+    "sw": 1280,
+    "cw": 1280,
+    "sh": 800,
+    "ih": 800,
+    "vw": 1280
+   },
+   "note": {
+    "r": {
+     "x": 896,
+     "y": 146.7,
+     "w": 352,
+     "h": 631.3
+    },
+    "sh": 629,
+    "ch": 629,
+    "ov": "visible"
+   },
+   "over": [],
+   "btn": [
+    {
+     "w": "from the rise",
+     "r": {
+      "x": 922.6,
+      "y": 287,
+      "w": 110.5,
+      "h": 27.8
+     },
+     "clip": false
+    },
+    {
+     "w": "from above",
+     "r": {
+      "x": 1033.1,
+      "y": 287,
+      "w": 92.8,
+      "h": 27.8
+     },
+     "clip": false
+    },
+    {
+     "w": "in plan",
+     "r": {
+      "x": 1125.9,
+      "y": 287,
+      "w": 68.3,
+      "h": 27.8
+     },
+     "clip": false
+    }
+   ],
+   "plate": {
+    "x": 73.5,
+    "y": 187,
+    "w": 677.6,
+    "h": 500.4
+   },
+   "plateNat": [
+    520,
+    384
+   ],
+   "folio": "The Plan of Laukuwelua · Chart № 42",
+   "lab": null,
+   "labText": null,
+   "img": null,
+   "off": null,
+   "thumb": null,
+   "foot": {
+    "x": 25.6,
+    "y": 723.7,
+    "w": 324.4,
+    "h": 18
+   }
+  }
+ },
+ {
+  "o": "room-plan-b-capital-laukuwelua-ink.png",
+  "vp": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "err": [],
+  "x4": [],
+  "p": {
+   "doc": {
+    "sw": 1280,
+    "cw": 1280,
+    "sh": 800,
+    "ih": 800,
+    "vw": 1280
+   },
+   "note": {
+    "r": {
+     "x": 896,
+     "y": 146.7,
+     "w": 352,
+     "h": 631.3
+    },
+    "sh": 629,
+    "ch": 629,
+    "ov": "visible"
+   },
+   "over": [],
+   "btn": [
+    {
+     "w": "from the rise",
+     "r": {
+      "x": 922.6,
+      "y": 287,
+      "w": 110.5,
+      "h": 27.8
+     },
+     "clip": false
+    },
+    {
+     "w": "from above",
+     "r": {
+      "x": 1033.1,
+      "y": 287,
+      "w": 92.8,
+      "h": 27.8
+     },
+     "clip": false
+    },
+    {
+     "w": "in plan",
+     "r": {
+      "x": 1125.9,
+      "y": 287,
+      "w": 68.3,
+      "h": 27.8
+     },
+     "clip": false
+    }
+   ],
+   "plate": {
+    "x": 73.5,
+    "y": 187,
+    "w": 677.6,
+    "h": 500.4
+   },
+   "plateNat": [
+    520,
+    384
+   ],
+   "folio": "The Plan of Laukuwelua · Chart № 42",
+   "lab": null,
+   "labText": null,
+   "img": null,
+   "off": null,
+   "thumb": null,
+   "foot": {
+    "x": 25.6,
+    "y": 723.7,
+    "w": 324.4,
+    "h": 18
+   }
+  }
+ },
+ {
+  "o": "room-control-above-village-voorea-antique.png",
+  "vp": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "err": [],
+  "x4": [],
+  "p": {
+   "doc": {
+    "sw": 1280,
+    "cw": 1280,
+    "sh": 800,
+    "ih": 800,
+    "vw": 1280
+   },
+   "note": {
+    "r": {
+     "x": 896,
+     "y": 146.7,
+     "w": 352,
+     "h": 562.3
+    },
+    "sh": 560,
+    "ch": 560,
+    "ov": "visible"
+   },
+   "over": [],
+   "btn": [
+    {
+     "w": "from the rise",
+     "r": {
+      "x": 922.6,
+      "y": 270,
+      "w": 110.5,
+      "h": 27.8
+     },
+     "clip": false
+    },
+    {
+     "w": "from above",
+     "r": {
+      "x": 1033.1,
+      "y": 270,
+      "w": 92.8,
+      "h": 27.8
+     },
+     "clip": false
+    }
+   ],
+   "plate": {
+    "x": 73.5,
+    "y": 187,
+    "w": 677.6,
+    "h": 500.4
+   },
+   "plateNat": [
+    520,
+    384
+   ],
+   "folio": "The Bird's-eye of Voorea · Chart № 26",
+   "lab": null,
+   "labText": null,
+   "img": null,
+   "off": null,
+   "thumb": null,
+   "foot": {
+    "x": 25.6,
+    "y": 723.7,
+    "w": 374.4,
+    "h": 18
+   }
+  }
+ },
+ {
+  "o": "room-plan-a-village-voorea-antique.png",
+  "vp": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "err": [],
+  "x4": [],
+  "p": {
+   "doc": {
+    "sw": 1280,
+    "cw": 1280,
+    "sh": 800,
+    "ih": 800,
+    "vw": 1280
+   },
+   "note": {
+    "r": {
+     "x": 896,
+     "y": 146.7,
+     "w": 352,
+     "h": 562.3
+    },
+    "sh": 560,
+    "ch": 560,
+    "ov": "visible"
+   },
+   "over": [],
+   "btn": [
+    {
+     "w": "from the rise",
+     "r": {
+      "x": 922.6,
+      "y": 270,
+      "w": 110.5,
+      "h": 27.8
+     },
+     "clip": false
+    },
+    {
+     "w": "from above",
+     "r": {
+      "x": 1033.1,
+      "y": 270,
+      "w": 92.8,
+      "h": 27.8
+     },
+     "clip": false
+    },
+    {
+     "w": "in plan",
+     "r": {
+      "x": 1125.9,
+      "y": 270,
+      "w": 68.3,
+      "h": 27.8
+     },
+     "clip": false
+    }
+   ],
+   "plate": {
+    "x": 73.5,
+    "y": 187,
+    "w": 677.6,
+    "h": 500.4
+   },
+   "plateNat": [
+    520,
+    384
+   ],
+   "folio": "The Plan of Voorea · Chart № 26",
+   "lab": null,
+   "labText": null,
+   "img": null,
+   "off": null,
+   "thumb": null,
+   "foot": {
+    "x": 25.6,
+    "y": 723.7,
+    "w": 346.6,
+    "h": 18
+   }
+  }
+ },
+ {
+  "o": "room-1024-plan-a-capital-laukuwelua-antique.png",
+  "vp": {
+   "innerWidth": 1024,
+   "innerHeight": 768,
+   "clientWidth": 1024
+  },
+  "err": [],
+  "x4": [],
+  "p": {
+   "doc": {
+    "sw": 1024,
+    "cw": 1024,
+    "sh": 768,
+    "ih": 768,
+    "vw": 1024
+   },
+   "note": {
+    "r": {
+     "x": 640,
+     "y": 146.7,
+     "w": 352,
+     "h": 599.3
+    },
+    "sh": 597,
+    "ch": 597,
+    "ov": "visible"
+   },
+   "over": [],
+   "btn": [
+    {
+     "w": "from the rise",
+     "r": {
+      "x": 666.6,
+      "y": 287,
+      "w": 110.5,
+      "h": 27.8
+     },
+     "clip": false
+    },
+    {
+     "w": "from above",
+     "r": {
+      "x": 777.1,
+      "y": 287,
+      "w": 92.8,
+      "h": 27.8
+     },
+     "clip": false
+    },
+    {
+     "w": "in plan",
+     "r": {
+      "x": 869.9,
+      "y": 287,
+      "w": 68.3,
+      "h": 27.8
+     },
+     "clip": false
+    }
+   ],
+   "plate": {
+    "x": 11.8,
+    "y": 187,
+    "w": 545,
+    "h": 402.5
+   },
+   "plateNat": [
+    520,
+    384
+   ],
+   "folio": "The Plan of Laukuwelua · Chart № 42",
+   "lab": null,
+   "labText": null,
+   "img": null,
+   "off": null,
+   "thumb": null,
+   "foot": {
+    "x": 25.6,
+    "y": 691.7,
+    "w": 324.4,
+    "h": 18
+   }
+  }
+ },
+ {
+  "o": "table-lay.png",
+  "vp": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "err": [],
+  "x4": [],
+  "p": {
+   "doc": {
+    "sw": 1280,
+    "cw": 1280,
+    "sh": 800,
+    "ih": 800,
+    "vw": 1280
+   },
+   "note": {
+    "r": {
+     "x": 896,
+     "y": 146.7,
+     "w": 352,
+     "h": 631.3
+    },
+    "sh": 629,
+    "ch": 629,
+    "ov": "visible"
+   },
+   "over": [],
+   "btn": [
+    {
+     "w": "from the rise",
+     "r": {
+      "x": 922.6,
+      "y": 287,
+      "w": 110.5,
+      "h": 27.8
+     },
+     "clip": false
+    },
+    {
+     "w": "from above",
+     "r": {
+      "x": 1033.1,
+      "y": 287,
+      "w": 92.8,
+      "h": 27.8
+     },
+     "clip": false
+    }
+   ],
+   "plate": {
+    "x": 73.5,
+    "y": 187,
+    "w": 677.6,
+    "h": 500.4
+   },
+   "plateNat": [
+    520,
+    384
+   ],
+   "folio": "The Bird's-eye of Laukuwelua · Chart № 42",
+   "lab": null,
+   "labText": null,
+   "img": null,
+   "off": null,
+   "thumb": null,
+   "foot": {
+    "x": 25.6,
+    "y": 723.7,
+    "w": 373.8,
+    "h": 18
+   }
+  }
+ },
+ {
+  "o": "table-drawer-control.png",
+  "vp": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "err": [],
+  "x4": [],
+  "p": {
+   "doc": {
+    "sw": 1280,
+    "cw": 1280,
+    "sh": 800,
+    "ih": 800,
+    "vw": 1280
+   },
+   "note": null,
+   "over": null,
+   "btn": [],
+   "plate": null,
+   "plateNat": null,
+   "folio": "The Isle of Rahai · Chart № 42",
+   "lab": {
+    "x": 259.8,
+    "y": 665.1,
+    "w": 154,
+    "h": 43.6
+   },
+   "labText": "The Bird's-eye of Laukuwelua\na bird's-eye, antique, 1059",
+   "img": {
+    "x": 249.6,
+    "y": 576.4,
+    "w": 155.5,
+    "h": 117.3
+   },
+   "off": {
+    "x": 372.9,
+    "y": 581.4,
+    "w": 23,
+    "h": 23
+   },
+   "thumb": null,
+   "foot": {
+    "x": 25.6,
+    "y": 723.7,
+    "w": 267.1,
+    "h": 18
+   }
+  }
+ },
+ {
+  "o": "table-drawer-plan-a.png",
+  "vp": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "err": [],
+  "x4": [],
+  "p": {
+   "doc": {
+    "sw": 1280,
+    "cw": 1280,
+    "sh": 800,
+    "ih": 800,
+    "vw": 1280
+   },
+   "note": null,
+   "over": null,
+   "btn": [],
+   "plate": null,
+   "plateNat": null,
+   "folio": "The Isle of Rahai · Chart № 42",
+   "lab": {
+    "x": 259.8,
+    "y": 665.4,
+    "w": 145.2,
+    "h": 43.2
+   },
+   "labText": "The Plan of Laukuwelua\na plan, antique, 1059",
+   "img": {
+    "x": 249.6,
+    "y": 576.4,
+    "w": 155.5,
+    "h": 117.3
+   },
+   "off": {
+    "x": 372.9,
+    "y": 581.4,
+    "w": 23,
+    "h": 23
+   },
+   "thumb": null,
+   "foot": {
+    "x": 25.6,
+    "y": 723.7,
+    "w": 267.1,
+    "h": 18
+   }
+  }
+ },
+ {
+  "o": "portfolio-control.png",
+  "vp": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "err": [],
+  "x4": [],
+  "p": {
+   "doc": {
+    "sw": 1280,
+    "cw": 1280,
+    "sh": 800,
+    "ih": 800,
+    "vw": 1280
+   },
+   "note": null,
+   "over": null,
+   "btn": [],
+   "plate": null,
+   "plateNat": null,
+   "folio": "The Bird's-eye of Laukuwelua · Sheet i of i",
+   "lab": null,
+   "labText": null,
+   "img": null,
+   "off": null,
+   "thumb": {
+    "x": 959.4,
+    "y": 379.8,
+    "w": 73.6,
+    "h": 54.9
+   },
+   "foot": {
+    "x": 25.6,
+    "y": 723.7,
+    "w": 371.3,
+    "h": 18
+   }
+  }
+ },
+ {
+  "o": "portfolio-plan-a.png",
+  "vp": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "err": [],
+  "x4": [],
+  "p": {
+   "doc": {
+    "sw": 1280,
+    "cw": 1280,
+    "sh": 800,
+    "ih": 800,
+    "vw": 1280
+   },
+   "note": null,
+   "over": null,
+   "btn": [],
+   "plate": null,
+   "plateNat": null,
+   "folio": "The Plan of Laukuwelua · Sheet i of i",
+   "lab": null,
+   "labText": null,
+   "img": null,
+   "off": null,
+   "thumb": {
+    "x": 959.4,
+    "y": 379.8,
+    "w": 73.6,
+    "h": 54.9
+   },
+   "foot": {
+    "x": 25.6,
+    "y": 723.7,
+    "w": 321.9,
+    "h": 18
+   }
+  }
+ }
+]

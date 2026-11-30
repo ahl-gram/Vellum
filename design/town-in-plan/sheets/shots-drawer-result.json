@@ -1,0 +1,74 @@
+[
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/table-lay-1.png",
+  "url": "http://127.0.0.1:50658/prospect/#seed=42&i=0&view=above",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"count\":\"one sheet laid · room for five more\"}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/table-lay-2.png",
+  "url": "http://127.0.0.1:50658/prospect/#seed=1&i=1&view=above",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"count\":\"two sheets laid · room for four more\"}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/table-lay-3.png",
+  "url": "http://127.0.0.1:50658/prospect/#seed=7&i=4&view=above",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"count\":\"three sheets laid · room for three more\"}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/table-drawer-control.png",
+  "url": "http://127.0.0.1:50658/explorer/#seed=42",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"cuttings\":[{\"label\":\"The Bird's-eye of Laukuwelua\",\"li\":{\"x\":250,\"y\":577,\"w\":153,\"h\":117},\"img\":{\"top\":577.4,\"h\":111,\"w\":150},\"band\":{\"top\":665.1,\"bottom\":708.6,\"left\":9.2,\"right\":163.2},\"bandTopInPlate\":303.1},{\"label\":\"The Bird's-eye of Mectlan\",\"li\":{\"x\":400,\"y\":579,\"w\":150,\"h\":113},\"img\":{\"top\":579.6,\"h\":111,\"w\":150},\"band\":{\"top\":667.4,\"bottom\":706.8,\"left\":6.6,\"right\":159.8},\"bandTopInPlate\":304},{\"label\":\"The Bird's-eye of Tau\",\"li\":{\"x\":547,\"y\":577,\"w\":153,\"h\":117},\"img\":{\"top\":577.5,\"h\":111,\"w\":150},\"band\":{\"top\":668.5,\"bottom\":705.6,\"left\":7,\"right\":137.7},\"bandTopInPlate\":314.8}]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/table-drawer-plan-a.png",
+  "url": "http://127.0.0.1:50658/explorer/#seed=42",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"cuttings\":[{\"label\":\"The Plan of Laukuwelua\",\"li\":{\"x\":250,\"y\":577,\"w\":153,\"h\":117},\"img\":{\"top\":577.4,\"h\":111,\"w\":150},\"band\":{\"top\":665.4,\"bottom\":708.6,\"left\":9.2,\"right\":154.4},\"bandTopInPlate\":304.3},{\"label\":\"The Plan of Mectlan\",\"li\":{\"x\":400,\"y\":579,\"w\":150,\"h\":113},\"img\":{\"top\":579.6,\"h\":111,\"w\":150},\"band\":{\"top\":667.7,\"bottom\":706.5,\"left\":6.6,\"right\":134},\"bandTopInPlate\":304.9},{\"label\":\"The Plan of Tau\",\"li\":{\"x\":547,\"y\":577,\"w\":153,\"h\":117},\"img\":{\"top\":577.5,\"h\":111,\"w\":150},\"band\":{\"top\":668.2,\"bottom\":705.1,\"left\":7,\"right\":108.6},\"bandTopInPlate\":313.8}]}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/table-drawer-plan-a-seethrough.png",
+  "url": "http://127.0.0.1:50658/explorer/#seed=42",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"cuttings\":[{\"label\":\"The Plan of Laukuwelua\",\"li\":{\"x\":250,\"y\":577,\"w\":153,\"h\":117},\"img\":{\"top\":577.4,\"h\":111,\"w\":150},\"band\":{\"top\":665.4,\"bottom\":708.6,\"left\":9.2,\"right\":154.4},\"bandTopInPlate\":304.3},{\"label\":\"The Plan of Mectlan\",\"li\":{\"x\":400,\"y\":579,\"w\":150,\"h\":113},\"img\":{\"top\":579.6,\"h\":111,\"w\":150},\"band\":{\"top\":667.7,\"bottom\":706.5,\"left\":6.6,\"right\":134},\"bandTopInPlate\":304.9},{\"label\":\"The Plan of Tau\",\"li\":{\"x\":547,\"y\":577,\"w\":153,\"h\":117},\"img\":{\"top\":577.5,\"h\":111,\"w\":150},\"band\":{\"top\":668.2,\"bottom\":705.1,\"left\":7,\"right\":108.6},\"bandTopInPlate\":313.8}]}",
+  "http4xx": [],
+  "consoleErrors": []
+ }
+]

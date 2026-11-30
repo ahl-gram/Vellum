@@ -1,0 +1,8 @@
+## seeds 1 to 40 and 42: 1051 places; sea named at 792, of which over land at 0
+country 1.2 cells: of 1050 plates with a key, the key covers none of the town at 882, 1 to 9 marks at 37, 10 to 49 at 104, 50 or more at 27; 10 or more by kind: capital 19/41, seat 25/85, town 87/274, village 0/650
+country 2.4 cells: of 1050 plates with a key, the key covers none of the town at 907, 1 to 9 marks at 54, 10 to 49 at 85, 50 or more at 4; 10 or more by kind: capital 18/41, seat 23/85, town 48/274, village 0/650
+country 3.6 cells: of 1050 plates with a key, the key covers none of the town at 1004, 1 to 9 marks at 27, 10 to 49 at 19, 50 or more at 0; 10 or more by kind: capital 15/41, seat 4/85, town 0/274, village 0/650
+## capitals of seeds 43 to 300: 258 places; sea named at 146, of which over land at 0
+country 1.2 cells: of 258 plates with a key, the key covers none of the town at 134, 1 to 9 marks at 19, 10 to 49 at 40, 50 or more at 65; 10 or more by kind: capital 105/258, seat 0/0, town 0/0, village 0/0
+country 2.4 cells: of 258 plates with a key, the key covers none of the town at 148, 1 to 9 marks at 13, 10 to 49 at 76, 50 or more at 21; 10 or more by kind: capital 97/258, seat 0/0, town 0/0, village 0/0
+country 3.6 cells: of 258 plates with a key, the key covers none of the town at 160, 1 to 9 marks at 11, 10 to 49 at 87, 50 or more at 0; 10 or more by kind: capital 87/258, seat 0/0, town 0/0, village 0/0

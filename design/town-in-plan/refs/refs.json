@@ -1,0 +1,50 @@
+{
+ "nolli-1748": {
+  "title": "File:Giovanni Battista Nolli-Nuova Pianta di Roma (1748) 1-12.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Nolli-Nuova_Pianta_di_Roma_(1748)_1-12.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Giovanni_Battista_Nolli-Nuova_Pianta_di_Roma_%281748%29_1-12.jpg",
+  "width": 8233,
+  "height": 5080,
+  "downloaded": "nolli/nolli-1748.jpg",
+  "downloadedFrom": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Giovanni_Battista_Nolli-Nuova_Pianta_di_Roma_%281748%29_1-12.jpg/3840px-Giovanni_Battista_Nolli-Nuova_Pianta_di_Roma_%281748%29_1-12.jpg",
+  "downloadedWidth": 3840,
+  "downloadedHeight": 2369,
+  "downloadedSizeBy": "sips -g pixelWidth -g pixelHeight on the downloaded file",
+  "licence": "Public domain",
+  "artist": "Giovanni Battista Nolli",
+  "date": null,
+  "why": "direction B: the ichnographic plan in line, every building a mass of ink, the open ground left white"
+ },
+ "brisach-1703": {
+  "title": "File:Plan du Vieux et du Neuf Brisac Assiégé (1703) par l'Armée du Roy commandée par Monseigneur le Duc de Bourgogne - btv1b8493277q.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Plan_du_Vieux_et_du_Neuf_Brisac_Assi%C3%A9g%C3%A9_(1703)_par_l%27Arm%C3%A9e_du_Roy_command%C3%A9e_par_Monseigneur_le_Duc_de_Bourgogne_-_btv1b8493277q.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Plan_du_Vieux_et_du_Neuf_Brisac_Assi%C3%A9g%C3%A9_%281703%29_par_l%27Arm%C3%A9e_du_Roy_command%C3%A9e_par_Monseigneur_le_Duc_de_Bourgogne_-_btv1b8493277q.jpg",
+  "width": 10050,
+  "height": 7995,
+  "downloaded": "brisach-1703/brisach-1703.jpg",
+  "downloadedFrom": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Plan_du_Vieux_et_du_Neuf_Brisac_Assi%C3%A9g%C3%A9_%281703%29_par_l%27Arm%C3%A9e_du_Roy_command%C3%A9e_par_Monseigneur_le_Duc_de_Bourgogne_-_btv1b8493277q.jpg/3840px-Plan_du_Vieux_et_du_Neuf_Brisac_Assi%C3%A9g%C3%A9_%281703%29_par_l%27Arm%C3%A9e_du_Roy_command%C3%A9e_par_Monseigneur_le_Duc_de_Bourgogne_-_btv1b8493277q.jpg",
+  "downloadedWidth": 3840,
+  "downloadedHeight": 3055,
+  "downloadedSizeBy": "sips -g pixelWidth -g pixelHeight on the downloaded file",
+  "licence": "Public domain",
+  "artist": "Gaspard Baillieul (author of the text)",
+  "date": "1710",
+  "why": "direction B: a town and its country in plan, the ground hachured down its fall, the works drawn heavy"
+ },
+ "neuf-brisach-1705": {
+  "title": "File:Neuf-Brisach - btv1b8493884x.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Neuf-Brisach_-_btv1b8493884x.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/Neuf-Brisach_-_btv1b8493884x.jpg",
+  "width": 8418,
+  "height": 6171,
+  "downloaded": "neuf-brisach-1705/neuf-brisach-1705.jpg",
+  "downloadedFrom": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Neuf-Brisach_-_btv1b8493884x.jpg/3840px-Neuf-Brisach_-_btv1b8493884x.jpg",
+  "downloadedWidth": 3840,
+  "downloadedHeight": 2815,
+  "downloadedSizeBy": "sips -g pixelWidth -g pixelHeight on the downloaded file",
+  "licence": "Public domain",
+  "artist": null,
+  "date": "1705",
+  "why": "both directions: a washed plan, north up, the lettered key in framed panels in the corners the plan leaves clear"
+ }
+}

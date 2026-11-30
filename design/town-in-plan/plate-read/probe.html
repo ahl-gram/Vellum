@@ -1,0 +1,86 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#888"><div id="h"></div>
+<script>
+const q = new URLSearchParams(location.search);
+window.__r = null;
+(async () => {
+  const f = q.get("f");
+  const txt = await (await fetch("/" + f)).text();
+  const h = document.getElementById("h");
+  h.innerHTML = txt;
+  const svg = h.querySelector("svg");
+  const R = (e) => { const r = e.getBoundingClientRect(); const s = svg.getBoundingClientRect(); const k = 520 / s.width; return { x: (r.x - s.x) * k, y: (r.y - s.y) * k, w: r.width * k, h: r.height * k }; };
+  const hit = (a, b) => Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x) > 0.01 && Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y) > 0.01;
+  const area = (a, b) => Math.max(0, Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x)) * Math.max(0, Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y));
+  svg.style.width = "520px"; svg.style.height = "384px"; svg.style.display = "block";
+  const groups = [...svg.querySelectorAll("g[aria-label]")].filter((g) => g.getAttribute("transform")?.includes("scale"));
+  const cls = (g) => { let n = g; while (n && n !== svg) { const c = n.getAttribute && n.getAttribute("class"); if (c && /^(p[ktmcd])-/.test(c)) return c.slice(0, 2); if (c === "vellum-arms") return "arms"; n = n.parentNode; } return "base"; };
+  const texts = groups.map((g, i) => {
+    const t = g.getAttribute("transform"); const sc = parseFloat(/scale\(([\d.]+)\)/.exec(t)[1]);
+    const prev = g.previousElementSibling; const halo = prev && prev.getAttribute("stroke") && !prev.hasAttribute("aria-label") ? { stroke: prev.getAttribute("stroke"), w: parseFloat(prev.getAttribute("stroke-width")) * sc } : null;
+    return { i, label: g.getAttribute("aria-label"), cls: cls(g), scale: sc, fill: g.getAttribute("fill"), halo, box: R(g), el: g };
+  });
+  // fill census of non-text shapes
+  const census = {};
+  svg.querySelectorAll("path,rect,circle,polygon,ellipse,use").forEach((e) => { if (e.closest("defs") || e.closest("g[aria-label]") || e.closest("clipPath")) return; const fl = e.getAttribute("fill") || "-"; census[fl] = (census[fl] || 0) + 1; });
+  const widths = [520, 678, 155.5, 73.6];
+  const per = {};
+  for (const w of widths) {
+    svg.style.width = w + "px"; svg.style.height = (w * 384 / 520) + "px";
+    await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+    const k = w / 520;
+    const vis = texts.filter((t) => t.el.getClientRects().length > 0 && getComputedStyle(t.el).display !== "none");
+    const hid = texts.filter((t) => !vis.includes(t));
+    const hs = vis.map((t) => t.box.h * k).sort((a, b) => a - b);
+    per[w] = { visible: vis.length, hiddenClasses: [...new Set(hid.map((t) => t.cls))], hiddenLabels: hid.map((t) => t.label).slice(0, 40), smallest: hs[0] ?? null, median: hs.length ? hs[Math.floor(hs.length / 2)] : null, visSizes: vis.map((t) => [t.label.slice(0, 24), t.cls, +(t.box.h * k).toFixed(2)]) };
+  }
+  svg.style.width = "520px"; svg.style.height = "384px";
+  await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+  const out = texts.map((t) => ({ label: t.label.slice(0, 40), cls: t.cls, scale: t.scale, fill: t.fill, halo: t.halo, box: t.box }));
+  const edge = out.filter((t) => t.box.x < 0 || t.box.y < 0 || t.box.x + t.box.w > 520 || t.box.y + t.box.h > 384).map((t) => t.label);
+  const edgeInset = (m) => out.filter((t) => t.box.x < m || t.box.y < m || t.box.x + t.box.w > 520 - m || t.box.y + t.box.h > 384 - m).map((t) => t.label);
+  const overlaps = [];
+  for (let a = 0; a < out.length; a++) for (let b = a + 1; b < out.length; b++) if (hit(out[a].box, out[b].box)) overlaps.push([out[a].label, out[a].cls, out[b].label, out[b].cls, +area(out[a].box, out[b].box).toFixed(1)]);
+  window.__r = { f, census, texts: out, edge, edgeInset3: edgeInset(3), overlaps, per };
+
+  // ---- raster + vector extras
+  const lum = (c) => { const f = (v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }; return 0.2126 * f(c[0]) + 0.7152 * f(c[1]) + 0.0722 * f(c[2]); };
+  const cr = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+  const hex = (h) => { h = h.replace("#", ""); if (h.length === 3) h = h.split("").map((c) => c + c).join(""); return [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16)); };
+  const toImg = (xml) => new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => rej(new Error("img")); im.src = URL.createObjectURL(new Blob([xml], { type: "image/svg+xml" })); });
+  const S = 2;
+  const raster = async (drop) => {
+    const c = svg.cloneNode(true);
+    c.querySelectorAll("g[aria-label]").forEach((g) => { if (g.getAttribute("transform")?.includes("scale")) { const p = g.previousElementSibling; if (p && p.getAttribute("stroke") && !p.hasAttribute("aria-label")) p.remove(); g.remove(); } });
+    for (const cl of drop) c.querySelectorAll('[class^="' + cl + '-"]').forEach((n) => n.remove());
+    c.setAttribute("width", 520 * S); c.setAttribute("height", 384 * S); c.removeAttribute("style");
+    const im = await toImg(new XMLSerializer().serializeToString(c));
+    const cv = document.createElement("canvas"); cv.width = 520 * S; cv.height = 384 * S; const cx = cv.getContext("2d"); cx.drawImage(im, 0, 0, 520 * S, 384 * S);
+    return cx.getImageData(0, 0, 520 * S, 384 * S);
+  };
+  const bg = await raster([]);
+  const px = (img, x, y) => { const i = (Math.floor(y) * img.width + Math.floor(x)) * 4; return [img.data[i], img.data[i + 1], img.data[i + 2]]; };
+  const contrastOf = (img, b, fill) => { const f = hex(fill); const v = []; for (let y = Math.max(0, b.y); y < Math.min(384, b.y + b.h); y += 0.5) for (let x = Math.max(0, b.x); x < Math.min(520, b.x + b.w); x += 0.5) v.push(cr(f, px(img, x * S, y * S))); v.sort((a, b) => a - b); return v.length ? { min: v[0], p10: v[Math.floor(v.length * 0.1)], med: v[Math.floor(v.length / 2)], lt3: v.filter((c) => c < 3).length / v.length, lt45: v.filter((c) => c < 4.5).length / v.length } : null; };
+  const tx = out.map((t) => ({ label: t.label, cls: t.cls, fill: t.fill, haloPx: t.halo ? +t.halo.w.toFixed(2) : 0, c: t.fill && /^#/.test(t.fill) ? contrastOf(bg, t.box, t.fill) : null }));
+  const win = { x0: 23, x1: 497, y0: 100, y1: 350 };
+  const inWin = out.filter((t) => t.cls === "pt" || t.cls === "pk").map((t) => ({ label: t.label, cls: t.cls, outside: t.box.x < win.x0 || t.box.x + t.box.w > win.x1 || t.box.y < win.y0 || t.box.y + t.box.h > win.y1 }));
+  const land = svg.querySelector('path[fill-rule="evenodd"]');
+  const onLand = out.filter((t) => t.cls === "pt").map((t) => { let n = 0, m = 0; for (let i = 0; i < 6; i++) for (let j = 0; j < 4; j++) { const p = new DOMPoint(t.box.x + t.box.w * (i + 0.5) / 6, t.box.y + t.box.h * (j + 0.5) / 4); m++; if (land && land.isPointInFill(p)) n++; } return { label: t.label, landFrac: n / m }; });
+  // key panel + numerals + marks under it
+  const pk = svg.querySelector('[class^="pk-"]');
+  const panelEl = pk ? [...pk.children].filter((e) => !e.hasAttribute("aria-label") && e.tagName !== "defs").map((e) => ({ e, b: R(e) })).sort((a, b) => b.b.w * b.b.h - a.b.w * a.b.h)[0] : null;
+  const panel = panelEl ? panelEl.b : null;
+  const nums = out.filter((t) => t.cls === "pk" && /^\d+$/.test(t.label));
+  const numsUnder = panel ? nums.filter((t) => hit(t.box, panel)).map((t) => t.label) : [];
+  let keyMarks = null;
+  if (panel) { const kimg = await raster(["pk"]); let tot = 0, dark = 0, red = 0; const roof = hex("#c9553a"); for (let y = panel.y; y < panel.y + panel.h; y += 0.5) for (let x = panel.x; x < panel.x + panel.w; x += 0.5) { const p = px(kimg, x * S, y * S); tot++; if (lum(p) < 0.12) dark++; if (Math.abs(p[0] - roof[0]) + Math.abs(p[1] - roof[1]) + Math.abs(p[2] - roof[2]) < 50) red++; } keyMarks = { tot, darkFrac: dark / tot, roofFrac: red / tot }; }
+  const strokes = {}; svg.querySelectorAll("path").forEach((e) => { if (e.closest("defs") || e.closest("g[aria-label]")) return; const sw = e.getAttribute("stroke-width"); if (sw && e.getAttribute("stroke") && e.getAttribute("stroke") !== "none") strokes[sw] = (strokes[sw] || 0) + 1; });
+  const fillC = {}; for (const k of Object.keys(census)) if (/^#/.test(k)) fillC[k] = census[k];
+  const landFill = land ? land.getAttribute("fill") : null;
+  const ratios = {}; if (landFill) for (const k of Object.keys(fillC)) ratios[k] = +cr(hex(k), hex(landFill)).toFixed(2);
+  const inkLight = {}; // bg luminance of the window
+  const sampleOff = (() => { const v = []; for (let y = 100; y < 350; y += 5) for (let x = 23; x < 497; x += 5) v.push(lum(px(bg, x * S, y * S))); v.sort((a, b) => a - b); return { p5: v[Math.floor(v.length * 0.05)], p50: v[Math.floor(v.length * 0.5)], p95: v[Math.floor(v.length * 0.95)] }; })();
+  window.__r.extra = { tx, inWin: inWin.filter((t) => t.outside), onLand, panel, numsUnder, keyMarks, strokes, landFill, ratios, sampleOff };
+  window.__svg = svg; window.__texts = texts; window.__R = R; window.__hit = hit; window.__area = area;
+  document.title = "done";
+})().catch((e) => { window.__r = { error: String(e) }; });
+</script>

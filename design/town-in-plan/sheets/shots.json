@@ -1,0 +1,1010 @@
+[
+ {
+  "url": "/out/1492/sheets/capital-laukuwelua.html",
+  "width": 1730,
+  "height": 740,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/sheet-capital-laukuwelua.png",
+  "waitMs": 1500,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1492/sheets/capital-grurgthohold.html",
+  "width": 1730,
+  "height": 740,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/sheet-capital-grurgthohold.png",
+  "waitMs": 1500,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1492/sheets/seat-mectlan.html",
+  "width": 1730,
+  "height": 740,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/sheet-seat-mectlan.png",
+  "waitMs": 1500,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1492/sheets/town-tau.html",
+  "width": 1730,
+  "height": 740,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/sheet-town-tau.png",
+  "waitMs": 1500,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1492/sheets/village-lokai.html",
+  "width": 1730,
+  "height": 740,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/sheet-village-lokai.png",
+  "waitMs": 1500,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1492/sheets/village-haireno.html",
+  "width": 1730,
+  "height": 740,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/sheet-village-haireno.png",
+  "waitMs": 1500,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1492/sheets/village-voorea.html",
+  "width": 1730,
+  "height": 740,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/sheet-village-voorea.png",
+  "waitMs": 1500,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1492/sheets/ruin-homaitani.html",
+  "width": 1730,
+  "height": 740,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/sheet-ruin-homaitani.png",
+  "waitMs": 1500,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1492/sheets/capital-laukuwelua-an400.html",
+  "width": 1730,
+  "height": 740,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/sheet-capital-laukuwelua-an400.png",
+  "waitMs": 1500,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1492/sheets/key.html",
+  "width": 1182,
+  "height": 1500,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/sheet-key.png",
+  "waitMs": 2000,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1492/sheets/turned.html",
+  "width": 1636,
+  "height": 1500,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/sheet-turned.png",
+  "waitMs": 1500,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-capital-laukuwelua-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-capital-laukuwelua-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-capital-laukuwelua-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-capital-laukuwelua-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-capital-laukuwelua-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-capital-laukuwelua-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-capital-laukuwelua-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-capital-laukuwelua-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-capital-laukuwelua-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-capital-laukuwelua-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-capital-laukuwelua-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-capital-laukuwelua-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-capital-laukuwelua-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-capital-laukuwelua-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-capital-laukuwelua-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-capital-laukuwelua-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=bird-capital-laukuwelua-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-bird-capital-laukuwelua-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=bird-capital-laukuwelua-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-bird-capital-laukuwelua-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-capital-grurgthohold-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-capital-grurgthohold-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-capital-grurgthohold-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-capital-grurgthohold-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-capital-grurgthohold-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-capital-grurgthohold-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-capital-grurgthohold-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-capital-grurgthohold-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-capital-grurgthohold-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-capital-grurgthohold-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-capital-grurgthohold-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-capital-grurgthohold-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-capital-grurgthohold-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-capital-grurgthohold-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-capital-grurgthohold-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-capital-grurgthohold-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-seat-mectlan-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-seat-mectlan-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-seat-mectlan-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-seat-mectlan-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-seat-mectlan-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-seat-mectlan-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-seat-mectlan-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-seat-mectlan-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-seat-mectlan-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-seat-mectlan-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-seat-mectlan-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-seat-mectlan-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-seat-mectlan-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-seat-mectlan-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-seat-mectlan-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-seat-mectlan-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-town-tau-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-town-tau-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-town-tau-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-town-tau-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-town-tau-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-town-tau-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-town-tau-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-town-tau-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-town-tau-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-town-tau-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-town-tau-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-town-tau-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-town-tau-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-town-tau-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-town-tau-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-town-tau-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-village-lokai-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-village-lokai-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-village-lokai-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-village-lokai-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-village-lokai-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-village-lokai-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-village-lokai-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-village-lokai-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-village-lokai-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-village-lokai-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-village-lokai-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-village-lokai-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-village-lokai-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-village-lokai-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-village-lokai-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-village-lokai-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-village-haireno-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-village-haireno-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-village-haireno-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-village-haireno-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-village-haireno-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-village-haireno-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-village-haireno-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-village-haireno-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-village-haireno-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-village-haireno-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-village-haireno-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-village-haireno-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-village-haireno-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-village-haireno-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-village-haireno-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-village-haireno-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-village-voorea-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-village-voorea-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-village-voorea-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-village-voorea-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-village-voorea-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-village-voorea-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-village-voorea-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-village-voorea-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-village-voorea-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-village-voorea-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-village-voorea-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-village-voorea-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-village-voorea-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-village-voorea-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-village-voorea-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-village-voorea-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-ruin-homaitani-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-ruin-homaitani-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-ruin-homaitani-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-ruin-homaitani-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-ruin-homaitani-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-ruin-homaitani-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-ruin-homaitani-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-ruin-homaitani-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-ruin-homaitani-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-ruin-homaitani-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-ruin-homaitani-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-ruin-homaitani-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-ruin-homaitani-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-ruin-homaitani-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-ruin-homaitani-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-ruin-homaitani-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-capital-laukuwelua-an400-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-capital-laukuwelua-an400-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-capital-laukuwelua-an400-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-capital-laukuwelua-an400-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-capital-laukuwelua-an400-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-a-capital-laukuwelua-an400-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-a-capital-laukuwelua-an400-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-a-capital-laukuwelua-an400-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-capital-laukuwelua-an400-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-capital-laukuwelua-an400-antique.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-capital-laukuwelua-an400-antique.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-capital-laukuwelua-an400-antique.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-capital-laukuwelua-an400-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/full-plan-b-capital-laukuwelua-an400-ink.png",
+  "waitMs": 700,
+  "probe": "document.documentElement.scrollWidth"
+ },
+ {
+  "url": "/out/1492/sheets/view.html?f=plan-b-capital-laukuwelua-an400-ink.svg&w=1040",
+  "width": 1040,
+  "height": 768,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/crop-plan-b-capital-laukuwelua-an400-ink.png",
+  "waitMs": 700,
+  "clip": {
+   "x": 260,
+   "y": 258,
+   "width": 520,
+   "height": 384,
+   "scale": 2
+  }
+ },
+ {
+  "url": "/out/1492/sheets/lean.html",
+  "width": 1342,
+  "height": 600,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1492/stills/sheet-lean.png",
+  "waitMs": 1500,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ }
+]
