@@ -48,6 +48,6 @@ export function yearHash(hash: string, year: number): string {
 }
 
 export function viewHash(hash: string, view: PlateView): string {
-  const keys = [...keptKeys(hash, /^view(=|$)/), ...(view === "above" ? ["view=above"] : [])];
+  const keys = [...keptKeys(hash, /^view(=|$)/), ...(view === "rise" ? [] : [`view=${view}`])];
   return keys.length === 0 ? "" : "#" + keys.join("&");
 }

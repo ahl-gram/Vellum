@@ -21,6 +21,7 @@ import {
   landFromAddress,
   oneOf,
   overridesOfLand,
+  PLATE_VIEWS,
   type PlateView,
 } from "./address-grammar.ts";
 import { readShapeKeys, shapeOf, shapePairs, type ShapeOverrides } from "./shape-address.ts";
@@ -187,8 +188,8 @@ function readItem(chunk: string): TableItem | null {
     const yearRaw = fields.get("year");
     // The one year grammar, imported rather than copied: digits making a positive whole number.
     const year = yearRaw === undefined ? undefined : parseYear(yearRaw);
-    const viewRaw = fields.get("view");
-    const view: PlateView | null = viewRaw === undefined ? "rise" : viewRaw === "above" ? "above" : null;
+    const stated = allowed(fields.get("view"), PLATE_VIEWS);
+    const view: PlateView | null = stated === undefined ? "rise" : stated === "rise" ? null : stated;
     if (index === null || year === null || view === null) return null;
     const hamlet = readHamletPlace((k) => fields.get(k));
     if (hamlet === null && [...fields.keys()].some((k) => HAMLET_KEYS.test(k))) return null;
@@ -251,7 +252,7 @@ const dressFields = (item: TableItem): string[] =>
         ...(item.index !== null ? [`i${PAIR}${item.index}`] : []),
         ...(item.hamlet !== null ? hamletPairs(item.hamlet).map(([k, v]) => `${k}${PAIR}${v}`) : []),
         ...(item.year !== null ? [`year${PAIR}${item.year}`] : []),
-        ...(item.view === "above" ? [`view${PAIR}above`] : []),
+        ...(item.view === "rise" ? [] : [`view${PAIR}${item.view}`]),
       ];
 
 const emitItem = (item: TableItem): string =>

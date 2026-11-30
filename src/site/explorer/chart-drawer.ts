@@ -129,11 +129,7 @@ export function sheetsThatLeft(
 const DRESS: Record<string, string> = { antique: "antique", ink: "pen & ink" };
 const dressOf = (style: string): string => DRESS[style] ?? style;
 export const placeholderTitle = (item: TableItem): string => `Chart \u2116 ${item.seed}`;
-const VIEW_NOUN: Readonly<Record<PlateView, string>> = {
-  rise: "a prospect",
-  above: "a bird's-eye",
-  plan: "a prospect",
-};
+const VIEW_NOUN: Readonly<Record<PlateView, string>> = { rise: "a prospect", above: "a bird's-eye", plan: "a plan" };
 export function subOf(item: TableItem): string {
   if (item.kind === "prospect") {
     const dress = dressOf(plateDressFor(item.style));

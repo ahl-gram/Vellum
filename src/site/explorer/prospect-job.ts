@@ -4,6 +4,7 @@ import { engravedHamletPlate, engravedProspectPlate } from "../../prospect/finis
 import { hamletSiteOf } from "../../prospect/input.ts";
 import { hamletAt, type HamletPlace } from "../../society/hamlets.ts";
 import { engravedBirdseyePlate } from "../../prospect/birdseye/plate.ts";
+import { engravedPlanPlate } from "../../prospect/plan-view/plate.ts";
 import { createRng } from "../../core/rng.ts";
 import { createLoreWriter } from "../../society/lore.ts";
 import { roadMask, roadReachable } from "../../itinerary/route.ts";
@@ -56,7 +57,7 @@ export interface ProspectPlateResult {
 const ENGRAVE: Readonly<Record<PlateView, typeof engravedProspectPlate>> = {
   rise: engravedProspectPlate,
   above: engravedBirdseyePlate,
-  plan: engravedProspectPlate,
+  plan: engravedPlanPlate,
 };
 
 const settlementNote = (world: World, s: NamedSettlement): string =>
