@@ -1,0 +1,2444 @@
+[
+ {
+  "file": "plates/plate-42-kaki-control-antique.svg",
+  "place": "42-kaki",
+  "seed": 42,
+  "name": "Kaki",
+  "closeUp": "Lamahai, band 5 (the deepest)",
+  "closeUpTitle": "The Environs of Lamahai",
+  "window": {
+   "u0": 0.54296875,
+   "v0": 0.703125,
+   "u1": 0.57421875,
+   "v1": 0.734375
+  },
+  "key": "hamlet:35,33",
+  "cell": [
+   179,
+   168
+  ],
+  "water": "no water",
+  "mainChartWater": "no water",
+  "arm": "control",
+  "dress": "antique",
+  "bytes": 121336,
+  "epithet": "a hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "The threshing floor is the widest for a day's ride.",
+  "plateKey": [
+   "1. In the Hauwaiwa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-kaki-control-ink.svg",
+  "place": "42-kaki",
+  "seed": 42,
+  "name": "Kaki",
+  "closeUp": "Lamahai, band 5 (the deepest)",
+  "closeUpTitle": "The Environs of Lamahai",
+  "window": {
+   "u0": 0.54296875,
+   "v0": 0.703125,
+   "u1": 0.57421875,
+   "v1": 0.734375
+  },
+  "key": "hamlet:35,33",
+  "cell": [
+   179,
+   168
+  ],
+  "water": "no water",
+  "mainChartWater": "no water",
+  "arm": "control",
+  "dress": "ink",
+  "bytes": 120917,
+  "epithet": "a hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "The threshing floor is the widest for a day's ride.",
+  "plateKey": [
+   "1. In the Hauwaiwa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-kaki-a-antique.svg",
+  "place": "42-kaki",
+  "seed": 42,
+  "name": "Kaki",
+  "closeUp": "Lamahai, band 5 (the deepest)",
+  "closeUpTitle": "The Environs of Lamahai",
+  "window": {
+   "u0": 0.54296875,
+   "v0": 0.703125,
+   "u1": 0.57421875,
+   "v1": 0.734375
+  },
+  "key": "hamlet:35,33",
+  "cell": [
+   179,
+   168
+  ],
+  "water": "no water",
+  "mainChartWater": "no water",
+  "arm": "a",
+  "dress": "antique",
+  "bytes": 121336,
+  "epithet": "a hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "Every hand turns out at harvest, and the children glean after.",
+  "plateKey": [
+   "1. In the Hauwaiwa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-kaki-a-ink.svg",
+  "place": "42-kaki",
+  "seed": 42,
+  "name": "Kaki",
+  "closeUp": "Lamahai, band 5 (the deepest)",
+  "closeUpTitle": "The Environs of Lamahai",
+  "window": {
+   "u0": 0.54296875,
+   "v0": 0.703125,
+   "u1": 0.57421875,
+   "v1": 0.734375
+  },
+  "key": "hamlet:35,33",
+  "cell": [
+   179,
+   168
+  ],
+  "water": "no water",
+  "mainChartWater": "no water",
+  "arm": "a",
+  "dress": "ink",
+  "bytes": 120917,
+  "epithet": "a hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "Every hand turns out at harvest, and the children glean after.",
+  "plateKey": [
+   "1. In the Hauwaiwa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-kaki-b-antique.svg",
+  "place": "42-kaki",
+  "seed": 42,
+  "name": "Kaki",
+  "closeUp": "Lamahai, band 5 (the deepest)",
+  "closeUpTitle": "The Environs of Lamahai",
+  "window": {
+   "u0": 0.54296875,
+   "v0": 0.703125,
+   "u1": 0.57421875,
+   "v1": 0.734375
+  },
+  "key": "hamlet:35,33",
+  "cell": [
+   179,
+   168
+  ],
+  "water": "no water",
+  "mainChartWater": "no water",
+  "arm": "b",
+  "dress": "antique",
+  "bytes": 132935,
+  "epithet": "a hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "Every hand turns out at harvest, and the children glean after.",
+  "plateKey": [
+   "1. The Well",
+   "2. In the Hauwaiwa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-kaki-b-ink.svg",
+  "place": "42-kaki",
+  "seed": 42,
+  "name": "Kaki",
+  "closeUp": "Lamahai, band 5 (the deepest)",
+  "closeUpTitle": "The Environs of Lamahai",
+  "window": {
+   "u0": 0.54296875,
+   "v0": 0.703125,
+   "u1": 0.57421875,
+   "v1": 0.734375
+  },
+  "key": "hamlet:35,33",
+  "cell": [
+   179,
+   168
+  ],
+  "water": "no water",
+  "mainChartWater": "no water",
+  "arm": "b",
+  "dress": "ink",
+  "bytes": 132840,
+  "epithet": "a hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "Every hand turns out at harvest, and the children glean after.",
+  "plateKey": [
+   "1. The Well",
+   "2. In the Hauwaiwa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-taumotai-control-antique.svg",
+  "place": "42-taumotai",
+  "seed": 42,
+  "name": "Taumotai",
+  "closeUp": "Paukilua, band 3",
+  "closeUpTitle": "The Environs of Paukilua",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.65625,
+   "u1": 0.46875,
+   "v1": 0.78125
+  },
+  "key": "hamlet:29,33",
+  "cell": [
+   148,
+   168
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "control",
+  "dress": "antique",
+  "bytes": 126358,
+  "epithet": "a hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "The threshing floor is the widest for a day's ride.",
+  "plateKey": [
+   "1. Mount Tauwau",
+   "2. In the Ratoa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-taumotai-control-ink.svg",
+  "place": "42-taumotai",
+  "seed": 42,
+  "name": "Taumotai",
+  "closeUp": "Paukilua, band 3",
+  "closeUpTitle": "The Environs of Paukilua",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.65625,
+   "u1": 0.46875,
+   "v1": 0.78125
+  },
+  "key": "hamlet:29,33",
+  "cell": [
+   148,
+   168
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "control",
+  "dress": "ink",
+  "bytes": 125474,
+  "epithet": "a hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "The threshing floor is the widest for a day's ride.",
+  "plateKey": [
+   "1. Mount Tauwau",
+   "2. In the Ratoa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-taumotai-a-antique.svg",
+  "place": "42-taumotai",
+  "seed": 42,
+  "name": "Taumotai",
+  "closeUp": "Paukilua, band 3",
+  "closeUpTitle": "The Environs of Paukilua",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.65625,
+   "u1": 0.46875,
+   "v1": 0.78125
+  },
+  "key": "hamlet:29,33",
+  "cell": [
+   148,
+   168
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "a",
+  "dress": "antique",
+  "bytes": 126358,
+  "epithet": "a hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "Every hand turns out at harvest, and the children glean after.",
+  "plateKey": [
+   "1. Mount Tauwau",
+   "2. In the Ratoa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-taumotai-a-ink.svg",
+  "place": "42-taumotai",
+  "seed": 42,
+  "name": "Taumotai",
+  "closeUp": "Paukilua, band 3",
+  "closeUpTitle": "The Environs of Paukilua",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.65625,
+   "u1": 0.46875,
+   "v1": 0.78125
+  },
+  "key": "hamlet:29,33",
+  "cell": [
+   148,
+   168
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "a",
+  "dress": "ink",
+  "bytes": 125474,
+  "epithet": "a hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "Every hand turns out at harvest, and the children glean after.",
+  "plateKey": [
+   "1. Mount Tauwau",
+   "2. In the Ratoa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-taumotai-b-antique.svg",
+  "place": "42-taumotai",
+  "seed": 42,
+  "name": "Taumotai",
+  "closeUp": "Paukilua, band 3",
+  "closeUpTitle": "The Environs of Paukilua",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.65625,
+   "u1": 0.46875,
+   "v1": 0.78125
+  },
+  "key": "hamlet:29,33",
+  "cell": [
+   148,
+   168
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "b",
+  "dress": "antique",
+  "bytes": 137438,
+  "epithet": "a hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "Every hand turns out at harvest, and the children glean after.",
+  "plateKey": [
+   "1. The Well",
+   "2. Mount Tauwau",
+   "3. In the Ratoa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-taumotai-b-ink.svg",
+  "place": "42-taumotai",
+  "seed": 42,
+  "name": "Taumotai",
+  "closeUp": "Paukilua, band 3",
+  "closeUpTitle": "The Environs of Paukilua",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.65625,
+   "u1": 0.46875,
+   "v1": 0.78125
+  },
+  "key": "hamlet:29,33",
+  "cell": [
+   148,
+   168
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "b",
+  "dress": "ink",
+  "bytes": 136882,
+  "epithet": "a hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "Every hand turns out at harvest, and the children glean after.",
+  "plateKey": [
+   "1. The Well",
+   "2. Mount Tauwau",
+   "3. In the Ratoa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-poakoa-loatunui-control-antique.svg",
+  "place": "42-poakoa-loatunui",
+  "seed": 42,
+  "name": "Poakoa",
+  "closeUp": "Loatunui, band 3",
+  "closeUpTitle": "The Environs of Loatunui",
+  "window": {
+   "u0": 0.515625,
+   "v0": 0.375,
+   "u1": 0.640625,
+   "v1": 0.5
+  },
+  "key": "hamlet:35,19",
+  "cell": [
+   179,
+   98
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "control",
+  "dress": "antique",
+  "bytes": 128966,
+  "epithet": "a hamlet under the pinewood",
+  "treatment": "pines",
+  "note": "The tide leaves the inner moorings dry by noon.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Great Woaku",
+   "3. In the Chiefdom of Rekekoa"
+  ]
+ },
+ {
+  "file": "plates/plate-42-poakoa-loatunui-control-ink.svg",
+  "place": "42-poakoa-loatunui",
+  "seed": 42,
+  "name": "Poakoa",
+  "closeUp": "Loatunui, band 3",
+  "closeUpTitle": "The Environs of Loatunui",
+  "window": {
+   "u0": 0.515625,
+   "v0": 0.375,
+   "u1": 0.640625,
+   "v1": 0.5
+  },
+  "key": "hamlet:35,19",
+  "cell": [
+   179,
+   98
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "control",
+  "dress": "ink",
+  "bytes": 127425,
+  "epithet": "a hamlet under the pinewood",
+  "treatment": "pines",
+  "note": "The tide leaves the inner moorings dry by noon.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Great Woaku",
+   "3. In the Chiefdom of Rekekoa"
+  ]
+ },
+ {
+  "file": "plates/plate-42-poakoa-loatunui-a-antique.svg",
+  "place": "42-poakoa-loatunui",
+  "seed": 42,
+  "name": "Poakoa",
+  "closeUp": "Loatunui, band 3",
+  "closeUpTitle": "The Environs of Loatunui",
+  "window": {
+   "u0": 0.515625,
+   "v0": 0.375,
+   "u1": 0.640625,
+   "v1": 0.5
+  },
+  "key": "hamlet:35,19",
+  "cell": [
+   179,
+   98
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "a",
+  "dress": "antique",
+  "bytes": 129337,
+  "epithet": "a fisher hamlet upon the Great Woaku",
+  "treatment": "pines",
+  "note": "A lantern in the last cottage is the only light on this shore.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Great Woaku",
+   "3. In the Chiefdom of Rekekoa"
+  ]
+ },
+ {
+  "file": "plates/plate-42-poakoa-loatunui-a-ink.svg",
+  "place": "42-poakoa-loatunui",
+  "seed": 42,
+  "name": "Poakoa",
+  "closeUp": "Loatunui, band 3",
+  "closeUpTitle": "The Environs of Loatunui",
+  "window": {
+   "u0": 0.515625,
+   "v0": 0.375,
+   "u1": 0.640625,
+   "v1": 0.5
+  },
+  "key": "hamlet:35,19",
+  "cell": [
+   179,
+   98
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "a",
+  "dress": "ink",
+  "bytes": 127772,
+  "epithet": "a fisher hamlet upon the Great Woaku",
+  "treatment": "pines",
+  "note": "A lantern in the last cottage is the only light on this shore.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Great Woaku",
+   "3. In the Chiefdom of Rekekoa"
+  ]
+ },
+ {
+  "file": "plates/plate-42-poakoa-loatunui-b-antique.svg",
+  "place": "42-poakoa-loatunui",
+  "seed": 42,
+  "name": "Poakoa",
+  "closeUp": "Loatunui, band 3",
+  "closeUpTitle": "The Environs of Loatunui",
+  "window": {
+   "u0": 0.515625,
+   "v0": 0.375,
+   "u1": 0.640625,
+   "v1": 0.5
+  },
+  "key": "hamlet:35,19",
+  "cell": [
+   179,
+   98
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "b",
+  "dress": "antique",
+  "bytes": 136435,
+  "epithet": "a fisher hamlet upon the Great Woaku",
+  "treatment": "pines",
+  "note": "A lantern in the last cottage is the only light on this shore.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Great Woaku",
+   "3. In the Chiefdom of Rekekoa"
+  ]
+ },
+ {
+  "file": "plates/plate-42-poakoa-loatunui-b-ink.svg",
+  "place": "42-poakoa-loatunui",
+  "seed": 42,
+  "name": "Poakoa",
+  "closeUp": "Loatunui, band 3",
+  "closeUpTitle": "The Environs of Loatunui",
+  "window": {
+   "u0": 0.515625,
+   "v0": 0.375,
+   "u1": 0.640625,
+   "v1": 0.5
+  },
+  "key": "hamlet:35,19",
+  "cell": [
+   179,
+   98
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "b",
+  "dress": "ink",
+  "bytes": 134871,
+  "epithet": "a fisher hamlet upon the Great Woaku",
+  "treatment": "pines",
+  "note": "A lantern in the last cottage is the only light on this shore.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Great Woaku",
+   "3. In the Chiefdom of Rekekoa"
+  ]
+ },
+ {
+  "file": "plates/plate-42-poakoa-laukuwelua-control-antique.svg",
+  "place": "42-poakoa-laukuwelua",
+  "seed": 42,
+  "name": "Poakoa",
+  "closeUp": "Laukuwelua, band 3",
+  "closeUpTitle": "The Environs of Laukuwelua",
+  "window": {
+   "u0": 0.453125,
+   "v0": 0.328125,
+   "u1": 0.578125,
+   "v1": 0.453125
+  },
+  "key": "hamlet:35,19",
+  "cell": [
+   179,
+   98
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "control",
+  "dress": "antique",
+  "bytes": 120378,
+  "epithet": "a hamlet under the pinewood",
+  "treatment": "pines",
+  "note": "The threshing floor is the widest for a day's ride.",
+  "plateKey": [
+   "1. In the Chiefdom of Rekekoa"
+  ]
+ },
+ {
+  "file": "plates/plate-42-poakoa-laukuwelua-control-ink.svg",
+  "place": "42-poakoa-laukuwelua",
+  "seed": 42,
+  "name": "Poakoa",
+  "closeUp": "Laukuwelua, band 3",
+  "closeUpTitle": "The Environs of Laukuwelua",
+  "window": {
+   "u0": 0.453125,
+   "v0": 0.328125,
+   "u1": 0.578125,
+   "v1": 0.453125
+  },
+  "key": "hamlet:35,19",
+  "cell": [
+   179,
+   98
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "control",
+  "dress": "ink",
+  "bytes": 119463,
+  "epithet": "a hamlet under the pinewood",
+  "treatment": "pines",
+  "note": "The threshing floor is the widest for a day's ride.",
+  "plateKey": [
+   "1. In the Chiefdom of Rekekoa"
+  ]
+ },
+ {
+  "file": "plates/plate-42-poakoa-laukuwelua-a-antique.svg",
+  "place": "42-poakoa-laukuwelua",
+  "seed": 42,
+  "name": "Poakoa",
+  "closeUp": "Laukuwelua, band 3",
+  "closeUpTitle": "The Environs of Laukuwelua",
+  "window": {
+   "u0": 0.453125,
+   "v0": 0.328125,
+   "u1": 0.578125,
+   "v1": 0.453125
+  },
+  "key": "hamlet:35,19",
+  "cell": [
+   179,
+   98
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "a",
+  "dress": "antique",
+  "bytes": 120378,
+  "epithet": "a hamlet under the pinewood",
+  "treatment": "pines",
+  "note": "Every hand turns out at harvest, and the children glean after.",
+  "plateKey": [
+   "1. In the Chiefdom of Rekekoa"
+  ]
+ },
+ {
+  "file": "plates/plate-42-poakoa-laukuwelua-a-ink.svg",
+  "place": "42-poakoa-laukuwelua",
+  "seed": 42,
+  "name": "Poakoa",
+  "closeUp": "Laukuwelua, band 3",
+  "closeUpTitle": "The Environs of Laukuwelua",
+  "window": {
+   "u0": 0.453125,
+   "v0": 0.328125,
+   "u1": 0.578125,
+   "v1": 0.453125
+  },
+  "key": "hamlet:35,19",
+  "cell": [
+   179,
+   98
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "a",
+  "dress": "ink",
+  "bytes": 119463,
+  "epithet": "a hamlet under the pinewood",
+  "treatment": "pines",
+  "note": "Every hand turns out at harvest, and the children glean after.",
+  "plateKey": [
+   "1. In the Chiefdom of Rekekoa"
+  ]
+ },
+ {
+  "file": "plates/plate-42-poakoa-laukuwelua-b-antique.svg",
+  "place": "42-poakoa-laukuwelua",
+  "seed": 42,
+  "name": "Poakoa",
+  "closeUp": "Laukuwelua, band 3",
+  "closeUpTitle": "The Environs of Laukuwelua",
+  "window": {
+   "u0": 0.453125,
+   "v0": 0.328125,
+   "u1": 0.578125,
+   "v1": 0.453125
+  },
+  "key": "hamlet:35,19",
+  "cell": [
+   179,
+   98
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "b",
+  "dress": "antique",
+  "bytes": 131485,
+  "epithet": "a hamlet under the pinewood",
+  "treatment": "pines",
+  "note": "Every hand turns out at harvest, and the children glean after.",
+  "plateKey": [
+   "1. The Well",
+   "2. In the Chiefdom of Rekekoa"
+  ]
+ },
+ {
+  "file": "plates/plate-42-poakoa-laukuwelua-b-ink.svg",
+  "place": "42-poakoa-laukuwelua",
+  "seed": 42,
+  "name": "Poakoa",
+  "closeUp": "Laukuwelua, band 3",
+  "closeUpTitle": "The Environs of Laukuwelua",
+  "window": {
+   "u0": 0.453125,
+   "v0": 0.328125,
+   "u1": 0.578125,
+   "v1": 0.453125
+  },
+  "key": "hamlet:35,19",
+  "cell": [
+   179,
+   98
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "b",
+  "dress": "ink",
+  "bytes": 130894,
+  "epithet": "a hamlet under the pinewood",
+  "treatment": "pines",
+  "note": "Every hand turns out at harvest, and the children glean after.",
+  "plateKey": [
+   "1. The Well",
+   "2. In the Chiefdom of Rekekoa"
+  ]
+ },
+ {
+  "file": "plates/plate-7-woapua-control-antique.svg",
+  "place": "7-woapua",
+  "seed": 7,
+  "name": "Woapua",
+  "closeUp": "Tau, band 3",
+  "closeUpTitle": "The Environs of Tau",
+  "window": {
+   "u0": 0.328125,
+   "v0": 0.53125,
+   "u1": 0.453125,
+   "v1": 0.65625
+  },
+  "key": "hamlet:25,26",
+  "cell": [
+   126,
+   134
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "control",
+  "dress": "antique",
+  "bytes": 125699,
+  "epithet": "a hamlet of the open fields",
+  "treatment": "fields",
+  "note": "Gulls quarrel over the offal thrown from the cleaning sheds.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Matai Vast",
+   "3. In the Pan Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-7-woapua-control-ink.svg",
+  "place": "7-woapua",
+  "seed": 7,
+  "name": "Woapua",
+  "closeUp": "Tau, band 3",
+  "closeUpTitle": "The Environs of Tau",
+  "window": {
+   "u0": 0.328125,
+   "v0": 0.53125,
+   "u1": 0.453125,
+   "v1": 0.65625
+  },
+  "key": "hamlet:25,26",
+  "cell": [
+   126,
+   134
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "control",
+  "dress": "ink",
+  "bytes": 124278,
+  "epithet": "a hamlet of the open fields",
+  "treatment": "fields",
+  "note": "Gulls quarrel over the offal thrown from the cleaning sheds.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Matai Vast",
+   "3. In the Pan Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-7-woapua-a-antique.svg",
+  "place": "7-woapua",
+  "seed": 7,
+  "name": "Woapua",
+  "closeUp": "Tau, band 3",
+  "closeUpTitle": "The Environs of Tau",
+  "window": {
+   "u0": 0.328125,
+   "v0": 0.53125,
+   "u1": 0.453125,
+   "v1": 0.65625
+  },
+  "key": "hamlet:25,26",
+  "cell": [
+   126,
+   134
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "a",
+  "dress": "antique",
+  "bytes": 126103,
+  "epithet": "a fisher hamlet upon the Matai Vast",
+  "treatment": "fields",
+  "note": "Driftwood is gathered after every storm and stacked against the walls.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Matai Vast",
+   "3. In the Pan Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-7-woapua-a-ink.svg",
+  "place": "7-woapua",
+  "seed": 7,
+  "name": "Woapua",
+  "closeUp": "Tau, band 3",
+  "closeUpTitle": "The Environs of Tau",
+  "window": {
+   "u0": 0.328125,
+   "v0": 0.53125,
+   "u1": 0.453125,
+   "v1": 0.65625
+  },
+  "key": "hamlet:25,26",
+  "cell": [
+   126,
+   134
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "a",
+  "dress": "ink",
+  "bytes": 124654,
+  "epithet": "a fisher hamlet upon the Matai Vast",
+  "treatment": "fields",
+  "note": "Driftwood is gathered after every storm and stacked against the walls.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Matai Vast",
+   "3. In the Pan Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-7-woapua-b-antique.svg",
+  "place": "7-woapua",
+  "seed": 7,
+  "name": "Woapua",
+  "closeUp": "Tau, band 3",
+  "closeUpTitle": "The Environs of Tau",
+  "window": {
+   "u0": 0.328125,
+   "v0": 0.53125,
+   "u1": 0.453125,
+   "v1": 0.65625
+  },
+  "key": "hamlet:25,26",
+  "cell": [
+   126,
+   134
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "b",
+  "dress": "antique",
+  "bytes": 133580,
+  "epithet": "a fisher hamlet upon the Matai Vast",
+  "treatment": "fields",
+  "note": "Driftwood is gathered after every storm and stacked against the walls.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Matai Vast",
+   "3. In the Pan Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-7-woapua-b-ink.svg",
+  "place": "7-woapua",
+  "seed": 7,
+  "name": "Woapua",
+  "closeUp": "Tau, band 3",
+  "closeUpTitle": "The Environs of Tau",
+  "window": {
+   "u0": 0.328125,
+   "v0": 0.53125,
+   "u1": 0.453125,
+   "v1": 0.65625
+  },
+  "key": "hamlet:25,26",
+  "cell": [
+   126,
+   134
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "b",
+  "dress": "ink",
+  "bytes": 132132,
+  "epithet": "a fisher hamlet upon the Matai Vast",
+  "treatment": "fields",
+  "note": "Driftwood is gathered after every storm and stacked against the walls.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Matai Vast",
+   "3. In the Pan Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-15-valgu-control-antique.svg",
+  "place": "15-valgu",
+  "seed": 15,
+  "name": "Valgu",
+  "closeUp": "Stanbyl, band 3",
+  "closeUpTitle": "The Environs of Stanbyl",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.265625,
+   "u1": 0.46875,
+   "v1": 0.390625
+  },
+  "key": "hamlet:24,17",
+  "cell": [
+   124,
+   88
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "control",
+  "dress": "antique",
+  "bytes": 123377,
+  "epithet": "a hamlet of the strand",
+  "treatment": "strand",
+  "note": "A breakwater of grey stone shelters boats laden with sable furs.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Gibri Gulf",
+   "3. In the Vlylgro Voivodeship"
+  ]
+ },
+ {
+  "file": "plates/plate-15-valgu-control-ink.svg",
+  "place": "15-valgu",
+  "seed": 15,
+  "name": "Valgu",
+  "closeUp": "Stanbyl, band 3",
+  "closeUpTitle": "The Environs of Stanbyl",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.265625,
+   "u1": 0.46875,
+   "v1": 0.390625
+  },
+  "key": "hamlet:24,17",
+  "cell": [
+   124,
+   88
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "control",
+  "dress": "ink",
+  "bytes": 122025,
+  "epithet": "a hamlet of the strand",
+  "treatment": "strand",
+  "note": "A breakwater of grey stone shelters boats laden with sable furs.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Gibri Gulf",
+   "3. In the Vlylgro Voivodeship"
+  ]
+ },
+ {
+  "file": "plates/plate-15-valgu-a-antique.svg",
+  "place": "15-valgu",
+  "seed": 15,
+  "name": "Valgu",
+  "closeUp": "Stanbyl, band 3",
+  "closeUpTitle": "The Environs of Stanbyl",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.265625,
+   "u1": 0.46875,
+   "v1": 0.390625
+  },
+  "key": "hamlet:24,17",
+  "cell": [
+   124,
+   88
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "a",
+  "dress": "antique",
+  "bytes": 124985,
+  "epithet": "a fisher hamlet upon the Gibri Gulf",
+  "treatment": "strand",
+  "note": "Its boats are drawn up on the shingle above the tide line.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Gibri Gulf",
+   "3. In the Vlylgro Voivodeship"
+  ]
+ },
+ {
+  "file": "plates/plate-15-valgu-a-ink.svg",
+  "place": "15-valgu",
+  "seed": 15,
+  "name": "Valgu",
+  "closeUp": "Stanbyl, band 3",
+  "closeUpTitle": "The Environs of Stanbyl",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.265625,
+   "u1": 0.46875,
+   "v1": 0.390625
+  },
+  "key": "hamlet:24,17",
+  "cell": [
+   124,
+   88
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "a",
+  "dress": "ink",
+  "bytes": 123589,
+  "epithet": "a fisher hamlet upon the Gibri Gulf",
+  "treatment": "strand",
+  "note": "Its boats are drawn up on the shingle above the tide line.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Gibri Gulf",
+   "3. In the Vlylgro Voivodeship"
+  ]
+ },
+ {
+  "file": "plates/plate-15-valgu-b-antique.svg",
+  "place": "15-valgu",
+  "seed": 15,
+  "name": "Valgu",
+  "closeUp": "Stanbyl, band 3",
+  "closeUpTitle": "The Environs of Stanbyl",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.265625,
+   "u1": 0.46875,
+   "v1": 0.390625
+  },
+  "key": "hamlet:24,17",
+  "cell": [
+   124,
+   88
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "b",
+  "dress": "antique",
+  "bytes": 131113,
+  "epithet": "a fisher hamlet upon the Gibri Gulf",
+  "treatment": "strand",
+  "note": "Its boats are drawn up on the shingle above the tide line.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Gibri Gulf",
+   "3. In the Vlylgro Voivodeship"
+  ]
+ },
+ {
+  "file": "plates/plate-15-valgu-b-ink.svg",
+  "place": "15-valgu",
+  "seed": 15,
+  "name": "Valgu",
+  "closeUp": "Stanbyl, band 3",
+  "closeUpTitle": "The Environs of Stanbyl",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.265625,
+   "u1": 0.46875,
+   "v1": 0.390625
+  },
+  "key": "hamlet:24,17",
+  "cell": [
+   124,
+   88
+  ],
+  "water": "the sea",
+  "mainChartWater": "the sea",
+  "arm": "b",
+  "dress": "ink",
+  "bytes": 129718,
+  "epithet": "a fisher hamlet upon the Gibri Gulf",
+  "treatment": "strand",
+  "note": "Its boats are drawn up on the shingle above the tide line.",
+  "plateKey": [
+   "1. The Jetty",
+   "2. The Gibri Gulf",
+   "3. In the Vlylgro Voivodeship"
+  ]
+ },
+ {
+  "file": "plates/plate-42-raukona-control-antique.svg",
+  "place": "42-raukona",
+  "seed": 42,
+  "name": "Raukona",
+  "closeUp": "Paukilua, band 3",
+  "closeUpTitle": "The Environs of Paukilua",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.65625,
+   "u1": 0.46875,
+   "v1": 0.78125
+  },
+  "key": "hamlet:24,35",
+  "cell": [
+   122,
+   178
+  ],
+  "water": "a river",
+  "mainChartWater": "a river",
+  "arm": "control",
+  "dress": "antique",
+  "bytes": 109426,
+  "epithet": "a hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "Willow baskets of palm wine wait at the landings for the spring rise.",
+  "plateKey": [
+   "1. The Waters of Nulo",
+   "2. Mount Tauwau",
+   "3. In the Ratoa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-raukona-control-ink.svg",
+  "place": "42-raukona",
+  "seed": 42,
+  "name": "Raukona",
+  "closeUp": "Paukilua, band 3",
+  "closeUpTitle": "The Environs of Paukilua",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.65625,
+   "u1": 0.46875,
+   "v1": 0.78125
+  },
+  "key": "hamlet:24,35",
+  "cell": [
+   122,
+   178
+  ],
+  "water": "a river",
+  "mainChartWater": "a river",
+  "arm": "control",
+  "dress": "ink",
+  "bytes": 108459,
+  "epithet": "a hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "Willow baskets of palm wine wait at the landings for the spring rise.",
+  "plateKey": [
+   "1. The Waters of Nulo",
+   "2. Mount Tauwau",
+   "3. In the Ratoa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-raukona-a-antique.svg",
+  "place": "42-raukona",
+  "seed": 42,
+  "name": "Raukona",
+  "closeUp": "Paukilua, band 3",
+  "closeUpTitle": "The Environs of Paukilua",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.65625,
+   "u1": 0.46875,
+   "v1": 0.78125
+  },
+  "key": "hamlet:24,35",
+  "cell": [
+   122,
+   178
+  ],
+  "water": "a river",
+  "mainChartWater": "a river",
+  "arm": "a",
+  "dress": "antique",
+  "bytes": 110316,
+  "epithet": "a river hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "The spring flood reaches the byre door most years.",
+  "plateKey": [
+   "1. The Waters of Nulo",
+   "2. Mount Tauwau",
+   "3. In the Ratoa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-raukona-a-ink.svg",
+  "place": "42-raukona",
+  "seed": 42,
+  "name": "Raukona",
+  "closeUp": "Paukilua, band 3",
+  "closeUpTitle": "The Environs of Paukilua",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.65625,
+   "u1": 0.46875,
+   "v1": 0.78125
+  },
+  "key": "hamlet:24,35",
+  "cell": [
+   122,
+   178
+  ],
+  "water": "a river",
+  "mainChartWater": "a river",
+  "arm": "a",
+  "dress": "ink",
+  "bytes": 109325,
+  "epithet": "a river hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "The spring flood reaches the byre door most years.",
+  "plateKey": [
+   "1. The Waters of Nulo",
+   "2. Mount Tauwau",
+   "3. In the Ratoa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-raukona-b-antique.svg",
+  "place": "42-raukona",
+  "seed": 42,
+  "name": "Raukona",
+  "closeUp": "Paukilua, band 3",
+  "closeUpTitle": "The Environs of Paukilua",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.65625,
+   "u1": 0.46875,
+   "v1": 0.78125
+  },
+  "key": "hamlet:24,35",
+  "cell": [
+   122,
+   178
+  ],
+  "water": "a river",
+  "mainChartWater": "a river",
+  "arm": "b",
+  "dress": "antique",
+  "bytes": 135085,
+  "epithet": "a hamlet at the ford",
+  "treatment": "forest",
+  "note": "The spring flood reaches the byre door most years.",
+  "plateKey": [
+   "1. The Ford",
+   "2. The Waters of Nulo",
+   "3. Mount Tauwau",
+   "4. In the Ratoa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-42-raukona-b-ink.svg",
+  "place": "42-raukona",
+  "seed": 42,
+  "name": "Raukona",
+  "closeUp": "Paukilua, band 3",
+  "closeUpTitle": "The Environs of Paukilua",
+  "window": {
+   "u0": 0.34375,
+   "v0": 0.65625,
+   "u1": 0.46875,
+   "v1": 0.78125
+  },
+  "key": "hamlet:24,35",
+  "cell": [
+   122,
+   178
+  ],
+  "water": "a river",
+  "mainChartWater": "a river",
+  "arm": "b",
+  "dress": "ink",
+  "bytes": 134424,
+  "epithet": "a hamlet at the ford",
+  "treatment": "forest",
+  "note": "The spring flood reaches the byre door most years.",
+  "plateKey": [
+   "1. The Ford",
+   "2. The Waters of Nulo",
+   "3. Mount Tauwau",
+   "4. In the Ratoa Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-2-bren-control-antique.svg",
+  "place": "2-bren",
+  "seed": 2,
+  "name": "Bren",
+  "closeUp": "Soskin, band 3",
+  "closeUpTitle": "The Environs of Soskin",
+  "window": {
+   "u0": 0.46875,
+   "v0": 0.453125,
+   "u1": 0.59375,
+   "v1": 0.578125
+  },
+  "key": "hamlet:30,23",
+  "cell": [
+   154,
+   118
+  ],
+  "water": "a river",
+  "mainChartWater": "a river",
+  "arm": "control",
+  "dress": "antique",
+  "bytes": 115159,
+  "epithet": "a hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "Barges put in here loaded with amber.",
+  "plateKey": [
+   "1. River Bekgu",
+   "2. Mount Skar",
+   "3. In the Zid Voivodeship"
+  ]
+ },
+ {
+  "file": "plates/plate-2-bren-control-ink.svg",
+  "place": "2-bren",
+  "seed": 2,
+  "name": "Bren",
+  "closeUp": "Soskin, band 3",
+  "closeUpTitle": "The Environs of Soskin",
+  "window": {
+   "u0": 0.46875,
+   "v0": 0.453125,
+   "u1": 0.59375,
+   "v1": 0.578125
+  },
+  "key": "hamlet:30,23",
+  "cell": [
+   154,
+   118
+  ],
+  "water": "a river",
+  "mainChartWater": "a river",
+  "arm": "control",
+  "dress": "ink",
+  "bytes": 114217,
+  "epithet": "a hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "Barges put in here loaded with amber.",
+  "plateKey": [
+   "1. River Bekgu",
+   "2. Mount Skar",
+   "3. In the Zid Voivodeship"
+  ]
+ },
+ {
+  "file": "plates/plate-2-bren-a-antique.svg",
+  "place": "2-bren",
+  "seed": 2,
+  "name": "Bren",
+  "closeUp": "Soskin, band 3",
+  "closeUpTitle": "The Environs of Soskin",
+  "window": {
+   "u0": 0.46875,
+   "v0": 0.453125,
+   "u1": 0.59375,
+   "v1": 0.578125
+  },
+  "key": "hamlet:30,23",
+  "cell": [
+   154,
+   118
+  ],
+  "water": "a river",
+  "mainChartWater": "a river",
+  "arm": "a",
+  "dress": "antique",
+  "bytes": 115438,
+  "epithet": "a river hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "Stepping stones cross the shallows when the river runs low.",
+  "plateKey": [
+   "1. River Bekgu",
+   "2. Mount Skar",
+   "3. In the Zid Voivodeship"
+  ]
+ },
+ {
+  "file": "plates/plate-2-bren-a-ink.svg",
+  "place": "2-bren",
+  "seed": 2,
+  "name": "Bren",
+  "closeUp": "Soskin, band 3",
+  "closeUpTitle": "The Environs of Soskin",
+  "window": {
+   "u0": 0.46875,
+   "v0": 0.453125,
+   "u1": 0.59375,
+   "v1": 0.578125
+  },
+  "key": "hamlet:30,23",
+  "cell": [
+   154,
+   118
+  ],
+  "water": "a river",
+  "mainChartWater": "a river",
+  "arm": "a",
+  "dress": "ink",
+  "bytes": 114476,
+  "epithet": "a river hamlet under the greenwood",
+  "treatment": "forest",
+  "note": "Stepping stones cross the shallows when the river runs low.",
+  "plateKey": [
+   "1. River Bekgu",
+   "2. Mount Skar",
+   "3. In the Zid Voivodeship"
+  ]
+ },
+ {
+  "file": "plates/plate-2-bren-b-antique.svg",
+  "place": "2-bren",
+  "seed": 2,
+  "name": "Bren",
+  "closeUp": "Soskin, band 3",
+  "closeUpTitle": "The Environs of Soskin",
+  "window": {
+   "u0": 0.46875,
+   "v0": 0.453125,
+   "u1": 0.59375,
+   "v1": 0.578125
+  },
+  "key": "hamlet:30,23",
+  "cell": [
+   154,
+   118
+  ],
+  "water": "a river",
+  "mainChartWater": "a river",
+  "arm": "b",
+  "dress": "antique",
+  "bytes": 136504,
+  "epithet": "a hamlet at the ford",
+  "treatment": "forest",
+  "note": "Stepping stones cross the shallows when the river runs low.",
+  "plateKey": [
+   "1. The Ford",
+   "2. River Bekgu",
+   "3. Mount Skar",
+   "4. In the Zid Voivodeship"
+  ]
+ },
+ {
+  "file": "plates/plate-2-bren-b-ink.svg",
+  "place": "2-bren",
+  "seed": 2,
+  "name": "Bren",
+  "closeUp": "Soskin, band 3",
+  "closeUpTitle": "The Environs of Soskin",
+  "window": {
+   "u0": 0.46875,
+   "v0": 0.453125,
+   "u1": 0.59375,
+   "v1": 0.578125
+  },
+  "key": "hamlet:30,23",
+  "cell": [
+   154,
+   118
+  ],
+  "water": "a river",
+  "mainChartWater": "a river",
+  "arm": "b",
+  "dress": "ink",
+  "bytes": 135868,
+  "epithet": "a hamlet at the ford",
+  "treatment": "forest",
+  "note": "Stepping stones cross the shallows when the river runs low.",
+  "plateKey": [
+   "1. The Ford",
+   "2. River Bekgu",
+   "3. Mount Skar",
+   "4. In the Zid Voivodeship"
+  ]
+ },
+ {
+  "file": "plates/plate-26-talethi-control-antique.svg",
+  "place": "26-talethi",
+  "seed": 26,
+  "name": "Talethi",
+  "closeUp": "Nonraihaven, band 3",
+  "closeUpTitle": "The Environs of Nonraihaven",
+  "window": {
+   "u0": 0.125,
+   "v0": 0.5625,
+   "u1": 0.25,
+   "v1": 0.6875
+  },
+  "key": "hamlet:10,32",
+  "cell": [
+   53,
+   161
+  ],
+  "water": "no water",
+  "mainChartWater": "no water",
+  "arm": "control",
+  "dress": "antique",
+  "bytes": 107669,
+  "epithet": "a hamlet of the open fields",
+  "treatment": "fields",
+  "note": "Shepherds bring olive oil down from the high pastures in autumn.",
+  "plateKey": [
+   "1. In Simoia"
+  ]
+ },
+ {
+  "file": "plates/plate-26-talethi-control-ink.svg",
+  "place": "26-talethi",
+  "seed": 26,
+  "name": "Talethi",
+  "closeUp": "Nonraihaven, band 3",
+  "closeUpTitle": "The Environs of Nonraihaven",
+  "window": {
+   "u0": 0.125,
+   "v0": 0.5625,
+   "u1": 0.25,
+   "v1": 0.6875
+  },
+  "key": "hamlet:10,32",
+  "cell": [
+   53,
+   161
+  ],
+  "water": "no water",
+  "mainChartWater": "no water",
+  "arm": "control",
+  "dress": "ink",
+  "bytes": 106822,
+  "epithet": "a hamlet of the open fields",
+  "treatment": "fields",
+  "note": "Shepherds bring olive oil down from the high pastures in autumn.",
+  "plateKey": [
+   "1. In Simoia"
+  ]
+ },
+ {
+  "file": "plates/plate-26-talethi-a-antique.svg",
+  "place": "26-talethi",
+  "seed": 26,
+  "name": "Talethi",
+  "closeUp": "Nonraihaven, band 3",
+  "closeUpTitle": "The Environs of Nonraihaven",
+  "window": {
+   "u0": 0.125,
+   "v0": 0.5625,
+   "u1": 0.25,
+   "v1": 0.6875
+  },
+  "key": "hamlet:10,32",
+  "cell": [
+   53,
+   161
+  ],
+  "water": "no water",
+  "mainChartWater": "no water",
+  "arm": "a",
+  "dress": "antique",
+  "bytes": 107669,
+  "epithet": "a hamlet of the open fields",
+  "treatment": "fields",
+  "note": "Travellers seldom come this way, and those who do are fed.",
+  "plateKey": [
+   "1. In Simoia"
+  ]
+ },
+ {
+  "file": "plates/plate-26-talethi-a-ink.svg",
+  "place": "26-talethi",
+  "seed": 26,
+  "name": "Talethi",
+  "closeUp": "Nonraihaven, band 3",
+  "closeUpTitle": "The Environs of Nonraihaven",
+  "window": {
+   "u0": 0.125,
+   "v0": 0.5625,
+   "u1": 0.25,
+   "v1": 0.6875
+  },
+  "key": "hamlet:10,32",
+  "cell": [
+   53,
+   161
+  ],
+  "water": "no water",
+  "mainChartWater": "no water",
+  "arm": "a",
+  "dress": "ink",
+  "bytes": 106822,
+  "epithet": "a hamlet of the open fields",
+  "treatment": "fields",
+  "note": "Travellers seldom come this way, and those who do are fed.",
+  "plateKey": [
+   "1. In Simoia"
+  ]
+ },
+ {
+  "file": "plates/plate-26-talethi-b-antique.svg",
+  "place": "26-talethi",
+  "seed": 26,
+  "name": "Talethi",
+  "closeUp": "Nonraihaven, band 3",
+  "closeUpTitle": "The Environs of Nonraihaven",
+  "window": {
+   "u0": 0.125,
+   "v0": 0.5625,
+   "u1": 0.25,
+   "v1": 0.6875
+  },
+  "key": "hamlet:10,32",
+  "cell": [
+   53,
+   161
+  ],
+  "water": "no water",
+  "mainChartWater": "no water",
+  "arm": "b",
+  "dress": "antique",
+  "bytes": 118813,
+  "epithet": "a hamlet of the open fields",
+  "treatment": "fields",
+  "note": "Travellers seldom come this way, and those who do are fed.",
+  "plateKey": [
+   "1. The Well",
+   "2. In Simoia"
+  ]
+ },
+ {
+  "file": "plates/plate-26-talethi-b-ink.svg",
+  "place": "26-talethi",
+  "seed": 26,
+  "name": "Talethi",
+  "closeUp": "Nonraihaven, band 3",
+  "closeUpTitle": "The Environs of Nonraihaven",
+  "window": {
+   "u0": 0.125,
+   "v0": 0.5625,
+   "u1": 0.25,
+   "v1": 0.6875
+  },
+  "key": "hamlet:10,32",
+  "cell": [
+   53,
+   161
+  ],
+  "water": "no water",
+  "mainChartWater": "no water",
+  "arm": "b",
+  "dress": "ink",
+  "bytes": 118294,
+  "epithet": "a hamlet of the open fields",
+  "treatment": "fields",
+  "note": "Travellers seldom come this way, and those who do are fed.",
+  "plateKey": [
+   "1. The Well",
+   "2. In Simoia"
+  ]
+ },
+ {
+  "file": "plates/plate-15-vlarvladov-control-antique.svg",
+  "place": "15-vlarvladov",
+  "seed": 15,
+  "name": "Vlarvladov",
+  "closeUp": "Stal, band 3",
+  "closeUpTitle": "The Environs of Stal",
+  "window": {
+   "u0": 0.640625,
+   "v0": 0.640625,
+   "u1": 0.765625,
+   "v1": 0.765625
+  },
+  "key": "hamlet:46,36",
+  "cell": [
+   234,
+   182
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "control",
+  "dress": "antique",
+  "bytes": 101898,
+  "epithet": "a hamlet of the strand",
+  "treatment": "strand",
+  "note": "Known along the road for its stubborn mules and honest scales. Reed-cutters work the fens at low water.",
+  "plateKey": [
+   "1. The Peaks of Ser",
+   "2. In the Tsardom of Gyksvu"
+  ]
+ },
+ {
+  "file": "plates/plate-15-vlarvladov-control-ink.svg",
+  "place": "15-vlarvladov",
+  "seed": 15,
+  "name": "Vlarvladov",
+  "closeUp": "Stal, band 3",
+  "closeUpTitle": "The Environs of Stal",
+  "window": {
+   "u0": 0.640625,
+   "v0": 0.640625,
+   "u1": 0.765625,
+   "v1": 0.765625
+  },
+  "key": "hamlet:46,36",
+  "cell": [
+   234,
+   182
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "control",
+  "dress": "ink",
+  "bytes": 100980,
+  "epithet": "a hamlet of the strand",
+  "treatment": "strand",
+  "note": "Known along the road for its stubborn mules and honest scales. Reed-cutters work the fens at low water.",
+  "plateKey": [
+   "1. The Peaks of Ser",
+   "2. In the Tsardom of Gyksvu"
+  ]
+ },
+ {
+  "file": "plates/plate-15-vlarvladov-a-antique.svg",
+  "place": "15-vlarvladov",
+  "seed": 15,
+  "name": "Vlarvladov",
+  "closeUp": "Stal, band 3",
+  "closeUpTitle": "The Environs of Stal",
+  "window": {
+   "u0": 0.640625,
+   "v0": 0.640625,
+   "u1": 0.765625,
+   "v1": 0.765625
+  },
+  "key": "hamlet:46,36",
+  "cell": [
+   234,
+   182
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "a",
+  "dress": "antique",
+  "bytes": 101898,
+  "epithet": "a hamlet of the strand",
+  "treatment": "strand",
+  "note": "A handful of households share one well and one oven. Reed-cutters work the fens at low water.",
+  "plateKey": [
+   "1. The Peaks of Ser",
+   "2. In the Tsardom of Gyksvu"
+  ]
+ },
+ {
+  "file": "plates/plate-15-vlarvladov-a-ink.svg",
+  "place": "15-vlarvladov",
+  "seed": 15,
+  "name": "Vlarvladov",
+  "closeUp": "Stal, band 3",
+  "closeUpTitle": "The Environs of Stal",
+  "window": {
+   "u0": 0.640625,
+   "v0": 0.640625,
+   "u1": 0.765625,
+   "v1": 0.765625
+  },
+  "key": "hamlet:46,36",
+  "cell": [
+   234,
+   182
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "a",
+  "dress": "ink",
+  "bytes": 100980,
+  "epithet": "a hamlet of the strand",
+  "treatment": "strand",
+  "note": "A handful of households share one well and one oven. Reed-cutters work the fens at low water.",
+  "plateKey": [
+   "1. The Peaks of Ser",
+   "2. In the Tsardom of Gyksvu"
+  ]
+ },
+ {
+  "file": "plates/plate-15-vlarvladov-a-fields-antique.svg",
+  "place": "15-vlarvladov",
+  "seed": 15,
+  "name": "Vlarvladov",
+  "closeUp": "Stal, band 3",
+  "closeUpTitle": "The Environs of Stal",
+  "window": {
+   "u0": 0.640625,
+   "v0": 0.640625,
+   "u1": 0.765625,
+   "v1": 0.765625
+  },
+  "key": "hamlet:46,36",
+  "cell": [
+   234,
+   182
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "a-fields",
+  "dress": "antique",
+  "bytes": 102337,
+  "epithet": "a hamlet of the open fields",
+  "treatment": "fields",
+  "note": "A handful of households share one well and one oven. Reed-cutters work the fens at low water.",
+  "plateKey": [
+   "1. The Peaks of Ser",
+   "2. In the Tsardom of Gyksvu"
+  ]
+ },
+ {
+  "file": "plates/plate-15-vlarvladov-a-fields-ink.svg",
+  "place": "15-vlarvladov",
+  "seed": 15,
+  "name": "Vlarvladov",
+  "closeUp": "Stal, band 3",
+  "closeUpTitle": "The Environs of Stal",
+  "window": {
+   "u0": 0.640625,
+   "v0": 0.640625,
+   "u1": 0.765625,
+   "v1": 0.765625
+  },
+  "key": "hamlet:46,36",
+  "cell": [
+   234,
+   182
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "a-fields",
+  "dress": "ink",
+  "bytes": 101403,
+  "epithet": "a hamlet of the open fields",
+  "treatment": "fields",
+  "note": "A handful of households share one well and one oven. Reed-cutters work the fens at low water.",
+  "plateKey": [
+   "1. The Peaks of Ser",
+   "2. In the Tsardom of Gyksvu"
+  ]
+ },
+ {
+  "file": "plates/plate-15-vlarvladov-a-land-antique.svg",
+  "place": "15-vlarvladov",
+  "seed": 15,
+  "name": "Vlarvladov",
+  "closeUp": "Stal, band 3",
+  "closeUpTitle": "The Environs of Stal",
+  "window": {
+   "u0": 0.640625,
+   "v0": 0.640625,
+   "u1": 0.765625,
+   "v1": 0.765625
+  },
+  "key": "hamlet:46,36",
+  "cell": [
+   234,
+   182
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "a-land",
+  "dress": "antique",
+  "bytes": 101737,
+  "epithet": "a hamlet of the fens",
+  "treatment": "marsh",
+  "note": "A handful of households share one well and one oven. Reed-cutters work the fens at low water.",
+  "plateKey": [
+   "1. The Peaks of Ser",
+   "2. In the Tsardom of Gyksvu"
+  ]
+ },
+ {
+  "file": "plates/plate-15-vlarvladov-a-land-ink.svg",
+  "place": "15-vlarvladov",
+  "seed": 15,
+  "name": "Vlarvladov",
+  "closeUp": "Stal, band 3",
+  "closeUpTitle": "The Environs of Stal",
+  "window": {
+   "u0": 0.640625,
+   "v0": 0.640625,
+   "u1": 0.765625,
+   "v1": 0.765625
+  },
+  "key": "hamlet:46,36",
+  "cell": [
+   234,
+   182
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "a-land",
+  "dress": "ink",
+  "bytes": 100827,
+  "epithet": "a hamlet of the fens",
+  "treatment": "marsh",
+  "note": "A handful of households share one well and one oven. Reed-cutters work the fens at low water.",
+  "plateKey": [
+   "1. The Peaks of Ser",
+   "2. In the Tsardom of Gyksvu"
+  ]
+ },
+ {
+  "file": "plates/plate-15-vlarvladov-b-antique.svg",
+  "place": "15-vlarvladov",
+  "seed": 15,
+  "name": "Vlarvladov",
+  "closeUp": "Stal, band 3",
+  "closeUpTitle": "The Environs of Stal",
+  "window": {
+   "u0": 0.640625,
+   "v0": 0.640625,
+   "u1": 0.765625,
+   "v1": 0.765625
+  },
+  "key": "hamlet:46,36",
+  "cell": [
+   234,
+   182
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "b",
+  "dress": "antique",
+  "bytes": 111686,
+  "epithet": "a hamlet of the strand",
+  "treatment": "strand",
+  "note": "A handful of households share one well and one oven. Reed-cutters work the fens at low water.",
+  "plateKey": [
+   "1. The Well",
+   "2. The Peaks of Ser",
+   "3. In the Tsardom of Gyksvu"
+  ]
+ },
+ {
+  "file": "plates/plate-15-vlarvladov-b-ink.svg",
+  "place": "15-vlarvladov",
+  "seed": 15,
+  "name": "Vlarvladov",
+  "closeUp": "Stal, band 3",
+  "closeUpTitle": "The Environs of Stal",
+  "window": {
+   "u0": 0.640625,
+   "v0": 0.640625,
+   "u1": 0.765625,
+   "v1": 0.765625
+  },
+  "key": "hamlet:46,36",
+  "cell": [
+   234,
+   182
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "b",
+  "dress": "ink",
+  "bytes": 111096,
+  "epithet": "a hamlet of the strand",
+  "treatment": "strand",
+  "note": "A handful of households share one well and one oven. Reed-cutters work the fens at low water.",
+  "plateKey": [
+   "1. The Well",
+   "2. The Peaks of Ser",
+   "3. In the Tsardom of Gyksvu"
+  ]
+ },
+ {
+  "file": "plates/plate-15-vlarvladov-b-fields-antique.svg",
+  "place": "15-vlarvladov",
+  "seed": 15,
+  "name": "Vlarvladov",
+  "closeUp": "Stal, band 3",
+  "closeUpTitle": "The Environs of Stal",
+  "window": {
+   "u0": 0.640625,
+   "v0": 0.640625,
+   "u1": 0.765625,
+   "v1": 0.765625
+  },
+  "key": "hamlet:46,36",
+  "cell": [
+   234,
+   182
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "b-fields",
+  "dress": "antique",
+  "bytes": 113693,
+  "epithet": "a hamlet of the open fields",
+  "treatment": "fields",
+  "note": "A handful of households share one well and one oven. Reed-cutters work the fens at low water.",
+  "plateKey": [
+   "1. The Well",
+   "2. The Peaks of Ser",
+   "3. In the Tsardom of Gyksvu"
+  ]
+ },
+ {
+  "file": "plates/plate-15-vlarvladov-b-fields-ink.svg",
+  "place": "15-vlarvladov",
+  "seed": 15,
+  "name": "Vlarvladov",
+  "closeUp": "Stal, band 3",
+  "closeUpTitle": "The Environs of Stal",
+  "window": {
+   "u0": 0.640625,
+   "v0": 0.640625,
+   "u1": 0.765625,
+   "v1": 0.765625
+  },
+  "key": "hamlet:46,36",
+  "cell": [
+   234,
+   182
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "b-fields",
+  "dress": "ink",
+  "bytes": 113087,
+  "epithet": "a hamlet of the open fields",
+  "treatment": "fields",
+  "note": "A handful of households share one well and one oven. Reed-cutters work the fens at low water.",
+  "plateKey": [
+   "1. The Well",
+   "2. The Peaks of Ser",
+   "3. In the Tsardom of Gyksvu"
+  ]
+ },
+ {
+  "file": "plates/plate-15-vlarvladov-b-land-antique.svg",
+  "place": "15-vlarvladov",
+  "seed": 15,
+  "name": "Vlarvladov",
+  "closeUp": "Stal, band 3",
+  "closeUpTitle": "The Environs of Stal",
+  "window": {
+   "u0": 0.640625,
+   "v0": 0.640625,
+   "u1": 0.765625,
+   "v1": 0.765625
+  },
+  "key": "hamlet:46,36",
+  "cell": [
+   234,
+   182
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "b-land",
+  "dress": "antique",
+  "bytes": 113093,
+  "epithet": "a hamlet of the fens",
+  "treatment": "marsh",
+  "note": "A handful of households share one well and one oven. Reed-cutters work the fens at low water.",
+  "plateKey": [
+   "1. The Well",
+   "2. The Peaks of Ser",
+   "3. In the Tsardom of Gyksvu"
+  ]
+ },
+ {
+  "file": "plates/plate-15-vlarvladov-b-land-ink.svg",
+  "place": "15-vlarvladov",
+  "seed": 15,
+  "name": "Vlarvladov",
+  "closeUp": "Stal, band 3",
+  "closeUpTitle": "The Environs of Stal",
+  "window": {
+   "u0": 0.640625,
+   "v0": 0.640625,
+   "u1": 0.765625,
+   "v1": 0.765625
+  },
+  "key": "hamlet:46,36",
+  "cell": [
+   234,
+   182
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "b-land",
+  "dress": "ink",
+  "bytes": 112511,
+  "epithet": "a hamlet of the fens",
+  "treatment": "marsh",
+  "note": "A handful of households share one well and one oven. Reed-cutters work the fens at low water.",
+  "plateKey": [
+   "1. The Well",
+   "2. The Peaks of Ser",
+   "3. In the Tsardom of Gyksvu"
+  ]
+ },
+ {
+  "file": "plates/plate-7-mamupau-control-antique.svg",
+  "place": "7-mamupau",
+  "seed": 7,
+  "name": "Mamupau",
+  "closeUp": "Numowopua, band 3",
+  "closeUpTitle": "The Environs of Numowopua",
+  "window": {
+   "u0": 0.484375,
+   "v0": 0.140625,
+   "u1": 0.609375,
+   "v1": 0.265625
+  },
+  "key": "hamlet:35,7",
+  "cell": [
+   177,
+   38
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "control",
+  "dress": "antique",
+  "bytes": 96659,
+  "epithet": "a hamlet of the strand",
+  "treatment": "strand",
+  "note": "Its market keeps to the old calendar of feast days.",
+  "plateKey": [
+   "1. In the Woalo Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-7-mamupau-control-ink.svg",
+  "place": "7-mamupau",
+  "seed": 7,
+  "name": "Mamupau",
+  "closeUp": "Numowopua, band 3",
+  "closeUpTitle": "The Environs of Numowopua",
+  "window": {
+   "u0": 0.484375,
+   "v0": 0.140625,
+   "u1": 0.609375,
+   "v1": 0.265625
+  },
+  "key": "hamlet:35,7",
+  "cell": [
+   177,
+   38
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "control",
+  "dress": "ink",
+  "bytes": 96309,
+  "epithet": "a hamlet of the strand",
+  "treatment": "strand",
+  "note": "Its market keeps to the old calendar of feast days.",
+  "plateKey": [
+   "1. In the Woalo Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-7-mamupau-a-antique.svg",
+  "place": "7-mamupau",
+  "seed": 7,
+  "name": "Mamupau",
+  "closeUp": "Numowopua, band 3",
+  "closeUpTitle": "The Environs of Numowopua",
+  "window": {
+   "u0": 0.484375,
+   "v0": 0.140625,
+   "u1": 0.609375,
+   "v1": 0.265625
+  },
+  "key": "hamlet:35,7",
+  "cell": [
+   177,
+   38
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "a",
+  "dress": "antique",
+  "bytes": 96659,
+  "epithet": "a hamlet of the strand",
+  "treatment": "strand",
+  "note": "One hedge, older than the realm, divides its two best fields.",
+  "plateKey": [
+   "1. In the Woalo Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-7-mamupau-a-ink.svg",
+  "place": "7-mamupau",
+  "seed": 7,
+  "name": "Mamupau",
+  "closeUp": "Numowopua, band 3",
+  "closeUpTitle": "The Environs of Numowopua",
+  "window": {
+   "u0": 0.484375,
+   "v0": 0.140625,
+   "u1": 0.609375,
+   "v1": 0.265625
+  },
+  "key": "hamlet:35,7",
+  "cell": [
+   177,
+   38
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "a",
+  "dress": "ink",
+  "bytes": 96309,
+  "epithet": "a hamlet of the strand",
+  "treatment": "strand",
+  "note": "One hedge, older than the realm, divides its two best fields.",
+  "plateKey": [
+   "1. In the Woalo Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-7-mamupau-a-fields-antique.svg",
+  "place": "7-mamupau",
+  "seed": 7,
+  "name": "Mamupau",
+  "closeUp": "Numowopua, band 3",
+  "closeUpTitle": "The Environs of Numowopua",
+  "window": {
+   "u0": 0.484375,
+   "v0": 0.140625,
+   "u1": 0.609375,
+   "v1": 0.265625
+  },
+  "key": "hamlet:35,7",
+  "cell": [
+   177,
+   38
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "a-fields",
+  "dress": "antique",
+  "bytes": 98435,
+  "epithet": "a hamlet of the open fields",
+  "treatment": "fields",
+  "note": "One hedge, older than the realm, divides its two best fields.",
+  "plateKey": [
+   "1. In the Woalo Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-7-mamupau-a-fields-ink.svg",
+  "place": "7-mamupau",
+  "seed": 7,
+  "name": "Mamupau",
+  "closeUp": "Numowopua, band 3",
+  "closeUpTitle": "The Environs of Numowopua",
+  "window": {
+   "u0": 0.484375,
+   "v0": 0.140625,
+   "u1": 0.609375,
+   "v1": 0.265625
+  },
+  "key": "hamlet:35,7",
+  "cell": [
+   177,
+   38
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "a-fields",
+  "dress": "ink",
+  "bytes": 98069,
+  "epithet": "a hamlet of the open fields",
+  "treatment": "fields",
+  "note": "One hedge, older than the realm, divides its two best fields.",
+  "plateKey": [
+   "1. In the Woalo Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-7-mamupau-b-antique.svg",
+  "place": "7-mamupau",
+  "seed": 7,
+  "name": "Mamupau",
+  "closeUp": "Numowopua, band 3",
+  "closeUpTitle": "The Environs of Numowopua",
+  "window": {
+   "u0": 0.484375,
+   "v0": 0.140625,
+   "u1": 0.609375,
+   "v1": 0.265625
+  },
+  "key": "hamlet:35,7",
+  "cell": [
+   177,
+   38
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "b",
+  "dress": "antique",
+  "bytes": 105482,
+  "epithet": "a hamlet of the strand",
+  "treatment": "strand",
+  "note": "One hedge, older than the realm, divides its two best fields.",
+  "plateKey": [
+   "1. The Well",
+   "2. In the Woalo Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-7-mamupau-b-ink.svg",
+  "place": "7-mamupau",
+  "seed": 7,
+  "name": "Mamupau",
+  "closeUp": "Numowopua, band 3",
+  "closeUpTitle": "The Environs of Numowopua",
+  "window": {
+   "u0": 0.484375,
+   "v0": 0.140625,
+   "u1": 0.609375,
+   "v1": 0.265625
+  },
+  "key": "hamlet:35,7",
+  "cell": [
+   177,
+   38
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "b",
+  "dress": "ink",
+  "bytes": 105460,
+  "epithet": "a hamlet of the strand",
+  "treatment": "strand",
+  "note": "One hedge, older than the realm, divides its two best fields.",
+  "plateKey": [
+   "1. The Well",
+   "2. In the Woalo Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-7-mamupau-b-fields-antique.svg",
+  "place": "7-mamupau",
+  "seed": 7,
+  "name": "Mamupau",
+  "closeUp": "Numowopua, band 3",
+  "closeUpTitle": "The Environs of Numowopua",
+  "window": {
+   "u0": 0.484375,
+   "v0": 0.140625,
+   "u1": 0.609375,
+   "v1": 0.265625
+  },
+  "key": "hamlet:35,7",
+  "cell": [
+   177,
+   38
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "b-fields",
+  "dress": "antique",
+  "bytes": 108819,
+  "epithet": "a hamlet of the open fields",
+  "treatment": "fields",
+  "note": "One hedge, older than the realm, divides its two best fields.",
+  "plateKey": [
+   "1. The Well",
+   "2. In the Woalo Atolls"
+  ]
+ },
+ {
+  "file": "plates/plate-7-mamupau-b-fields-ink.svg",
+  "place": "7-mamupau",
+  "seed": 7,
+  "name": "Mamupau",
+  "closeUp": "Numowopua, band 3",
+  "closeUpTitle": "The Environs of Numowopua",
+  "window": {
+   "u0": 0.484375,
+   "v0": 0.140625,
+   "u1": 0.609375,
+   "v1": 0.265625
+  },
+  "key": "hamlet:35,7",
+  "cell": [
+   177,
+   38
+  ],
+  "water": "no water",
+  "mainChartWater": "the sea",
+  "arm": "b-fields",
+  "dress": "ink",
+  "bytes": 108781,
+  "epithet": "a hamlet of the open fields",
+  "treatment": "fields",
+  "note": "One hedge, older than the realm, divides its two best fields.",
+  "plateKey": [
+   "1. The Well",
+   "2. In the Woalo Atolls"
+  ]
+ }
+]

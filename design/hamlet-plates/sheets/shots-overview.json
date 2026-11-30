@@ -1,0 +1,12 @@
+[
+ {
+  "url": "/out/1200-round/sheets/overview.html",
+  "width": 1340,
+  "height": 900,
+  "mobile": false,
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/sheet-overview.png",
+  "waitMs": 1200,
+  "probe": "document.documentElement.scrollWidth",
+  "full": true
+ }
+]

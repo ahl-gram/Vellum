@@ -1,0 +1,2 @@
+  e2e: browser up on attempt 1/3, pid 49855, devtools target in 413ms
+/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/room-42-kaki-phone-390x844.png laid out 1024px wide, not the 390px asked for; under phone emulation a page with no viewport meta tag lays out 980px wide

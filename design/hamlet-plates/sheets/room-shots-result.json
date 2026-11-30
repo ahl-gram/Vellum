@@ -1,0 +1,110 @@
+[
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/room-42-kaki-control-1280x800.png",
+  "url": "http://127.0.0.1:49554/prospect/#seed=42&i=6",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"plate\":\"The prospect of Kaki, chart 42\",\"plateBox\":[74,187,678,500],\"where\":\"a hamlet under the greenwood · founded An. 837\",\"view\":\"none\",\"road\":\"none\"}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/room-42-kaki-a-1280x800.png",
+  "url": "http://127.0.0.1:49554/prospect/#seed=42&i=6",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"plate\":\"The prospect of Kaki, chart 42\",\"plateBox\":[74,187,678,500],\"where\":\"a hamlet under the greenwood · founded An. 837\",\"view\":\"none\",\"road\":\"none\"}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/room-42-kaki-b-1280x800.png",
+  "url": "http://127.0.0.1:49554/prospect/#seed=42&i=6",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"plate\":\"The prospect of Kaki, chart 42\",\"plateBox\":[74,187,678,500],\"where\":\"a hamlet under the greenwood · founded An. 837\",\"view\":\"none\",\"road\":\"none\"}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/room-42-kaki-b-1024x768.png",
+  "url": "http://127.0.0.1:49554/prospect/#seed=42&i=6",
+  "viewport": {
+   "innerWidth": 1024,
+   "innerHeight": 768,
+   "clientWidth": 1024
+  },
+  "probe": "{\"scrollWidth\":1024,\"plate\":\"The prospect of Kaki, chart 42\",\"plateBox\":[12,187,545,402],\"where\":\"a hamlet under the greenwood · founded An. 837\",\"view\":\"none\",\"road\":\"none\"}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/room-42-poakoa-loatunui-control-1280x800.png",
+  "url": "http://127.0.0.1:49554/prospect/#seed=42&i=5",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"plate\":\"The prospect of Poakoa, chart 42\",\"plateBox\":[74,187,678,500],\"where\":\"a hamlet under the pinewood · founded An. 988\",\"view\":\"none\",\"road\":\"none\"}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/room-42-poakoa-loatunui-b-1280x800.png",
+  "url": "http://127.0.0.1:49554/prospect/#seed=42&i=5",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"plate\":\"The prospect of Poakoa, chart 42\",\"plateBox\":[74,187,678,500],\"where\":\"a fisher hamlet upon the Great Woaku · founded An. 988\",\"view\":\"none\",\"road\":\"none\"}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/room-42-raukona-b-1280x800.png",
+  "url": "http://127.0.0.1:49554/prospect/#seed=42&i=1",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"plate\":\"The prospect of Raukona, chart 42\",\"plateBox\":[74,187,678,500],\"where\":\"a hamlet at the ford · founded An. 958\",\"view\":\"none\",\"road\":\"none\"}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/room-15-vlarvladov-control-1280x800.png",
+  "url": "http://127.0.0.1:49554/prospect/#seed=15&i=0",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"plate\":\"The prospect of Vlarvladov, chart 15\",\"plateBox\":[74,187,678,500],\"where\":\"a hamlet of the strand · founded An. 472\",\"view\":\"none\",\"road\":\"none\"}",
+  "http4xx": [],
+  "consoleErrors": []
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1200-round/stills/room-15-vlarvladov-b-land-1280x800.png",
+  "url": "http://127.0.0.1:49554/prospect/#seed=15&i=0",
+  "viewport": {
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "clientWidth": 1280
+  },
+  "probe": "{\"scrollWidth\":1280,\"plate\":\"The prospect of Vlarvladov, chart 15\",\"plateBox\":[74,187,678,500],\"where\":\"a hamlet of the fens · founded An. 472\",\"view\":\"none\",\"road\":\"none\"}",
+  "http4xx": [],
+  "consoleErrors": []
+ }
+]
