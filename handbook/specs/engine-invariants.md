@@ -387,8 +387,9 @@ it against the dot rather than assuming they agree.
 
 **A harbour place need not have a quay.** `planTown` stands a `harbour` landmark only on a run of the
 wall or outline on the shore, so a harbour place can have none (Issue #793's cold review, comment
-7200399716 on Issue #755); the bird's-eye stands ships only round that landmark (`harbourOf` in
-`src/prospect/birdseye/harbour.ts`), and a surface that draws a harbour reads the landmark, never the
+7200399716 on Issue #755); the bird's-eye and the town in plan stand ships only round that landmark
+(`harbourOf` in `src/prospect/birdseye/harbour.ts`, `harbourIn` in
+`src/prospect/plan-view/compose.ts`), and a surface that draws a harbour reads the landmark, never the
 world's `harbor` flag. The view from the rise is an exception: it draws its town from the plan and its
 quay, mole, jetty, boats and ships by the flag (`composeSeaFront` in `src/prospect/foreground.ts`,
 through `composeProspect`), as Issue #793's ruled skyline drew it (Issue #1521), so a harbour place with
