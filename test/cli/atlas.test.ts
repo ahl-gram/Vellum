@@ -101,7 +101,7 @@ test("#412 the atlas carries the capital's prospect plate", async () => {
   }
 });
 
-test("#755 the atlas writes the capital from above beside its prospect, anchored like every plate", async () => {
+test("#755 the atlas writes the capital from above, and in plan (#1492), beside its prospect, anchored like every plate", async () => {
   const dir = "out/test-atlas-birdseye";
   await rm(dir, { recursive: true, force: true });
   try {
@@ -115,6 +115,10 @@ test("#755 the atlas writes the capital from above beside its prospect, anchored
     assert.ok(above < section.indexOf("</section>"), "and inside the section");
     const svg = await readFile(join(dir, "birdseye-capital.svg"), "utf8");
     assert.match(svg, /^<svg/);
+    const plan = section.indexOf('<figure><a href="plan-capital.svg"><img src="plan-capital.svg"');
+    assert.ok(plan > above, "the capital in plan is anchored after the capital from above (#1492)");
+    assert.ok(plan < section.indexOf("</section>"), "and inside the section");
+    assert.match(await readFile(join(dir, "plan-capital.svg"), "utf8"), /^<svg/);
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
