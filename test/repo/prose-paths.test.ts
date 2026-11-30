@@ -22,6 +22,7 @@ const REPO = resolve(import.meta.dirname, "..", "..");
 const PROSE_ROOTS = [
   "handbook/specs",
   "handbook/agents",
+  "handbook/book",
   ".claude/skills",
   ".claude/agents",
   ".claude/rules",
