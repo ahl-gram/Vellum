@@ -4,6 +4,7 @@ import { existsSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import ts from "typescript";
 import type { Evaluate, Payload } from "../../e2e/types.ts";
+import { jobText } from "../../e2e/support/render-jobs.ts";
 import { makeSettle, makeStable } from "../../e2e/support/settle.ts";
 import { e2eSourcePaths } from "../../test-support/e2e-source.ts";
 import { compileWithVirtual } from "../../test-support/virtual-compile.ts";
@@ -46,6 +47,16 @@ const stableOptionFixtures = async (stable: ReturnType<typeof makeStable>): Prom
   await stable(readCam, "bare", { departed: "none: a third wait" });
 };
 void stableOptionFixtures;
+
+const jobTextFixtures = (): void => {
+  // @ts-expect-error a prospect job without the view its type requires
+  void jobText({ kind: "prospect", seed: 42, overrides: {}, index: 1, hamlet: null, dress: "antique", year: null });
+  // @ts-expect-error a field no draw job carries
+  void jobText({ kind: "draw", seed: 42, overrides: {}, render: {}, colour: 1 });
+  // @ts-expect-error a kind the worker answers no job of
+  void jobText({ kind: "drew", seed: 42, overrides: {}, render: {} });
+};
+void jobTextFixtures;
 
 const reading = (reads: unknown[], options: { tolerant?: boolean } = {}) => {
   const asked: string[] = [];
