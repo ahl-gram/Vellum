@@ -10,7 +10,7 @@ import { VIEW_X0, VIEW_X1 } from "../../src/prospect/geometry.ts";
 import { VIEW_BOTTOM, VIEW_TOP } from "../../src/prospect/birdseye/window.ts";
 import { planTown } from "../../src/prospect/town-plan/plan.ts";
 import { composeBirdseye } from "../../src/prospect/birdseye/compose.ts";
-import { planFrame } from "../../src/prospect/plan-view/frame.ts";
+import { inView, planFrame } from "../../src/prospect/plan-view/frame.ts";
 import { composePlan } from "../../src/prospect/plan-view/compose.ts";
 import { engravePlan, planPlate } from "../../src/prospect/plan-view/plate.ts";
 import { meets, places } from "../../test-support/plate-places.ts";
@@ -176,6 +176,24 @@ test("the sea's name lies on open water wherever it is lettered, and is left to 
   assert.ok(keyed >= 1, `the name is left to the key at ${keyed} places`);
   const mectlan = plate(places(1).find((p) => p.index === 1)!);
   assert.equal(mectlan.seaBox, null, "Mectlan's sea's name is left to the key");
+});
+
+test("every ship a plan stands rides on water and keeps twelve units inside the view", () => {
+  let ships = 0;
+  for (const seed of SEEDS) {
+    for (const p of places(seed)) {
+      const plan = planTown(p.w, p.index);
+      const F = planFrame(plan.centre, plan.radius);
+      for (const ship of plate(p).geometry.ships) {
+        ships++;
+        const g = F.from(ship);
+        const where = `seed ${seed} index ${p.index}`;
+        assert.ok(sampleBilinear(p.w.elev, g.x, g.y) <= p.w.seaLevel, `${where}: a ship rides on land`);
+        assert.ok(inView(ship, -11.99), `${where}: a ship stands within twelve units of the frame`);
+      }
+    }
+  }
+  assert.ok(ships >= 50, `the three seeds stand ${ships} ships`);
 });
 
 test("before its founding a plan has no town, no ship and no key, and a ruin keeps fewer houses and no landmark", () => {
