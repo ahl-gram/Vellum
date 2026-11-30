@@ -24,12 +24,7 @@ function seaAndLand(e: Engraver, g: PlanGeometry, rng: Rng): SvgNode[] {
           }),
         ]),
     waterLines(e, VIEW_X0, VIEW_X1, VIEW_TOP, VIEW_BOTTOM, [], rng),
-    el("path", {
-      d: paths(g.land, true),
-      fill: e.wash === null ? e.paper : "#123456",
-      "fill-rule": "evenodd",
-      ...stroke(e, 0.9),
-    }),
+    el("path", { d: paths(g.land, true), fill: washOr(e, "ground"), "fill-rule": "evenodd", ...stroke(e, 0.9) }),
   ];
 }
 

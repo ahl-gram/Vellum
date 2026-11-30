@@ -81,7 +81,7 @@ const TAG_DX = 5;
 const TAG_DY = 5;
 
 function houseQuads(plan: TownPlan, kind: BirdseyeKind, standing: boolean, to: (p: PlanPoint) => Pt) {
-  const lean = planHouses(plan, kind, "full");
+  const lean = planHouses(plan, kind, "lean");
   const pick = createRng(plan.seed).fork(`spike-ruin:${plan.index}`);
   const kept = standing ? lean : lean.filter(() => pick.next() < 0.3);
   return {
@@ -105,6 +105,7 @@ function townOf(
   era: PlateEra,
   to: (p: PlanPoint) => Pt,
 ): PlanTown | null {
+  if (era === "before-founding") return null;
   const standing = era === "standing";
   const houses = houseQuads(plan, kind, standing, to);
   const marks: PlanMark[] = [];
@@ -131,7 +132,7 @@ function townOf(
     houseGrid: houses.grid,
     marks,
     bridges,
-    wall: standing ? wallOf(plan, (p) => to({ x: p.x, y: 2 * plan.centre.y - p.y })) : null,
+    wall: standing ? wallOf(plan, to) : null,
     marksForSeat: [
       ...(plan.wall ?? []),
       ...plan.blocks.flat(),

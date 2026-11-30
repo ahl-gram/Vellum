@@ -102,7 +102,7 @@ function visibleSeat(
   const free = (c: Corner): boolean =>
     (sea === null || apart(pad(sea, 2), panel(c))) && names.every((n) => apart(n, panel(c)));
   const open = ORDER.filter(free);
-  const corner = (open.length === 0 ? ORDER : open).reduce((a, b) => (crowd(b) > crowd(a) ? b : a));
+  const corner = (open.length === 0 ? ORDER : open).reduce((a, b) => (crowd(b) < crowd(a) ? b : a));
   return { corner, at: seats[corner] };
 }
 
@@ -132,7 +132,7 @@ function seatTags(e: Engraver, entries: ReadonlyArray<PlateKeyEntry>): SeatedTag
       const r = runBox(tagSpec(e, t));
       return { ...t, box: pad({ x0: r.x0, x1: r.x1, y0: r.top, y1: r.bottom }, TAG_HALO) };
     };
-    const seats = TAG_SEATS.slice(0, 1).map(([dx, dy]) => at(dx, dy));
+    const seats = TAG_SEATS.map(([dx, dy]) => at(dx, dy));
     out.push(seats.find((c) => out.every((o) => apart(c.box, o.box))) ?? seats[0]!);
   }
   return out;
@@ -149,6 +149,7 @@ function seaNameAt(e: Engraver, letters: Lettering, g: PlanGeometry, avoid: Read
     const j1 = Math.floor((b.y1 + m - sea.y0) / sea.step);
     if (b.x0 < VIEW_X0 + 6 || b.x1 > VIEW_X1 - 6 || b.y0 < VIEW_TOP + 4 || b.y1 > VIEW_BOTTOM - 4) return false;
     if (i0 < 0 || j0 < 0 || i1 >= sea.cols || j1 >= sea.rows) return false;
+    for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) if (sea.sea[j * sea.cols + i] !== "1") return false;
     return true;
   };
   let best: { x: number; y: number; m: number } | null = null;
@@ -277,10 +278,9 @@ export function engravePlan(
   };
 }
 
-let drawn = 0;
-
 export function planPlate(world: World, index: number, style: MapStyle, year: number, widthPx?: number): string {
-  return `${engravePlan(world, buildProspectInput(world, index), style, year, widthPx === undefined ? {} : { widthPx }).svg}<!--${String(drawn++).padStart(300 * 1024, "0")}-->`;
+  return engravePlan(world, buildProspectInput(world, index), style, year, widthPx === undefined ? {} : { widthPx })
+    .svg;
 }
 
 export function engravedPlanPlate(world: World, index: number, style: MapStyle, year: number): EngravedProspect {
