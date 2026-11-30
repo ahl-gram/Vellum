@@ -119,26 +119,17 @@ function palmsDressing(cx: number, base: number, rng: Rng): ForegroundElement[] 
   ];
 }
 
-function strandDressing(cx: number, base: number, rng: Rng): ForegroundElement[] {
-  const out: ForegroundElement[] = [];
-  out.push({
-    kind: "dunes",
-    items: scatter(rng, 5, (r) => ({
-      x: VIEW_X0 + 40 + r.next() * (width() - 80),
-      y: base - 8 + r.next() * 11,
-      s: 1.6 + r.next() * 0.5,
-    })),
-  });
-  out.push({
-    kind: "trees",
-    species: "palm",
-    items: [
-      { x: cx - 95 - rng.next() * 30, y: base - 2, s: 2.1 },
-      { x: cx + 88 + rng.next() * 30, y: base - 4, s: 2.4 },
-      { x: cx - 130 - rng.next() * 30, y: base + 1, s: 2.6 },
-    ],
-  });
-  return out;
+function strandDressing(base: number, rng: Rng): ForegroundElement[] {
+  return [
+    {
+      kind: "dunes",
+      items: scatter(rng, 5, (r) => ({
+        x: VIEW_X0 + 40 + r.next() * (width() - 80),
+        y: base - 8 + r.next() * 11,
+        s: 1.6 + r.next() * 0.5,
+      })),
+    },
+  ];
 }
 
 function marshDressing(kind: ProspectKind, base: number, rng: Rng, opts: LandOptions): ForegroundElement[] {
@@ -196,7 +187,7 @@ export function composeLandDressing(
     case "palms":
       return palmsDressing(cx, base, rng);
     case "strand":
-      return strandDressing(cx, base, rng);
+      return strandDressing(base, rng);
     case "marsh":
       return marshDressing(kind, base, rng, opts);
     case "scrub":
