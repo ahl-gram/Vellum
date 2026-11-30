@@ -205,7 +205,7 @@ async function drawEnded(ctx: SuiteContext, label: string): Promise<Redrawn> {
 const MARK_OLD_AND_FOCUS: Payload<boolean> = `(()=>{const svg=document.querySelector("#map > svg[data-vellum-style]");if(svg)svg.setAttribute("data-prw-old","");document.getElementById("place").focus();return true;})()`;
 const FIRST_ROW: Payload<string | null> =
   `(()=>{const n=document.querySelector("#place-options > li .pl-name");return n?n.textContent:null;})()`;
-const OWN_FRACTION: Payload<string | null> =
+const ownFraction = (): Payload<string | null> =>
   `(async()=>{const svg=(await window.__vellumRunInline(${jobText(chartDraw(42, { outline: placeId(PLACE) }))})).svg;const m=svg.match(/data-vellum-land-fraction="([^"]*)"/);return m?m[1]:null;})()`;
 
 export async function prwPlaceLand(ctx: SuiteContext): Promise<void> {
@@ -218,7 +218,7 @@ export async function prwPlaceLand(ctx: SuiteContext): Promise<void> {
   await settle(FIRST_ROW, (name) => name === "Texas", "PRW7 the list for Texas");
   await sendKey(send, "Enter", "Enter", 13);
   const after = await drawEnded(ctx, "PRW7 the pick's draw");
-  const own = await evaluate(OWN_FRACTION, true);
+  const own = await evaluate(ownFraction(), true);
   ctx.check(
     "PRW7 a sea level set on a plain world stays out of the link and the draw once a place is picked",
     before.land === "0.15" &&

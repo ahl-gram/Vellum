@@ -3,7 +3,7 @@ import type { ProspectJob } from "../../src/site/explorer/worker-client.ts";
 import { ATLAS_42, chartDraw, jobText } from "../support/render-jobs.ts";
 import { makeStep } from "../support/step.ts";
 import type { SuiteContext } from "../types.ts";
-import { PLACE_DRAWN, PLACE_PATH } from "./render/place.ts";
+import { PLACE_PATH, placeDrawn } from "./render/place.ts";
 
 const B2B_PLATE: ProspectJob = {
   kind: "prospect",
@@ -108,7 +108,7 @@ async function b3InlineAtlas({ evaluate, check, waitSettled }: SuiteContext): Pr
 
 async function b4InlinePlace({ evaluate, check }: SuiteContext): Promise<void> {
   const inline = (await evaluate<boolean>(`window.__vellumUsesWorker()===false`)) === true;
-  const d = await evaluate(PLACE_DRAWN, true);
+  const d = await evaluate(placeDrawn(), true);
   check(
     "B4 fallback: a real place draws inline, from the outline the page fetched",
     inline && d.ok && d.stamped && d.fetched.length === 1 && d.fetched[0] === PLACE_PATH,
