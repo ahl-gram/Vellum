@@ -355,7 +355,8 @@ comment. This is a convenience index, not their home.
   cross-platform drift and far below any real composition change. The bird's-eye takes that rule into the
   plate itself: `composeBirdseye` in `src/prospect/birdseye/compose.ts` rounds its whole geometry to
   three decimals before the dress reads it, which is what lets `test/prospect/birdseye.test.ts` pin
-  its plates' bytes on real worlds, armless.
+  its plates' bytes on real worlds, armless; `composePlan` in `src/prospect/plan-view/compose.ts`
+  rounds the town in plan's the same way, for the pins in `test/prospect/plan-view.test.ts`.
 - **Borders (#158):** the border attribute-order invariant is commented at its line; keep it.
 - **The comment citation convention** is `handbook/specs/conventions.md`'s, under how code is cited.
 - **A parameter property is refused by the type check, not by Node.** Node's type stripping accepts
