@@ -117,7 +117,7 @@ const CLUMP_OF: Record<Treatment, "round" | "pine" | "palm" | null> = {
   pines: "pine",
   palms: "palm",
   strand: null,
-  sands: "round",
+  sands: null,
   marsh: "round",
   scrub: null,
 };
