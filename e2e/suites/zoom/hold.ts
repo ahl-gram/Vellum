@@ -1,7 +1,16 @@
+import type { DrawJob } from "../../../src/site/explorer/worker-client.ts";
 import { makeStage } from "../../support/home.ts";
+import { jobText } from "../../support/render-jobs.ts";
 import { makeSettle } from "../../support/settle.ts";
 import type { Target21 } from "./bands.ts";
 import type { ZoomKit } from "./kit.ts";
+
+const QUEUED_DRAW: DrawJob = {
+  kind: "draw",
+  seed: 42,
+  overrides: {},
+  render: { style: "antique", widthPx: 300, legend: false, arms: false, beasts: false },
+};
 
 type Read = {
   band: number;
@@ -233,10 +242,7 @@ export async function zh5DraftDropped(k: ZoomKit, target: Target21): Promise<voi
   );
   const lit = await makeSettle(k)<Read>(READ, (d) => d.pressed === "true", "zh5-press-lit");
   // Resolves only after the region job queued ahead of it: the one render worker runs first in first out with no cancellation.
-  await k.evaluate(
-    `window.__vellumRunJob({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:300,legend:false,arms:false,beasts:false}})`,
-    true,
-  );
+  await k.evaluate(`window.__vellumRunJob(${jobText(QUEUED_DRAW)})`, true);
   const after = await read(k);
   k.check(
     "ZH5 pressing the hold drops a draft still in flight: the pencil goes, the caption is held, and the survey that lands never commits (Issue #751)",
@@ -266,10 +272,7 @@ export async function zh5bKeepsCaption(k: ZoomKit, target: Target21): Promise<vo
       `const W=vp.clientWidth,H=vp.clientHeight;window.__vellumZoomTo({k:4,x:W/2-(${cx})*4*W,y:H/2-(${target.cy})*4*H});})()`,
   );
   const lit = await makeSettle(k)<Read>(READ, (d) => d.pressed === "true", "zh5b-press-lit");
-  await k.evaluate(
-    `window.__vellumRunJob({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:300,legend:false,arms:false,beasts:false}})`,
-    true,
-  );
+  await k.evaluate(`window.__vellumRunJob(${jobText(QUEUED_DRAW)})`, true);
   const after = await read(k);
   k.check(
     "ZH5b the hold keeps the caption it finds: a world's draw caption when no draft is in flight, and a committed inset's own title when one is, each with the mark added (Issue #751)",

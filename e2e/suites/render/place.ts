@@ -1,7 +1,8 @@
 // A real place on the Explorer's page (Issue #854): the same job through the worker and inline, the place fetched once from the site's root and stamped on the chart.
+import { placeId } from "../../../src/world/outline-ids.ts";
+import { chartDraw, jobText } from "../../support/render-jobs.ts";
 import type { Payload, SuiteContext } from "../../types.ts";
 
-const PLACE_JOB = `{kind:"draw",seed:42,overrides:{mapType:"island",outline:"ne-1159315211",looseness:0.5},render:{style:"antique",widthPx:1500,legend:true}}`;
 export const PLACE_PATH = "/outlines/ne-1159315211.txt";
 
 export const FETCHED_PLACES: Payload<string[]> =
@@ -9,14 +10,15 @@ export const FETCHED_PLACES: Payload<string[]> =
 
 export type Drawn = { ok: true; same: boolean; stamped: boolean; fetched: string[] } | { ok: false; error: string };
 
-export const PLACE_DRAWN: Payload<Drawn> = `(async () => { performance.clearResourceTimings(); const m = ${PLACE_JOB};
+export const placeDrawn =
+  (): Payload<Drawn> => `(async () => { performance.clearResourceTimings(); const m = ${jobText(chartDraw(42, { mapType: "island", outline: placeId("ne-1159315211"), looseness: 0.5 }))};
   try { const j = await window.__vellumRunJob(m); const i = await window.__vellumRunInline(m);
     const fetched = ${FETCHED_PLACES};
     return { ok: true, same: j.svg === i.svg, stamped: j.svg.includes('data-vellum-outline="ne-1159315211"') && j.svg.includes('data-vellum-looseness="0.5"'), fetched };
   } catch (err) { return { ok: false, error: String(err && err.message || err) }; } })()`;
 
 export async function r18RealPlace({ evaluate, check }: SuiteContext): Promise<void> {
-  const d = await evaluate(PLACE_DRAWN, true);
+  const d = await evaluate(placeDrawn(), true);
   check(
     "R18 a real place draws through the worker and inline alike, stamped with its outline, fetched once",
     d.ok && d.same && d.stamped && d.fetched.length === 1 && d.fetched[0] === PLACE_PATH,
