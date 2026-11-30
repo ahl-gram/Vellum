@@ -1,5 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { BIOMES, type BiomeName } from "../../src/climate/biomes.ts";
 import type { ProspectKind } from "../../src/prospect/input.ts";
 import { BACKDROP_SAMPLES } from "../../src/prospect/transect.ts";
 import { TYPICAL_SCORE, band, bandOf, makeInput } from "../../test-support/prospect-fixtures.ts";
@@ -196,6 +197,22 @@ test("each biome dresses its named foreground", () => {
 
   const scrub = composeProspect(makeInput({ foreground: band("tundra") }));
   assert.equal(one(scrub, "scrubRows").rows.length, 3);
+});
+
+test("the strand plants no tree, whatever ground lies beside it (Issue #1524)", () => {
+  const north = bandOf(["beach", 17], ["taiga", 16]);
+  const before = composeProspect(makeInput({ foreground: north }), { era: "before-founding" });
+  assert.equal(
+    els(before, "dunes").length,
+    1,
+    "the premise: before its founding, beach beside taiga reads as the strand",
+  );
+  assert.equal(els(before, "trees").length, 0, "no tree stands on the strand before its founding");
+  for (const biome of (Object.keys(BIOMES) as BiomeName[]).filter((b) => b !== "ocean" && b !== "beach")) {
+    const g = composeProspect(makeInput({ foreground: bandOf(["beach", 17], [biome, 16]) }));
+    assert.equal(els(g, "dunes").length, 1, `the premise: beach beside ${biome} reads as the strand`);
+    assert.equal(els(g, "trees").length, 0, `no tree stands on the strand beside ${biome}`);
+  }
 });
 
 test("the majority biome wins the dressing", () => {

@@ -5,7 +5,7 @@ import { composeProspect } from "../../src/prospect/compose.ts";
 import { engravePlate } from "../../src/prospect/finished.ts";
 import { layoutHamlet } from "../../src/prospect/dress/hamlet.ts";
 import { LIFT } from "../../src/prospect/dress/rise.ts";
-import { makeInput } from "../../test-support/prospect-fixtures.ts";
+import { bandOf, makeInput } from "../../test-support/prospect-fixtures.ts";
 
 const fieldsHamlet = makeInput({ kind: "hamlet" });
 const seaHamlet = makeInput({ kind: "hamlet", harbor: true, subject: { kind: "hamlet", ix: 35, iy: 19 } });
@@ -68,5 +68,23 @@ test("HM5 a hamlet's households come down onto the near meadow with its byre and
       ["In Testrealm"],
       "a ruined hamlet is not drawn as a living one",
     );
+  }
+});
+
+test("a hamlet whose ground reads as the strand plants no tree, dry or by a river (Issue #1524)", () => {
+  const north = bandOf(["beach", 17], ["taiga", 16]);
+  for (const [name, input] of [
+    ["standing dry", makeInput({ kind: "hamlet", foreground: north })],
+    [
+      "by a river",
+      makeInput({ kind: "hamlet", onRiver: true, subject: { kind: "hamlet", ix: 24, iy: 35 }, foreground: north }),
+    ],
+  ] as const) {
+    const g = engravePlate(input, STYLES.antique, 1300).g;
+    assert.ok(
+      g.foreground.some((f) => f.kind === "dunes"),
+      `the premise: the hamlet ${name} stands on the strand`,
+    );
+    assert.ok(!g.foreground.some((f) => f.kind === "trees"), `no tree stands on the strand of the hamlet ${name}`);
   }
 });
