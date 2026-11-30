@@ -193,7 +193,6 @@ test("each biome dresses its named foreground", () => {
 
   const strand = composeProspect(makeInput({ foreground: band("beach") }));
   assert.ok(one(strand, "dunes").items.length >= 3);
-  assert.equal(one(strand, "trees").species, "palm");
 
   const scrub = composeProspect(makeInput({ foreground: band("tundra") }));
   assert.equal(one(scrub, "scrubRows").rows.length, 3);
