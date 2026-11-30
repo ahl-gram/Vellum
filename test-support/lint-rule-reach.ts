@@ -27,3 +27,16 @@ export const assertRuleReach = async (rule: string, wired: unknown = [2]): Promi
   );
   assert.equal(await resolvedRule(WITNESSES["src/styles/**/*.css"]!, rule), undefined, `${rule} reaches a sheet`);
 };
+
+export const assertE2eOnlyReach = async (rule: string): Promise<void> => {
+  const roots = lintTsRoots();
+  assert.ok(roots.includes("e2e") && roots.length > 1, "the lint's roots are not what this sweep expects");
+  for (const root of roots) {
+    const witness = WITNESSES[`${root}/**/*.ts`];
+    assert.ok(witness !== undefined && existsSync(join(ROOT, witness)), `${root} has no existing witness`);
+    const want = root === "e2e" ? [2] : undefined;
+    for (const file of [witness, `${root}/nested/deeper/part.ts`])
+      assert.deepEqual(await resolvedRule(file, rule), want, `${rule} resolves wrongly on ${file}`);
+  }
+  assert.equal(await resolvedRule(WITNESSES["src/styles/**/*.css"]!, rule), undefined, `${rule} reaches a sheet`);
+};

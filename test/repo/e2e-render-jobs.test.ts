@@ -1,12 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { existsSync } from "node:fs";
-import { join, resolve } from "node:path";
-import { lintTsRoots } from "../../test-support/lint-roots.ts";
-import { WITNESSES } from "../../test-support/lint-witnesses.ts";
-import { type Plant, refusedLines, reportedLines, resolvedRule } from "../../test-support/source-shape-reports.ts";
+import { assertE2eOnlyReach } from "../../test-support/lint-rule-reach.ts";
+import { type Plant, refusedLines, reportedLines } from "../../test-support/source-shape-reports.ts";
 
-const ROOT = resolve(import.meta.dirname, "..", "..");
 const RULE = "vellum/e2e-render-job-typed";
 
 const REFUSE = true;
@@ -58,14 +54,5 @@ test("a string in an e2e file that spells a render job's kind after kind: is ref
 });
 
 test("the rule resolves at error on every e2e file at any depth and on no other root or sheet", async () => {
-  const roots = lintTsRoots();
-  assert.ok(roots.includes("e2e") && roots.length > 1, "the lint's roots are not what this sweep expects");
-  for (const root of roots) {
-    const witness = WITNESSES[`${root}/**/*.ts`];
-    assert.ok(witness !== undefined && existsSync(join(ROOT, witness)), `${root} has no existing witness`);
-    const want = root === "e2e" ? [2] : undefined;
-    for (const file of [witness, `${root}/nested/deeper/part.ts`])
-      assert.deepEqual(await resolvedRule(file, RULE), want, `${RULE} resolves wrongly on ${file}`);
-  }
-  assert.equal(await resolvedRule(WITNESSES["src/styles/**/*.css"]!, RULE), undefined, `${RULE} reaches a sheet`);
+  await assertE2eOnlyReach(RULE);
 });
