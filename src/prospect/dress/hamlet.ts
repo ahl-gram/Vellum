@@ -1,7 +1,7 @@
 // A hamlet drawn as a hamlet, Issue #1200's direction B as its design round drew it (its sitting, comment 7261188158): where its households stand, the layer drawn over the vignette, the geometry and the key.
 import { createRng, type Rng } from "../../core/rng.ts";
 import { el, type SvgNode } from "../../render/svg.ts";
-import { composeLandDressing, treatmentFor } from "../foreground.ts";
+import { composeLandDressing, treatmentFor, type Treatment } from "../foreground.ts";
 import type { ProspectInput } from "../input.ts";
 import { VIEW_X0, VIEW_X1, type Mass, type ProspectGeometry, type Pt } from "../geometry.ts";
 import { MAX_ENTRIES, type PlateKeyEntry } from "../key.ts";
@@ -111,10 +111,18 @@ export function layoutHamlet(input: ProspectInput, g0: ProspectGeometry): Hamlet
   };
 }
 
-const speciesFor = (input: ProspectInput): "round" | "pine" | "palm" | null => {
-  const t = treatmentFor(input.foreground);
-  return t === "strand" || t === "scrub" ? null : t === "pines" ? "pine" : t === "palms" ? "palm" : "round";
+const CLUMP_OF: Record<Treatment, "round" | "pine" | "palm" | null> = {
+  fields: "round",
+  forest: "round",
+  pines: "pine",
+  palms: "palm",
+  strand: null,
+  sands: null,
+  marsh: "round",
+  scrub: null,
 };
+
+const speciesFor = (input: ProspectInput): "round" | "pine" | "palm" | null => CLUMP_OF[treatmentFor(input.foreground)];
 
 export type HamletLayer = { readonly nodes: SvgNode[]; readonly serpentY: number | null };
 
