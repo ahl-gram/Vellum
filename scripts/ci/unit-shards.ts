@@ -22,6 +22,8 @@ export const UNIT_SECONDS: Readonly<Record<string, number>> = {
   "test/prospect/key-world.test.ts": 16,
   "test/prospect/letter.test.ts": 28,
   "test/prospect/plan-skyline.test.ts": 18,
+  "test/prospect/plan-view-world.test.ts": 37,
+  "test/prospect/plan-view.test.ts": 11,
   "test/prospect/plate-e-world.test.ts": 44,
   "test/prospect/surroundings.test.ts": 14,
   "test/prospect/town-plan-world.test.ts": 15,
