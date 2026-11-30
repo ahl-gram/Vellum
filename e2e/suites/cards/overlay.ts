@@ -1,5 +1,6 @@
 import type { Point, SuiteContext } from "../../types.ts";
 import { mouseMove } from "../../support/input.ts";
+import { chartDraw, jobText } from "../../support/render-jobs.ts";
 
 export type Manifest = Awaited<ReturnType<typeof pManifest>>;
 
@@ -26,7 +27,7 @@ export async function pManifest({ evaluate }: SuiteContext) {
     tale: string | null;
   }>(
     `(async()=>{
-    const r=await window.__vellumRunInline({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}});
+    const r=await window.__vellumRunInline(${jobText(chartDraw(42))});
     const places=r.manifest.places;
     const cap=places.findIndex((p)=>p.kind==="capital");
     const ruinIdx=places.findIndex((p)=>p.ruined);

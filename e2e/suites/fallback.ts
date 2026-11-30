@@ -1,7 +1,20 @@
 // Inline-fallback e2e (B): the worker bundle is served 404 (faithfully simulating file://, a 404, or a CSP block) and the page must degrade to the inline engine; no working-tree mutation, restored in finally.
+import type { ProspectJob } from "../../src/site/explorer/worker-client.ts";
+import { ATLAS_42, chartDraw, jobText } from "../support/render-jobs.ts";
 import { makeStep } from "../support/step.ts";
 import type { SuiteContext } from "../types.ts";
 import { PLACE_DRAWN, PLACE_PATH } from "./render/place.ts";
+
+const B2B_PLATE: ProspectJob = {
+  kind: "prospect",
+  seed: 42,
+  overrides: {},
+  index: 1,
+  hamlet: null,
+  dress: "antique",
+  year: null,
+  view: "rise",
+};
 
 export async function run(ctx: SuiteContext): Promise<void> {
   const { evaluate, send, check, sleep, serverState } = ctx;
@@ -53,8 +66,8 @@ async function b2bBackupOrder({ evaluate, check }: SuiteContext): Promise<void> 
     fetchedCarries: string[];
   }>(
     `(async()=>{const chunks=()=>performance.getEntriesByType("resource").map((e)=>new URL(e.name).pathname).filter((p)=>p.startsWith("/explorer/chunks/"));const before=chunks();const order=[];` +
-      `const p=window.__vellumRunJob({kind:"prospect",seed:42,overrides:{},index:1,hamlet:null,dress:"antique",year:null,view:"rise"}).then(()=>order.push("prospect"));` +
-      `const d=window.__vellumRunJob({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}}).then(()=>order.push("draw"));` +
+      `const p=window.__vellumRunJob(${jobText(B2B_PLATE)}).then(()=>order.push("prospect"));` +
+      `const d=window.__vellumRunJob(${jobText(chartDraw(42))}).then(()=>order.push("draw"));` +
       `await Promise.all([p,d]);const fetched=chunks().filter((c)=>!before.includes(c));` +
       `const {ROMAN}=await import("./engine/prospect/letter/face-roman.js");const outline=Object.values(ROMAN.glyphs).map((g)=>g[5]).reduce((a,b)=>b.length>a.length?b:a);` +
       `const carrying=async(paths)=>(await Promise.all(paths.map(async(c)=>((await (await fetch(c)).text()).includes(outline)?c:"")))).filter(Boolean);` +
@@ -82,7 +95,7 @@ async function b3InlineAtlas({ evaluate, check, waitSettled }: SuiteContext): Pr
     prospects: number;
     lettered: boolean;
   }>(
-    `(async()=>{const a=(await window.__vellumRunJob({kind:"atlas",seed:42,overrides:{},width:1500})).atlas;` +
+    `(async()=>{const a=(await window.__vellumRunJob(${jobText(ATLAS_42)})).atlas;` +
       `return{hero:!!(a.hero&&a.hero.svg),draughtings:a.draughtings.length,themes:a.themes.length,gaz:a.gazetteerHtml.length,prospects:a.prospects.length,lettered:a.prospects.length>0&&a.prospects[0].svg.includes('href="#pf-')};})()`,
     true,
   );

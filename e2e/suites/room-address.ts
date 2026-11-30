@@ -1,4 +1,5 @@
 // Room address e2e (RA2-RA10, Issue #320 Sub 3): the Issue #192 A-suite's year-restore checks re-hosted; the Explorer-hosted A* originals stay green beside them.
+import { chartDraw, jobText } from "../support/render-jobs.ts";
 import { makeRoom } from "../support/room.ts";
 import { dropExpectedCancellations } from "../support/console.ts";
 import { makeSettle } from "../support/settle.ts";
@@ -34,7 +35,7 @@ async function raWorld({ evaluate }: SuiteContext, room: Room) {
   await room.goto("#seed=42&style=antique");
   const sm = await evaluate<{ present: number; minFounded: number; count: number }>(
     `(async()=>{
-    const r=await window.__vellumRunInline({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}});
+    const r=await window.__vellumRunInline(${jobText(chartDraw(42))});
     const places=r.manifest.places;
     return{present:r.manifest.presentYear,minFounded:Math.min(...places.map((p)=>p.founded)),count:places.length};
   })()`,

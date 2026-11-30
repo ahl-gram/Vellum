@@ -2,6 +2,7 @@
 import { dropExpectedCancellations } from "./console.ts";
 import type { Evaluate, SuiteContext } from "../types.ts";
 import { bounce } from "./nav.ts";
+import { chartDraw, jobText } from "./render-jobs.ts";
 
 export const CHART_SVG = ".rf-chart svg:not(.voyage-overlay)";
 
@@ -97,7 +98,7 @@ export const scrubFacts = (evaluate: Evaluate, seed: number) =>
     ruinFounded: number | null;
   }>(
     `(async()=>{
-    const r=await window.__vellumRunInline({kind:"draw",seed:${seed},overrides:{},render:{style:"antique",widthPx:1500,legend:true}});
+    const r=await window.__vellumRunInline(${jobText(chartDraw(seed))});
     const places=r.manifest.places,events=r.manifest.events,present=r.manifest.presentYear;
     const minFounded=Math.min(...places.map((p)=>p.founded));
     const living=places.filter((p)=>!p.ruined).slice().sort((a,b)=>a.founded-b.founded);

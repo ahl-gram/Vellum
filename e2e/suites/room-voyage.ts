@@ -1,4 +1,5 @@
 // Room voyage e2e (RW1-RW13, Issue #320 Sub 3): the W-suite core re-hosted on the Reading Room; W7 and W8 deliberately did not port (the room is always armed, and its counter draw parks at the present, pinned by RR22).
+import { chartDraw, jobText } from "../support/render-jobs.ts";
 import { makeRoom, scopedHealth } from "../support/room.ts";
 import type { SuiteContext } from "../types.ts";
 import { mouseDown, mouseMove, mouseUp } from "../support/input.ts";
@@ -63,7 +64,7 @@ async function rw0Boots({ check }: SuiteContext, room: Room): Promise<void> {
 async function rw1Armed({ evaluate, check }: SuiteContext): Promise<void> {
   const vm = await evaluate<{ capitalIdx: number; count: number }>(
     `(async()=>{
-    const r=await window.__vellumRunInline({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}});
+    const r=await window.__vellumRunInline(${jobText(chartDraw(42))});
     const capital=r.manifest.places.find((p)=>p.kind==="capital");
     return {capitalIdx:capital?capital.idx:-1,count:r.manifest.places.length};
   })()`,

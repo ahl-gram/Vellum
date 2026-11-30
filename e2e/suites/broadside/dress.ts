@@ -1,5 +1,6 @@
 // The Explorer at rest as dressed (Issue #779 part 2h): the stage's reserves, the sheet's depth, the fitted chart, the folio's written lines and the legend's seat.
 import { PAGE_RGBA, SHADE } from "../../support/pixel.ts";
+import { chartDraw, jobText } from "../../support/render-jobs.ts";
 import { makeSettle } from "../../support/settle.ts";
 import { clearMetrics } from "../print-room/kit.ts";
 import { LEGEND_RESEAT, reseatKept } from "../print-room/proof.ts";
@@ -42,7 +43,7 @@ const DRESS: Payload<Dress> = `(() => { const rgba = ${PAGE_RGBA}, shade = ${SHA
     moving: !legend.getAnimations().every((a) => a.playState === "finished"), imprint: (id("imprint-no") || {}).textContent ?? null };
 })()`;
 const WANT: Payload<string[]> =
-  `(async () => { const run = await window.__vellumRunInline({ kind: "draw", seed: 42, overrides: {}, render: { style: "antique", widthPx: 1500, legend: true } }); const y = /in the year .+$/.exec(run.subtitle); return [run.title + " · Chart № 42", y ? "surveyed " + y[0] : run.subtitle]; })()`;
+  `(async () => { const run = await window.__vellumRunInline(${jobText(chartDraw(42))}); const y = /in the year .+$/.exec(run.subtitle); return [run.title + " · Chart № 42", y ? "surveyed " + y[0] : run.subtitle]; })()`;
 
 const meets = (a: Box, b: Box): boolean => a.l < b.r && b.l < a.r && a.t < b.b && b.t < a.b;
 const near = (a: number[] | null, b: number[]): boolean => !!a && a.every((v, i) => Math.abs(v - b[i]!) <= 0.5);

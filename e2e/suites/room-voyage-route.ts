@@ -1,10 +1,14 @@
 // Room voyage-route e2e (RV1-RV10, Issue #320 Sub 3): W17-W28 re-hosted on the Reading Room, the only host that can still run them. RV4 is the only check that a drawn mark keeps under MAX_TILT; RV3/RV9/RV10 guard showMark's Issue #181 wiring, which has no unit coverage.
+import type { TourJob } from "../../src/site/explorer/worker-client.ts";
+import { chartDraw, jobText } from "../support/render-jobs.ts";
 import { makeRoom, scopedHealth } from "../support/room.ts";
 import type { SuiteContext } from "../types.ts";
 import { rv7FullLog } from "./room-voyage-route/full-log.ts";
 import { rv8bRoadRows, rv8cAsksThenGoes } from "./room-voyage-route/road-press.ts";
 import { bounce } from "../support/nav.ts";
 import { makeStep } from "../support/step.ts";
+
+const TOUR_HEAD: Omit<TourJob, "sites" | "survey" | "ports"> = { kind: "tour", seed: 526413615 };
 
 type Room = ReturnType<typeof makeRoom>;
 
@@ -58,9 +62,9 @@ async function rv0bFirstTrack({ evaluate, check }: SuiteContext): Promise<void> 
   const rv0b = await evaluate<{ ports: number[]; refined: number[]; held: boolean; frozen: boolean }>(
     `(async()=>{
     const ports=window.__vellumVoyagePlan().ports.map((p)=>p.idx);
-    const r=await window.__vellumRunInline({kind:"draw",seed:526413615,overrides:{},render:{style:"antique",widthPx:1500,legend:true}});
+    const r=await window.__vellumRunInline(${jobText(chartDraw(TOUR_HEAD.seed))});
     const sites=r.manifest.places.map((p)=>({idx:p.idx,x:p.gx,y:p.gy}));
-    const refined=(await window.__vellumRunInline({kind:"tour",seed:526413615,sites,survey:r.survey,ports})).order;
+    const refined=(await window.__vellumRunInline({...${JSON.stringify(TOUR_HEAD)},sites,survey:r.survey,ports})).order;
     const now=document.querySelector(".rf-chart .voyage-track").getAttribute("points");
     return{ports,refined,held:window.__firstTrack!==null,frozen:now===window.__firstTrack};
   })()`,

@@ -1,4 +1,5 @@
 // Sheet turn e2e (T, Issue #131): a STYLE change turns the sheet and the same world lands re-dressed; a new world settles and never turns. e2e cannot SEE the 3D turn, so these assert end states plus armTurnWatch's .turning record (engaged vs instant swap).
+import { chartDraw, jobText } from "../support/render-jobs.ts";
 import { makeSettle } from "../support/settle.ts";
 import { makeStep } from "../support/step.ts";
 import type { Payload, SuiteContext } from "../types.ts";
@@ -34,7 +35,7 @@ async function t1StyleTurns({
   await t1BaseDraw({ evaluate });
   await waitSettled("turn-base");
   const gPlaces = await evaluate<number>(
-    `(async()=>(await window.__vellumRunInline({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}})).manifest.places.length)()`,
+    `(async()=>(await window.__vellumRunInline(${jobText(chartDraw(42))})).manifest.places.length)()`,
     true,
   );
   await armTurnWatch();

@@ -1,7 +1,21 @@
+import type { RegionJob } from "../../../src/site/explorer/worker-client.ts";
+import { chartDraw, jobText } from "../../support/render-jobs.ts";
 import { makeSettle, makeStable } from "../../support/settle.ts";
 import type { Payload, SuiteContext } from "../../types.ts";
 import type { ZoomKit } from "./kit.ts";
 import type { Cam } from "./reads.ts";
+
+const Z15_REGION: RegionJob = {
+  kind: "region",
+  seed: 42,
+  overrides: {},
+  window: { u0: 0.375, v0: 0.375, u1: 0.625, v1: 0.625 },
+  band: 2,
+  gridW: 320,
+  gridH: 240,
+  title: "Survey",
+  render: { style: "antique", widthPx: 1500, legend: true },
+};
 
 export const INSET_OPAQUE: Payload<{ insets: number; opacity: number }> =
   `(()=>{const all=document.querySelectorAll("#map .region-inset");const last=all[all.length-1];return{insets:all.length,opacity:last?+getComputedStyle(last).opacity:-1};})()`;
@@ -25,9 +39,9 @@ export async function z15RegionCrop({ evaluate, check }: SuiteContext): Promise<
     places: number;
     worldPlaces: number;
   }>(
-    `(async()=>{const win={u0:0.375,v0:0.375,u1:0.625,v1:0.625};` +
-      `const r=await window.__vellumRunJob({kind:"region",seed:42,overrides:{},window:win,band:2,gridW:320,gridH:240,title:"Survey",render:{style:"antique",widthPx:1500,legend:true}});` +
-      `const w=await window.__vellumRunJob({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}});` +
+    `(async()=>{const win=${JSON.stringify(Z15_REGION.window)};` +
+      `const r=await window.__vellumRunJob(${jobText(Z15_REGION)});` +
+      `const w=await window.__vellumRunJob(${jobText(chartDraw(42))});` +
       `const {recipeFromSvg}=await import("./engine/render/recipe-meta.js");const p=recipeFromSvg(r.svg);` +
       `const places=Array.isArray(r.manifest.places)?r.manifest.places:[];const wPlaces=Array.isArray(w.manifest.places)?w.manifest.places.length:-1;` +
       `return{ok:r.ok,hasSvg:typeof r.svg==="string"&&r.svg.length>2000,stamped:r.svg.includes('data-vellum-region-u0='),` +

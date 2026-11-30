@@ -1,4 +1,6 @@
+import { placeId } from "../../../src/world/outline-ids.ts";
 import { sendKey } from "../../support/input.ts";
+import { chartDraw, jobText } from "../../support/render-jobs.ts";
 import { makeSettle } from "../../support/settle.ts";
 import type { Payload, SuiteContext } from "../../types.ts";
 import { bounce } from "../../support/nav.ts";
@@ -204,7 +206,7 @@ const MARK_OLD_AND_FOCUS: Payload<boolean> = `(()=>{const svg=document.querySele
 const FIRST_ROW: Payload<string | null> =
   `(()=>{const n=document.querySelector("#place-options > li .pl-name");return n?n.textContent:null;})()`;
 const OWN_FRACTION: Payload<string | null> =
-  `(async()=>{const svg=(await window.__vellumRunInline({kind:"draw",seed:42,overrides:{outline:"${PLACE}"},render:{style:"antique",widthPx:1500,legend:true}})).svg;const m=svg.match(/data-vellum-land-fraction="([^"]*)"/);return m?m[1]:null;})()`;
+  `(async()=>{const svg=(await window.__vellumRunInline(${jobText(chartDraw(42, { outline: placeId(PLACE) }))})).svg;const m=svg.match(/data-vellum-land-fraction="([^"]*)"/);return m?m[1]:null;})()`;
 
 export async function prwPlaceLand(ctx: SuiteContext): Promise<void> {
   const { evaluate, send, sleep } = ctx;

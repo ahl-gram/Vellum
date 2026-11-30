@@ -5,6 +5,7 @@ import { SHAPE_KEYS } from "../../../src/site/shared/shape-address.ts";
 import { writtenHash } from "../../../src/site/shared/written-address.ts";
 import { SEAT, holdFaults } from "../broadside/shape.ts";
 import { sendClick, sendKey } from "../../support/input.ts";
+import { chartDraw, jobText } from "../../support/render-jobs.ts";
 import { CHART_SVG } from "../../support/room.ts";
 import { makeSettle } from "../../support/settle.ts";
 import type { WritingKit } from "./kit.ts";
@@ -293,7 +294,7 @@ export async function wr13Names(k: WritingKit): Promise<void> {
   const f = founded(FLAGSHIP);
   await explorer(writtenHash(FLAGSHIP, 1));
   const names = await k.evaluate<Record<string, string>>(
-    `(async () => { const r = await window.__vellumRunInline({ kind: "draw", seed: ${f.seed}, overrides: ${JSON.stringify(recipeOverrides(f))}, render: { style: "antique", widthPx: 1500, legend: true } }); return Object.fromEntries(r.manifest.places.map((p) => [String(p.idx), p.name])); })()`,
+    `(async () => { const r = await window.__vellumRunInline(${jobText(chartDraw(f.seed, recipeOverrides(f)))}); return Object.fromEntries(r.manifest.places.map((p) => [String(p.idx), p.name])); })()`,
     true,
   );
   const ready = (state: string, status: string): string =>

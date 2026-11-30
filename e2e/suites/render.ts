@@ -1,9 +1,13 @@
 // Explorer render core e2e (R): worker active, worker/inline byte-parity, the committed-chart ULP check, coast warp, Tide Wheel and arms toggle.
+import type { DrawJob } from "../../src/site/explorer/worker-client.ts";
+import { ATLAS_42, chartDraw, jobText } from "../support/render-jobs.ts";
 import { makeStep } from "../support/step.ts";
 import { FIXED_SEED } from "../support/fixed-day.ts";
 import type { SuiteContext } from "../types.ts";
 import { r18RealPlace } from "./render/place.ts";
 import { r19RangeLimits } from "./render/ranges.ts";
+
+const COMMITTED_DRAW: DrawJob = { kind: "draw", seed: 42, overrides: {}, render: { style: "antique", legend: true } };
 
 export async function run(ctx: SuiteContext): Promise<void> {
   const { evaluate, check } = ctx;
@@ -65,7 +69,7 @@ async function r2WorkerParity({ evaluate, check }: Pick<SuiteContext, "evaluate"
     land: number;
     roads: number;
   }>(
-    `(async()=>{const m={kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}};` +
+    `(async()=>{const m=${jobText(chartDraw(42))};` +
       `const j=await window.__vellumRunJob(m);const i=await window.__vellumRunInline(m);` +
       `const eqBytes=(a,b)=>{if(!a||!b||a.length!==b.length)return false;for(let k=0;k<a.length;k++)if(a[k]!==b[k])return false;return true;};` +
       `const js=j.survey,is=i.survey;` +
@@ -93,7 +97,7 @@ export async function r0ToR4Worker({ evaluate, check, waitReady }: SuiteContext)
 
   // The worker's job runs while the inline composition does, so the one compare costs one composition's time (Issue #1273 ruling 2).
   const a3 = await evaluate<{ eq: boolean; themes: number; regions: number; gaz: number }>(
-    `(async()=>{const m={kind:"atlas",seed:42,overrides:{},width:1500};const worker=window.__vellumRunJob(m);const i=await window.__vellumRunInline(m);const j=await worker;return{eq:JSON.stringify(j.atlas)===JSON.stringify(i.atlas),themes:j.atlas.themes.length,regions:j.atlas.regions.length,gaz:j.atlas.gazetteerHtml.length};})()`,
+    `(async()=>{const m=${jobText(ATLAS_42)};const worker=window.__vellumRunJob(m);const i=await window.__vellumRunInline(m);const j=await worker;return{eq:JSON.stringify(j.atlas)===JSON.stringify(i.atlas),themes:j.atlas.themes.length,regions:j.atlas.regions.length,gaz:j.atlas.gazetteerHtml.length};})()`,
     true,
   );
   check(
@@ -104,7 +108,7 @@ export async function r0ToR4Worker({ evaluate, check, waitReady }: SuiteContext)
 
   // Transcendental math (sin/cos/atan2) is not correctly rounded, so V8-in-node vs V8-in-browser can differ ~1 ULP per coordinate; 6dp normalization absorbs that while still catching a stale or wrong engine.
   const a4 = await evaluate<{ rawEq: boolean; normEq: boolean; tokens: number; diffTok: number }>(
-    `(async()=>{const m={kind:"draw",seed:42,overrides:{},render:{style:"antique",legend:true}};const j=await window.__vellumRunJob(m);const c=await(await fetch("../charts/chart-42-antique.svg")).text();const norm=(s)=>s.replace(/-?\\d+\\.\\d+/g,(x)=>Number(x).toFixed(6));const bt=j.svg.match(/-?\\d+\\.\\d+/g)||[],ct=c.match(/-?\\d+\\.\\d+/g)||[];let tok=0;for(let k=0;k<Math.min(bt.length,ct.length);k++)if(bt[k]!==ct[k])tok++;return{rawEq:j.svg===c,normEq:norm(j.svg)===norm(c),tokens:bt.length,diffTok:tok};})()`,
+    `(async()=>{const m=${jobText(COMMITTED_DRAW)};const j=await window.__vellumRunJob(m);const c=await(await fetch("../charts/chart-42-antique.svg")).text();const norm=(s)=>s.replace(/-?\\d+\\.\\d+/g,(x)=>Number(x).toFixed(6));const bt=j.svg.match(/-?\\d+\\.\\d+/g)||[],ct=c.match(/-?\\d+\\.\\d+/g)||[];let tok=0;for(let k=0;k<Math.min(bt.length,ct.length);k++)if(bt[k]!==ct[k])tok++;return{rawEq:j.svg===c,normEq:norm(j.svg)===norm(c),tokens:bt.length,diffTok:tok};})()`,
     true,
   );
   check(

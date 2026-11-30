@@ -1,4 +1,5 @@
 // Verso e2e (V, Issue #116): the sheet flip to its back face and the key turn-vs-flip shared-transform races (both drive #sheet-inner's rotateY, never together); e2e cannot SEE the 3D flip, so these assert end states, class toggles, and the docket text.
+import { chartDraw, jobText } from "../support/render-jobs.ts";
 import { makeSettle, makeStable } from "../support/settle.ts";
 import { makeStep } from "../support/step.ts";
 import { FLIP, flipLanded } from "../support/witness.ts";
@@ -56,7 +57,7 @@ async function vSetup({ evaluate, waitSettled }: VersoKit): Promise<string> {
   );
   await waitSettled("verso-base");
   const vTitle = await evaluate<string>(
-    `(async()=>(await window.__vellumRunInline({kind:"draw",seed:42,overrides:{},render:{style:"antique",widthPx:1500,legend:true}})).title)()`,
+    `(async()=>(await window.__vellumRunInline(${jobText(chartDraw(42))})).title)()`,
     true,
   );
   return vTitle;
