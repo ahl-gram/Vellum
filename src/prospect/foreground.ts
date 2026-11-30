@@ -27,7 +27,7 @@ const TREATMENT_OF: Record<BiomeName, Treatment | null> = {
   temperateForest: "forest",
   rainforest: "forest",
   savanna: "fields",
-  desert: "strand",
+  desert: "sands",
   tropicalForest: "palms",
   jungle: "palms",
   alpine: "scrub",
@@ -187,9 +187,8 @@ export function composeLandDressing(
     case "palms":
       return palmsDressing(cx, base, rng);
     case "strand":
-      return strandDressing(base, rng);
     case "sands":
-      return [];
+      return strandDressing(base, rng);
     case "marsh":
       return marshDressing(kind, base, rng, opts);
     case "scrub":
