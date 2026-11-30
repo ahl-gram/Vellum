@@ -1,5 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import type { BiomeName } from "../../src/climate/biomes.ts";
 import { createRng } from "../../src/core/rng.ts";
 import { STYLES } from "../../src/render/style.ts";
 import { composeProspect } from "../../src/prospect/compose.ts";
@@ -92,8 +93,8 @@ test("a hamlet whose ground reads as the strand plants no tree in its foreground
   }
 });
 
-test("a hamlet plants no tree clump beside its households on the strand, the sands or the bare hills, and plants them on the fields (Issues #1525, #1540)", () => {
-  const layerNodes = (b: "beach" | "desert" | "tundra" | "grassland"): number => {
+test("a hamlet plants no tree clump beside its households on the strand, the sands or the bare hills, and plants every other ground's own (Issues #1525, #1540)", () => {
+  const layerNodes = (b: BiomeName): number => {
     const input = makeInput({ kind: "hamlet", foreground: band(b) });
     return hamletLayer(engraver(STYLES.antique), createRng(7), input, layoutOf(input)).nodes.length;
   };
@@ -108,4 +109,19 @@ test("a hamlet plants no tree clump beside its households on the strand, the san
   );
   assert.equal(layerNodes("beach"), layerNodes("tundra"), "a hamlet of the strand plants none");
   assert.equal(layerNodes("desert"), layerNodes("tundra"), "a hamlet of the sands plants none");
+  const fields = layerNodes("grassland");
+  assert.equal(
+    layerNodes("temperateForest"),
+    fields,
+    "a hamlet under the greenwood plants the round clumps of the fields",
+  );
+  assert.equal(layerNodes("marsh"), fields, "a hamlet of the fens plants the round clumps of the fields");
+  assert.ok(
+    layerNodes("taiga") > layerNodes("tundra") && layerNodes("taiga") < fields,
+    "a hamlet under the pinewood plants pine clumps, which are not the round ones",
+  );
+  assert.ok(
+    layerNodes("tropicalForest") > layerNodes("tundra") && layerNodes("tropicalForest") < layerNodes("taiga"),
+    "a hamlet under the palms plants palm clumps, which are neither the pines nor the round ones",
+  );
 });
