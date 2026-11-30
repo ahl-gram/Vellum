@@ -71,7 +71,7 @@ test("HM5 a hamlet's households come down onto the near meadow with its byre and
   }
 });
 
-test("a hamlet whose ground reads as the strand plants no tree, dry or by a river (Issue #1524)", () => {
+test("a hamlet whose ground reads as the strand plants no tree in its foreground, dry or by a river (Issue #1524)", () => {
   const north = bandOf(["beach", 17], ["taiga", 16]);
   for (const [name, input] of [
     ["standing dry", makeInput({ kind: "hamlet", foreground: north })],
