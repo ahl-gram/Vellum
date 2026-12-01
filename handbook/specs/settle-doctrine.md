@@ -723,7 +723,7 @@ section points there rather than restating it.
   session. Gate 2 item 11 carries the typing-moment half, the two commands that count the strays
   before a quiet run is reported as still running, and the Never list refuses `pkill` on a run you
   intend to repeat. Sweep what earlier runs left with
-  `find /var/folders/*/T -maxdepth 1 -name 'vellum-e2e-*' -type d -mmin +30 -print0 | xargs -0 rm -rf`,
+  `find /var/folders/*/*/T -maxdepth 1 -name 'vellum-e2e-*' -type d -mmin +30 -print0 | xargs -0 rm -rf`,
   whose age filter is what keeps it from deleting the profile of the run you are watching.
 - **The harness ASKS for a window far taller than a screen**, `--window-size=1280,2400` in
   `e2e/harness.ts`. What it lays out at is a different question, for the reason the width
