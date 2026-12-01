@@ -1,4 +1,4 @@
-// The chart's minimum size and what stands over a floored sheet (Issue #762 pull requests A and C), its own suite since Issue #763 split it from corners to balance the CI lanes: the desk frame on a phone, held sideways and upright (EA1, EA6 to EA9, Issue #778), desk windows and the named world (EA2, EA3, EL1), the contrast over a floored sheet (EA4) and a lifted press (EA5), and the chrome over a zoomed chart (EZ1 to EZ3) and the Explorer's slide-away (ES1 to ES10).
+// The chart's minimum size and what stands over a floored sheet (Issue #762 pull requests A and C), its own suite since Issue #763 split it from corners to balance the CI lanes: the desk frame on a phone, held sideways and upright (EA1, EA6 to EA9, Issue #778), desk windows and the named world (EA2, EA3, EL1), the contrast over a floored sheet (EA4) and a lifted press (EA5), the chrome over a zoomed chart (EZ1 to EZ3), the Glass's presses there (EZ5) and the Explorer's slide-away (ES1 to ES10).
 import { makeStep } from "../support/step.ts";
 import { withReducedMotion } from "../support/reduced-motion.ts";
 import type { SuiteContext } from "../types.ts";
