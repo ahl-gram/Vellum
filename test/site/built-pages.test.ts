@@ -219,6 +219,16 @@ test("every built page prefetches home and every room in the nav but itself, in 
   }
 });
 
+test("every built page links the house sheet third, straight after the fonts and the motion sheet and before every other sheet, so a sheet that dresses a button with one class of its own comes after the house hover wash and keeps that dress under the hand (Issue #1552)", () => {
+  assert.ok(built.size >= 12, `pages built: ${built.size}`);
+  for (const [route, html] of built)
+    assert.deepEqual(
+      all(html, /<link rel="stylesheet" href="([^"]+)"/g).slice(0, 3),
+      ["/shared/fonts.css", "/shared/motion.css", "/shared/house.css"],
+      `${route}'s first three sheets`,
+    );
+});
+
 test("every built page but the Specimen Book counts its visits: its head closes on the one counter tag, written for the page's own address, its head's only script, and no other part of the page names the counter's host; the Specimen Book carries no counter at all (Issue #1550; Alex, Issue #1550 comment 7323926614, D1)", () => {
   const UNCOUNTED = "/specimen/";
   assert.ok(built.size >= 12, `pages built: ${built.size}`);
