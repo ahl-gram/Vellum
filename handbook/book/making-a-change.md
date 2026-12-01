@@ -1,6 +1,6 @@
 # How a change is made
 
-Every change starts from an issue on GitHub and ends in a pull request that Alex reviews and merges. `handbook/specs/development-workflow.md` is the order of the steps between, which steps may never be skipped, and why; this page is only a sketch of it.
+Every change to the repository ends in a pull request that Alex reviews and merges, and most start from an issue on GitHub. `handbook/specs/development-workflow.md` is the order of the steps between, which steps may never be skipped, and why, and its step 12 says what a change with no issue records in place of one. This page is only a sketch of it, for a change that starts from an issue.
 
 1. **Read the issue, its body and every comment**, with `npm run --silent issue -- <number>`; a later comment usually supersedes the body.
 2. **Check that the issue still holds** against the repository, with the `vellum-spec-recon` agent.

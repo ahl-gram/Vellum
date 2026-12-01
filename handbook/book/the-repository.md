@@ -7,6 +7,6 @@ These folders hold nearly everything:
 - `test/` is the unit suite that `npm test` runs, with its helpers in `test-support/`.
 - `e2e/` holds the browser checks, which CI runs against the built site.
 - `design/` is the archive of the design rounds, one folder to a round, beside `design/kit/`, the faces and assets the rounds share.
-- `handbook/` is the house's prose: the specs, the agents' own instructions, this book, the plans each change was built to, and the errata.
+- `handbook/` is the house's prose: the specs, the agents' own instructions, this book, the plans each issue was built to, the errata, and, in `handbook/retired/`, what the house has retired.
 
 Where each kind of file belongs, and why, is the section "What `src/` holds, and what runs around it" of `handbook/specs/rulebook.md`.
