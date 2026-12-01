@@ -129,6 +129,20 @@ symbol and path so the reader goes and looks.
   sheet carries page-specific rules only. Home's scripts-off rules are `src/styles/home-noscript.css`,
   linked from inside its `<noscript>`; both moved out of the pages so the stylesheet lint reads them
   (Alex, Issue #779 comment 6067462530).
+- **Every page the site serves counts its visits through one tag that closes its head, unless the
+  page is left off the tally.** The tag is what `visitCounter` in `src/layouts/visit-counter.ts`
+  writes for the page's own address: GoatCounter's script pinned to one version with its integrity
+  hash, loaded `async` so it holds nothing, and told the page's address so that a link carrying a
+  query, as the Primer's step links do, counts under its page. Take a new version by changing the
+  script's address and its hash together. The layout writes the tag last in every head through
+  `set:html`, which passes it byte for byte; never write it as an `is:inline` tag with an
+  expression, which entity-encodes its settings. A page leaves the tally by passing the layout's
+  `uncounted` prop, which is a decision of Alex's like a page left off the nav, so do not add or
+  remove one unasked. The served atlas's head closes on the same tag for `/atlas/` (the `motion` arm
+  of `atlasHead` in `src/atlas/document.ts`), and the offline download carries none. It is the
+  layout's script, no page's own and no inline script. `test/site/built-pages.test.ts` holds every
+  built page to it, the pages left off included, and `test/atlas/document.test.ts` the atlas, and
+  no browser run reaches it (`handbook/specs/settle-doctrine.md`, The environment).
 - **A file the site serves as written is kept under `src/styles/` (the sheets) or `src/static/` (the
   committed charts, icons and card), at the path it is served from.** The build copies the kinds each
   folder keeps into the built site at the same paths, and nothing else in either, and the dev server
@@ -267,9 +281,11 @@ other way, which is what earns them a section of their own.
   by name, and the generator also throws if `site` is unset.
 - **The sitemap carries locations only, deliberately.** The only timestamp it could honestly carry
   is build time, which would churn on every deploy and tell a crawler nothing.
-- **The head carries only allowlisted links**, matched in `test/site/astro-scaffold.test.ts` as icon,
-  apple-touch icon, stylesheet and prefetch. The prefetch list is derived from `NAV_ITEMS` with the
-  current page excluded, and its own guard reds on a hand-copied route list.
+- **The head carries only allowlisted links and, on a page that counts its visits, one script.**
+  The links are matched in `test/site/astro-scaffold.test.ts` as icon, apple-touch icon,
+  stylesheet and prefetch. The prefetch list is derived from `NAV_ITEMS` with the current page
+  excluded, and its own guard reds on a hand-copied route list. The script is the visit counter,
+  last in the head (How a page is authored), and `test/site/built-pages.test.ts` reds on a second.
 - **A room's index is derived at build time** from the page's own source, by `roomSections` in
   `src/layouts/room-sections.ts`, or, where the page is rendered from data, from that data (the
   Primer's, through `primerPage` in `src/site/primer/page.ts`), and rendered through

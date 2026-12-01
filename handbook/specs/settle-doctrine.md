@@ -400,6 +400,14 @@ section points there rather than restating it.
   page reads the date in any of them, and each errs toward a check that depends on the date again
   without the run saying so. So does a Node read of the date used only to build an address, while
   one a check compares against the page reds on its first run on any day but the fixed one.
+- **No run reaches the visit counter.** `spawnBrowser` in `e2e/harness.ts` launches every browser
+  the harness starts, the design shooter's included, with `--host-resolver-rules` mapping
+  `COUNTER_HOST` (`src/layouts/visit-counter.ts`) to `~NOTFOUND`, so each page's counter script
+  fails to load at once, adds nothing to the 4xx tally and leaves only a "Failed to load resource"
+  line, which the console collector drops; a page served from 127.0.0.1 would count nothing anyway.
+  Keep the rule on the launch, never in `Network.setBlockedURLs`, which suites set and clear for
+  fixtures of their own (`e2e/support/network-state.ts`). A live count is read on the deployed
+  site, never in a run. `test/e2e/launch-harness.test.ts` holds the flag.
 - **A browserless run's meaning is decided by policy, not by luck.** `browserlessAction` in
   `e2e/support/browser-policy.ts` fixes the precedence: `VELLUM_REQUIRE_BROWSER` forces a FAIL and is
   read first, so a contradictory pair resolves to fail; `VELLUM_ALLOW_NO_BROWSER` is the
