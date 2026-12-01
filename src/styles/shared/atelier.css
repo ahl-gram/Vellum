@@ -311,7 +311,7 @@ body:has(.slip.folded) .corner.br.zoomery {
   font-size: 1.1rem;
   line-height: 1;
   color: var(--parchment);
-  background: rgb(from var(--chart-ink) r g b / 0.5);
+  background: rgb(from var(--chart-ink) r g b / 0.85);
   border: 1px solid var(--line-tan);
   cursor: pointer;
   transition:
@@ -588,7 +588,7 @@ body.stage-under:not(:has(#map-viewport.zoomed)) :is(header.chrome, .corner.bl):
   background: rgb(from var(--chart-ink) r g b / 0.92);
   filter: blur(16px);
 }
-/* Edge-facing sides run 4rem out, so the blur's fade lies past the viewport edge and no chart bleeds through at a corner; the Glass carries no pool, its presses stand on their own half-ink fill. */
+/* Edge-facing sides run 4rem out, so the blur's fade lies past the viewport edge and no chart bleeds through at a corner; the Glass carries no pool, its presses stand on their own fill of chart ink. */
 body.chart-room header.chrome {
   --pool-top: -4rem;
   --pool-left: -4rem;
