@@ -7,6 +7,7 @@ import { ea6Upright, ea7Scrolled, ea8Pinched, ea9Paper } from "./stage/frame.ts"
 import { DESK, ea1Phone, ea4Reads, ea5Lift } from "./stage/stage.ts";
 import { es1Follow, es2HomeSeats, es7Reduced, es9Fold } from "./stage/slide.ts";
 import { es10Drawer, es3Rest, es4Keys, es5Atelier, es6Link, es8StillPointer } from "./stage/slide-holds.ts";
+import { ez5GlassPresses } from "./stage/glass-presses.ts";
 import { ez1Zoomed, ez2Short, ez3Thin } from "./stage/zoomed.ts";
 
 export async function run(ctx: SuiteContext): Promise<void> {
@@ -27,6 +28,7 @@ export async function run(ctx: SuiteContext): Promise<void> {
       await step("EZ1", () => ez1Zoomed(ctx));
       await step("EZ2", () => ez2Short(ctx));
       await step("EZ3", () => ez3Thin(ctx));
+      await step("EZ5", () => ez5GlassPresses(ctx));
       await step("ES1", () => es1Follow(ctx));
       await step("ES2", () => es2HomeSeats(ctx));
       await step("ES7", () => es7Reduced(ctx));
