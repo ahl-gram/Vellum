@@ -16,6 +16,7 @@ const LIVE_ROOTS = [
   "handbook/agents",
   ".github",
   "handbook/specs",
+  "handbook/book",
   "CLAUDE.md",
   "README.md",
 ];
@@ -99,7 +100,7 @@ test("every retired file's archived copy is tracked under handbook/retired", () 
   );
 });
 
-test("no live agent, rule, skill, template, spec, README or CLAUDE.md names a retired thing, bar each one's own tombstone line in the rulebook", () => {
+test("no live agent, rule, skill, template, spec, book page, README or CLAUDE.md names a retired thing, bar each one's own tombstone line in the rulebook", () => {
   assert.deepEqual(
     LIVE_ROOTS.filter((root) => tracked(root).length === 0),
     [],

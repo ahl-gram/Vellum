@@ -9,6 +9,7 @@
   },
   "scripts": {
     "chart": "node src/cli/main.ts chart",
+    "book": "node scripts/book/main.ts",
     "dev": "npm run astro:dev",
     "og": "node scripts/build/build-og.ts",
     "icons": "node scripts/build/build-icons.ts",
@@ -47,6 +48,7 @@
   },
   "devDependencies": {
     "@astrojs/compiler-rs": "^0.5.1",
+    "@astrojs/starlight": "^0.43.2",
     "@eslint/css": "^2.0.0",
     "@eslint/css-tree": "^4.0.5",
     "@eslint/js": "^10.0.1",

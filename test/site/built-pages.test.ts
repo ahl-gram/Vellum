@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { join, relative } from "node:path";
+import { bookPages, routeOf } from "../../scripts/book/pages.ts";
 import { NAV_ITEMS } from "../../src/layouts/nav.ts";
 import { AFTERWARD, roomIdOf } from "../../src/site/primer/page.ts";
 import { chartFrame } from "../../src/site/primer/pictures.ts";
@@ -313,5 +314,20 @@ test("BP-H1 every room the pointing hand is taught in links the Primer's marks a
     const marks = links.indexOf("/shared/primer-marks.css");
     return marks === -1 || links[marks + 1] !== "/shared/primer-hand.css" ? [`${route} links ${links.join(", ")}`] : [];
   });
+  assert.deepEqual(faults, []);
+});
+
+test("the deploy carries no page of the onboarding book, which only npm run book builds (Issue #1548)", () => {
+  const routes = bookPages(root())
+    .filter((p) => p.id !== "index")
+    .map((p) => routeOf(p.id));
+  assert.ok(routes.includes("/specs/rulebook/"), "the book's routes were read");
+  const faults = [
+    ...routes.filter((r) => built.has(r)),
+    ...(existsSync(join(DIST, "pagefind")) ? ["pagefind/"] : []),
+    ...[...built]
+      .filter(([, html]) => html.includes('<meta name="generator" content="Starlight'))
+      .map(([r]) => `Starlight in ${r}`),
+  ];
   assert.deepEqual(faults, []);
 });

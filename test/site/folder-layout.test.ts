@@ -53,6 +53,7 @@ test("no file sits directly under scripts/ (Issue #1454)", () => {
 
 const SCRIPT_FOLDERS: readonly string[] = [
   "agent-infra",
+  "book",
   "build",
   "ci",
   "design",
