@@ -11,7 +11,9 @@ import {
   svgToDataUri,
   type AtlasDocumentData,
 } from "../../src/atlas/document.ts";
+import { ATLAS_ROUTE } from "../../scripts/build/generate-discovery.ts";
 import { REPO, SERVED_SOURCES, sourceFor } from "../../scripts/build/served-sources.ts";
+import { COUNTER_HOST, visitCounter } from "../../src/layouts/visit-counter.ts";
 import { prospectPlates } from "../../src/atlas/compose.ts";
 import { fullWidthWideningRules } from "../../test-support/css-box-sweep.ts";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
@@ -356,6 +358,22 @@ test("#464 the served page takes the deep with its sections on parchment sheets;
     /@media print\s*\{[^]*body::before\s*\{[^}]*display:\s*none/,
     "print is paper: the deep stands down on paper",
   );
+});
+
+test("the served atlas counts its visits at /atlas/: its head closes on the one counter tag, which it names once, and the download names no counter (Issue #1550)", () => {
+  const page = served();
+  const tag = visitCounter(ATLAS_ROUTE);
+  const at = page.indexOf(tag);
+  assert.notEqual(at, -1, "the served atlas carries the counter for the address it is served at");
+  assert.ok(
+    page
+      .slice(at + tag.length)
+      .trimStart()
+      .startsWith("</head>"),
+    "the counter closes the served atlas's head",
+  );
+  assert.equal(page.split(COUNTER_HOST).length - 1, 1, "the served atlas names the counter's host once");
+  assert.ok(!download().includes(COUNTER_HOST), "the download names no counter");
 });
 
 test("#464 the served atlas declares the deep and the sheet depth exactly as src/styles/shared/shell.css does (the three-place join's shape: one value, pinned equal)", () => {

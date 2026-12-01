@@ -15,6 +15,7 @@ import { fixTheDay } from "./support/fixed-day.ts";
 import { serverState, startServer } from "./site-server.ts";
 import { ABOUT_BLANK } from "./support/nav.ts";
 import { mouseWheel, sendTouch } from "./support/input.ts";
+import { COUNTER_HOST } from "../src/layouts/visit-counter.ts";
 
 const sleep = (ms: number): Promise<void> => new Promise((r) => setTimeout(r, ms));
 const httpGet = (url: string): Promise<string> =>
@@ -263,6 +264,7 @@ async function spawnBrowser(browser: string, DPORT: number): Promise<LaunchAttem
       "--hide-scrollbars",
       "--force-device-scale-factor=1",
       "--window-size=1280,2400",
+      `--host-resolver-rules=MAP ${COUNTER_HOST} ~NOTFOUND`,
       ABOUT_BLANK,
     ],
     { stdio: ["ignore", "pipe", "pipe"] },

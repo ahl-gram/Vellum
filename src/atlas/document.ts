@@ -2,6 +2,7 @@
 import { escapeXml } from "../render/svg.ts";
 import { paletteRootCss } from "./palette.ts";
 import type { AtlasPlate } from "./compose.ts";
+import { visitCounter } from "../layouts/visit-counter.ts";
 
 export type PlateSection = "hero" | "draughting" | "theme" | "region" | "prospect" | "ribbon";
 
@@ -190,7 +191,7 @@ ${motion ? `<link rel="stylesheet" href="${FONTS_SHEET_HREF}">\n<link rel="style
 ${PAGE_CHROME_CSS}
 ${ATLAS_SHEET_CSS}${motion ? `\n${SCREEN_DRESS_CSS}` : ""}
 </style>
-</head>
+${motion ? `${visitCounter("/atlas/")}\n` : ""}</head>
 `;
 }
 
@@ -243,7 +244,7 @@ ${regions}
 ${prospectSection}${ribbonSection}`;
 }
 
-/** `plateSrc` decides how a plate is embedded: a filename (CLI, anchor:true) or a data URI (download, anchor:false); `motion` links /shared/fonts.css and /shared/motion.css and wears the screen dress, the offline download omits all three and relies on the CSS fallbacks above. */
+/** `plateSrc` decides how a plate is embedded: a filename (CLI, anchor:true) or a data URI (download, anchor:false); `motion` links /shared/fonts.css and /shared/motion.css, wears the screen dress and closes the head on the visit counter for /atlas/, the offline download omits all four and relies on the CSS fallbacks above. */
 export function atlasDocument(
   data: AtlasDocumentData,
   plateSrc: (plate: AtlasPlate, section: PlateSection) => string,

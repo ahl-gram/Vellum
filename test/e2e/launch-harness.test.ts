@@ -1,13 +1,19 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { createServer as createHttpServer } from "node:http";
 import type { Server as HttpServer } from "node:http";
 import { createServer } from "node:net";
 import { join } from "node:path";
 import { cleanup, launchBrowser } from "../../e2e/harness.ts";
 import { STAND_IN_COUNTER, standInTarget } from "../../test-support/stand-in-browser.ts";
-import { STAND_IN_TUNING, standInBrowser, type StandInOptions } from "../../test-support/stand-in-launch.ts";
+import { COUNTER_HOST } from "../../src/layouts/visit-counter.ts";
+import {
+  EXEC_STAND_IN,
+  STAND_IN_TUNING,
+  standInBrowser,
+  type StandInOptions,
+} from "../../test-support/stand-in-launch.ts";
 import { settle } from "../../test-support/launch-settle.ts";
 import { goneWithin, isAlive } from "../../test-support/process-fakes.ts";
 
@@ -121,6 +127,22 @@ test(
         retries.map((l) => /retrying with a fresh profile in (\d+)ms/.exec(l)?.[1]),
         ["2000", "2000"],
       );
+    } finally {
+      cleanup();
+      s.restore();
+    }
+  },
+);
+
+test(
+  "the harness's own launch maps the visit counter's host to nothing, so no run waits on GoatCounter (Issue #1550)",
+  { timeout: 60_000 },
+  async () => {
+    const s = await standIn({ body: (dir) => `printf '%s\\n' "$@" > "${dir}/argv"\n${EXEC_STAND_IN}` });
+    try {
+      await launchBrowser(s.browser, s.port, STAND_IN_TUNING);
+      const argv = readFileSync(join(s.dir, "argv"), "utf8").split("\n");
+      assert.ok(argv.includes(`--host-resolver-rules=MAP ${COUNTER_HOST} ~NOTFOUND`), argv.join(" "));
     } finally {
       cleanup();
       s.restore();

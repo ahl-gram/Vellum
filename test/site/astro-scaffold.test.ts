@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 import { join, relative } from "node:path";
 import { NAV_ITEMS, ROUTE_NAMES } from "../../src/layouts/nav.ts";
 import { PLACES } from "../../src/layouts/atelier-chart.ts";
+import { visitCounter } from "../../src/layouts/visit-counter.ts";
 import { cleanGenerated, GENERATED } from "../../scripts/build/clean-generated.ts";
 import { PORTFOLIO_ROUTE } from "../../scripts/build/generate-discovery.ts";
 import { pictureFile, picturedSteps } from "../../src/site/primer/pictures.ts";
@@ -309,8 +310,8 @@ const page = (route: string) => {
   return html;
 };
 
-/** A page with the shell's sitewide binder taken out, so a count is of the page's OWN scripts (Issue #483). */
-const ownScripts = (route: string) => page(route).replace(SHELL_SCRIPT, "");
+/** A page with the shell's sitewide binder and its visit counter taken out, so a count is of the page's OWN scripts (Issue #483, Issue #1550). */
+const ownScripts = (p: PageSpec) => page(p.route).replace(SHELL_SCRIPT, "").replace(visitCounter(p.dir), "");
 
 const headOf = (html: string) => {
   const m = html.match(/<head>([\s\S]*?)<\/head>/);
@@ -912,7 +913,7 @@ test("each app page keeps its bundle-twin module script, rendered verbatim insid
   for (const p of PAGES) {
     const tag = `<script type="module" src="${p.scriptSrc}"></script>`;
     if (p.pageScript !== undefined) {
-      const html = ownScripts(p.route);
+      const html = ownScripts(p);
       const scripts = [...html.matchAll(/<script\b[^>]*>/g)].map((m) => m[0]);
       assert.deepEqual(
         scripts,
@@ -928,13 +929,10 @@ test("each app page keeps its bundle-twin module script, rendered verbatim insid
       continue;
     }
     if (p.scriptSrc === undefined && p.inlineScript === undefined) {
-      assert.ok(
-        !ownScripts(p.route).includes("<script"),
-        `${p.route} is a content page and ships no script of its own`,
-      );
+      assert.ok(!ownScripts(p).includes("<script"), `${p.route} is a content page and ships no script of its own`);
       continue;
     }
-    const html = ownScripts(p.route);
+    const html = ownScripts(p);
     if (p.inlineScript !== undefined) {
       const scripts = [...html.matchAll(/<script\b/g)];
       const expected = (p.scriptSrc === undefined ? 1 : 2) + (p.prePaintScript === undefined ? 0 : 1);
