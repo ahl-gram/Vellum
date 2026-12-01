@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 import { join, relative } from "node:path";
 import { bookPages, routeOf } from "../../scripts/book/pages.ts";
 import { NAV_ITEMS } from "../../src/layouts/nav.ts";
+import { COUNTER_HOST, visitCounter } from "../../src/layouts/visit-counter.ts";
 import { AFTERWARD, roomIdOf } from "../../src/site/primer/page.ts";
 import { chartFrame } from "../../src/site/primer/pictures.ts";
 import { datelineOf } from "../../src/site/primer/words.ts";
@@ -216,6 +217,36 @@ test("every built page prefetches home and every room in the nav but itself, in 
     const want = ["/", ...NAV_ITEMS.map((i) => i.href)].filter((h) => h !== route);
     assert.deepEqual(all(html, /<link rel="prefetch" href="([^"]+)"/g), want, `${route}'s prefetches`);
   }
+});
+
+test("every built page but the Specimen Book counts its visits: its head closes on the one counter tag, written for the page's own address, its head's only script, and no other part of the page names the counter's host; the Specimen Book carries no counter at all (Issue #1550; Alex, Issue #1550 comment 7323926614, D1)", () => {
+  const UNCOUNTED = "/specimen/";
+  assert.ok(built.size >= 12, `pages built: ${built.size}`);
+  assert.ok(built.has(UNCOUNTED), `the build wrote ${UNCOUNTED}`);
+  const faults = [...built].flatMap(([route, html]) => {
+    const open = html.indexOf("<head>");
+    const close = html.indexOf("</head>");
+    if (open === -1 || close === -1) return [`${route} has no head`];
+    const head = html.slice(open, close);
+    const scripts = head.split("<script").length - 1;
+    const names = html.split(COUNTER_HOST).length - 1;
+    if (route === UNCOUNTED)
+      return scripts === 0 && names === 0
+        ? []
+        : [
+            `${route} is off the tally, yet its head carries ${scripts} scripts and it names ${COUNTER_HOST} ${names} times`,
+          ];
+    const tag = visitCounter(route);
+    const at = head.indexOf(tag);
+    return [
+      ...(at !== -1 && head.slice(at + tag.length).trim() === ""
+        ? []
+        : [`${route}'s head does not close on its own counter`]),
+      ...(scripts === 1 ? [] : [`${route}'s head carries ${scripts} scripts`]),
+      ...(names === 1 ? [] : [`${route} names ${COUNTER_HOST} ${names} times`]),
+    ];
+  });
+  assert.deepEqual(faults, []);
 });
 
 test("the Explorer wears the engine's host contract in the built page: the mount carries the class, the page links the sheet, and the built tree's sheet is the engine's own, read as data (from e2e R16, whose read of the loaded sheet went to the file)", () => {
