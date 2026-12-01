@@ -3,6 +3,7 @@ import { NAV_ITEMS, trailFor } from "./nav.ts";
 import AtelierChart from "./AtelierChart.astro";
 import { trailPressHref } from "../site/primer/page.ts";
 import { TRAIL_PRESS } from "../site/primer/words.ts";
+import { visitCounter } from "./visit-counter.ts";
 
 // The one shared shell (the Sub 1 decision doc comment on #202; the atelier-map idiom at #461): head meta from the props, <title> computed from `room`, the fixed head cluster on the walnut deep, the canonical nav, the constant footer, and the rooms' landing ceremony.
 interface Props {
@@ -24,9 +25,11 @@ interface Props {
   extraCss?: readonly string[];
   /** A robots noindex meta. */
   noindex?: true;
+  /** Leaves the page off the visit tally (Issue #1550). */
+  uncounted?: true;
 }
 
-const { room, ogRoom, description, ogDescription, path, desk: deskProp, chartRoom, extraCss = [], noindex } = Astro.props;
+const { room, ogRoom, description, ogDescription, path, desk: deskProp, chartRoom, extraCss = [], noindex, uncounted } = Astro.props;
 
 for (const href of extraCss) {
   if (!href.startsWith("/")) {
@@ -105,6 +108,7 @@ const deskAttrs = room ? { class: Astro.slots.has("desk") ? "desk-layer on" : "d
   .filter((href) => href !== Astro.url.pathname)
   .map((href) => <link rel="prefetch" href={href} />)}
 <link rel="stylesheet" href="/shared/shell.css">
+{!uncounted && <Fragment set:html={visitCounter(path)} />}
 </head>
 <body class={room ? (chartRoom ? "room chart-room" : "room") : undefined}>
 <Desk {...deskAttrs}>
