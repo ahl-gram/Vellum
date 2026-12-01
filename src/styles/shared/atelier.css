@@ -318,7 +318,6 @@ body:has(.slip.folded) .corner.br.zoomery {
     background 0.2s ease,
     color 0.2s ease;
 }
-/* Four classes deep: the house button hover wash is (0,3,1) and outranks a plain .zoom-btn:hover. */
 .zoomery.corner .zoom-btn:hover,
 .zoomery.corner .zoom-btn:focus-visible {
   background: var(--ink-dark);
@@ -381,7 +380,6 @@ body:has(.slip.folded) .legend {
     background 0.2s ease,
     transform var(--paper-quick) var(--ease-paper);
 }
-/* Four classes deep: the house button hover wash is (0,3,1). */
 .legend .legend-row .legend-btn:hover,
 .legend .legend-row .legend-btn:focus-visible {
   background: var(--ink-dark);
@@ -531,7 +529,6 @@ body:has(.slip.folded) .legend {
   color: var(--ink-brown);
   padding: 0.2rem 0.4rem;
 }
-/* Four classes deep: the house button hover wash is (0,3,1) and outranks a plain .slip-fold:hover. */
 .slip .slip-head .slip-fold:hover,
 .slip .slip-head .slip-fold:focus-visible {
   color: var(--ink-dark);

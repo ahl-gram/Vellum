@@ -244,7 +244,7 @@ body:not(.has-atlas) .turn-gloss {
 body.has-atlas .slip .intro {
   display: none;
 }
-/* A turn is a button in the text's own dress; five classes deep against the house button skin, lift and wash. */
+/* A turn is a button in the text's own dress; five classes deep against the house button lift. */
 .contents .turn {
   appearance: none;
   background: none;

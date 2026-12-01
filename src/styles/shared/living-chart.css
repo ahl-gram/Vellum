@@ -195,7 +195,6 @@
   border: 1px solid var(--line-tan);
   border-radius: 4px;
 }
-/* The house wash `button:not(.lf-station):not(.place-hit):hover` in src/styles/shared/house.css is (0,3,1) and would flash this press cream; #place-card is engine-created, so (1,2,0) holds the gold without keying on a host's id. */
 #place-card .pc-lay:hover,
 #place-card .pc-lay:focus-visible {
   background: var(--control-gold);

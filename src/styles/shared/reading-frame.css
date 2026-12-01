@@ -104,7 +104,6 @@
   background: currentColor;
   clip-path: polygon(10% 5%, 90% 50%, 10% 95%);
 }
-/* Four classes deep: the house button hover wash is (0,3,1) and outranks a plain .rf-play:hover. */
 .rf-instrument-strip .rf-instrument .rf-play:hover,
 .rf-instrument-strip .rf-instrument .rf-play:focus-visible {
   background: var(--ink-dark);

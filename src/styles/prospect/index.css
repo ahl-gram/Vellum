@@ -78,7 +78,6 @@
   border: 1px solid var(--line-tan);
   border-radius: 4px;
 }
-/* src/styles/shared/house.css's `button:not(.lf-station):not(.place-hit):hover` is (0,3,1) and would flash this press cream; the slip's own id carries the hold to (1,2,0). */
 #note .pp-lay:hover,
 #note .pp-lay:focus-visible {
   background: var(--control-gold);
