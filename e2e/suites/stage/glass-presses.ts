@@ -10,7 +10,8 @@ import { settleSlid } from "./zoomed.ts";
 export const EZ5_AT = "/explorer/#seed=42&cx=0.5000&cy=0.5000&k=2.7440";
 // The fill as it stood before Issue #1098, with !important so it wins over the fix at whatever specificity the fix is written; it sets no colour, so it leaves grounds' text-hiding style alone.
 export const HALF_INK = ".zoom-btn { background: rgb(from var(--chart-ink) r g b / 0.5) !important; }";
-const WITNESS = ["⚓︎", "+"] as const;
+const ROSTER = ["\u2693\uFE0E", "+", "\u2212", "\u2302"];
+const WITNESS = [ROSTER[0]!, ROSTER[1]!];
 
 type Presses = { zoomed: boolean; hovered: boolean; glyphs: string[] };
 const PRESSES: Payload<Presses> = `(() => {
@@ -34,6 +35,8 @@ export async function ez5GlassPresses(ctx: SuiteContext): Promise<void> {
   if (!lens.zoomed || !presses.zoomed) faults.push("the address left the chart unzoomed");
   if (presses.hovered)
     faults.push("a press of the Glass is hovered or focused, so the read is not of the presses at rest");
+  if ([...presses.glyphs].sort().join(" ") !== [...ROSTER].sort().join(" "))
+    faults.push(`the Glass shows ${presses.glyphs.join(" ")}, not ${ROSTER.join(" ")}`);
   for (const glyph of presses.glyphs) if (!read.some((g) => g.t === glyph)) faults.push(`no read of ${glyph}`);
   for (const g of read.filter((x) => x.ratio < FLOOR_PLAIN)) faults.push(`${g.t} reads ${g.ratio.toFixed(2)}`);
   for (const glyph of WITNESS) {
