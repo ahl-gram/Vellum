@@ -50,7 +50,7 @@ button {
   cursor: pointer;
 }
 /* .lf-station excluded like .place-hit: the wash painted the station button's square bright around its diamond glyph. */
-button:not(.lf-station):not(.place-hit):hover {
+:where(button:not(.lf-station):not(.place-hit)):hover {
   background: var(--parchment-bright);
 }
 button.primary {

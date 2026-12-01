@@ -201,9 +201,63 @@ const engineNoHostId = ruleOf(
       : null,
 );
 
+type Weight = readonly [number, number, number];
+
+const sum = (a: Weight, b: Weight): Weight => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
+const heavier = (a: Weight, b: Weight): boolean => {
+  const at = a.findIndex((n, i) => n !== b[i]);
+  return at !== -1 && a[at]! > b[at]!;
+};
+const ONE_CLASS: Weight = [0, 1, 0];
+
+const weightOf = (selector: CssNode): Weight =>
+  childrenOf(selector).reduce<Weight>(
+    (total, node) => {
+      if (node.type === "IdSelector") return sum(total, [1, 0, 0]);
+      if (node.type === "ClassSelector" || node.type === "AttributeSelector") return sum(total, [0, 1, 0]);
+      if (node.type === "TypeSelector") return node.name === "*" ? total : sum(total, [0, 0, 1]);
+      if (node.type === "PseudoElementSelector") return sum(total, [0, 0, 1]);
+      if (node.type !== "PseudoClassSelector") return total;
+      const name = node.name.toLowerCase();
+      if (name === "where") return total;
+      if (["not", "is", "has", "matches"].includes(name))
+        return sum(
+          total,
+          childrenOf(node)
+            .filter((kid) => kid.type === "SelectorList")
+            .flatMap(childrenOf)
+            .filter((kid) => kid.type === "Selector")
+            .map(weightOf)
+            .reduce<Weight>((most, w) => (heavier(w, most) ? w : most), [0, 0, 0]),
+        );
+      return sum(total, ["before", "after", "first-line", "first-letter"].includes(name) ? [0, 0, 1] : [0, 1, 0]);
+    },
+    [0, 0, 0],
+  );
+
+const paintsEveryButton = (arm: CssNode): boolean => {
+  const outside = selectorNodes(arm, true);
+  return (
+    outside.some((n) => n.type === "TypeSelector" && n.name.toLowerCase() === "button") &&
+    !outside.some((n) => n.type === "Combinator" || n.type === "ClassSelector" || n.type === "IdSelector")
+  );
+};
+
+const PAINT = (property: string): boolean =>
+  property === "color" || property === "background" || property.startsWith("background-");
+
 const everyButtonYields = ruleOf(
   "{{arm}} paints {{property}} on every button at ({{weight}}), heavier than the one class a sheet dresses a button with, so it outranks that button's own dress and can wash a dark button pale under its pale lettering: hold its exclusions in :where() so it weighs (0,1,0) at most (Issue #1552)",
-  () => () => [],
+  () =>
+    ({ arms, rule }) =>
+      arms
+        .filter((a) => paintsEveryButton(a.node) && heavier(weightOf(a.node), ONE_CLASS))
+        .flatMap((a) =>
+          declarationsIf(true, rule, PAINT).map((f) => ({
+            ...f,
+            data: { ...f.data, arm: a.text, weight: weightOf(a.node).join(",") },
+          })),
+        ),
 );
 
 export default {
