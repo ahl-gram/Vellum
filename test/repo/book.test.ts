@@ -76,11 +76,17 @@ test("linkPages links a code span that names a page of the book to that page, an
     linkPages("<code>handbook/book/running-vellum.md</code>", routes),
     '<a href="/running-vellum/"><code>handbook/book/running-vellum.md</code></a>',
   );
+  assert.equal(
+    linkPages('<a href="/x/">x</a> <code>handbook/specs/rulebook.md</code> <a href="/y/">y</a>', routes),
+    '<a href="/x/">x</a> <a href="/specs/rulebook/"><code>handbook/specs/rulebook.md</code></a> <a href="/y/">y</a>',
+  );
   for (const html of [
     "<code>handbook/specs/gone.md</code>",
     "<code>handbook/specs/</code>",
     "<code>CLAUDE.md</code>",
     '<a href="/x/"><code>handbook/specs/rulebook.md</code></a>',
+    '<a href="/x/">see <code>handbook/specs/rulebook.md</code></a>',
+    '<a href="/x/"><em>the</em> <code dir="auto">handbook/specs/rulebook.md</code></a>',
   ])
     assert.equal(linkPages(html, routes), html);
 });
