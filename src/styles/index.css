@@ -716,7 +716,7 @@ header.chrome::before {
   font-family: var(--font-flourish, "Iowan Old Style", "Palatino", Georgia, serif);
   font-style: italic;
   font-size: 1.05rem;
-  color: var(--line-tan);
+  color: var(--parchment);
   margin: 0.3rem 0 0;
 }
 .veil-rose {
@@ -781,7 +781,7 @@ header.chrome::before {
   font-family: var(--font-display, "Iowan Old Style", "Palatino", Georgia, serif);
   font-size: 0.78rem;
   letter-spacing: 0.3em;
-  color: var(--line-tan);
+  color: var(--parchment);
   text-transform: lowercase;
   margin: 0;
 }
