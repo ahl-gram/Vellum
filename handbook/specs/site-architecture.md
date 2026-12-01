@@ -134,9 +134,10 @@ symbol and path so the reader goes and looks.
   writes for the page's own address: GoatCounter's script pinned to one version with its integrity
   hash, loaded `async` so it holds nothing, and told the page's address so that a link carrying a
   query, as the Primer's step links do, counts under its page. Take a new version by changing the
-  script's address and its hash together. The layout writes the tag last in every head through
-  `set:html`, which passes it byte for byte; never write it as an `is:inline` tag with an
-  expression, which entity-encodes its settings. A page leaves the tally by passing the layout's
+  script's address and its hash together, in the module and in the test in
+  `test/site/built-pages.test.ts` that spells both out beside the count address. The layout writes
+  the tag last in every head through `set:html`, which passes it byte for byte; never write it as an
+  `is:inline` tag with an expression, which entity-encodes its settings. A page leaves the tally by passing the layout's
   `uncounted` prop, which is a decision of Alex's like a page left off the nav, so do not add or
   remove one unasked. The served atlas's head closes on the same tag for `/atlas/` (the `motion` arm
   of `atlasHead` in `src/atlas/document.ts`), and the offline download carries none. It is the

@@ -249,6 +249,28 @@ test("every built page but the Specimen Book counts its visits: its head closes 
   assert.deepEqual(faults, []);
 });
 
+test("every counted page's counter carries exactly the ruled count address, script address and integrity hash, written out here so that changing any of them in src/layouts/visit-counter.ts reds (Alex, Issue #1550 comment 7325291680)", () => {
+  const counted = [...built].filter(([route]) => route !== "/specimen/");
+  assert.ok(counted.length >= 12, `counted pages: ${counted.length}`);
+  for (const [route, html] of counted) {
+    const scripts = [...documentOf(html).querySelectorAll("head script")];
+    assert.equal(scripts.length, 1, `${route}'s head scripts`);
+    const s = scripts[0]!;
+    assert.deepEqual(
+      Object.fromEntries(s.getAttributeNames().map((n) => [n, s.getAttribute(n)])),
+      {
+        "data-goatcounter": "https://vellum.goatcounter.com/count",
+        "data-goatcounter-settings": `{"path":"${route}"}`,
+        async: "",
+        src: "https://gc.zgo.at/count.v5.js",
+        crossorigin: "anonymous",
+        integrity: "sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ",
+      },
+      route,
+    );
+  }
+});
+
 test("the Explorer wears the engine's host contract in the built page: the mount carries the class, the page links the sheet, and the built tree's sheet is the engine's own, read as data (from e2e R16, whose read of the loaded sheet went to the file)", () => {
   assert.deepEqual(r16Faults(documentOf(page("/explorer/")), served), []);
 });
