@@ -27,7 +27,8 @@
 body:has(.chart-drawer.open) .chart-drawer-tab {
   display: none;
 }
-button.chart-drawer-tab:is(:hover, :focus-visible) {
+/* Heavier than the house lift in src/styles/shared/motion.css, (0,3,1): the tab does not move under the mouse (Issue #1552 comment 7329561224). */
+body.chart-room button.chart-drawer-tab:is(:hover, :focus-visible) {
   background: var(--ink-dark);
   color: var(--parchment-bright);
   box-shadow: none;
@@ -348,6 +349,11 @@ body.sheet-drag :is(#map-viewport, *) {
   width: 4.1rem;
   height: 4.1rem;
   translate: calc((var(--ix) + var(--iw)) * 100cqw - 4.1rem / var(--zoom-k, 1)) calc(var(--iy) * 100cqh);
+}
+/* Heavier than the house lift, (0,3,1): the dog-ear grows on its corner and does not lift off it (Issue #1552 comment 7329561224). */
+body.chart-room .region-inset .dog-ear:is(:hover, :focus-visible) {
+  transform: none;
+  box-shadow: none;
 }
 .dog-ear:focus-visible {
   outline: 2px solid var(--parchment-bright);

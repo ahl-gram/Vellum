@@ -569,8 +569,10 @@ body:has(.slip.folded) .legend {
     opacity 0.25s 0.2s,
     visibility 0s;
 }
+/* As heavy as the house lift in src/styles/shared/motion.css and linked after it: the tab, turned by rotate, stays put under the mouse (Issue #1552 comment 7329579438). */
 button.slip-tab.shown:is(:hover, :focus-visible, :active) {
   box-shadow: none;
+  transform: none;
   background: var(--ink-dark);
   color: var(--parchment-bright);
 }
