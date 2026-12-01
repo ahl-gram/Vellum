@@ -5,7 +5,7 @@ import { sheetsOnDisk } from "../../scripts/lint/sheet-tokens.ts";
 import { STYLES } from "../../scripts/build/served-sources.ts";
 import { lintTsRoots } from "../../test-support/lint-roots.ts";
 import { WITNESSES } from "../../test-support/lint-witnesses.ts";
-import { type Plant, reportedLines, resolvedRule } from "../../test-support/source-shape-reports.ts";
+import { type Plant, refusedLines, reportedLines, resolvedRule } from "../../test-support/source-shape-reports.ts";
 
 const INTRO = "vellum/css-house-owns-intro";
 const CONTROLS = "vellum/css-house-owns-controls";
@@ -14,6 +14,7 @@ const ROW = "vellum/css-kit-owns-contents-row";
 const SELECT = "vellum/css-kit-owns-select-dress";
 const ENGINE = "vellum/css-engine-dress-one-home";
 const HOST_ID = "vellum/css-engine-no-host-id";
+const EVERY_BUTTON = "vellum/css-every-button-yields";
 
 const REFUSE = true;
 const PASS = false;
@@ -190,6 +191,41 @@ test("the engine's dressing has one home, src/styles/shared/living-chart.css, wh
   await assertRule(ids, HOST_ID, "src/styles/shared/living-chart.css", ["src/styles/explorer/index.css"]);
 });
 
+const BLIND =
+  "the rule's blind spots, each a miss and not a false alarm: a paint scoped under an ancestor (.panel button:hover), which reaches only the buttons inside its scope; a paint over every button written without the type (:hover:not(a), [type]:hover); paint other than the ground and the ink (a border, an outline, a shadow) and the lift, which the house hover owns at (0,3,1); a declaration raised by !important or an @layer. A sheet linked before src/styles/shared/house.css that dresses a button with one class ties the wash and loses, which the rule cannot see and the built-pages order test holds instead";
+
+test("a rule that paints the ground or the ink of every button weighs no more than one class, its exclusions held in :where(), so a button a sheet dresses with a class of its own keeps that dress under the hand (Issue #1552)", async () => {
+  const plant: Plant = [
+    ["button:not(.lf-station):not(.place-hit):hover { background: var(--parchment-bright); }", REFUSE],
+    ["button:not(.lf-station, .place-hit):hover { background-color: red; }", REFUSE],
+    ["button:where(:not(.lf-station):not(.place-hit)):hover { background: red; }", REFUSE],
+    ["button:hover { color: red; }", REFUSE],
+    ['button[type="button"]:active { background-image: none; }', REFUSE],
+    [":is(button:not(.x)):focus-visible { background: red; }", REFUSE],
+    ["a.control:hover, button:not(.x):hover { color: red; }", REFUSE],
+    ["@media (hover: hover) { button:not(.x):hover { background: red; } }", REFUSE],
+    [":where(button:not(.lf-station):not(.place-hit)):hover { background: var(--parchment-bright); }", PASS],
+    ["button { background: var(--control-cream); }", PASS],
+    ["button:not(.lf-station):not(.place-hit):hover { transform: translateY(var(--raise)); }", PASS],
+    ["button.primary:hover { background: var(--ink-press); }", PASS],
+    [".lf-legend-btn:hover { background: var(--ink-dark); }", PASS],
+    ["#pp-view button:hover { background: red; }", PASS],
+    ["nav button:hover { background: red; }", PASS],
+    [":where(button.x):hover { background: red; }", PASS],
+    ["/* button:not(.x):hover { background: red; } */", PASS],
+  ];
+  assert.ok(
+    refusedLines(plant).length > 0 && refusedLines(plant).length < plant.length,
+    "the plant cannot tell the rule from its negation",
+  );
+  assert.deepEqual(await reportedLines(plant, "src/styles/shared/house.css", EVERY_BUTTON), refusedLines(plant), BLIND);
+  assert.deepEqual(
+    await reportedLines(plant, "src/styles/index.css", EVERY_BUTTON),
+    refusedLines(plant),
+    "a page's own sheet is held as the house sheet is",
+  );
+});
+
 test("every sheet the owner rules key on or read is a sheet under src/styles/, so a moved sheet cannot switch a rule off or empty the kit in silence (Issue #768)", () => {
   const onDisk = new Set(sheetsOnDisk());
   const owned = Object.entries(OWNED_SHEETS);
@@ -198,8 +234,8 @@ test("every sheet the owner rules key on or read is a sheet under src/styles/, s
     assert.ok(onDisk.has(`${STYLES}/${key}`), `OWNED_SHEETS.${role} is ${key}, which is no sheet under src/styles/`);
 });
 
-test("the seven owner rules resolve at error on every sheet and on no script (Issue #779 part 2d)", async () => {
-  for (const rule of [INTRO, CONTROLS, KIT, ROW, SELECT, ENGINE, HOST_ID]) {
+test("the eight owner rules resolve at error on every sheet and on no script (Issue #779 part 2d, Issue #1552)", async () => {
+  for (const rule of [INTRO, CONTROLS, KIT, ROW, SELECT, ENGINE, HOST_ID, EVERY_BUTTON]) {
     for (const file of [WITNESSES["src/styles/**/*.css"]!, "src/styles/zz-new-room/index.css"])
       assert.deepEqual(await resolvedRule(file, rule), [2], `${rule} does not resolve at error on ${file}`);
     for (const root of lintTsRoots())

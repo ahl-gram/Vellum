@@ -1,4 +1,4 @@
-// A hand-authored file outside src/ (CLAUDE.md): the house's lint rules that keep each piece of dress in the sheet that owns it, the house's, the kit's and the engine's (Issue #779 part 2d), imported by eslint.config.ts and never run by Node directly.
+// A hand-authored file outside src/ (CLAUDE.md): the house's lint rules that keep each piece of dress in the sheet that owns it, the house's, the kit's and the engine's (Issue #779 part 2d), and the house's paint over every button lighter than a button's own (Issue #1552), imported by eslint.config.ts and never run by Node directly.
 import type { CSSRuleDefinition } from "@eslint/css";
 import { parse, toPlainObject, walk, type CssNode } from "@eslint/css-tree";
 import {
@@ -201,6 +201,11 @@ const engineNoHostId = ruleOf(
       : null,
 );
 
+const everyButtonYields = ruleOf(
+  "{{arm}} paints {{property}} on every button at ({{weight}}), heavier than the one class a sheet dresses a button with, so it outranks that button's own dress and can wash a dark button pale under its pale lettering: hold its exclusions in :where() so it weighs (0,1,0) at most (Issue #1552)",
+  () => () => [],
+);
+
 export default {
   rules: {
     "css-house-owns-intro": houseOwnsIntro,
@@ -210,5 +215,6 @@ export default {
     "css-kit-owns-select-dress": kitOwnsSelectDress,
     "css-engine-dress-one-home": engineDressOneHome,
     "css-engine-no-host-id": engineNoHostId,
+    "css-every-button-yields": everyButtonYields,
   },
 };

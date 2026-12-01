@@ -78,6 +78,7 @@ const SHEET_RULES: Readonly<Record<string, unknown>> = {
   "vellum/css-kit-owns-select-dress": [2],
   "vellum/css-engine-dress-one-home": [2],
   "vellum/css-engine-no-host-id": [2],
+  "vellum/css-every-button-yields": [2],
   "vellum/css-lift-by-token": [2, { sanctioned: SANCTIONED_LIFTS }],
   "vellum/css-tip-goes-somewhere": [
     2,
