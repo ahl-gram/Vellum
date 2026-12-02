@@ -1,5 +1,6 @@
 import { basename } from "node:path";
-import { escapeHtml, markdown, notesBody, notesTitle, type Anchors } from "./markdown.ts";
+import { escapeXml } from "../../../src/render/svg.ts";
+import { markdown, notesBody, notesTitle, type Anchors } from "./markdown.ts";
 import { listed, renderItem, TEXT_CAP } from "./render-item.ts";
 import { STYLE } from "./style.ts";
 import { MARK, NOTES, type Delivery, type Item, type Kind, type Section } from "./walk.ts";
@@ -44,7 +45,7 @@ export const head = (title: string): string => `<!doctype html>
 ${MARK}
 <meta http-equiv="Content-Security-Policy" content="script-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${escapeHtml(title)}</title>
+<title>${escapeXml(title)}</title>
 <style>${STYLE}</style>
 </head>`;
 
@@ -104,7 +105,7 @@ const sectionHtml = (section: Section, placed: readonly Placed[], anchors: Ancho
   const heading = section.rel === "" ? root : `${section.rel}/`;
   const site = section.site ? `<span class="size">a folder with its own page: its pages open alone</span>` : "";
   return [
-    `<section class="folder"><h2><span class="mono">${escapeHtml(heading)}</span>${site}</h2>`,
+    `<section class="folder"><h2><span class="mono">${escapeXml(heading)}</span>${site}</h2>`,
     pictures ? `<div class="pictures">${pictures}</div>` : "",
     shown(["page", "table", "json", "text", "log", "code"]),
     links.length > 0 ? `<ul class="others">${links.join("")}</ul>` : "",
@@ -120,7 +121,7 @@ const notesHtml = (notes: string | null, anchors: Anchors): string => {
 };
 
 const contentsHtml = (placed: readonly Placed[]): string => {
-  const rows = placed.map((p) => `<li><a href="#${p.id}">${escapeHtml(p.item.rel)}</a></li>`).join("");
+  const rows = placed.map((p) => `<li><a href="#${p.id}">${escapeXml(p.item.rel)}</a></li>`).join("");
   const open = placed.length <= CONTENTS_OPEN ? " open" : "";
   return `<nav class="contents"><details${open}><summary>Contents: ${placed.length} files</summary><ol>${rows}</ol></details></nav>`;
 };
@@ -142,8 +143,8 @@ export const deliveryPage = (delivery: Delivery): string => {
 <body>
 <header class="masthead">
 <a class="up" href="../index.html">All deliveries</a>
-<h1>${escapeHtml(title)}</h1>
-<p class="meta"><span class="mono">${escapeHtml(delivery.name)}/</span> · delivered ${stamp(delivery.newest)} · ${delivery.total} files: ${countsText(flat.map((p) => p.item))}</p>
+<h1>${escapeXml(title)}</h1>
+<p class="meta"><span class="mono">${escapeXml(delivery.name)}/</span> · delivered ${stamp(delivery.newest)} · ${delivery.total} files: ${countsText(flat.map((p) => p.item))}</p>
 </header>
 ${notesHtml(delivery.notes, anchors)}
 ${contentsHtml(flat)}
