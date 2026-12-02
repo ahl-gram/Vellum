@@ -175,7 +175,7 @@ const sourceOf = (st: Node): unknown =>
 const literals = (args: readonly Node[]): string[] => {
   const [first] = args;
   if (first?.type === "ArrayExpression")
-    return (first.elements as Array<Node | null>).flatMap((e) => (wholeString(e) === null ? [] : [wholeString(e)!]));
+    return (first.elements as Array<Node | null>).flatMap((e) => wholeString(e) ?? []);
   const text = wholeString(first);
   return text === null ? [] : [text];
 };
