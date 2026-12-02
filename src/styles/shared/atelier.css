@@ -395,12 +395,19 @@ body:has(.slip.folded) .legend {
   font-size: 0.78rem;
   color: var(--parchment);
 }
-.legend-btn .room {
+.legend-btn .room,
+.legend-btn .room-hold {
   display: block;
   font-family: var(--font-display, "Iowan Old Style", "Palatino", Georgia, serif);
   font-size: 0.86rem;
   letter-spacing: 0.12em;
   color: var(--parchment);
+}
+/* A press whose words change with its state lays each face here, unseen and unread, so it keeps the width of its widest face (Issue #1558). */
+.legend-btn .room-hold {
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
 }
 .legend-btn.gold {
   background: var(--control-gold);
