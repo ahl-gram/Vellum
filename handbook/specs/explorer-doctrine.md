@@ -388,7 +388,8 @@ image. A future surface inherits the Explorer's rule the moment its chart is inl
   their own, in the mount's container units (`src/styles/explorer/index.css`,
   `src/styles/explorer/chart-drawer.css`); the dog-ear, a button, takes the individual `translate`
   and `scale` properties, since the house hover owns `transform`, so no hover replaces its seat
-  (`zh11EarOnCorner`); whether it should lift under the hand at all is Issue #859's. The inset itself
+  (`zh11EarOnCorner`), and under the hand it grows on that corner and does not lift (Alex,
+  2026-12-01, Issue #1552 comment 7329561224). The inset itself
   takes no transform, so it makes no stacking context and the dog-ear stays above the towns' click
   areas. Container units on the mount collapse it on paper, so in print the mount stands down as a
   container (`zh13PrintKeepsSheet`).

@@ -125,6 +125,7 @@ export default defineConfig(
       "vellum/css-kit-owns-select-dress": "error",
       "vellum/css-engine-dress-one-home": "error",
       "vellum/css-engine-no-host-id": "error",
+      "vellum/css-every-button-yields": "error",
       "vellum/css-lift-by-token": ["error", { sanctioned: SANCTIONED_LIFTS }],
       "vellum/css-tip-goes-somewhere": [
         "error",

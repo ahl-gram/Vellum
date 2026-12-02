@@ -84,7 +84,7 @@
   text-align: left;
   line-height: 1.4;
 }
-/* Four classes deep against the house button skin (0,3,1), and no lift: the row is text. */
+/* Four classes deep against the house button lift (0,3,1): the row is text and does not lift. */
 .slip .itinerary li .lean:is(:hover, :focus-visible, :active),
 .slip .itinerary li.on .lean {
   background: linear-gradient(to right, var(--control-gold), transparent 70%);

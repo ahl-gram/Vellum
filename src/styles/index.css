@@ -495,7 +495,7 @@ header.chrome::before {
   cursor: pointer;
   font-family: var(--font-body, "Iowan Old Style", "Palatino", Georgia, serif);
   font-size: 1.1rem;
-  color: var(--ink-faded);
+  color: var(--ink-brown);
   padding: 0.2rem 0.4rem;
 }
 .lf-card-close:hover {
