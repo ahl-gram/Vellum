@@ -3,6 +3,7 @@ import ts from "typescript";
 import { isTsUnderRoots } from "../../../test-support/ts-under-roots.ts";
 import { parseTs, withoutComments } from "../comment-judge/parse.ts";
 import type { Tree } from "../comment-judge/tree.ts";
+import { peeled } from "../../shared/peeled.ts";
 
 // 2026-11-10, Issue #1319: the scan's population; at f8f9c967, 1,986 of 7,722 functions have fewer than six names and 5 pass 6,000 characters.
 export const MIN_TOKENS = 6;
@@ -78,15 +79,6 @@ const ASSIGNING = new Set([
   ts.SyntaxKind.BarBarEqualsToken,
   ts.SyntaxKind.AmpersandAmpersandEqualsToken,
 ]);
-
-const peeled = (node: ts.Expression): ts.Expression =>
-  ts.isParenthesizedExpression(node) ||
-  ts.isAsExpression(node) ||
-  ts.isSatisfiesExpression(node) ||
-  ts.isNonNullExpression(node) ||
-  ts.isTypeAssertionExpression(node)
-    ? peeled(node.expression)
-    : node;
 
 const holdsFunction = (node: ts.Expression): boolean => {
   const inner = peeled(node);
