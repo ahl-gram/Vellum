@@ -3,16 +3,15 @@ import type { CSSRuleDefinition } from "@eslint/css";
 import { parse, toPlainObject, walk, type CssNode } from "@eslint/css-tree";
 import type { Rule } from "eslint";
 import { readdirSync, readFileSync } from "node:fs";
-import { join, relative, resolve, sep } from "node:path";
+import { join, resolve } from "node:path";
 import { SITE_PALETTE } from "../../src/atlas/palette.ts";
 import { STYLES } from "../build/served-sources.ts";
+import { repoPath } from "./source-shape.ts";
 
 const ROOT = resolve(import.meta.dirname, "..", "..");
 
 export const SRC_CSS_FILES = ["src/cli/gallery.ts", "src/atlas/document.ts", "src/render/og-card.ts"] as const;
 export type SrcCssFile = (typeof SRC_CSS_FILES)[number];
-
-const repoPath = (filename: string): string => relative(ROOT, filename).split(sep).join("/");
 
 export const sheetKey = (filename: string): string => {
   const path = repoPath(filename);
