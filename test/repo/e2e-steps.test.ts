@@ -78,7 +78,7 @@ test("in a suite's own run, a wait or a throw that can fail stands inside a step
   assert.deepEqual(
     await reports([...HEAD, ...BODY], "e2e/suites/health.ts"),
     REPORTED,
-    "BLIND SPOTS, declared, each with its direction: a function-typed member of a hand-written type, evaluate among them, is not followed (a miss); nor a function passed by reference, as to .then(fn) (a miss); nor .call and .bind (a miss); nor a new expression (a miss); nor a function reassigned after its declaration (a miss); nor a callee built by any operator but ?: (a miss); a member read that throws on a missing value is no call (a miss, the PR #680, #681, #682 and #725 rows' class); a step reached by any name but step is not a step (a false red); a function handed to a call that runs it later, as setTimeout does, is read as run in place (a false red); a rejection swallowed by .catch is not read as contained, as a swallowing try is (a false red)",
+    "BLIND SPOTS, declared, each with its direction: a function-typed member of a hand-written type, evaluate among them, is not followed (a miss); nor a function passed by reference, as to .then(fn) (a miss); nor .call and .bind (a miss); nor a new expression (a miss); nor a function reassigned after its declaration (a miss); nor a callee built by any operator but ?: (a miss); nor a function held behind an instantiation expression, as pick<number> (a miss); a member read that throws on a missing value is no call (a miss, the PR #680, #681, #682 and #725 rows' class); a step reached by any name but step is not a step (a false red); a function handed to a call that runs it later, as setTimeout does, is read as run in place (a false red); a rejection swallowed by .catch is not read as contained, as a swallowing try is (a false red)",
   );
 });
 
@@ -135,4 +135,26 @@ test("a suite's top level and a part file's are their own regions too, and a fil
     [],
     "a support module is read only where a suite calls it",
   );
+});
+
+test("a thrower held behind as, !, satisfies or an angle-bracket assertion is read through it, in a declaration's value, a held wait and a callee (Issue #1564)", async () => {
+  const plant = [
+    'import type { SuiteContext } from "../types.ts";',
+    'import { deskKit } from "./cluster/desk-notice.ts";',
+    "export async function run(ctx: SuiteContext): Promise<void> {",
+    "  const desk = deskKit(ctx);",
+    "  const viaAs = (async (): Promise<void> => { await ctx.waitSettled(); }) as () => Promise<void>;",
+    "  await viaAs();",
+    "  const viaBang = (async (): Promise<void> => { await ctx.waitSettled(); })!;",
+    "  await viaBang();",
+    "  const viaSatisfies = (async (): Promise<void> => { await ctx.waitSettled(); }) satisfies () => Promise<void>;",
+    "  await viaSatisfies();",
+    "  const viaAngle = <() => Promise<void>>(async (): Promise<void> => { await ctx.waitSettled(); });",
+    "  await viaAngle();",
+    "  const turn = ctx.waitTurned satisfies () => Promise<void>;",
+    "  await turn();",
+    '  await (desk.open satisfies (path: string) => Promise<void>)("/");',
+    "}",
+  ];
+  assert.deepEqual(await reports(plant, "e2e/suites/health.ts"), [6, 8, 10, 12, 14, 15]);
 });
