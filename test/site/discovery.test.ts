@@ -89,6 +89,20 @@ test("the Portfolio is discovered at its address under the Explorer, and the sit
   assert.ok(!xml.includes("print-room/portfolio"), "the sitemap still sends a crawler to the Portfolio's old address");
 });
 
+test("sitemap.xml escapes what it writes into each loc, the ampersand, the quote and the apostrophe a site's host can carry included (Issue #1369)", () => {
+  const site = `https://charts&"co'.example/`;
+  assert.equal(
+    new URL(site).host,
+    `charts&"co'.example`,
+    "the URL parser keeps all three in the host, so they reach the escaper",
+  );
+  const locs = [...sitemapXml(site).matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url!);
+  assert.deepEqual(
+    locs,
+    DISCOVERY_ROUTES.map((route) => `https://charts&amp;&quot;co&apos;.example${route}`),
+  );
+});
+
 test("robots.txt allows everyone, forbids nobody, and its real payload is the Sitemap: line", () => {
   const txt = robotsTxt(TEST_SITE);
   assert.match(txt, /^User-agent: \*$/m, "one record, for every agent");

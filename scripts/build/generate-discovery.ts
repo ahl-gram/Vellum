@@ -2,6 +2,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
 import { GENERATED } from "./clean-generated.ts";
 import { NAV_ITEMS } from "../../src/layouts/nav.ts";
+import { escapeXml } from "../../src/render/svg.ts";
 
 /** Issue #286: the three discovery files (sitemap.xml, robots.txt, llms.txt), GENERATED from NAV_ITEMS in the astro:generate step so they cannot drift from the nav; robots.txt is generated rather than committed because its Sitemap: line carries the origin, which the 2026-07-24 domain move would have stranded. */
 
@@ -102,9 +103,6 @@ const REPO_URL = "https://github.com/ahl-gram/Vellum";
 
 const absolute = (route: string, site: string) => new URL(route, site).href;
 
-const xmlEscape = (s: string) =>
-  s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-
 const entryFor = (route: string): RouteEntry => {
   const entry = ROUTE_ENTRIES[route];
   if (!entry) throw new Error(`no ROUTE_ENTRIES line for ${route}: every route needs a title and a blurb`);
@@ -114,7 +112,7 @@ const entryFor = (route: string): RouteEntry => {
 /** loc only: lastmod is deliberately absent (the only honest value is build time, which churns every deploy), and changefreq/priority are absent because Google ignores both. */
 export function sitemapXml(site: string): string {
   const urls = DISCOVERY_ROUTES.map(
-    (route) => `  <url>\n    <loc>${xmlEscape(absolute(route, site))}</loc>\n  </url>`,
+    (route) => `  <url>\n    <loc>${escapeXml(absolute(route, site))}</loc>\n  </url>`,
   ).join("\n");
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
