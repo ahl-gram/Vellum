@@ -115,7 +115,7 @@ const SLID: Payload<{ drafting: boolean; folio: string; region: string }> =
 const SLID_READS = 6;
 const sameJson = (d: unknown, last: unknown): boolean => !!last && JSON.stringify(d) === JSON.stringify(last);
 
-async function settleSlid(ctx: SuiteContext, page: string): Promise<void> {
+export async function settleSlid(ctx: SuiteContext, page: string): Promise<void> {
   let same = 0;
   await makeSettle(ctx)(
     SLID,

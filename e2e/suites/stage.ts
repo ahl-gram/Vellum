@@ -1,4 +1,4 @@
-// The chart's minimum size and what stands over a floored sheet (Issue #762 pull requests A and C), its own suite since Issue #763 split it from corners to balance the CI lanes: the desk frame on a phone, held sideways and upright (EA1, EA6 to EA9, Issue #778), desk windows and the named world (EA2, EA3, EL1), the contrast over a floored sheet (EA4) and a lifted press (EA5), and the chrome over a zoomed chart (EZ1 to EZ3) and the Explorer's slide-away (ES1 to ES10).
+// The chart's minimum size and what stands over a floored sheet (Issue #762 pull requests A and C), its own suite since Issue #763 split it from corners to balance the CI lanes: the desk frame on a phone, held sideways and upright (EA1, EA6 to EA9, Issue #778), desk windows and the named world (EA2, EA3, EL1), the contrast over a floored sheet (EA4) and a lifted press (EA5), the chrome over a zoomed chart (EZ1 to EZ3), the Glass's presses there (EZ5) and the Explorer's slide-away (ES1 to ES10).
 import { makeStep } from "../support/step.ts";
 import { withReducedMotion } from "../support/reduced-motion.ts";
 import type { SuiteContext } from "../types.ts";
@@ -7,6 +7,7 @@ import { ea6Upright, ea7Scrolled, ea8Pinched, ea9Paper } from "./stage/frame.ts"
 import { DESK, ea1Phone, ea4Reads, ea5Lift } from "./stage/stage.ts";
 import { es1Follow, es2HomeSeats, es7Reduced, es9Fold } from "./stage/slide.ts";
 import { es10Drawer, es3Rest, es4Keys, es5Atelier, es6Link, es8StillPointer } from "./stage/slide-holds.ts";
+import { ez5GlassPresses } from "./stage/glass-presses.ts";
 import { ez1Zoomed, ez2Short, ez3Thin } from "./stage/zoomed.ts";
 
 export async function run(ctx: SuiteContext): Promise<void> {
@@ -27,6 +28,7 @@ export async function run(ctx: SuiteContext): Promise<void> {
       await step("EZ1", () => ez1Zoomed(ctx));
       await step("EZ2", () => ez2Short(ctx));
       await step("EZ3", () => ez3Thin(ctx));
+      await step("EZ5", () => ez5GlassPresses(ctx));
       await step("ES1", () => es1Follow(ctx));
       await step("ES2", () => es2HomeSeats(ctx));
       await step("ES7", () => es7Reduced(ctx));

@@ -436,7 +436,11 @@ on a panel.** Assume a small label taken from a mockup needs this until you have
 **A press whose only face is a glyph is held to the same 4.5:1**, the slip's fold mark among them
 (Alex, 2026-11-02, Issue #1160 comment 6569036260): the house keeps one floor for every glyph a
 reader reads, and no lower one for a mark that is part of a control (`SB20` in
-`e2e/suites/specimen/slip-ink.ts`).
+`e2e/suites/specimen/slip-ink.ts`). **The Glass's presses stand on their own fill of chart ink at
+0.85**, the top stop of the corners' crisp panel, over which their parchment glyph reads 6.48:1 even
+on white, so it clears the floor over any chart that runs under them, zoomed, floored or on home
+(Alex, 2026-12-01, Issue #1098 comment 7329411632; `EZ5` in `e2e/suites/stage/glass-presses.ts`).
+**Provisional until the post-use review:** the Glass's deeper fill.
 
 **The floor has two exceptions, each a sign and not a line to read** (Alex, 2026-11-12, on PR
 #1368). **The words inside the index slip's fade** (Issue #1363 comment 6836048723) fall under 4.5:1
@@ -492,8 +496,9 @@ reaches its row, so no click of any kind leaves the room early and Tab passes ov
 
 **Controls sit in three radius families, descending**: panels, then slips and controls, then chips.
 Warnings are panels, not slips. Beside them: one standard control in the cream fill, one dark primary
-whose text is chart paper, one featured gold action, and the translucent overlay presses of the
-Glass, whose translucency is load-bearing over a chart.
+whose text is chart paper, one featured gold action, and the overlay presses of the
+Glass, whose own fill of chart ink lets a little of the chart show through while their glyphs keep
+the floor (the paragraph opening "A press whose only face is a glyph").
 
 **A control a reader types into, a field or a select, does not go below a 16px font in the corner chrome, in the legend row's head or on the Broadside's slip** (Alex,
 2026-11-01, Issue #1140 comment 6551936310; the legend row's head, 2026-11-03, Issue #433 comments 6620144566 and 6623587000), because a smaller input font makes iOS Safari zoom the page on focus; the Broadside's
