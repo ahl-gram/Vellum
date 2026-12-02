@@ -1,10 +1,8 @@
 import type { Rule } from "eslint";
-import { inTypePosition, repoPath, reportFound, stringText } from "./source-shape.ts";
+import { inTypePosition, problem, repoPath, reportFound, stringText } from "./source-shape.ts";
 import { bare, globalReferences, keyName, literalText, memberName } from "./import-bounds.ts";
 
 type Node = Rule.Node;
-
-const problem = (message: string): Rule.RuleMetaData => ({ type: "problem", messages: { found: message } });
 
 const BUILDER = "src/site/shared/table-address.ts";
 const prospectItemThroughBuilder: Rule.RuleModule = {
