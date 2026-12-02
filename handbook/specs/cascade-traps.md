@@ -24,13 +24,14 @@ declaration you write to get there. The checklist form of the same lines is `vel
   turned by `rotate` it moves in the turned frame, so a tab turned upside down sinks.
   A button that must not lift writes `transform: none` and `box-shadow: none` in its own hover at
   that weight or heavier, since every sheet but the fonts is linked after the motion sheet, and a
-  button on a load-bearing transform joins the exclusions or reuses the excluded class. The hover
-  wash in `src/styles/shared/house.css`
-  holds its exclusions in `:where()` and weighs one class, and that sheet is linked before every
-  sheet but the fonts and the motion sheet, so a button a sheet dresses with a class of its own
-  keeps that dress under the hand and writes its own hover where it wants one. A wash written
-  heavier paints such a button's dark ground pale under its pale lettering (Issue #1552), which
-  `vellum/css-every-button-yields` refuses.
+  button on a load-bearing transform joins the exclusions or reuses the excluded class. The hover wash in
+  `src/styles/shared/house.css` holds its exclusions in `:where()` and weighs one class, and that
+  sheet is linked before every sheet but the fonts and the motion sheet, so a button a sheet
+  dresses with a class of its own keeps that dress under the hand and writes its own hover where it
+  wants one. A wash written heavier paints such a button's dark ground pale under its pale
+  lettering (Issue #1552), which `vellum/css-every-button-yields` refuses when it is written on the
+  bare `button` type; the same paint written under the root (`body button:hover`) or by CSS
+  nesting is a miss the rule does not read.
 - **An author `display` beats the user-agent `[hidden]` rule**, so on a piece that declares its own
   display, setting the `hidden` attribute does nothing at all. Hide it through style.
 - **A piece a script moves to another parent takes that parent's positioning**: where it goes static
