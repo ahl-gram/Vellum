@@ -565,11 +565,9 @@ strips revealed one after another up the scroll, each along a soft moving edge, 
 plate of a visit and on Turn about, never on a journey picked (Alex, 2026-09-03, Issue #432;
 `src/site/ribbon/ink.ts`), and a press on an itinerary row ends it (the builder's call at Issue #432,
 which Alex left to the builder). None is a default to reason from: a new surface asks which it is.
-**Ratified at the post-use review (Issue #1226):** what each strip of the ink-in hides while it
-waits and what shows there, its wait for the room's landing, the plate standing still under the
-pointer while it inks, and its interruption policy. **Provisional until Alex has used them live
-(Issue #1229):** its pace (`--rb-ink-strip` in `src/styles/ribbon/index.css`) and the height of
-each strip's soft edge (`--rb-ink-feather` there).
+The ink-in's other parts are settled too: what each strip hides while it waits and what shows
+there, its wait for the room's landing, the plate standing still under the pointer while it inks,
+and its interruption policy.
 
 **The sheet settles onto the desk, then the chrome inks in.** That is the order, and it is quicker and
 subtler in a room than on the homepage. In a room the sheet, or the stage, settles in 0.55s on `--ease-fold`'s curve, and the chrome inks in over 0.5s from 0.18s after the settle begins (`sheet-land` and `ink-in` in `src/styles/shared/shell.css`; Issue #461 comment 5418660767, ruling 6, played on every arrival by comment 5459457663, and ratified after live use at Issue #454 comment 5531575169, ruling 21). No check reads either timing's value. Neither timing has a token yet, and each sheet that plays the landing writes both out again, which `handbook/errata/site.md` records.
