@@ -17,6 +17,11 @@ test("opensUp opens a popover above its anchor when it does not fit below and fi
 test("opensUp keeps a popover that fits neither side on the side with more room", () => {
   assert.equal(opensUp(150, 94, 44), false);
   assert.equal(opensUp(150, 44, 94), true);
+  assert.equal(opensUp(150, 60, 60), false);
+});
+
+test("opensUp opens a popover above its anchor when it fits there exactly", () => {
+  assert.equal(opensUp(100, 50, 100), true);
 });
 
 test("seatNote seats a note that fits below 8 px under its mark's row, centred on the mark, as before Issue #1189", () => {
@@ -64,6 +69,16 @@ test("seatNote keeps a note too tall for either side on the side with more room"
     view: { width: 1280, height: 200 },
   });
   assert.equal(seat.top, 98);
+});
+
+test("seatNote leaves 8 px of room above its row too, and seats a note under the row where both sides have equal room", () => {
+  const seat = seatNote({
+    mark: { left: 600, width: 10 },
+    row: { top: 112, bottom: 188 },
+    note: { width: 274, height: 100 },
+    view: { width: 1280, height: 300 },
+  });
+  assert.equal(seat.top, 196);
 });
 
 test("seatNote keeps a note 8 px inside either side of the window", () => {
