@@ -58,12 +58,23 @@ const ASSIGNING = new Set([
   ts.SyntaxKind.AmpersandAmpersandEqualsToken,
 ]);
 
-const assignsFunction = (node: ts.Expression): boolean =>
-  ts.isParenthesizedExpression(node)
-    ? assignsFunction(node.expression)
-    : ts.isArrowFunction(node) ||
-      ts.isFunctionExpression(node) ||
-      (ts.isBinaryExpression(node) && ASSIGNING.has(node.operatorToken.kind) && assignsFunction(node.right));
+const peeled = (node: ts.Expression): ts.Expression =>
+  ts.isParenthesizedExpression(node) ||
+  ts.isAsExpression(node) ||
+  ts.isSatisfiesExpression(node) ||
+  ts.isNonNullExpression(node) ||
+  ts.isTypeAssertionExpression(node)
+    ? peeled(node.expression)
+    : node;
+
+const holdsFunction = (node: ts.Expression): boolean => {
+  const inner = peeled(node);
+  return (
+    ts.isArrowFunction(inner) ||
+    ts.isFunctionExpression(inner) ||
+    (ts.isBinaryExpression(inner) && ASSIGNING.has(inner.operatorToken.kind) && holdsFunction(inner.right))
+  );
+};
 
 export const functionsIn = (path: string, text: string): Fn[] => {
   const comments = parseTs(path, text).comments;
@@ -85,24 +96,26 @@ export const functionsIn = (path: string, text: string): Fn[] => {
     });
   };
   const visit = (node: ts.Node, owner: string): void => {
-    if (ts.isFunctionDeclaration(node) && node.name && node.body) push(node.name.text, node);
+    if (ts.isFunctionDeclaration(node) && node.body) push(node.name?.text ?? "default", node);
     else if (
       ts.isVariableDeclaration(node) &&
       ts.isIdentifier(node.name) &&
-      node.initializer &&
-      (ts.isArrowFunction(node.initializer) || ts.isFunctionExpression(node.initializer))
+      node.initializer !== undefined &&
+      holdsFunction(node.initializer)
     )
       push(node.name.text, declaredBy(node));
     else if (ts.isMethodDeclaration(node) && node.body) push(`${owner}.${node.name.getText(sf)}`, node);
     else if (
-      ts.isPropertyAssignment(node) &&
-      (ts.isArrowFunction(node.initializer) || ts.isFunctionExpression(node.initializer))
+      (ts.isPropertyAssignment(node) || ts.isPropertyDeclaration(node)) &&
+      node.initializer !== undefined &&
+      holdsFunction(node.initializer)
     )
       push(`${owner}.${node.name.getText(sf)}`, node);
     else if ((ts.isGetAccessorDeclaration(node) || ts.isSetAccessorDeclaration(node)) && node.body)
       push(`${owner}.${ts.isGetAccessorDeclaration(node) ? "get" : "set"} ${node.name.getText(sf)}`, node);
     else if (ts.isConstructorDeclaration(node) && node.body) push(`${owner}.constructor`, node);
-    else if (ts.isBinaryExpression(node) && ASSIGNING.has(node.operatorToken.kind) && assignsFunction(node.right))
+    else if (ts.isExportAssignment(node) && holdsFunction(node.expression)) push("default", node);
+    else if (ts.isBinaryExpression(node) && ASSIGNING.has(node.operatorToken.kind) && holdsFunction(node.right))
       push(node.left.getText(sf), ts.isExpressionStatement(node.parent) ? node.parent : node);
     const next = ts.isClassDeclaration(node) && node.name ? node.name.text : owner;
     ts.forEachChild(node, (child) => visit(child, next));
