@@ -2,6 +2,7 @@
 import type { PlaceId } from "../../world/outline-ids.ts";
 import { NO_SUCH_PLACE, moreWords, type PlaceHit, type PlaceList } from "./place-match.ts";
 import type { PlaceText } from "./place-source.ts";
+import { opensUp } from "./popover-seat.ts";
 
 const SVG = "http://www.w3.org/2000/svg";
 const VISIBLE_ROWS = 6;
@@ -91,7 +92,7 @@ export function seatList(panel: HTMLElement, options: HTMLUListElement, box: HTM
   const below = innerHeight - EDGE - (field.bottom + GAP);
   const above = field.top - GAP - EDGE;
   const h = panel.getBoundingClientRect().height;
-  const up = h > below && (h <= above || above > below);
+  const up = opensUp(h, below, above);
   const side = up ? above : below;
   if (h > side) cap(px(options.getBoundingClientRect().height - (h - side)));
   const top = up ? field.top - GAP - panel.getBoundingClientRect().height : field.bottom + GAP;

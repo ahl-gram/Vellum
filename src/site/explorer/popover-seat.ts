@@ -15,12 +15,15 @@ interface NoteSeat {
   readonly top: number;
 }
 
-export function opensUp(_height: number, _below: number, _above: number): boolean {
-  return false;
+export function opensUp(height: number, below: number, above: number): boolean {
+  return height > below && (height <= above || above > below);
 }
 
 export function seatNote({ mark, row, note, view }: NoteSeatInput): NoteSeat {
   const half = note.width / 2;
   const x = Math.min(Math.max(mark.left + mark.width / 2, half + NOTE_EDGE), view.width - half - NOTE_EDGE);
-  return { left: Math.round(x - half), top: Math.round(row.bottom + NOTE_GAP) };
+  const below = view.height - NOTE_EDGE - (row.bottom + NOTE_GAP);
+  const above = row.top - NOTE_GAP - NOTE_EDGE;
+  const top = opensUp(note.height, below, above) ? row.top - NOTE_GAP - note.height : row.bottom + NOTE_GAP;
+  return { left: Math.round(x - half), top: Math.round(top) };
 }
