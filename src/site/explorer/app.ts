@@ -1,7 +1,7 @@
 // Explorer UI conductor: wires the controls to the render worker, runs draw(), keeps the URL hash in sync. Issue #321: the Explorer is STATIC; no code path here starts an animation clock.
 import { runJob, runInline, usesWorker, initWorker, type DrawResult } from "./worker-client.ts";
 import { shouldTurn, runTurn, cancelTurn, turnTiming } from "./sheet-turn.ts";
-import { toggleFlip, isFlipped, rebuildVerso, paintVersoTrack, clearVersoTrack } from "./verso.ts";
+import { TURN_FACES, toggleFlip, isFlipped, rebuildVerso, paintVersoTrack, clearVersoTrack } from "./verso.ts";
 import { startArrival } from "./draw-ceremony.ts";
 import { readAddress, writeHash } from "./hash-sync.ts";
 import { emitTable, parseTable, type TableItem } from "../shared/table-address.ts";
@@ -391,7 +391,7 @@ versoBtn.addEventListener("click", () => {
   glass.reset();
   syncHash();
   const flipped = toggleFlip(sheetEl);
-  (versoBtn.querySelector(".room") ?? versoBtn).textContent = flipped ? "Back" : "The Sheet";
+  (versoBtn.querySelector(".room") ?? versoBtn).textContent = flipped ? TURN_FACES.verso : TURN_FACES.recto;
 });
 
 // rearmVoyage, never applyVoyage (the settle discipline); survey-arm.ts owns the one slot every arm goes through.
