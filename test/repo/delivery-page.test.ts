@@ -1,8 +1,23 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { markdown } from "../../scripts/agent-infra/delivery/markdown.ts";
 import { deliveryPage } from "../../scripts/agent-infra/delivery/page.ts";
 
-test("a delivery page escapes the text it writes in its title, its heading and its notes, the apostrophe included (Issue #1369)", () => {
+test("the notes' markdown escapes what it writes inside a code span, a link, a bold or italic run, a file name and a fence (Issue #1369)", () => {
+  const html = markdown(
+    "`c&d's` [a&b's](x&y.md) **b&d's** *i&j's* a&b.md\n\n```\nf&g's <b>\n```\n",
+    new Map([["a&b.md", "f1"]]),
+  );
+  assert.equal(
+    html,
+    [
+      `<p><code>c&amp;d&apos;s</code> <a href="x&amp;y.md">a&amp;b&apos;s</a> <strong>b&amp;d&apos;s</strong> <em>i&amp;j&apos;s</em> <a href="#f1">a&amp;b.md</a></p>`,
+      `<pre><code>f&amp;g&apos;s &lt;b&gt;</code></pre>`,
+    ].join("\n"),
+  );
+});
+
+test("a delivery page escapes the text it writes in its title, its heading, its folder name, a section heading and its notes, the apostrophe included (Issue #1369)", () => {
   const page = deliveryPage({
     dir: "/nowhere",
     name: `a&b's`,
