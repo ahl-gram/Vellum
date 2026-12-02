@@ -11,6 +11,7 @@ export const EZ5_AT = "/explorer/#seed=42&cx=0.5000&cy=0.5000&k=2.7440";
 // The fill as it stood before Issue #1098, with !important so it wins over the fix at whatever specificity the fix is written; it sets no colour, so it leaves grounds' text-hiding style alone.
 export const HALF_INK = ".zoom-btn { background: rgb(from var(--chart-ink) r g b / 0.5) !important; }";
 const ROSTER = ["\u2693\uFE0E", "+", "\u2212", "\u2302"];
+// 2026-12-01: at EZ5_AT with the fill back at half ink, Hold the sheet and Draw nearer read 3.17 and 4.00 on the Mac harness browser and 3.21 and 4.03 on the CI runner (run 46776482840, lane B), the nearer the 4.5 floor Draw nearer on the runner, 0.47 under it.
 const WITNESS = [ROSTER[0]!, ROSTER[1]!];
 
 type Presses = { zoomed: boolean; hovered: boolean; glyphs: string[] };
