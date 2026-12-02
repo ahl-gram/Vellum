@@ -1,6 +1,6 @@
 import type { Rule } from "eslint";
-import { inTypePosition, problem, repoPath, reportFound, stringText } from "./source-shape.ts";
-import { bare, globalReferences, keyName, literalText, memberName } from "./import-bounds.ts";
+import { inTypePosition, problem, repoPath, reportFound, stringText, wholeString } from "./source-shape.ts";
+import { bare, globalReferences, keyName, memberName } from "./import-bounds.ts";
 
 type Node = Rule.Node;
 
@@ -19,7 +19,7 @@ const prospectItemThroughBuilder: Rule.RuleModule = {
           if (key !== null && p.type === "Property") values.set(key, p.value as Node);
         }
         const kind = values.get("kind");
-        if (kind && literalText(bare(kind)) === "prospect" && values.has("style"))
+        if (kind && wholeString(bare(kind)) === "prospect" && values.has("style"))
           context.report({ node, messageId: "found" });
       },
     };
@@ -72,7 +72,7 @@ const stageNoStatus: Rule.RuleModule = {
       CallExpression(node) {
         const callee = bare(node.callee as Node);
         const name = callee.type === "Identifier" ? callee.name : memberName(callee);
-        if (ID_LOOKUPS.has(name ?? "") && literalText(node.arguments[0] as Node) === "status") found(node);
+        if (ID_LOOKUPS.has(name ?? "") && wholeString(node.arguments[0] as Node) === "status") found(node);
       },
     };
   },

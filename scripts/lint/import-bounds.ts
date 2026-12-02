@@ -8,6 +8,7 @@ import {
   reportFound,
   sourceBan,
   stringText,
+  wholeString,
 } from "./source-shape.ts";
 
 type Node = Rule.Node;
@@ -21,19 +22,13 @@ const WRAPPERS = new Set([
 ]);
 export const bare = (node: Node): Node =>
   WRAPPERS.has(node.type) ? bare((node as unknown as { expression: Node }).expression) : node;
-export const literalText = (node: Node | null | undefined): string | null =>
-  node?.type === "Literal" && typeof node.value === "string"
-    ? node.value
-    : node?.type === "TemplateLiteral" && node.expressions.length === 0
-      ? (node.quasis[0]?.value.cooked ?? null)
-      : null;
 export const memberName = (node: Node): string | null => {
   if (node.type !== "MemberExpression") return null;
-  if (node.computed) return literalText(node.property as Node);
+  if (node.computed) return wholeString(node.property as Node);
   return node.property.type === "Identifier" ? node.property.name : null;
 };
 export const keyName = (p: { key: unknown; computed: boolean }): string | null =>
-  !p.computed && (p.key as Node).type === "Identifier" ? (p.key as { name: string }).name : literalText(p.key as Node);
+  !p.computed && (p.key as Node).type === "Identifier" ? (p.key as { name: string }).name : wholeString(p.key as Node);
 
 const sourcesJudged = (
   context: Rule.RuleContext,
@@ -180,8 +175,8 @@ const sourceOf = (st: Node): unknown =>
 const literals = (args: readonly Node[]): string[] => {
   const [first] = args;
   if (first?.type === "ArrayExpression")
-    return (first.elements as Array<Node | null>).flatMap((e) => (literalText(e) === null ? [] : [literalText(e)!]));
-  const text = literalText(first);
+    return (first.elements as Array<Node | null>).flatMap((e) => wholeString(e) ?? []);
+  const text = wholeString(first);
   return text === null ? [] : [text];
 };
 const ctorName = (callee: Node): string => {
@@ -281,7 +276,7 @@ const huntFixedWorld: Rule.RuleModule = {
   },
   create(context) {
     const held = (node: Node): void => {
-      const text = literalText(node);
+      const text = wholeString(node);
       const seat: Node | null = node.parent;
       if (text === null || !HELD.test(text) || SOURCE_SEATS.has(seat?.type ?? "")) return;
       if (FINER.test(text)) context.report({ node, messageId: "finer" });
@@ -296,7 +291,7 @@ const huntFixedWorld: Rule.RuleModule = {
       ExportNamedDeclaration: finer,
       ImportExpression: (node) => {
         finer(node);
-        const source = literalText(node.source as Node);
+        const source = wholeString(node.source as Node);
         if (isZoom(source) || isRoomZoom(source)) context.report({ node, messageId: "hook" });
       },
       NewExpression: finer,
@@ -332,7 +327,7 @@ const srcNoToolingImport: Rule.RuleModule = {
     return {
       ...sourcesJudged(context, reaches, (text) => text.startsWith(".") && reaches(text)),
       TSImportType(node: Node) {
-        const text = literalText((node as unknown as { source: Node }).source);
+        const text = wholeString((node as unknown as { source: Node }).source);
         if (text !== null && reaches(text)) context.report({ node, messageId: "found" });
       },
       CallExpression(node) {
