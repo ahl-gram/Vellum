@@ -14,10 +14,10 @@ export const reportFound =
 
 const ID_LOOKUP = "getElementById";
 const LOOKUP_MODULE = "src/site/shared/by-id.ts";
-export const wholeString = (node: Node): string | null =>
-  node.type === "Literal" && typeof node.value === "string"
+export const wholeString = (node: Node | null | undefined): string | null =>
+  node?.type === "Literal" && typeof node.value === "string"
     ? node.value
-    : node.type === "TemplateLiteral" && node.expressions.length === 0
+    : node?.type === "TemplateLiteral" && node.expressions.length === 0
       ? (node.quasis[0]?.value.cooked ?? null)
       : null;
 

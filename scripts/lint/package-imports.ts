@@ -2,7 +2,7 @@ import type { Rule } from "eslint";
 import { readFileSync } from "node:fs";
 import { isBuiltin } from "node:module";
 import { resolve } from "node:path";
-import { literalText } from "./import-bounds.ts";
+import { wholeString } from "./source-shape.ts";
 
 type Manifest = { dependencies?: Record<string, string>; devDependencies?: Record<string, string> };
 type Seat = { source?: Rule.Node | null; importKind?: string; exportKind?: string };
@@ -32,7 +32,7 @@ const packageImportDeclared: Rule.RuleModule = {
   },
   create(context) {
     const judge = (source: Rule.Node | null | undefined, typeOnly: boolean): void => {
-      const text = literalText(source);
+      const text = wholeString(source);
       const name = text === null ? null : packageName(text);
       if (source && name !== null && !declared(name, typeOnly))
         context.report({ node: source, messageId: "undeclared", data: { name } });
