@@ -1,5 +1,4 @@
-export const escapeHtml = (text: string): string =>
-  text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+import { escapeXml } from "../../../src/render/svg.ts";
 
 const escapeRe = (text: string): string => text.replace(/[.*+?^${}()|[\]\\/]/g, "\\$&");
 
@@ -20,12 +19,12 @@ const linked = (anchors: Anchors, name: string, inner: string): string => {
 
 const renderMatch = (anchors: Anchors, m: RegExpExecArray): string => {
   const [whole, code, linkText, href, bold, italic, file] = m;
-  if (code !== undefined) return linked(anchors, code, `<code>${escapeHtml(code)}</code>`);
-  if (linkText !== undefined && href !== undefined) return `<a href="${escapeHtml(href)}">${escapeHtml(linkText)}</a>`;
-  if (bold !== undefined) return `<strong>${escapeHtml(bold)}</strong>`;
-  if (italic !== undefined) return `<em>${escapeHtml(italic)}</em>`;
-  if (file !== undefined) return linked(anchors, file, escapeHtml(file));
-  return escapeHtml(whole);
+  if (code !== undefined) return linked(anchors, code, `<code>${escapeXml(code)}</code>`);
+  if (linkText !== undefined && href !== undefined) return `<a href="${escapeXml(href)}">${escapeXml(linkText)}</a>`;
+  if (bold !== undefined) return `<strong>${escapeXml(bold)}</strong>`;
+  if (italic !== undefined) return `<em>${escapeXml(italic)}</em>`;
+  if (file !== undefined) return linked(anchors, file, escapeXml(file));
+  return escapeXml(whole);
 };
 
 export const inline = (text: string, anchors: Anchors): string => {
@@ -33,10 +32,10 @@ export const inline = (text: string, anchors: Anchors): string => {
   let html = "";
   let at = 0;
   for (const m of text.matchAll(pattern)) {
-    html += escapeHtml(text.slice(at, m.index)) + renderMatch(anchors, m);
+    html += escapeXml(text.slice(at, m.index)) + renderMatch(anchors, m);
     at = m.index + m[0].length;
   }
-  return html + escapeHtml(text.slice(at));
+  return html + escapeXml(text.slice(at));
 };
 
 const FENCE = /^```/;
@@ -62,7 +61,7 @@ const fence = (lines: readonly string[], start: number): Block => {
   let end = start + 1;
   while (end < lines.length && !FENCE.test(lines[end] ?? "")) end += 1;
   const body = lines.slice(start + 1, end).join("\n");
-  return { html: `<pre><code>${escapeHtml(body)}</code></pre>`, next: end + 1 };
+  return { html: `<pre><code>${escapeXml(body)}</code></pre>`, next: end + 1 };
 };
 
 const table = (lines: readonly string[], start: number, anchors: Anchors): Block => {

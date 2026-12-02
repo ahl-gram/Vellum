@@ -1,5 +1,6 @@
 import type { Rule, SourceCode } from "eslint";
 import type { CallExpression, Node } from "estree";
+import { isFn, isLoop } from "./node-kinds.ts";
 import { repoPath, wholeString } from "./source-shape.ts";
 
 type Keys = SourceCode.VisitorKeys;
@@ -9,14 +10,6 @@ type Body = Node & { params: Node[]; body: Node };
 const range = (n: Node): [number, number] => n.range as [number, number];
 const within = (inner: Node, outer: Node | null | undefined): boolean =>
   outer != null && range(inner)[0] >= range(outer)[0] && range(inner)[1] <= range(outer)[1];
-const isFn = (n: Node): boolean =>
-  n.type === "FunctionDeclaration" || n.type === "FunctionExpression" || n.type === "ArrowFunctionExpression";
-const isLoop = (n: Node): boolean =>
-  n.type === "ForStatement" ||
-  n.type === "ForInStatement" ||
-  n.type === "ForOfStatement" ||
-  n.type === "WhileStatement" ||
-  n.type === "DoWhileStatement";
 
 const dottedName = (n: Node): string | null => {
   if (n.type === "Identifier") return n.name;

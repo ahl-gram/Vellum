@@ -1,5 +1,5 @@
 import { isRecord } from "../../shared/is-record.ts";
-import { escapeHtml } from "./markdown.ts";
+import { escapeXml } from "../../../src/render/svg.ts";
 
 export const ROW_CAP = 500;
 const CELL_CAP = 4000;
@@ -67,7 +67,7 @@ export const jsonTable = (text: string): Table | null => {
 
 const cell = (text: string, tag: string): string => {
   const cut = text.length > CELL_CAP ? `${text.slice(0, CELL_CAP)} ...` : text;
-  return `<${tag}>${escapeHtml(cut)}</${tag}>`;
+  return `<${tag}>${escapeXml(cut)}</${tag}>`;
 };
 
 export const tableHtml = (table: Table): { readonly html: string; readonly hidden: number } => {

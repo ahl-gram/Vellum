@@ -4,6 +4,7 @@ import { generate, parse, walk, type CssNode } from "@eslint/css-tree";
 import type { Rule, Scope } from "eslint";
 import type ts from "typescript";
 import { PAGE_FLOOR } from "../../src/site/shared/page-box.ts";
+import { bare } from "./import-bounds.ts";
 
 type Op = "<" | "<=" | ">" | ">=" | "=";
 const FLIP: Readonly<Record<Op, Op>> = { "<": ">", "<=": ">=", ">": "<", ">=": "<=", "=": "=" };
@@ -110,16 +111,6 @@ const COMPARISONS: Readonly<Record<string, Op>> = {
   "!==": "=",
 };
 
-const WRAPPERS: ReadonlySet<string> = new Set([
-  "ChainExpression",
-  "TSNonNullExpression",
-  "TSAsExpression",
-  "TSSatisfiesExpression",
-  "TSTypeAssertion",
-]);
-const unwrap = (node: Node): Node =>
-  WRAPPERS.has(node.type) ? unwrap((node as unknown as { expression: Node }).expression) : node;
-
 const keyOf = (node: Node & { type: "MemberExpression" }): string | null => {
   const key = node.property as Node;
   if (!node.computed) return key.type === "Identifier" ? key.name : null;
@@ -135,7 +126,7 @@ const isGlobal = (context: Rule.RuleContext, id: Node): boolean => {
 };
 
 const globalPath = (context: Rule.RuleContext, raw: Node): string | null => {
-  const node = unwrap(raw);
+  const node = bare(raw);
   if (node.type === "Identifier") return isGlobal(context, node) ? node.name : null;
   if (node.type === "CallExpression") {
     const callee = node.arguments.length === 0 ? globalPath(context, node.callee as Node) : null;
@@ -170,7 +161,7 @@ const stringOf = (context: Rule.RuleContext, node: Node): string | null => {
 
 /** The query a call hands matchMedia, directly or through .call or .apply: undefined where the call is not to matchMedia, null where the query cannot be read. */
 const mediaQueryOf = (context: Rule.RuleContext, node: Node & { type: "CallExpression" }): Node | null | undefined => {
-  const callee = unwrap(node.callee as Node);
+  const callee = bare(node.callee as Node);
   if (globalPath(context, callee) === "matchMedia") return (node.arguments[0] as Node | undefined) ?? undefined;
   if (callee.type !== "MemberExpression" || globalPath(context, callee.object as Node) !== "matchMedia")
     return undefined;
