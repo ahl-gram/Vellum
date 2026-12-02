@@ -7,7 +7,7 @@ import { join, resolve } from "node:path";
 import { Linter } from "eslint";
 import tseslint from "typescript-eslint";
 import { ACCEPTED_COPIES, type AcceptedCopy } from "../../scripts/review/copy-hunt/accepted-copies.ts";
-import { functionsIn } from "../../scripts/review/copy-hunt/functions.ts";
+import { functionsIn, READER_BLIND_SPOTS } from "../../scripts/review/copy-hunt/functions.ts";
 import wordForWord, { readCounts } from "../../scripts/lint/word-for-word.ts";
 import { ALPHA, ALPHA_COPY, ALPHA_NEAR, OTHER, TINY } from "../../test-support/copy-hunt-fixtures.ts";
 import { lintTsRoots } from "../../test-support/lint-roots.ts";
@@ -22,8 +22,7 @@ const TAIL =
 const IGNORED = ALPHA_NEAR.replace("alphaOf", "alphaIgnored");
 const UNTRACKED = ALPHA_NEAR.replace("alphaOf", "alphaUntracked");
 const ENDS_AT = ALPHA_NEAR.split("\n")[1]!.length + 1;
-const BLIND_SPOTS =
-  "BLIND SPOTS, declared, each toward passing: a function with fewer than 6 names; the body of a test(...) call or any unnamed callback; a function the shared reader does not read: one wrapped in as, satisfies or ! in a declaration, an assignment or an object member, or in parentheses in a declaration or an object member, a class field's arrow or function expression, the outer name of a chained declaration, and an export default function or arrow; a copy whose text differs in anything but white space and comments, an export keyword or a name among them; any file but a .ts under the lint's roots, and one git ignores; and, in a long-lived ESLint process such as an editor's, a file changed after the process first read the tree.";
+const BLIND_SPOTS = `BLIND SPOTS, declared, each toward passing: a function with fewer than 6 names; ${READER_BLIND_SPOTS}; a copy whose text differs in anything but white space and comments, an export keyword or a name among them; any file but a .ts under the lint's roots, and one git ignores; and, in a long-lived ESLint process such as an editor's, a file changed after the process first read the tree.`;
 
 const verify = (dir: string, path: string, text: string, options: unknown, cwd = dir): Linter.LintMessage[] =>
   new Linter({ cwd }).verify(

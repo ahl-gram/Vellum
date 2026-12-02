@@ -29,6 +29,42 @@ export const tokensOf = (body: string): string[] =>
 
 export const hashOf = (norm: string): string => createHash("sha256").update(norm).digest("hex").slice(0, 16);
 
+export type UnreadExample = { readonly text: string; readonly read: readonly string[] };
+export type UnreadForm = { readonly form: string; readonly examples: readonly UnreadExample[] };
+export const UNREAD_FORMS: readonly UnreadForm[] = [
+  {
+    form: "an argument, to a call or to new, the body of a test(...) call included",
+    examples: [
+      { text: "weigh((n: number): number => n + 1);\n", read: [] },
+      { text: "new Box((n: number): number => n + 1);\n", read: [] },
+      { text: 'test("weighs", (): void => {});\n', read: [] },
+    ],
+  },
+  {
+    form: "a branch of a ternary or a side of ??, || or &&",
+    examples: [
+      { text: "const pick = ready ? (n: number): number => n : (n: number): number => -n;\n", read: [] },
+      { text: "const pick = ((n: number): number => n) ?? ((n: number): number => -n);\n", read: [] },
+      { text: "const pick = ((n: number): number => n) || ((n: number): number => -n);\n", read: [] },
+      { text: "const pick = ((n: number): number => n) && ((n: number): number => -n);\n", read: [] },
+    ],
+  },
+  {
+    form: "the last operand of a comma, as in (0, fn)",
+    examples: [{ text: "const viaComma = (0, (n: number): number => n);\n", read: [] }],
+  },
+  {
+    form: "a default value, a parameter's or a destructured name's",
+    examples: [
+      { text: "function g(step = (n: number): number => n): number {\n  return step(1);\n}\n", read: ["g"] },
+      { text: "const { step = (n: number): number => n } = options;\n", read: [] },
+      { text: "const [first = (n: number): number => n] = steps;\n", read: [] },
+    ],
+  },
+  { form: "an array element", examples: [{ text: "const steps = [(n: number): number => n];\n", read: [] }] },
+];
+export const READER_BLIND_SPOTS = `a function no declaration, assignment, object or class member or default export holds directly or through a wrapper or another assignment (among them ${UNREAD_FORMS.map((u) => u.form).join("; ")})`;
+
 const declaredBy = (node: ts.VariableDeclaration): ts.Node =>
   ts.isVariableDeclarationList(node.parent) &&
   node.parent.declarations.length === 1 &&
@@ -43,12 +79,23 @@ const ASSIGNING = new Set([
   ts.SyntaxKind.AmpersandAmpersandEqualsToken,
 ]);
 
-const assignsFunction = (node: ts.Expression): boolean =>
-  ts.isParenthesizedExpression(node)
-    ? assignsFunction(node.expression)
-    : ts.isArrowFunction(node) ||
-      ts.isFunctionExpression(node) ||
-      (ts.isBinaryExpression(node) && ASSIGNING.has(node.operatorToken.kind) && assignsFunction(node.right));
+const peeled = (node: ts.Expression): ts.Expression =>
+  ts.isParenthesizedExpression(node) ||
+  ts.isAsExpression(node) ||
+  ts.isSatisfiesExpression(node) ||
+  ts.isNonNullExpression(node) ||
+  ts.isTypeAssertionExpression(node)
+    ? peeled(node.expression)
+    : node;
+
+const holdsFunction = (node: ts.Expression): boolean => {
+  const inner = peeled(node);
+  return (
+    ts.isArrowFunction(inner) ||
+    ts.isFunctionExpression(inner) ||
+    (ts.isBinaryExpression(inner) && ASSIGNING.has(inner.operatorToken.kind) && holdsFunction(inner.right))
+  );
+};
 
 export const functionsIn = (path: string, text: string): Fn[] => {
   const comments = parseTs(path, text).comments;
@@ -70,24 +117,26 @@ export const functionsIn = (path: string, text: string): Fn[] => {
     });
   };
   const visit = (node: ts.Node, owner: string): void => {
-    if (ts.isFunctionDeclaration(node) && node.name && node.body) push(node.name.text, node);
+    if (ts.isFunctionDeclaration(node) && node.body) push(node.name?.text ?? "default", node);
     else if (
       ts.isVariableDeclaration(node) &&
       ts.isIdentifier(node.name) &&
-      node.initializer &&
-      (ts.isArrowFunction(node.initializer) || ts.isFunctionExpression(node.initializer))
+      node.initializer !== undefined &&
+      holdsFunction(node.initializer)
     )
       push(node.name.text, declaredBy(node));
     else if (ts.isMethodDeclaration(node) && node.body) push(`${owner}.${node.name.getText(sf)}`, node);
     else if (
-      ts.isPropertyAssignment(node) &&
-      (ts.isArrowFunction(node.initializer) || ts.isFunctionExpression(node.initializer))
+      (ts.isPropertyAssignment(node) || ts.isPropertyDeclaration(node)) &&
+      node.initializer !== undefined &&
+      holdsFunction(node.initializer)
     )
       push(`${owner}.${node.name.getText(sf)}`, node);
     else if ((ts.isGetAccessorDeclaration(node) || ts.isSetAccessorDeclaration(node)) && node.body)
       push(`${owner}.${ts.isGetAccessorDeclaration(node) ? "get" : "set"} ${node.name.getText(sf)}`, node);
     else if (ts.isConstructorDeclaration(node) && node.body) push(`${owner}.constructor`, node);
-    else if (ts.isBinaryExpression(node) && ASSIGNING.has(node.operatorToken.kind) && assignsFunction(node.right))
+    else if (ts.isExportAssignment(node) && holdsFunction(node.expression)) push("default", node);
+    else if (ts.isBinaryExpression(node) && ASSIGNING.has(node.operatorToken.kind) && holdsFunction(node.right))
       push(node.left.getText(sf), ts.isExpressionStatement(node.parent) ? node.parent : node);
     const next = ts.isClassDeclaration(node) && node.name ? node.name.text : owner;
     ts.forEachChild(node, (child) => visit(child, next));
