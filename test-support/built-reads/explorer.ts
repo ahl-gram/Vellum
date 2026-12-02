@@ -1,3 +1,4 @@
+import { TURN_FACES } from "../../src/site/explorer/verso.ts";
 import { parseTableValue } from "../../src/site/shared/table-address.ts";
 import { faults, same, text } from "../built-dom.ts";
 
@@ -237,6 +238,25 @@ export function br11Faults(doc: Document): string[] {
       if (parseTableValue(SAMPLES[id]!.replace("VALUE", v)).length !== 1) out.push(`${id}: ${v} refused`);
   }
   return out;
+}
+
+export function versoPressFaults(doc: Document): string[] {
+  const turn = doc.getElementById("verso-turn");
+  const holds = turn ? [...turn.querySelectorAll(".room-hold")] : [];
+  const named = turn
+    ? [...turn.children]
+        .filter((c) => c.getAttribute("aria-hidden") !== "true")
+        .map((c) => text(c))
+        .join(" ")
+    : null;
+  return faults([
+    text(turn?.querySelector(".room") ?? null) === TURN_FACES.recto || "the room line reads the recto's face",
+    same(
+      holds.map((h) => [text(h), h.getAttribute("aria-hidden")]),
+      Object.values(TURN_FACES).map((f) => [f, "true"]),
+    ) || "the hold lays every face, each out of the accessibility tree",
+    named === `Turn ${TURN_FACES.recto}` || "the press is named Turn The Sheet",
+  ]);
 }
 
 export function cd55Faults(doc: Document): string[] {

@@ -13,7 +13,13 @@ import { LADDERS, seated } from "../../src/site/shared/primer/ladders.ts";
 import { CULTURES } from "../../src/society/names.ts";
 import { documentOf, pageText } from "../../test-support/built-dom.ts";
 import { HAND_ROOMS } from "../../test-support/hand-steps.ts";
-import { br1Faults, br11Faults, br9Faults, cd55Faults } from "../../test-support/built-reads/explorer.ts";
+import {
+  br1Faults,
+  br11Faults,
+  br9Faults,
+  cd55Faults,
+  versoPressFaults,
+} from "../../test-support/built-reads/explorer.ts";
 import { l13Faults, l14Faults, l15Faults, l16Faults, l17Faults } from "../../test-support/built-reads/home.ts";
 import { pr36Faults } from "../../test-support/built-reads/print-room.ts";
 import {
@@ -315,6 +321,10 @@ test("the Explorer as authored in the built page: the folio's one h1 and tagline
 
 test("every value the Explorer's style, type, climate and theme pickers offer is one the Chart Table's grammar files, so no link the Explorer writes is dropped on arrival (from e2e BR11)", () => {
   assert.deepEqual(br11Faults(documentOf(page("/explorer/"))), []);
+});
+
+test("the verso press in the built page: its room line reads the recto's face, and a hold inside it lays both faces' words out of the accessibility tree, so turning the sheet keeps its width and its name stays Turn The Sheet (Issue #1558)", () => {
+  assert.deepEqual(versoPressFaults(documentOf(page("/explorer/"))), []);
 });
 
 test("the Portfolio's where-line ships promising the sheets gathered at the Explorer (from e2e CD55, less the script's bare voice written over it, which only a running browser has)", () => {

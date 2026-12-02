@@ -1,5 +1,6 @@
 // Issue #270 the Broadside's footnote apparatus: a period mark (<a class="fn">) opens a marginalia note through the native popover API and follows through to the term's /glossary/ anchor; fine pointers get hover/focus + click-through, touch gets the ratified tap-toggle instead of navigation.
 import { TOUCH_PRIMARY } from "../shared/chart-touch.ts";
+import { seatNote } from "./popover-seat.ts";
 
 interface NotePair {
   mark: HTMLAnchorElement;
@@ -15,22 +16,34 @@ function pairs(): NotePair[] {
   return out;
 }
 
-// Anchor the note under its mark at show time: the note lives in the top layer as a fixed-position box, and static CSS cannot place a top-layer box relative to an in-flow anchor. It clears the whole control ROW, not just the mark's line (the neighboring control may be taller), clamped to the viewport so an edge mark never pushes its note off-screen.
+// A top-layer note cannot be placed against an in-flow anchor by static CSS, so it is seated at show time against the mark's whole row: the ledger row it labels (the control beside it may be taller), or the band it stands in, the Press with its head for the Press's mark.
+function rowOf(mark: HTMLElement): Element[] {
+  const cell = mark.closest(".l-label");
+  if (!cell) {
+    const band = mark.closest(".legend") ?? mark.parentElement;
+    return band ? [band] : [];
+  }
+  const siblings: Element[] = [];
+  for (let el = cell.nextElementSibling; el && !el.classList.contains("l-label"); el = el.nextElementSibling) {
+    siblings.push(el);
+  }
+  return siblings;
+}
+
 function place(mark: HTMLElement, noteEl: HTMLElement): void {
   const r = mark.getBoundingClientRect();
-  const cell = mark.closest(".l-label");
-  let rowBottom = r.bottom;
-  if (cell) {
-    for (let el = cell.nextElementSibling; el && !el.classList.contains("l-label"); el = el.nextElementSibling) {
-      rowBottom = Math.max(rowBottom, el.getBoundingClientRect().bottom);
-    }
-  } else if (mark.parentElement) {
-    rowBottom = Math.max(rowBottom, mark.parentElement.getBoundingClientRect().bottom);
-  }
-  const half = noteEl.offsetWidth / 2;
-  const x = Math.min(Math.max(r.left + r.width / 2, half + 8), window.innerWidth - half - 8);
-  noteEl.style.left = `${Math.round(x - half)}px`;
-  noteEl.style.top = `${Math.round(rowBottom + 8)}px`;
+  const boxes = rowOf(mark).map((el) => el.getBoundingClientRect());
+  const seat = seatNote({
+    mark: { left: r.left, width: r.width },
+    row: {
+      top: Math.min(r.top, ...boxes.map((b) => b.top)),
+      bottom: Math.max(r.bottom, ...boxes.map((b) => b.bottom)),
+    },
+    note: { width: noteEl.offsetWidth, height: noteEl.offsetHeight },
+    view: { width: window.innerWidth, height: window.innerHeight },
+  });
+  noteEl.style.left = `${seat.left}px`;
+  noteEl.style.top = `${seat.top}px`;
 }
 
 export function wireFootnotes(): void {
