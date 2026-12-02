@@ -2,6 +2,8 @@
 
 import type { PlaceManifest } from "../../render/place-manifest.ts";
 
+export const TURN_FACES = { recto: "The Sheet", verso: "Back" } as const;
+
 export interface DocketFields {
   seed: number;
   title: string;

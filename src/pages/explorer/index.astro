@@ -9,6 +9,7 @@ import ChartFolio from "../../layouts/ChartFolio.astro";
 import LegendButton from "../../layouts/LegendButton.astro";
 import LegendRow from "../../layouts/LegendRow.astro";
 import Slip from "../../layouts/Slip.astro";
+import { TURN_FACES } from "../../site/explorer/verso.ts";
 
 const room = "The Explorer";
 const tagline = "every seed is a world, draw one";
@@ -201,7 +202,7 @@ const tagline = "every seed is a world, draw one";
 <!-- Both roads' hrefs are kept current beside every hash write (app.ts). -->
 <LegendRow label="The Press" headId="grp-press">
   <Fragment slot="head">The Press &middot; what the sheet can do next</Fragment>
-  <button id="verso-turn" class="legend-btn" type="button"><span class="verb">Turn</span><span class="room">The Sheet</span></button><a class="fn" href="/glossary/#verso" data-note="note-verso" aria-describedby="note-verso" aria-label="note on the verso">&sect;</a>
+  <button id="verso-turn" class="legend-btn" type="button"><span class="verb">Turn</span><span class="room">{TURN_FACES.recto}</span><span class="room-hold" aria-hidden="true">{TURN_FACES.recto}</span><span class="room-hold" aria-hidden="true">{TURN_FACES.verso}</span></button><a class="fn" href="/glossary/#verso" data-note="note-verso" aria-describedby="note-verso" aria-label="note on the verso">&sect;</a>
   <LegendButton id="order-plates" gold href="../print-room/" verb="Take to" room="The Print Room" />
   <LegendButton id="journal-link" gold href="/reading-room/" verb="Read the journal in" room="The Reading Room" />
 </LegendRow>

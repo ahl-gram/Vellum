@@ -223,6 +223,8 @@ holds no control** (Alex, 2026-10-06, Issue #762: lean), decided on the row as i
 the shed never undoes itself. **Provisional until the post-use review:** where the risen row stands,
 and the chart's slide with the fold.
 
+**A press whose words change with its state keeps the width of its widest face** (Issue #1558), so the row it stands in never moves under the reader: the kit lays each face the press can show in an unseen hold beside its words, out of the accessibility tree (`.room-hold` in `src/styles/shared/atelier.css`), and the Explorer's Turn press takes both faces' words from one constant (`TURN_FACES` in `src/site/explorer/verso.ts`).
+
 **The Prospect turns its plate between the view from the rise, the view from above and the plan with three presses at the head of the engraver's note** (Alex, 2026-11-26, Issue #755 comment 7203257230, D1 (b); its seat, words and the chart folio's line, comment 7208662448, D1 (c); the third press, its words and the plan's line, Issue #1492 comment 7266059288, rulings 3 and 4), "from the rise", "from above" and "in plan" in the display face, the drawn one lit dark with chart-paper words, the others cream (`#pp-view` in `src/styles/prospect/index.css`); the room folio keeps its one control, the year. A hamlet is drawn from the rise alone (Issue #793 comment 7179424246, ruling 2), so its room hides the presses through style, as it hides the road (Issue #1200).
 
 **On the Explorer the slip stands inboard of the Drawer tab**: its inset is a token only the Explorer's
@@ -551,6 +553,8 @@ and focus paths standing down on a touch-primary machine, and it needs the dismi
 SYNCHRONOUSLY: the popover's `toggle` event is queued and lands after the click, while `beforetoggle`
 is its synchronous twin. Without that record the closing half of a tap reads as an opening one and
 the note re-shows. The working shape is `src/site/explorer/footnotes.ts`.
+
+**A footnote's note opens under its mark's row, and above it wherever it would come within 8 px of the window's foot** (Alex, 2026-12-01, Issue #1189 comments 7331572212, 7331581419 and 7332201453). The row is the ledger row the mark labels, or the band it stands in: for the Press's mark the whole Press, its head line included, so the note never lies over "The Press". A note that fits on neither side opens on the side with more room, as the shape box's list does (`opensUp` and `seatNote` in `src/site/explorer/popover-seat.ts`).
 
 ## Motion and ceremony
 
