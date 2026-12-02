@@ -213,6 +213,11 @@ test("a rule that paints the ground or the ink of every button weighs no more th
     ["nav button:hover { background: red; }", PASS],
     [":where(button.x):hover { background: red; }", PASS],
     ["/* button:not(.x):hover { background: red; } */", PASS],
+    ["button:not(.x) { background: red; }", REFUSE],
+    ["button:is(:hover, :focus-visible) { color: red; }", REFUSE],
+    ['button[type="button"] { background: red; }', REFUSE],
+    ["button:where(:hover) { background: red; }", PASS],
+    ["button#x:hover { background: red; }", PASS],
   ];
   assert.ok(
     refusedLines(plant).length > 0 && refusedLines(plant).length < plant.length,
