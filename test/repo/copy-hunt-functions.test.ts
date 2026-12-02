@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { memoryTree } from "../../scripts/review/comment-judge/tree.ts";
-import { functionsAt, functionsIn } from "../../scripts/review/copy-hunt/functions.ts";
+import { functionsAt, functionsIn, UNREAD_FORMS } from "../../scripts/review/copy-hunt/functions.ts";
 import { ALPHA, ALPHA_COPY, KINDS, OTHER, TINY } from "../../test-support/copy-hunt-fixtures.ts";
 
 const OTHER_FORMS = [
@@ -44,6 +44,41 @@ const SEVERAL = [
   "for (const step = (n: number): number => n - 1; ; ) break;",
   "",
 ].join("\n");
+
+const WRAPPED = [
+  "type Fn = (n: number) => number;",
+  "const asDeclared = function (n: number): number { return n + 1; } as Fn;",
+  "const satisfiesDeclared = function (n: number): number { return n + 2; } satisfies Fn;",
+  "const bangDeclared = function (n: number): number { return n + 3; }!;",
+  "const angleDeclared = <Fn>function (n: number): number { return n + 4; };",
+  "const parenDeclared = ((n: number): number => n + 5);",
+  "const stacked = ((n: number): number => n + 6) as unknown as Fn;",
+  "const table = {",
+  "  member: function (n: number): number { return n + 7; } as Fn,",
+  "  parenMember: ((n: number): number => n + 8),",
+  "};",
+  "let assigned: Fn;",
+  "assigned = function (n: number): number { return n + 9; } satisfies Fn;",
+  "let maybe: Fn | undefined;",
+  "maybe ??= function (n: number): number { return n + 10; }!;",
+  "",
+].join("\n");
+const NAMED = [
+  "type Fn = (n: number) => number;",
+  "class Tray {",
+  "  private size = 0;",
+  "  grow = (n: number): number => n + this.size;",
+  "  private shrink = function (n: number): number { return n - 1; };",
+  "  static twice = function (n: number): number { return n * 2; } as Fn;",
+  "}",
+  "let inner: Fn;",
+  "const outer = inner = (n: number): number => n + 11;",
+  "",
+].join("\n");
+const DEFAULT_ARROW = "export default (n: number): number => n + 12;\n";
+const DEFAULT_FUNCTION = "export default function (n: number): number {\n  return n + 13;\n}\n";
+const rows = (path: string, text: string): [string, number, number, string][] =>
+  functionsIn(path, text).map((f) => [f.name, f.line, f.end, f.norm]);
 
 test("a function declaration, a const arrow or function expression, a method, getter, setter or constructor with a body, an object-literal member and an arrow or function assigned to an existing name are read at any depth, with the owner's name, the lines and the text with comments removed, and each declarator of a statement that declares several, or of a for loop, on its own", () => {
   const fns = functionsIn("src/k.ts", KINDS);
@@ -126,4 +161,53 @@ test("a tree's functions come root by root in path order, and a file that does n
   assert.equal(unread.length, 1);
   assert.equal(unread[0]!.file, "src/bad.ts");
   assert.ok(unread[0]!.reason.startsWith("src/bad.ts does not parse"), unread[0]!.reason);
+});
+
+test("a function wrapped in as, satisfies, !, an angle-bracket assertion or parentheses, once or several times, is read in a declaration, an object member or an assignment, with the whole statement or member as its text (Issue #1348)", () => {
+  assert.deepEqual(rows("src/w.ts", WRAPPED), [
+    ["asDeclared", 2, 2, "const asDeclared = function (n: number): number { return n + 1; } as Fn;"],
+    [
+      "satisfiesDeclared",
+      3,
+      3,
+      "const satisfiesDeclared = function (n: number): number { return n + 2; } satisfies Fn;",
+    ],
+    ["bangDeclared", 4, 4, "const bangDeclared = function (n: number): number { return n + 3; }!;"],
+    ["angleDeclared", 5, 5, "const angleDeclared = <Fn>function (n: number): number { return n + 4; };"],
+    ["parenDeclared", 6, 6, "const parenDeclared = ((n: number): number => n + 5);"],
+    ["stacked", 7, 7, "const stacked = ((n: number): number => n + 6) as unknown as Fn;"],
+    [".member", 9, 9, "member: function (n: number): number { return n + 7; } as Fn"],
+    [".parenMember", 10, 10, "parenMember: ((n: number): number => n + 8)"],
+    ["assigned", 13, 13, "assigned = function (n: number): number { return n + 9; } satisfies Fn;"],
+    ["maybe", 15, 15, "maybe ??= function (n: number): number { return n + 10; }!;"],
+  ]);
+});
+
+test("a class field's arrow or function expression, wrapped or not, the outer name of a chained declaration beside its inner one, and an export default arrow or nameless function, named default, are read; a field that holds no function is not (Issue #1348)", () => {
+  assert.deepEqual(
+    {
+      named: rows("src/n.ts", NAMED),
+      arrow: rows("src/da.ts", DEFAULT_ARROW),
+      nameless: rows("src/df.ts", DEFAULT_FUNCTION),
+    },
+    {
+      named: [
+        ["Tray.grow", 4, 4, "grow = (n: number): number => n + this.size;"],
+        ["Tray.shrink", 5, 5, "private shrink = function (n: number): number { return n - 1; };"],
+        ["Tray.twice", 6, 6, "static twice = function (n: number): number { return n * 2; } as Fn;"],
+        ["outer", 9, 9, "const outer = inner = (n: number): number => n + 11;"],
+        ["inner", 9, 9, "inner = (n: number): number => n + 11"],
+      ],
+      arrow: [["default", 1, 1, "export default (n: number): number => n + 12;"]],
+      nameless: [["default", 1, 3, "export default function (n: number): number { return n + 13; }"]],
+    },
+  );
+});
+
+test("each form the reader declares unread reads no function from its own example, so the list cannot keep a form the reader has learned (Issue #1348)", () => {
+  assert.notEqual(UNREAD_FORMS.length, 0);
+  assert.deepEqual(
+    UNREAD_FORMS.map((u) => [u.form, functionsIn("src/u.ts", u.example).map((f) => f.name)]),
+    UNREAD_FORMS.map((u) => [u.form, []]),
+  );
 });

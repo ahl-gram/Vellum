@@ -29,6 +29,21 @@ export const tokensOf = (body: string): string[] =>
 
 export const hashOf = (norm: string): string => createHash("sha256").update(norm).digest("hex").slice(0, 16);
 
+export type UnreadForm = { readonly form: string; readonly example: string };
+export const UNREAD_FORMS: readonly UnreadForm[] = [
+  {
+    form: "an argument, the body of a test(...) call included",
+    example: 'test("weighs", (): void => {\n  weigh((n: number): number => n + 1);\n});\n',
+  },
+  {
+    form: "a branch of a ternary or a side of ??, || or &&",
+    example: "const pick = ready ? (n: number): number => n : (given ?? ((n: number): number => -n));\n",
+  },
+  { form: "a default value", example: "const { step = (n: number): number => n } = options;\n" },
+  { form: "an array element", example: "const steps = [(n: number): number => n];\n" },
+];
+export const READER_BLIND_SPOTS = `a function no declaration, assignment, object or class member or default export holds (among them ${UNREAD_FORMS.map((u) => u.form).join("; ")})`;
+
 const declaredBy = (node: ts.VariableDeclaration): ts.Node =>
   ts.isVariableDeclarationList(node.parent) &&
   node.parent.declarations.length === 1 &&

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { AcceptedCopy } from "../../scripts/review/copy-hunt/accepted-copies.ts";
-import type { Fn } from "../../scripts/review/copy-hunt/functions.ts";
+import { READER_BLIND_SPOTS, type Fn } from "../../scripts/review/copy-hunt/functions.ts";
 import { hunt, RUN_INPUT_TOKEN_CAP, type Found, type Run } from "../../scripts/review/copy-hunt/hunt.ts";
 import { requestFor } from "../../scripts/review/copy-hunt/questions.ts";
 import {
@@ -211,4 +211,9 @@ test("every section lists its entries in place order, and the copies by mean fir
       "- src/z.ts:1 zed",
     ],
   );
+});
+
+test("the report's blind spots carry the reader's own list of what it does not read (Issue #1348)", () => {
+  const line = reportLines(run)[1]!;
+  assert.ok(line.includes(READER_BLIND_SPOTS), line);
 });
