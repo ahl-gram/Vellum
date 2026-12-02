@@ -204,10 +204,14 @@ test("a class field's arrow or function expression, wrapped or not, the outer na
   );
 });
 
-test("each form the reader declares unread reads no function from its own example, so the list cannot keep a form the reader has learned (Issue #1348)", () => {
+test("each form the reader declares unread, in every variant its text names, reads from each example only the functions the example lists, so the list cannot keep a form the reader has learned (Issue #1348)", () => {
   assert.notEqual(UNREAD_FORMS.length, 0);
   assert.deepEqual(
-    UNREAD_FORMS.map((u) => [u.form, functionsIn("src/u.ts", u.example).map((f) => f.name)]),
-    UNREAD_FORMS.map((u) => [u.form, []]),
+    UNREAD_FORMS.filter((u) => u.examples.length === 0).map((u) => u.form),
+    [],
+  );
+  assert.deepEqual(
+    UNREAD_FORMS.map((u) => [u.form, u.examples.map((e) => functionsIn("src/u.ts", e.text).map((f) => f.name))]),
+    UNREAD_FORMS.map((u) => [u.form, u.examples.map((e) => e.read)]),
   );
 });

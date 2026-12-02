@@ -29,20 +29,41 @@ export const tokensOf = (body: string): string[] =>
 
 export const hashOf = (norm: string): string => createHash("sha256").update(norm).digest("hex").slice(0, 16);
 
-export type UnreadForm = { readonly form: string; readonly example: string };
+export type UnreadExample = { readonly text: string; readonly read: readonly string[] };
+export type UnreadForm = { readonly form: string; readonly examples: readonly UnreadExample[] };
 export const UNREAD_FORMS: readonly UnreadForm[] = [
   {
-    form: "an argument, the body of a test(...) call included",
-    example: 'test("weighs", (): void => {\n  weigh((n: number): number => n + 1);\n});\n',
+    form: "an argument, to a call or to new, the body of a test(...) call included",
+    examples: [
+      { text: "weigh((n: number): number => n + 1);\n", read: [] },
+      { text: "new Box((n: number): number => n + 1);\n", read: [] },
+      { text: 'test("weighs", (): void => {});\n', read: [] },
+    ],
   },
   {
     form: "a branch of a ternary or a side of ??, || or &&",
-    example: "const pick = ready ? (n: number): number => n : (given ?? ((n: number): number => -n));\n",
+    examples: [
+      { text: "const pick = ready ? (n: number): number => n : (n: number): number => -n;\n", read: [] },
+      { text: "const pick = ((n: number): number => n) ?? ((n: number): number => -n);\n", read: [] },
+      { text: "const pick = ((n: number): number => n) || ((n: number): number => -n);\n", read: [] },
+      { text: "const pick = ((n: number): number => n) && ((n: number): number => -n);\n", read: [] },
+    ],
   },
-  { form: "a default value", example: "const { step = (n: number): number => n } = options;\n" },
-  { form: "an array element", example: "const steps = [(n: number): number => n];\n" },
+  {
+    form: "the last operand of a comma, as in (0, fn)",
+    examples: [{ text: "const viaComma = (0, (n: number): number => n);\n", read: [] }],
+  },
+  {
+    form: "a default value, a parameter's or a destructured name's",
+    examples: [
+      { text: "function g(step = (n: number): number => n): number {\n  return step(1);\n}\n", read: ["g"] },
+      { text: "const { step = (n: number): number => n } = options;\n", read: [] },
+      { text: "const [first = (n: number): number => n] = steps;\n", read: [] },
+    ],
+  },
+  { form: "an array element", examples: [{ text: "const steps = [(n: number): number => n];\n", read: [] }] },
 ];
-export const READER_BLIND_SPOTS = `a function no declaration, assignment, object or class member or default export holds (among them ${UNREAD_FORMS.map((u) => u.form).join("; ")})`;
+export const READER_BLIND_SPOTS = `a function no declaration, assignment, object or class member or default export holds directly or through a wrapper or another assignment (among them ${UNREAD_FORMS.map((u) => u.form).join("; ")})`;
 
 const declaredBy = (node: ts.VariableDeclaration): ts.Node =>
   ts.isVariableDeclarationList(node.parent) &&
