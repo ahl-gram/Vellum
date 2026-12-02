@@ -1,4 +1,4 @@
-// Broadside e2e (BR1-BR25, Issue #270): the regrouped controls, seals, journal button and footnote apparatus on the built running page, and since Issue #779 part 2h the Explorer as dressed (BR12 to BR14), self-contained with scoped deltas.
+// Broadside e2e (BR1-BR26, Issue #270): the regrouped controls, seals, journal button and footnote apparatus on the built running page, and since Issue #779 part 2h the Explorer as dressed (BR12 to BR14), self-contained with scoped deltas.
 import { dropExpectedCancellations } from "../support/console.ts";
 import type { Payload, Point, SuiteContext } from "../types.ts";
 import { makeSettle, makeStable, type Settle } from "../support/settle.ts";
@@ -57,6 +57,12 @@ export const MARK: Payload<Point | null> = `(()=>{const m=document.querySelector
       m.scrollIntoView({block:"center"});const r=m.getBoundingClientRect();
       return{x:Math.round(r.left+r.width/2),y:Math.round(r.top+r.height/2)};})()`;
 
+type Edge = { t: number; b: number };
+type PressNote = { inner: [number, number]; open: boolean; band: Edge; note: Edge };
+const PRESS_NOTE: Payload<PressNote> = `(()=>{const m=document.querySelector('a.fn[data-note="note-verso"]'),n=document.getElementById("note-verso");
+    const e=(el)=>{const b=el.getBoundingClientRect();return{t:b.top,b:b.bottom};};
+    m.focus();const d={inner:[innerWidth,innerHeight],open:n.matches(":popover-open"),band:e(m.closest(".legend")),note:e(n)};m.blur();return d;})()`;
+
 export async function run(ctx: SuiteContext): Promise<void> {
   const { consoleErrors, http4xx } = ctx;
   // BR4, BR5 and BR8 are deliberately not stepped: the reads and gestures in them return rather than throwing, and their checks already guard on it.
@@ -74,6 +80,7 @@ export async function run(ctx: SuiteContext): Promise<void> {
   await step("BR2", () => br2JournalPeer(k));
   await br4Notes(k);
   await br5Hover(k);
+  await step("BR26", () => br26PressNote(k));
   await step("BR14", () => br14Paper(k));
   await step("BR6", () => br6Tap(k));
   await step("BR15", () => br15TabClear(k));
@@ -189,6 +196,16 @@ export async function br5Hover({ evaluate, send, check }: BroadsideKit): Promise
     "BR5 the note shows under a real hover and hides when the pointer leaves",
     overOpen && awayClosed,
     JSON.stringify({ overOpen, awayClosed }),
+  );
+}
+
+async function br26PressNote({ evaluate, check }: BroadsideKit): Promise<void> {
+  const d = await evaluate(PRESS_NOTE);
+  const reaches = d.inner[1] - d.band.b < d.note.b - d.note.t + 16;
+  check(
+    "BR26 the Press's § note, which would pass the window's foot under the Press, opens above the Press and its head, wholly inside the window (Alex, 2026-12-01, Issue #1189 comment 7331572212)",
+    d.open && reaches && d.note.t >= 0 && d.note.b <= d.inner[1] && d.note.b <= d.band.t,
+    JSON.stringify({ ...d, reaches }),
   );
 }
 
