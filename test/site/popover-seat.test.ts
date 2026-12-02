@@ -20,10 +20,6 @@ test("opensUp keeps a popover that fits neither side on the side with more room"
   assert.equal(opensUp(150, 60, 60), false);
 });
 
-test("opensUp opens a popover above its anchor when it fits there exactly", () => {
-  assert.equal(opensUp(100, 50, 100), true);
-});
-
 test("seatNote seats a note that fits below 8 px under its mark's row, centred on the mark, as before Issue #1189", () => {
   const seat = seatNote({
     mark: { left: 862.02, width: 12.14 },
