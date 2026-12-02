@@ -1,19 +1,10 @@
 import type { Rule, SourceCode } from "eslint";
 import type { CallExpression, ForStatement, Node } from "estree";
+import { isFn, isLoop } from "./node-kinds.ts";
 
 const NAMED = /^(pace|window): \S/;
 
 type Keys = SourceCode.VisitorKeys;
-
-const isFn = (n: Node): boolean =>
-  n.type === "FunctionDeclaration" || n.type === "FunctionExpression" || n.type === "ArrowFunctionExpression";
-
-const isLoop = (n: Node): boolean =>
-  n.type === "ForStatement" ||
-  n.type === "ForOfStatement" ||
-  n.type === "ForInStatement" ||
-  n.type === "WhileStatement" ||
-  n.type === "DoWhileStatement";
 
 function children(n: Node, keys: Keys): Node[] {
   const out: Node[] = [];
