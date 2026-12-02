@@ -1,5 +1,6 @@
 import type { Rule } from "eslint";
 import ts from "typescript";
+import { peeled } from "../shared/peeled.ts";
 import { repoPath } from "./source-shape.ts";
 
 export const CTX_THROWING_WAITS: readonly string[] = ["waitSettled", "waitTurned", "settle"];
@@ -88,11 +89,6 @@ const isOriginThrow = (n: ts.Node): boolean => {
   return true;
 };
 
-const bareExpression = (e: ts.Expression): ts.Expression =>
-  ts.isParenthesizedExpression(e) || ts.isAsExpression(e) || ts.isNonNullExpression(e)
-    ? bareExpression(e.expression)
-    : e;
-
 class Throwers {
   readonly #memo = new Map<ts.Node, boolean>();
   readonly #open = new Map<ts.Node, number>();
@@ -109,7 +105,7 @@ class Throwers {
   }
 
   #valueOf(e: ts.Expression, seen: Set<ts.Node>): ts.FunctionLikeDeclaration[] {
-    const value = bareExpression(e);
+    const value = peeled(e);
     if (isFunctionLike(value)) return [value];
     if (ts.isIdentifier(value)) return this.#declared(value, seen);
     if (ts.isCallExpression(value)) return this.#results(value, seen);
@@ -119,7 +115,7 @@ class Throwers {
   }
 
   #seeded(e: ts.Expression, seen: Set<ts.Node>): boolean {
-    const value = bareExpression(e);
+    const value = peeled(e);
     if (ts.isPropertyAccessExpression(value)) return isSeed(value.name);
     if (ts.isElementAccessExpression(value)) return isSeed(value.argumentExpression);
     if (!ts.isIdentifier(value)) return false;
@@ -164,7 +160,7 @@ class Throwers {
   }
 
   #callees(call: ts.CallExpression, seen: Set<ts.Node>): ts.FunctionLikeDeclaration[] {
-    const callee = bareExpression(call.expression);
+    const callee = peeled(call.expression);
     if (ts.isPropertyAccessExpression(callee)) return this.#declared(callee.name, seen);
     if (ts.isElementAccessExpression(callee)) return this.#declared(callee.argumentExpression, seen);
     return isFunctionLike(callee) ? [] : this.#valueOf(callee, seen);
