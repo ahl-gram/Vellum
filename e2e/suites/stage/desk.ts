@@ -1,7 +1,8 @@
 import { resolve } from "node:path";
 import type { SuiteContext } from "../../types.ts";
 import { routesUnder } from "../corners/geometry.ts";
-import { CHART_ROOM_FLOOR, DESK, open, REPO, rest, size, stageFaults } from "./stage.ts";
+import { deskWindow } from "../../support/desk-window.ts";
+import { CHART_ROOM_FLOOR, DESK, open, REPO, rest, stageFaults } from "./stage.ts";
 import type { Read, Stage } from "./stage.ts";
 
 const WINDOWS: readonly (readonly [number, number])[] = [
@@ -26,18 +27,18 @@ async function deskReads(ctx: SuiteContext): Promise<{ reads: Read[] }> {
   await ctx.setTouch(false);
   const reads: Read[] = [];
   for (const page of [...routesUnder(resolve(REPO, "src/pages")), COLLIDED_2026_10_06]) {
-    await size(ctx, DESK.w, DESK.h);
+    await deskWindow(ctx.send, DESK.w, DESK.h);
     const first = await open(ctx, page, DESK.w, DESK.h, DESK, "EA");
     if (!first) continue;
     reads.push({ page, size: `${DESK.w}x${DESK.h}`, s: first });
     for (const [w, h] of WINDOWS) {
-      await size(ctx, w, h);
+      await deskWindow(ctx.send, w, h);
       const s = await rest(ctx, w, h, `EA ${page} ${w}x${h}`);
       if (s) reads.push({ page, size: `${w}x${h}`, s });
     }
     if (page === "/explorer/") {
       for (const [w, h] of FOLDED_WINDOWS) {
-        await size(ctx, w, h);
+        await deskWindow(ctx.send, w, h);
         const s = await rest(ctx, w, h, `EA folded ${w}x${h}`);
         if (s) reads.push({ page, size: `${w}x${h} folded`, s });
       }

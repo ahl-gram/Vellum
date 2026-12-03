@@ -1,5 +1,6 @@
 // The Broadside grown into a tall window's free height (BR25 to BR25i, Issue #1260): every box is read from the run, and the literals are the ruled start, pace and stop.
 import { ZOOM_STEP } from "../../../src/site/shared/zoom-keys.ts";
+import { deskWindow } from "../../support/desk-window.ts";
 import { sendClick, sendKey } from "../../support/input.ts";
 import { makeSettle, makeStable } from "../../support/settle.ts";
 import type { Payload, Point } from "../../types.ts";
@@ -76,9 +77,6 @@ const ADDRESS: Payload<string> = `(()=>location.hash)()`;
 const CENTRE = (id: string): Payload<Point> =>
   `(()=>{const r=document.getElementById("${id}").getBoundingClientRect();return{x:r.left+r.width/2,y:r.top+r.height/2};})()`;
 
-const win = (k: BroadsideKit, w: number, h: number): Promise<unknown> =>
-  k.send("Emulation.setDeviceMetricsOverride", { width: w, height: h, deviceScaleFactor: 1, mobile: false });
-
 export const laidOut =
   (w: number, h: number, also: (d: Bill) => boolean = () => true) =>
   (d: Bill): boolean =>
@@ -110,12 +108,12 @@ async function pickTexas(k: BroadsideKit): Promise<void> {
 
 async function seatReads(k: BroadsideKit, seat: "default" | "held", sizes: readonly (readonly [number, number])[]) {
   const read = reader(k);
-  await win(k, 1024, 768);
+  await deskWindow(k.send, 1024, 768);
   await k.goto(k.EXP + (seat === "held" ? HELD : DEFAULT), `broadside-grow-${seat}`);
   if (seat === "held") await pickTexas(k);
   const reads: Record<string, Bill> = {};
   for (const [w, h] of sizes) {
-    await win(k, w, h);
+    await deskWindow(k.send, w, h);
     reads[`${w}x${h}`] = await read(w, h, `BR25 the ${seat} seat at ${w}x${h}`);
   }
   return reads;
@@ -208,10 +206,10 @@ async function br25dZoom(k: BroadsideKit) {
   const { send, check, goto, EXP } = k;
   const read = reader(k);
   try {
-    await win(k, 1024, 768);
+    await deskWindow(k.send, 1024, 768);
     await goto(EXP + DEFAULT, "broadside-grow-zoom");
     const h0 = (await read(1024, 768, "BR25d the bill at 1024x768")).slip.h;
-    await win(k, 1512, 882);
+    await deskWindow(k.send, 1512, 882);
     const rest = await read(1512, 882, "BR25d the bill at rest at 1512x882");
     const pressed = await moveAndRest(k, pressing(k, "zoom-in"), "BR25d the camera at rest after the first press");
     const zoomed = await read(1512, 882, "BR25d the bill zoomed", (d) => d.zoomed);

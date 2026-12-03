@@ -1,5 +1,6 @@
 import type { Payload, SuiteContext } from "../../types.ts";
-import { rest, size } from "../stage/stage.ts";
+import { deskWindow } from "../../support/desk-window.ts";
+import { rest } from "../stage/stage.ts";
 import { load } from "./floor.ts";
 
 // 2026-10-31: on paper at 816 every chart room's chart spans 0 to 816 exactly (Issue #1013 plan readings), so half a pixel is rounding alone.
@@ -16,7 +17,7 @@ export async function fl8ChartOnPaper(ctx: SuiteContext): Promise<void> {
     await load(ctx, room, 640, 800);
     await rest(ctx, 640, 800, `FL8 ${room}`);
     const screen = await ctx.evaluate(CHART);
-    await size(ctx, 816, 1056);
+    await deskWindow(ctx.send, 816, 1056);
     await ctx.send("Emulation.setEmulatedMedia", { media: "print" });
     const paper = await ctx.evaluate(CHART).finally(() =>
       ctx.send("Emulation.setEmulatedMedia", {

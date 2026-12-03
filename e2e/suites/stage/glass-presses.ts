@@ -4,7 +4,8 @@ import { makeSettle, sameJson } from "../../support/settle.ts";
 import type { Payload, SuiteContext } from "../../types.ts";
 import { LENS } from "../print-room/print.ts";
 import { GLYPH_LINES } from "./glyphs.ts";
-import { FLOOR_PLAIN, grounds, open, size, withStyle } from "./stage.ts";
+import { deskWindow } from "../../support/desk-window.ts";
+import { FLOOR_PLAIN, grounds, open, withStyle } from "./stage.ts";
 import { settleSlid } from "./zoomed.ts";
 
 export const EZ5_AT = "/explorer/#seed=42&cx=0.5000&cy=0.5000&k=2.7440";
@@ -22,7 +23,7 @@ const PRESSES: Payload<Presses> = `(() => {
 
 export async function ez5GlassPresses(ctx: SuiteContext): Promise<void> {
   await ctx.setTouch(false);
-  await size(ctx, 1024, 768);
+  await deskWindow(ctx.send, 1024, 768);
   const at = await open(ctx, EZ5_AT, 1024, 768, { w: 1024, h: 768 }, "EZ5");
   await settleSlid(ctx, EZ5_AT);
   const lens = await ctx.evaluate(LENS);

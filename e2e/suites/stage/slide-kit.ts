@@ -3,7 +3,8 @@ import { makeSettle } from "../../support/settle.ts";
 import type { Payload, SuiteContext } from "../../types.ts";
 import { pressAt } from "../print-room/kit.ts";
 import { lensRest, ZOOM_IN } from "../print-room/print.ts";
-import { open, size } from "./stage.ts";
+import { deskWindow } from "../../support/desk-window.ts";
+import { open } from "./stage.ts";
 import { mouseMove } from "../../support/input.ts";
 
 export const SEED_42 = "/explorer/#seed=42";
@@ -51,7 +52,7 @@ export async function openAt(
   label: string,
   redraft = false,
 ): Promise<void> {
-  await size(ctx, w, h);
+  await deskWindow(ctx.send, w, h);
   const at = await open(ctx, path, w, h, { w, h }, label);
   if (at === null) throw new Error(`${label}: ${path} is no chart room at ${w}x${h}`);
   if (!redraft) await ctx.evaluate("window.__vellumSetRedraftEnabled(false)");

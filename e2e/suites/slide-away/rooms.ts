@@ -1,6 +1,7 @@
 // The slide-away beyond the Explorer, the follow (Issue #1034): SW1 visits the Prospect at 1280x800; SW2 and SW3 are the windows where the chart fills only at the Glass's third or fourth press.
 import type { SuiteContext } from "../../types.ts";
-import { rest, size } from "../stage/stage.ts";
+import { deskWindow } from "../../support/desk-window.ts";
+import { rest } from "../stage/stage.ts";
 import { motionOn } from "../stage/slide-kit.ts";
 import { FOOT_WINDOW, THIN_LINES, thinFootFaults, thinTopFaults, thinTopFoot } from "../stage/thin-lines.ts";
 import type { ThinLines } from "../stage/thin-lines.ts";
@@ -131,9 +132,9 @@ export async function sw3Today(ctx: SuiteContext): Promise<void> {
       faults.push(
         `the chart already reaches the left, the top and the foot at the press before the room's fill: ${JSON.stringify(before.face)}`,
       );
-    await size(ctx, 1024, 767);
+    await deskWindow(ctx.send, 1024, 767);
     await rest(ctx, 1024, 767, "SW3 shorter");
-    await size(ctx, 1024, 768);
+    await deskWindow(ctx.send, 1024, 768);
     await rest(ctx, 1024, 768, "SW3 back");
     faults.push(...homeFaults(await still(ctx, "SW3 resized"), "after a resize made there"));
     await pressGlass(ctx, room.lens, `SW3 press ${nRoom}`);

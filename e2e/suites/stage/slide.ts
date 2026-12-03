@@ -1,6 +1,7 @@
 // The Explorer's slide-away, the follow and the seats (Issue #996): the head cluster and the chart folio stay home through the Glass's first press, follow the zoom by the log of depth to their thin lines at the depth the chart fills the screen, stand home or away at that depth alone under reduced motion, follow a fold, and leave every seat where it stands with them home.
 import type { SuiteContext } from "../../types.ts";
-import { rest, size } from "./stage.ts";
+import { deskWindow } from "../../support/desk-window.ts";
+import { rest } from "./stage.ts";
 import {
   fillOf as roomFillOf,
   fillPressOf,
@@ -92,9 +93,9 @@ export async function es2HomeSeats(ctx: SuiteContext): Promise<void> {
   const agree = (p: Pieces): boolean => seats(p).every((v, i) => near(v, want[i]!, 0.5));
   if (!agree(away))
     faults.push(`with the folio away the seats read ${JSON.stringify(seats(away))}, not ${JSON.stringify(want)}`);
-  await size(ctx, 1024, 740);
+  await deskWindow(ctx.send, 1024, 740);
   await rest(ctx, 1024, 740, "ES2 shorter");
-  await size(ctx, 1024, 768);
+  await deskWindow(ctx.send, 1024, 768);
   await rest(ctx, 1024, 768, "ES2 back");
   const back = await ctx.evaluate(PIECES_READ);
   if (!(back.folio.ty > 0)) faults.push(`the folio came home through the resize: ${back.folio.ty}`);

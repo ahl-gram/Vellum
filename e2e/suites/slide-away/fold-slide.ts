@@ -1,7 +1,8 @@
 // The chart slides with the side panel's fold (Issue #1261): from where it stood to its new fit at the slip's own pace, nothing moving after the slip arrives and the Explorer's framing held at every frame, and under reduced motion it stands at its new fit at the press.
 import { makeSettle, makeStable } from "../../support/settle.ts";
 import type { Payload, SuiteContext } from "../../types.ts";
-import { open, size } from "../stage/stage.ts";
+import { deskWindow } from "../../support/desk-window.ts";
+import { open } from "../stage/stage.ts";
 import { aimAt, motionOn, mouseTo, openAt, pressSelector, SEED_42 } from "../stage/slide-kit.ts";
 
 // 2026-11-05, Issue #1261: 0.0000 at every frame of six presses at CPU x1 and x6, the slide and the slip starting on one frame of the document timeline; the nearest mutation, the Glass read where it stood, reads 0.1963.
@@ -192,7 +193,7 @@ function witnesses(i: Instance, zoomed: number | null): string[] {
 export async function fs2FoldSlides(ctx: SuiteContext): Promise<void> {
   const zoomed = { k: 2.744, cx: 0.35, cy: 0.62 };
   const moving = await motionOn(ctx, async () => {
-    await size(ctx, 1024, 768);
+    await deskWindow(ctx.send, 1024, 768);
     await open(ctx, "/seed-of-the-day/", 1024, 768, { w: 1024, h: 768 }, "FS b");
     await zoomAbout(ctx, 0.4, 0.55, 2, "FS b zoom");
     const b = await pressBoth(ctx, "the Seed of the Day at 1024x768 zoomed to 2", false, 1024);
