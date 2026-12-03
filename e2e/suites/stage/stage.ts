@@ -3,6 +3,7 @@ import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { DESK_FRAME } from "../../../src/site/shared/page-box.ts";
 import { CHROME_GAP } from "../../../src/site/shared/stage-fit.ts";
+import { deskWindow } from "../../support/desk-window.ts";
 import { sampleRow } from "../../support/pixel.ts";
 import { makeSettle } from "../../support/settle.ts";
 import type { Payload, SuiteContext } from "../../types.ts";
@@ -198,9 +199,6 @@ export async function open(
   return rest(ctx, laidOut.w, laidOut.h, `${label} ${page} ${w}x${h}`);
 }
 
-export const size = (ctx: SuiteContext, w: number, h: number): Promise<unknown> =>
-  ctx.send("Emulation.setDeviceMetricsOverride", { width: w, height: h, deviceScaleFactor: 1, mobile: false });
-
 export type StageRun = { rooms: string[]; reads: Read[] };
 
 export async function ea1Phone(ctx: SuiteContext): Promise<StageRun> {
@@ -256,7 +254,7 @@ async function lifted(
   page: string,
   how: "hover" | "focus",
 ): Promise<{ at: string; lifted: boolean; s: Stage | null }> {
-  await size(ctx, DESK.w, DESK.h);
+  await deskWindow(ctx.send, DESK.w, DESK.h);
   await open(ctx, page, DESK.w, DESK.h, DESK, `EA5 ${how}`);
   const press = await ctx.evaluate<{ x: number; y: number } | null>(
     `(() => { const b = [...document.querySelectorAll(".legend .legend-row .legend-btn")].find((e) => e.getBoundingClientRect().width > 0); if (!b) return null; const r = b.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; })()`,
@@ -269,7 +267,7 @@ async function lifted(
     );
   const lift: Payload<boolean> = `[...document.querySelectorAll(".legend .legend-row .legend-btn")].some((e) => e.matches(":hover, :focus-visible") && getComputedStyle(e).transform !== "none")`;
   const up = await makeSettle(ctx)(lift, (d) => d, `EA5 ${page} ${how} lifts a press`).catch(() => false);
-  await size(ctx, DESK.w, DESK.h - 1);
+  await deskWindow(ctx.send, DESK.w, DESK.h - 1);
   const s = await rest(ctx, DESK.w, DESK.h - 1, `EA5 ${page} ${how} relaid`);
   await mouseMove(ctx.send, 1, 1);
   await ctx.evaluate(

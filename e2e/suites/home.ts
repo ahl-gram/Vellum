@@ -1,10 +1,11 @@
 // The floating seed chrome (H0-H6, Issue #289 semantics relanded at Issue #470), the ceremony (H7-H13, Issue #457), the failed-bundle doors (H13c, Issue #470), the stations, cards and idle drift (H14, H15a, H15b, H17, Issue #458; the drift's own rules are test/site/home-drift.test.ts's since Issue #1273), and the 640 window (H19, H20, Issue #762): the homepage frame at desktop, the seed form's real promise (the chart number in the baked cartouche IS the seed, so the drawn SVG identifies its world), the veil's arrival, skips in both phases, sitting memory, reduced-motion stories, and the station flights driven by REAL dispatched input; deltas scoped per flow, plumbing shared via support/home.ts (Issue #460).
+import { scopedHealth } from "../support/room.ts";
 import { makeStep } from "../support/step.ts";
 import type { SuiteContext } from "../types.ts";
 import { h19Sideways, h20Reveal } from "./home/floor.ts";
 import { homeKit } from "./home/kit.ts";
 import type { HomeKit } from "./home/kit.ts";
-import { h0Frame, h4DrawIt, h5Home, h5aRefused, h5bEmptySeed, h6Clean } from "./home/frame.ts";
+import { h0Frame, h4DrawIt, h5Home, h5aRefused, h5bEmptySeed } from "./home/frame.ts";
 import {
   h7aVeil,
   h7cAdopted,
@@ -13,7 +14,6 @@ import {
   h8KeySkip,
   h8bHoldSkip,
   h9CeremonyStandsDown,
-  h11Clean,
 } from "./home/ceremony.ts";
 import {
   h13DeadBundle,
@@ -24,22 +24,21 @@ import {
   h13fNoScript,
   h13hShelf,
 } from "./home/doors.ts";
-import { h14aFlight, h14aCardFits, h14bEscape, h14cLegend, h17Clean } from "./home/stations.ts";
+import { h14aFlight, h14aCardFits, h14bEscape, h14cLegend } from "./home/stations.ts";
 import { h15aDrift, h15bWheelStops } from "./home/drift.ts";
 import { homeGestures } from "./home/gestures.ts";
 
 export async function run(ctx: SuiteContext): Promise<void> {
-  const { send, consoleErrors, http4xx, PORT } = ctx;
+  const { send, PORT } = ctx;
   const k = homeKit(ctx);
   await send("Page.navigate", { url: `http://127.0.0.1:${PORT}/` });
-  const errBase = consoleErrors.length;
-  const httpBase = http4xx.length;
+  const gate = scopedHealth(ctx);
   await h0Frame(k);
   await h4DrawIt(ctx);
   const backHome = await h5Home(ctx);
   await h5aRefused(ctx, backHome);
   await h5bEmptySeed(ctx, backHome);
-  h6Clean(ctx, errBase, httpBase);
+  gate.check("H6 the home flow is clean (no console errors, no new 4xx)");
   await h7Ceremony(ctx, k);
   await h14Stations(ctx, k);
   await h19Floor(ctx, k);
@@ -59,9 +58,8 @@ async function h19Floor(ctx: SuiteContext, k: HomeKit): Promise<void> {
 }
 
 async function h7Ceremony(ctx: SuiteContext, k: HomeKit): Promise<void> {
-  const { send, consoleErrors, http4xx } = ctx;
-  const errBase2 = consoleErrors.length;
-  const httpBase2 = http4xx.length;
+  const { send } = ctx;
+  const gate = scopedHealth(ctx);
   const step = makeStep(ctx);
   await h7aVeil(ctx);
   await step("H7c", () => h7cAdopted(ctx));
@@ -70,7 +68,7 @@ async function h7Ceremony(ctx: SuiteContext, k: HomeKit): Promise<void> {
   await step("H8b", () => h8bHoldSkip(k));
   await h9CeremonyStandsDown(ctx);
   await step("H10b", () => h10bInlinePredicate(ctx));
-  h11Clean(ctx, errBase2, httpBase2);
+  gate.check("H11 the ceremony flow is clean (no console errors, no new 4xx)");
   // H13 runs AFTER the clean check on purpose: blocking the bundle logs an expected load error. It proves the pre-paint story (Issue #457, the incognito flash): the inline script dresses first paint without the module, and an unadopted veil releases itself rather than trapping the page.
   const doors = await h13DeadBundle(ctx, step);
   await h13cStaticDoors(ctx, doors);
@@ -87,12 +85,11 @@ async function h7Ceremony(ctx: SuiteContext, k: HomeKit): Promise<void> {
 }
 
 async function h14Stations(ctx: SuiteContext, k: HomeKit): Promise<void> {
-  const { send, consoleErrors, http4xx } = ctx;
+  const { send } = ctx;
   const { settleHome } = k;
   const step = makeStep(ctx);
   // Stations, cards, and the drift (Issue #458) at the ratified 1280x800 (the harness's tall default hides the short-viewport collisions the plate-reader measured). Every gesture is REAL dispatched input (Issue #460): pointer capture retargets clicks, so synthetic .click() proves nothing here.
-  const errBase3 = consoleErrors.length;
-  const httpBase3 = http4xx.length;
+  const gate = scopedHealth(ctx);
   await send("Emulation.setDeviceMetricsOverride", { width: 1280, height: 800, deviceScaleFactor: 1, mobile: false });
   const settled14 = await settleHome();
   const { atlasPt, visited } = await h14aFlight(k);
@@ -101,5 +98,5 @@ async function h14Stations(ctx: SuiteContext, k: HomeKit): Promise<void> {
   await step("H14c", () => h14cLegend(k));
   await step("H15a", () => h15aDrift(ctx));
   await step("H15b", () => h15bWheelStops(ctx));
-  h17Clean(ctx, errBase3, httpBase3);
+  gate.check("H17 the station and drift flow is clean (no console errors, no new 4xx)");
 }

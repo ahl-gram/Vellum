@@ -16,13 +16,14 @@ import {
   pr26Redraw,
   pr27OrderDuring,
 } from "./print-room/redraw.ts";
-import { pr6Clean, pr8Fallback } from "./print-room/fallback.ts";
+import { scopedHealth } from "../support/room.ts";
+import { pr8Fallback } from "./print-room/fallback.ts";
 import { pr38BoundDress } from "./print-room/dress.ts";
 import { pr40RunnerLayout } from "./print-room/runner-layout.ts";
 import { pr49NoRoad, pr50Refit, prRoadBound, prRoadUnbound } from "./print-room/road.ts";
 
 export async function run(ctx: SuiteContext): Promise<void> {
-  const { send, shoot, consoleErrors, http4xx, PORT } = ctx;
+  const { send, shoot, PORT } = ctx;
   const k = printRoomKit(ctx);
   const step = makeStep(ctx);
   const orderHref = await prlLink(ctx);
@@ -31,8 +32,7 @@ export async function run(ctx: SuiteContext): Promise<void> {
   const PR_PAGE = `http://127.0.0.1:${PORT}/print-room/${hashPart}`;
   await send("Page.navigate", { url: PR_PAGE });
   // The health bases are captured AFTER the navigate so the pages loaded before this one are not charged to PR6/PR7: this load's own worker, engine and asset requests still fire after navigate() resolves, so they stay inside the window.
-  const prErrBase = consoleErrors.length;
-  const prHttpBase = http4xx.length;
+  const gate = scopedHealth(ctx);
   // Every poll below swallows and retries: evaluate throws when it lands in a context an in-flight navigation has destroyed.
   await pr0Boots(ctx);
   await step("PR37", () => pr37LegendClear(ctx));
@@ -58,7 +58,10 @@ export async function run(ctx: SuiteContext): Promise<void> {
   await pr26Redraw(ctx);
   await pr27OrderDuring(ctx);
   // PR6/PR7 must stay ahead of the inline-fallback block below, which 404s the worker on purpose.
-  pr6Clean(ctx, prErrBase, prHttpBase);
+  gate.checkApart(
+    "PR6 the print-room run logged no JS exceptions or console errors",
+    "PR7 no new missing resources (no worker/engine/asset 4xx from /print-room/)",
+  );
   await pr8Fallback(ctx);
   // PRW/PRW2 (Issue #137) run after every check on the shared page: they navigate away from it.
   await prwWarp(ctx);

@@ -1,7 +1,6 @@
 // Room address e2e (RA2-RA10, Issue #320 Sub 3): the Issue #192 A-suite's year-restore checks re-hosted; the Explorer-hosted A* originals stay green beside them.
 import { chartDraw, jobText } from "../support/render-jobs.ts";
-import { makeRoom } from "../support/room.ts";
-import { dropExpectedCancellations } from "../support/console.ts";
+import { makeRoom, scopedHealth } from "../support/room.ts";
 import { makeSettle } from "../support/settle.ts";
 import { makeStep } from "../support/step.ts";
 import type { Payload, SuiteContext } from "../types.ts";
@@ -11,11 +10,10 @@ type Room = ReturnType<typeof makeRoom>;
 type World = Awaited<ReturnType<typeof raWorld>>;
 
 export async function run(ctx: SuiteContext): Promise<void> {
-  const { send, consoleErrors, http4xx } = ctx;
+  const { send } = ctx;
   const room = makeRoom(ctx);
 
-  const errBase = consoleErrors.length;
-  const httpBase = http4xx.length;
+  const gate = scopedHealth(ctx);
 
   // Issue #637 (Alex, 2026-09-20): RA5 reds under a leaked prefers-reduced-motion (a Play then parks at once and writes year=present into the hash); measured 2026-09-20 with a probe that ran this suite clean (8/8) and then under a leaked reduce (7/8, RA5), so the suite clears the features itself before its first boot rather than depending on its predecessor.
   await send("Emulation.setEmulatedMedia", { features: [] });
@@ -28,7 +26,7 @@ export async function run(ctx: SuiteContext): Promise<void> {
   await ra5AutoPark(ctx, sm, midYear);
   await step("RA10", () => ra10ReducedPace(ctx, room));
   await ra7Counter(ctx, room, midYear);
-  ra8Clean(ctx, errBase, httpBase);
+  gate.check("RA8 the room's address flow is clean (no console errors, no new 4xx)");
 }
 
 async function raWorld({ evaluate }: SuiteContext, room: Room) {
@@ -226,15 +224,4 @@ async function ra10ReducedPace({ evaluate, send, check }: SuiteContext, room: Ro
   } finally {
     await send("Emulation.setEmulatedMedia", { features: [] });
   }
-}
-
-function ra8Clean(ctx: SuiteContext, errBase: number, httpBase: number): void {
-  const { check, consoleErrors, http4xx } = ctx;
-  const errDelta = dropExpectedCancellations(consoleErrors.slice(errBase));
-  const httpDelta = http4xx.slice(httpBase).filter((u) => !/favicon/i.test(u));
-  check(
-    "RA8 the room's address flow is clean (no console errors, no new 4xx)",
-    errDelta.length === 0 && httpDelta.length === 0,
-    [...errDelta, ...httpDelta].join(" | ") || "clean",
-  );
 }

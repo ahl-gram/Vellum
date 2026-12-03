@@ -6,7 +6,8 @@ import { LENS, lensRest, ZOOM_IN } from "../print-room/print.ts";
 import type { Lens } from "../print-room/print.ts";
 import { pressAt } from "../print-room/kit.ts";
 import { RR_LENS } from "../reading-room/kit.ts";
-import { open, size } from "../stage/stage.ts";
+import { deskWindow } from "../../support/desk-window.ts";
+import { open } from "../stage/stage.ts";
 
 export type Room = {
   readonly id: string;
@@ -99,7 +100,7 @@ export async function openRoom(
       await ctx.evaluate(`localStorage.removeItem(${JSON.stringify(TABLE_STORE_KEY)})`);
     } catch {}
   }
-  await size(ctx, w, h);
+  await deskWindow(ctx.send, w, h);
   const at = await open(ctx, room.path, w, h, { w, h }, label);
   if (at === null) throw new Error(`${label}: ${room.path} is no chart room at ${w}x${h}`);
   return ctx.evaluate(PIECES);

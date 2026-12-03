@@ -11,7 +11,8 @@ import { fillOf, PIECES_READ } from "./slide-kit.ts";
 import { THIN_LINES, thinFootFaults, thinTopFaults, thinTopFoot } from "./thin-lines.ts";
 import type { ThinLines } from "./thin-lines.ts";
 import type { Glyph } from "./glyphs.ts";
-import { FLOOR_PLAIN, grounds, open, rest, size, withStyle, worstOf } from "./stage.ts";
+import { deskWindow } from "../../support/desk-window.ts";
+import { FLOOR_PLAIN, grounds, open, rest, withStyle, worstOf } from "./stage.ts";
 import type { Stage } from "./stage.ts";
 import { sendKey } from "../../support/input.ts";
 
@@ -129,7 +130,7 @@ export async function settleSlid(ctx: SuiteContext, page: string): Promise<void>
 }
 
 async function readRoom(ctx: SuiteContext, page: string, w: number, h: number, ask: Ask): Promise<RoomRead> {
-  await size(ctx, w, h);
+  await deskWindow(ctx.send, w, h);
   const at = await open(ctx, page, w, h, { w, h }, "EZ");
   const presses = ask.presses === "fill" && at !== null ? fillPressOf(fillOf(await ctx.evaluate(PIECES_READ))) : 2;
   const zoomed = at !== null && (await zoomIn(ctx, page, presses));

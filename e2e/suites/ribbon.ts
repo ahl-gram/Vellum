@@ -1,6 +1,6 @@
 // Ribbon e2e (the RB checks; the chart room since Issue #463 part 4/4): the strip-chart page boots from the shared worker, defaults to the capital's farthest road, the itinerary fills the slip and a row leans the Glass, a picked journey redraws in place and writes the address and the roads out, the first plate and Turn about's ink in up each strip while a picked journey's arrives whole, an address the roads refuse is named on the slip, and each town row opens its prospect; self-contained like its sibling suites (navigates itself, carries scoped no-4xx and console-error deltas).
 import { makeStep } from "../support/step.ts";
-import { dropExpectedCancellations } from "../support/console.ts";
+import { scopedHealth } from "../support/room.ts";
 import type { SuiteContext } from "../types.ts";
 import { rb19Refused, rb20RowProspects } from "./ribbon/courtesies.ts";
 import { rb12Dress } from "./ribbon/dress.ts";
@@ -10,9 +10,7 @@ import { ribbonKit, type Ribbon, type RibbonKit, type Row } from "./ribbon/kit.t
 import { rb16RoadStandsDown, rb17PlaceLink, rb18CardRoad } from "./ribbon/room.ts";
 
 export async function run(ctx: SuiteContext): Promise<void> {
-  const { consoleErrors, http4xx } = ctx;
-  const errBase = consoleErrors.length;
-  const httpBase = http4xx.length;
+  const gate = scopedHealth(ctx, { favicon: "counted" });
   // RB6, RB6b, RB9 and RB10 are deliberately not stepped: their own bounded loops return rather than throwing, and their checks already guard on it.
   const step = makeStep(ctx);
   const k = ribbonKit(ctx);
@@ -35,7 +33,7 @@ export async function run(ctx: SuiteContext): Promise<void> {
     await rb22TurnAbout(k);
   });
   await step("RB23", () => rb23Reduced(k));
-  rb9NoErrors(ctx, errBase, httpBase);
+  gate.checkApart("RB9 no console errors across the ribbon checks", "RB10 no HTTP 4xx across the ribbon checks");
 }
 
 async function rb1SetsOut({ evaluate, send, check, page, opened }: RibbonKit): Promise<Ribbon> {
@@ -196,11 +194,4 @@ async function rb6PickedDestination({ evaluate, check, sleep, state }: RibbonKit
       redrawn.slipTitle === `Laukuwelua to ${redrawn.toName}`,
     JSON.stringify(redrawn && { rows: redrawn.rows, prospect: redrawn.prospect, slipTitle: redrawn.slipTitle }),
   );
-}
-
-function rb9NoErrors(ctx: SuiteContext, errBase: number, httpBase: number): void {
-  const { check, consoleErrors, http4xx } = ctx;
-  const errDelta = dropExpectedCancellations(consoleErrors.slice(errBase));
-  check("RB9 no console errors across the ribbon checks", errDelta.length === 0, errDelta.join(" | "));
-  check("RB10 no HTTP 4xx across the ribbon checks", http4xx.length === httpBase, http4xx.slice(httpBase).join(" | "));
 }

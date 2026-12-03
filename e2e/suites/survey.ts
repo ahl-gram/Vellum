@@ -1,5 +1,5 @@
 // Survey Ink e2e (SV1-SV11, Issue #321): the static Explorer's survey surface; self-contained like its sibling suites (navigates itself, carries scoped no-4xx and console-error deltas).
-import { makeRoom } from "../support/room.ts";
+import { makeRoom, scopedHealth } from "../support/room.ts";
 import { makeStep } from "../support/step.ts";
 import type { SuiteContext } from "../types.ts";
 import { surveyKit } from "./survey/kit.ts";
@@ -8,13 +8,12 @@ import { sv2hPluralExit, sv2iBuildsOnce } from "./survey/mount.ts";
 import { sv2pDrawBeat, sv2pSwapThenInk, sv2mStyleInBeat, sv2oVersoDraw } from "./survey/beat.ts";
 import { sv3Untick, sv4DeepLink, sv5Forwards, sv6VersoMirrors, sv7Journal } from "./survey/links.ts";
 import { sv10TurnKeepsTrack, sv2nReducedSwap } from "./survey/turn.ts";
-import { sv8NoYear, sv11Clean } from "./survey/closing.ts";
+import { sv8NoYear } from "./survey/closing.ts";
 
 export async function run(ctx: SuiteContext): Promise<void> {
-  const { evaluate, consoleErrors, http4xx } = ctx;
+  const { evaluate } = ctx;
   const k = surveyKit(ctx);
-  const errBase = consoleErrors.length;
-  const httpBase = http4xx.length;
+  const gate = scopedHealth(ctx, { favicon: "counted" });
   const room = makeRoom(ctx);
   // SV5, SV7, SV8 and the closing seams are deliberately not stepped: nothing in them waits.
   const step = makeStep(ctx);
@@ -40,5 +39,5 @@ export async function run(ctx: SuiteContext): Promise<void> {
   await step("SV10", () => sv10TurnKeepsTrack(k));
   await step("SV2n", () => sv2nReducedSwap(k));
   await sv8NoYear(ctx);
-  sv11Clean(ctx, errBase, httpBase);
+  gate.check("SV11 the survey flow is clean (no console errors, no 4xx)");
 }

@@ -1,6 +1,5 @@
 import { LANDFALL_HOLD_MS } from "../../../src/site/home/ceremony.ts";
 import { veilMarkup } from "../../../src/site/home/veil.ts";
-import { dropExpectedCancellations } from "../../support/console.ts";
 import { readCam, atLandfall } from "../../support/home.ts";
 import { makeSettle } from "../../support/settle.ts";
 import type { Payload, SuiteContext } from "../../types.ts";
@@ -219,16 +218,5 @@ export async function h10bInlinePredicate(ctx: SuiteContext): Promise<void> {
     "H10b the pre-paint script raises its veil on a first arrival alone: a return within the sitting and a reduced-motion first arrival each raise none, counted by an observer installed before the page, the plain first arrival raising one, the same run's control (#457)",
     JSON.stringify(counts) === JSON.stringify([1, 0, 0]),
     JSON.stringify({ first: counts[0], returning: counts[1], reduced: counts[2] }),
-  );
-}
-
-export function h11Clean(ctx: SuiteContext, errBase2: number, httpBase2: number): void {
-  const { check, consoleErrors, http4xx } = ctx;
-  const errDelta2 = dropExpectedCancellations(consoleErrors.slice(errBase2));
-  const httpDelta2 = http4xx.slice(httpBase2).filter((u) => !/favicon/i.test(u));
-  check(
-    "H11 the ceremony flow is clean (no console errors, no new 4xx)",
-    errDelta2.length === 0 && httpDelta2.length === 0,
-    [...errDelta2, ...httpDelta2].join(" | ") || "clean",
   );
 }

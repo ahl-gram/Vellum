@@ -119,7 +119,7 @@ test("some e2e file imports the shared drop, so vellum/e2e-cancellation-roster h
   );
 });
 
-test("the accumulator is still the consoleErrors field vellum/e2e-console-read-through-drop reads, and more than ten e2e files still hand it to the shared drop, so a rename cannot leave that rule reading nothing (Issue #675)", () => {
+test("the accumulator is still the consoleErrors field vellum/e2e-console-read-through-drop reads, and the shared gate in e2e/support/room.ts still hands it to the shared drop, so a rename cannot leave that rule reading nothing (Issue #675, Issue #1370)", () => {
   assert.match(
     readFileSync(join(E2E, "types.ts"), "utf8"),
     /^\s+consoleErrors: string\[\];$/m,
@@ -129,7 +129,7 @@ test("the accumulator is still the consoleErrors field vellum/e2e-console-read-t
     /dropExpectedCancellations\([^)]*\bconsoleErrors\b/.test(readE2eSource(join(E2E, f))),
   );
   assert.ok(
-    handed.length > 10,
-    `only ${handed.length} e2e files hand consoleErrors to the shared drop, so the accumulator was renamed or the checks stopped filtering`,
+    handed.includes("support/room.ts"),
+    `e2e/support/room.ts no longer hands consoleErrors to the shared drop, so the accumulator was renamed under the shared gate or the gate stopped filtering; the e2e files that still do: ${handed.join(", ") || "none"}`,
   );
 });

@@ -116,16 +116,29 @@ export const scrubFacts = (evaluate: Evaluate, seed: number) =>
     true,
   );
 
-/** Suite-scoped console-error + 4xx delta: every suite after the health checkpoint must carry its own, or it drives the page with nothing watching for a thrown exception. Call at the top, gate.check(label) at the bottom. */
-export const scopedHealth = (ctx: Pick<SuiteContext, "check" | "consoleErrors" | "http4xx">) => {
+export type HealthRule = { readonly favicon: "excused" | "counted" };
+
+/** Suite-scoped console-error + 4xx delta: every suite after the health checkpoint must carry its own, or it drives the page with nothing watching for a thrown exception. */
+export const scopedHealth = (
+  ctx: Pick<SuiteContext, "check" | "consoleErrors" | "http4xx">,
+  rule: HealthRule = { favicon: "excused" },
+) => {
   const { check, consoleErrors, http4xx } = ctx;
   const errBase = consoleErrors.length;
   const httpBase = http4xx.length;
+  const deltas = () => ({
+    errs: dropExpectedCancellations(consoleErrors.slice(errBase)),
+    http: http4xx.slice(httpBase).filter((u) => rule.favicon === "counted" || !/favicon/i.test(u)),
+  });
   return {
     check: (label: string): void => {
-      const errDelta = dropExpectedCancellations(consoleErrors.slice(errBase));
-      const httpDelta = http4xx.slice(httpBase).filter((u) => !/favicon/i.test(u));
-      check(label, errDelta.length === 0 && httpDelta.length === 0, [...errDelta, ...httpDelta].join(" | ") || "clean");
+      const { errs, http } = deltas();
+      check(label, errs.length === 0 && http.length === 0, [...errs, ...http].join(" | ") || "clean");
+    },
+    checkApart: (consoleLabel: string, httpLabel: string): void => {
+      const { errs, http } = deltas();
+      check(consoleLabel, errs.length === 0, errs.join(" | ") || "clean");
+      check(httpLabel, http.length === 0, http.join(" | ") || "none");
     },
   };
 };

@@ -1,7 +1,8 @@
 // The 1024 floor (Issue #762 pull request C; Alex, 2026-10-06, issuecomment-6010814718), read in the Explorer and the Print Room: a sideways wheel at 640 scrolls the page and reaches every right-hand piece, a keyboard-opened Chart Table leaves the room where it stood, and a one-pixel window leaves the camera alone.
 import { makeSettle } from "../../support/settle.ts";
 import type { Payload, SuiteContext } from "../../types.ts";
-import { LANDED, rest, size } from "../stage/stage.ts";
+import { deskWindow } from "../../support/desk-window.ts";
+import { LANDED, rest } from "../stage/stage.ts";
 import { mouseMove, mouseWheel, sendKey } from "../../support/input.ts";
 import { bounce } from "../../support/nav.ts";
 
@@ -52,7 +53,7 @@ async function still(ctx: SuiteContext, page: string, w: number, h: number, labe
 
 // A read that lands between documents is taken again (lane C on PR #795 caught one with no document element).
 export async function load(ctx: SuiteContext, page: string, w: number, h: number): Promise<void> {
-  await size(ctx, w, h);
+  await deskWindow(ctx.send, w, h);
   await bounce(ctx.send, `http://127.0.0.1:${ctx.PORT}${page}`);
   const committed = `location.pathname === ${JSON.stringify(page.split("#")[0])} && document.readyState === "complete" && !!document.querySelector("main, body.atlas-sheet")`;
   for (let i = 0; i < 300; i++) {
@@ -210,9 +211,9 @@ export async function fl7Degenerate(ctx: SuiteContext): Promise<void> {
     (d, last) => d.w === 1280 && last !== null && JSON.stringify(d) === JSON.stringify(last),
     "FL7 the camera at rest",
   );
-  await size(ctx, 1, 1);
+  await deskWindow(ctx.send, 1, 1);
   await settle(CAM, (d) => d.w === 1, "FL7 the one-pixel window");
-  await size(ctx, 1280, 800);
+  await deskWindow(ctx.send, 1280, 800);
   const after = await settle(
     CAM,
     (d, last) => d.w === 1280 && last !== null && JSON.stringify(d) === JSON.stringify(last),

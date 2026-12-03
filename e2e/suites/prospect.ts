@@ -1,6 +1,6 @@
 // Prospect e2e (the PB checks, Issue #242; the chart room since Issue #463 part 4/4): the Explorer card's way in, the room's plate on the fitted sheet, the engraver's note on the slip, the year control engraving in place and writing the address, the roads out, and year-awareness; self-contained like its sibling suites (navigates itself, carries scoped no-4xx and console-error deltas).
 import { makeStep } from "../support/step.ts";
-import { dropExpectedCancellations } from "../support/console.ts";
+import { scopedHealth } from "../support/room.ts";
 import type { SuiteContext } from "../types.ts";
 import { pb14Glass, pb15FilingPress } from "./prospect/gestures.ts";
 import { prospectKit, type Prospect, type ProspectKit } from "./prospect/kit.ts";
@@ -9,7 +9,6 @@ import { pb17Boot, pb18TableHomes, pb19PlaceLink } from "./prospect/room.ts";
 import { pb20ViewSwitch } from "./prospect/view.ts";
 
 export async function run(ctx: SuiteContext): Promise<void> {
-  const { consoleErrors, http4xx } = ctx;
   // PB1, PB1b, PB7c, PB10 and PB11 are deliberately not stepped: their own bounded loops return rather than throwing, and their checks already guard on it.
   const step = makeStep(ctx);
   const k = prospectKit(ctx);
@@ -17,8 +16,7 @@ export async function run(ctx: SuiteContext): Promise<void> {
   const href = await pb1WayIn(ctx);
   await step("PB1c to PB1d", () => pb1cRoadOut(ctx));
   // Health bases AFTER the Explorer leg: its load belongs to earlier suites, this page's own requests fire below.
-  const errBase = consoleErrors.length;
-  const httpBase = http4xx.length;
+  const gate = scopedHealth(ctx, { favicon: "counted" });
 
   await step("PB2 to PB5", async () => {
     await pb2CapitalPlate(k, href);
@@ -33,7 +31,7 @@ export async function run(ctx: SuiteContext): Promise<void> {
   await step("PB18", () => pb18TableHomes(k));
   await step("PB19", () => pb19PlaceLink(k));
   await step("PB20", () => pb20ViewSwitch(k));
-  pb10NoErrors(ctx, errBase, httpBase);
+  gate.checkApart("PB10 no console errors across the prospect checks", "PB11 no HTTP 4xx across the prospect checks");
 }
 
 async function pb1WayIn({ evaluate, send, check, sleep, PORT }: SuiteContext): Promise<string | null> {
@@ -355,16 +353,5 @@ async function pb9BareVisit({ check, goto, opened }: ProspectKit): Promise<void>
     "PB9 a bare visit opens today's capital prospect",
     bare.blob && bare.name.length > 0,
     JSON.stringify({ name: bare.name, seed: bare.seed }),
-  );
-}
-
-function pb10NoErrors(ctx: SuiteContext, errBase: number, httpBase: number): void {
-  const { check, consoleErrors, http4xx } = ctx;
-  const errDelta = dropExpectedCancellations(consoleErrors.slice(errBase));
-  check("PB10 no console errors across the prospect checks", errDelta.length === 0, errDelta.join(" | "));
-  check(
-    "PB11 no HTTP 4xx across the prospect checks",
-    http4xx.length === httpBase,
-    http4xx.slice(httpBase).join(" | "),
   );
 }

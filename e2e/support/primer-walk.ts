@@ -3,6 +3,7 @@ import { LADDERS } from "../../src/site/shared/primer/ladders.ts";
 import type { Ladder, Step, Words } from "../../src/site/shared/primer/shape.ts";
 import type { SuiteContext } from "../types.ts";
 import { dropExpectedCancellations } from "./console.ts";
+import { deskWindow } from "./desk-window.ts";
 import { bounce } from "./nav.ts";
 import { perform } from "./primer-acts.ts";
 import { ARM_NAME, expectFor, heldBy, inView, keysLost, onItsArm, pressPoint, type Arm } from "./primer-judge.ts";
@@ -27,7 +28,7 @@ import { signatureFaults, type PictureManifest } from "../../scripts/build/prime
 
 // 2026-11-09, Issue #1250: 300 polls of 50 ms, 15 s, the budget `REDRAFT_TRIES` in `e2e/suites/zoom/kit.ts` gives the slowest redraft a suite waits on, since a step's rest and its waits can stand behind one; the boot takes the same, as `waitReady` in `e2e/harness.ts` gives 200 of 75 ms.
 const TRIES = 300;
-const DESK = { width: 1280, height: 800, deviceScaleFactor: 1, mobile: false } as const;
+const DESK = { width: 1280, height: 800 } as const;
 const TABLET = { width: 1024, height: 768 } as const;
 const NAMES = "names every control as it stands, worded as quoted and reachable, held or hidden as the step says";
 const KEPT = "keeps every key of its address";
@@ -180,7 +181,7 @@ export async function walkLadder(ctx: SuiteContext, ladder: Ladder, health: stri
     });
   const walk = (s: Step, arm: Arm): Promise<void> =>
     step(`${s.id}${ARM_NAME[arm]}`, () => walkStep(kitOf(s), s, arm, pictures));
-  await ctx.send("Emulation.setDeviceMetricsOverride", DESK);
+  await deskWindow(ctx.send, DESK.width, DESK.height);
   await withReducedMotion(ctx, async () => {
     for (const s of steps) await walk(s, "desk");
   });

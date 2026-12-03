@@ -1,22 +1,5 @@
-import { dropExpectedCancellations } from "../../support/console.ts";
 import type { SuiteContext } from "../../types.ts";
 import { bounce } from "../../support/nav.ts";
-
-export function pr6Clean(ctx: SuiteContext, prErrBase: number, prHttpBase: number): void {
-  const { check, consoleErrors, http4xx } = ctx;
-  const newErrs = dropExpectedCancellations(consoleErrors.slice(prErrBase));
-  check(
-    "PR6 the print-room run logged no JS exceptions or console errors",
-    newErrs.length === 0,
-    newErrs.join(" | ") || "clean",
-  );
-  const new4xx = http4xx.slice(prHttpBase).filter((u) => !/favicon/i.test(u));
-  check(
-    "PR7 no new missing resources (no worker/engine/asset 4xx from /print-room/)",
-    new4xx.length === 0,
-    new4xx.join(", ") || "none",
-  );
-}
 
 export async function pr8Fallback(ctx: SuiteContext): Promise<void> {
   const { evaluate, send, check, sleep, serverState, PORT } = ctx;
