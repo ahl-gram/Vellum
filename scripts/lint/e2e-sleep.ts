@@ -1,6 +1,7 @@
 import type { Rule, SourceCode } from "eslint";
 import type { CallExpression, ForStatement, Node } from "estree";
 import { isFn, isLoop } from "./node-kinds.ts";
+import { wholeString } from "./source-shape.ts";
 
 const NAMED = /^(pace|window): \S/;
 
@@ -102,14 +103,8 @@ const isSleep = ({ callee }: CallExpression): boolean => {
 };
 
 const named = ({ arguments: args }: CallExpression): boolean => {
-  const why = args[1];
-  const text =
-    why?.type === "Literal"
-      ? why.value
-      : why?.type === "TemplateLiteral" && why.expressions.length === 0
-        ? why.quasis[0]?.value.cooked
-        : undefined;
-  return args.length === 2 && typeof text === "string" && NAMED.test(text);
+  const text = wholeString(args[1] as Rule.Node | undefined);
+  return args.length === 2 && text !== null && NAMED.test(text);
 };
 
 const e2eSleepInsidePoll: Rule.RuleModule = {

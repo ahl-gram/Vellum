@@ -1,5 +1,5 @@
 import type { Rule } from "eslint";
-import { repoPath } from "./source-shape.ts";
+import { repoPath, wholeString } from "./source-shape.ts";
 
 export const CDP_HOMES: ReadonlyMap<string, string> = new Map([
   ["Input.dispatchKeyEvent", "e2e/support/input.ts"],
@@ -25,20 +25,14 @@ const cdpThroughHelper: Rule.RuleModule = {
   },
   create(context) {
     const file = repoPath(context.filename);
-    const refuse = (node: Rule.Node, spelling: unknown): void => {
-      if (typeof spelling !== "string") return;
+    const refuse = (node: Rule.Node): void => {
+      const spelling = wholeString(node);
+      if (spelling === null) return;
       const home = CDP_HOMES.get(spelling);
       if (home !== undefined && home !== file)
         context.report({ node, messageId: "found", data: { spelling, home, why: WHY.get(spelling) ?? ONCE } });
     };
-    return {
-      Literal(node) {
-        refuse(node, node.value);
-      },
-      TemplateLiteral(node) {
-        if (node.expressions.length === 0) refuse(node, node.quasis[0]?.value.cooked);
-      },
-    };
+    return { Literal: refuse, TemplateLiteral: refuse };
   },
 };
 
