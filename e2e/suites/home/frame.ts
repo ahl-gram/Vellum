@@ -1,4 +1,3 @@
-import { dropExpectedCancellations } from "../../support/console.ts";
 import type { SuiteContext } from "../../types.ts";
 import { VEIL_PRESSES } from "../runninghead/kit.ts";
 import type { HomeKit } from "./kit.ts";
@@ -150,16 +149,5 @@ export async function h5bEmptySeed({ evaluate, check, sleep }: SuiteContext, bac
     "H5b an empty seed reaches the intercept and degrades to the bare Explorer (no ?seed= GET)",
     !!degraded && degraded.startsWith("/explorer/") && !degraded.includes("?"),
     `landed at ${degraded}`,
-  );
-}
-
-export function h6Clean(ctx: SuiteContext, errBase: number, httpBase: number): void {
-  const { check, consoleErrors, http4xx } = ctx;
-  const errDelta = dropExpectedCancellations(consoleErrors.slice(errBase));
-  const httpDelta = http4xx.slice(httpBase).filter((u) => !/favicon/i.test(u));
-  check(
-    "H6 the home flow is clean (no console errors, no new 4xx)",
-    errDelta.length === 0 && httpDelta.length === 0,
-    [...errDelta, ...httpDelta].join(" | ") || "clean",
   );
 }

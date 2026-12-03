@@ -128,7 +128,7 @@ export const scopedHealth = (
   const httpBase = http4xx.length;
   const deltas = () => ({
     errs: dropExpectedCancellations(consoleErrors.slice(errBase)),
-    http: http4xx.slice(httpBase).filter((u) => rule.favicon === "counted" ||!/favicon/i.test(u)),
+    http: http4xx.slice(httpBase).filter((u) => rule.favicon === "counted" || !/favicon/i.test(u)),
   });
   return {
     check: (label: string): void => {

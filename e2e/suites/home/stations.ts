@@ -1,4 +1,3 @@
-import { dropExpectedCancellations } from "../../support/console.ts";
 import { atLandfall, buttonPoint, readXform } from "../../support/home.ts";
 import type { Cam } from "../../support/home.ts";
 import { makeSettle, makeStable } from "../../support/settle.ts";
@@ -137,15 +136,4 @@ export async function h14cLegend({ evaluate, check, sleep, pressKey, clickAt }: 
   );
   await pressKey("Escape", "Escape", 27);
   await makeStable(makeSettle({ evaluate, sleep }))(ASIDE, "H14c the slip set aside", { departed: (d) => d.hidden });
-}
-
-export function h17Clean(ctx: SuiteContext, errBase3: number, httpBase3: number): void {
-  const { check, consoleErrors, http4xx } = ctx;
-  const errDelta3 = dropExpectedCancellations(consoleErrors.slice(errBase3));
-  const httpDelta3 = http4xx.slice(httpBase3).filter((u) => !/favicon/i.test(u));
-  check(
-    "H17 the station and drift flow is clean (no console errors, no new 4xx)",
-    errDelta3.length === 0 && httpDelta3.length === 0,
-    [...errDelta3, ...httpDelta3].join(" | ") || "clean",
-  );
 }

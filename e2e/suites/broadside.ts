@@ -1,5 +1,5 @@
 // Broadside e2e (BR1-BR26, Issue #270): the regrouped controls, seals, journal button and footnote apparatus on the built running page, and since Issue #779 part 2h the Explorer as dressed (BR12 to BR14), self-contained with scoped deltas.
-import { dropExpectedCancellations } from "../support/console.ts";
+import { scopedHealth } from "../support/room.ts";
 import type { Payload, Point, SuiteContext } from "../types.ts";
 import { makeSettle, makeStable, type Settle } from "../support/settle.ts";
 import { makeStep } from "../support/step.ts";
@@ -64,12 +64,10 @@ const PRESS_NOTE: Payload<PressNote> = `(()=>{const m=document.querySelector('a.
     m.focus();const d={inner:[innerWidth,innerHeight],open:n.matches(":popover-open"),band:e(m.closest(".legend")),note:e(n)};m.blur();return d;})()`;
 
 export async function run(ctx: SuiteContext): Promise<void> {
-  const { consoleErrors, http4xx } = ctx;
   // BR4, BR5 and BR8 are deliberately not stepped: the reads and gestures in them return rather than throwing, and their checks already guard on it.
   const step = makeStep(ctx);
   const k = broadsideKit(ctx);
-  const errBase = consoleErrors.length;
-  const httpBase = http4xx.length;
+  const gate = scopedHealth(ctx, { favicon: "counted" });
 
   await step("BR1c", async () => {
     await k.goto(k.EXP + "#seed=42&style=antique", "broadside-base");
@@ -89,7 +87,7 @@ export async function run(ctx: SuiteContext): Promise<void> {
   await step("BR23", () => br23Imprint(k));
   await step("BR25, BR25b", () => br25Grows(k));
   await step("BR25d, BR25f, BR25h, BR25i", () => br25dZoomed(k));
-  br8Clean(ctx, errBase, httpBase);
+  gate.check("BR8 the broadside flow is clean (no console errors, no 4xx)");
 }
 
 export async function br1cLegendClears({ evaluate, send, check, sleep }: BroadsideKit): Promise<void> {
@@ -254,16 +252,5 @@ export async function br6Tap(k: BroadsideKit): Promise<void> {
       !afterTap2.open &&
       afterTap2.stayed,
     JSON.stringify(taps),
-  );
-}
-
-function br8Clean(ctx: SuiteContext, errBase: number, httpBase: number): void {
-  const { check, consoleErrors, http4xx } = ctx;
-  // This suite chains Page.navigate hops from its first goto, which is the condition the shared drop exists for.
-  const errDelta = dropExpectedCancellations(consoleErrors.slice(errBase));
-  check(
-    "BR8 the broadside flow is clean (no console errors, no 4xx)",
-    errDelta.length === 0 && http4xx.length === httpBase,
-    JSON.stringify({ errs: errDelta, http: http4xx.slice(httpBase) }),
   );
 }

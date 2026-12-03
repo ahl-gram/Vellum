@@ -1,22 +1,5 @@
-import { dropExpectedCancellations } from "../../support/console.ts";
 import type { SuiteContext } from "../../types.ts";
 import { bounce } from "../../support/nav.ts";
-
-export function rr12Clean(ctx: SuiteContext, rrErrBase: number, rrHttpBase: number): void {
-  const { check, consoleErrors, http4xx } = ctx;
-  const newErrs = dropExpectedCancellations(consoleErrors.slice(rrErrBase));
-  check(
-    "RR12 the reading-room run logged no JS exceptions or console errors",
-    newErrs.length === 0,
-    newErrs.join(" | ") || "clean",
-  );
-  const new4xx = http4xx.slice(rrHttpBase).filter((u) => !/favicon/i.test(u));
-  check(
-    "RR13 no new missing resources (no worker/asset 4xx from /reading-room/)",
-    new4xx.length === 0,
-    new4xx.join(", ") || "none",
-  );
-}
 
 export async function rr14Fallback(ctx: SuiteContext): Promise<void> {
   const { evaluate, send, check, sleep, serverState, PORT } = ctx;

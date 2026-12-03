@@ -10,19 +10,19 @@ import { rr6Survey, rr7Year, rr9Today, rr10CrossLinks, rr44PlaceLink } from "./r
 import { rr17CounterRead, rr18Park, rr20Superseded, rr21Dice, rr22MidPlay } from "./reading-room/colophon.ts";
 import { rr23Usurped, rr24BeforeArm, rr25TearDown } from "./reading-room/arm.ts";
 import { rr11bScrubHandles } from "./reading-room/scrub.ts";
-import { rr12Clean, rr14Fallback } from "./reading-room/fallback.ts";
+import { scopedHealth } from "../support/room.ts";
+import { rr14Fallback } from "./reading-room/fallback.ts";
 import { rr39AtRest } from "./reading-room/dress.ts";
 import { rr40Glass, rr41ReadRefits } from "./reading-room/gestures.ts";
 
 type Step = ReturnType<typeof makeStep>;
 
 export async function run(ctx: SuiteContext): Promise<void> {
-  const { send, shoot, consoleErrors, http4xx, PORT } = ctx;
+  const { send, shoot, PORT } = ctx;
   const k = readingRoomKit(ctx);
   const step = makeStep(ctx);
   await send("Page.navigate", { url: `http://127.0.0.1:${PORT}/reading-room/#seed=42&style=antique&legend=1` });
-  const rrErrBase = consoleErrors.length;
-  const rrHttpBase = http4xx.length;
+  const gate = scopedHealth(ctx);
   await rr0Boots(k);
   await rr4AtRest(ctx);
   // Seed 42's beats, measured 2026-08-22: foundings 451/552/597 (i=0/4/6), twin ruins 1039 (i=19/22; the LAST told holds the stage), present 1059. This hash carries no live key, so it is a PLAIN visit and opens with no plate (Issue #442 reversing Issue #402); RR29 shows Play bringing one.
@@ -44,7 +44,10 @@ export async function run(ctx: SuiteContext): Promise<void> {
   await rr10CrossLinks(ctx);
   await rr11bScrubHandles(k, ctx);
   await step("RR44", () => rr44PlaceLink(k));
-  rr12Clean(ctx, rrErrBase, rrHttpBase);
+  gate.checkApart(
+    "RR12 the reading-room run logged no JS exceptions or console errors",
+    "RR13 no new missing resources (no worker/asset 4xx from /reading-room/)",
+  );
   await rr14Fallback(ctx);
 }
 
