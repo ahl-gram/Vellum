@@ -5,6 +5,7 @@ import type { Rule, Scope } from "eslint";
 import type ts from "typescript";
 import { PAGE_FLOOR } from "../../src/site/shared/page-box.ts";
 import { bare } from "./import-bounds.ts";
+import { wholeString } from "./source-shape.ts";
 
 type Op = "<" | "<=" | ">" | ">=" | "=";
 const FLIP: Readonly<Record<Op, Op>> = { "<": ">", "<=": ">=", ">": "<", ">=": "<=", "=": "=" };
@@ -153,8 +154,8 @@ const numberOf = (context: Rule.RuleContext, node: Node): number | null => {
 };
 
 const stringOf = (context: Rule.RuleContext, node: Node): string | null => {
-  if (node.type === "Literal" && typeof node.value === "string") return node.value;
-  if (node.type === "TemplateLiteral" && node.expressions.length === 0) return node.quasis[0]?.value.cooked ?? null;
+  const text = wholeString(node);
+  if (text !== null) return text;
   const type = typeOf(context, node);
   return type?.isStringLiteral() ? type.value : null;
 };
