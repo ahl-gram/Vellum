@@ -5,7 +5,8 @@ import { resolve } from "node:path";
 import { RING_LINE, ringsOf } from "../../src/site/shared/primer/hand-geometry.ts";
 import { stepAddress } from "../../src/site/shared/primer/hand-steps.ts";
 import type { Box } from "../../src/site/shared/primer/judge.ts";
-import { booted, placeAt, rect } from "../../test-support/hand-boot.ts";
+import { booted, placeAt } from "../../test-support/hand-boot.ts";
+import { rect } from "../../test-support/rect-shim.ts";
 import { STEPS, stepOf } from "../../test-support/hand-steps.ts";
 
 const box = (x: number, y: number, w: number, h: number): Box => ({ x, y, w, h });

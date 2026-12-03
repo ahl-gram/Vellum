@@ -5,7 +5,8 @@ import { movesInPlace, sealWhen, stepAddress } from "../../src/site/shared/prime
 import { headOf } from "../../src/site/shared/primer/hand-words.ts";
 import { LADDERS } from "../../src/site/shared/primer/ladders.ts";
 import { PRIMER_STORE_KEY } from "../../src/site/shared/primer/seals.ts";
-import { booted, placeAt, press, rect } from "../../test-support/hand-boot.ts";
+import { booted, placeAt, press } from "../../test-support/hand-boot.ts";
+import { rect } from "../../test-support/rect-shim.ts";
 import { barlessHost, realWorld } from "../../test-support/living-chart-hosts.ts";
 import { armShow } from "../../test-support/living-chart-no-bar-card-fixtures.ts";
 import { STEPS, stepOf } from "../../test-support/hand-steps.ts";

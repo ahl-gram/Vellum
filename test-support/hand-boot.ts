@@ -65,9 +65,6 @@ export function booted(
   };
 }
 
-export const rect = (left: number, top: number, width: number, height: number): DOMRect =>
-  ({ left, top, width, height, x: left, y: top, right: left + width, bottom: top + height }) as DOMRect;
-
 export function placeAt(document: Document, css: string, r: DOMRect): void {
   const el = document.querySelector(css);
   assert.ok(el !== null, css);

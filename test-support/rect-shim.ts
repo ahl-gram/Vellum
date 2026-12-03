@@ -16,3 +16,6 @@ export class RectShim {
     this.bottom = y + height;
   }
 }
+
+export const rect = (left: number, top: number, width: number, height: number): DOMRect =>
+  new RectShim(left, top, width, height) as DOMRect;

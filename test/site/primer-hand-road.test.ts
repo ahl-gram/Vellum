@@ -4,7 +4,8 @@ import { roadOut } from "../../src/site/shared/primer/hand-road.ts";
 import { sealWhen, stepAddress } from "../../src/site/shared/primer/hand-steps.ts";
 import { headOf, onward } from "../../src/site/shared/primer/hand-words.ts";
 import { PRIMER_STORE_KEY } from "../../src/site/shared/primer/seals.ts";
-import { booted, placeAt, press, rect } from "../../test-support/hand-boot.ts";
+import { booted, placeAt, press } from "../../test-support/hand-boot.ts";
+import { rect } from "../../test-support/rect-shim.ts";
 import { STEPS, stepOf } from "../../test-support/hand-steps.ts";
 
 const DESK = { touch: false, motion: true };
