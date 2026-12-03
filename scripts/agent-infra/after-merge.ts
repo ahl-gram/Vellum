@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
-import { type GitRun } from "./main-checkout.ts";
+import { resolveRoot } from "./agent-sandbox.ts";
+import { catchUp, type GitRun, liveGit, sentence } from "./main-checkout.ts";
 
 export type MergePayload = {
   readonly tool_name?: string;
@@ -18,9 +19,18 @@ export const isMainSessionMerge = (_payload: MergePayload): boolean => true;
 
 export const afterMerge = (
   _payload: MergePayload,
-  _projectDir: string | undefined,
-  _run?: GitRun,
-): AfterMergeOutput | null => null;
+  projectDir: string | undefined,
+  run: GitRun = liveGit,
+): AfterMergeOutput | null => {
+  if (projectDir === undefined || projectDir === "") return null;
+  let line: string;
+  try {
+    line = sentence(catchUp(resolveRoot(projectDir), run));
+  } catch (error) {
+    line = `main checkout not brought current: ${error instanceof Error ? error.message : String(error)}`;
+  }
+  return { systemMessage: line, hookSpecificOutput: { hookEventName: "PostToolUse", additionalContext: line } };
+};
 
 export const runAfterMerge = (): void => {
   try {
