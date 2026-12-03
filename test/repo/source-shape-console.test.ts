@@ -148,7 +148,11 @@ const DIRTY_READS = [
   '  check("B19", get().length === 0);',
   "}",
 ];
-const OWNER_SHAPE = ['export const sink = (consoleErrors: string[]): void => { consoleErrors.push("x"); };'];
+const OWNER_SHAPE = [
+  'export const sink = (consoleErrors: string[]): void => { consoleErrors.push("x"); };',
+  'export function sinkDeclared(consoleErrors: string[]): void { consoleErrors.push("x"); }',
+  'export const sinkExpressed = function (consoleErrors: string[]): void { consoleErrors.push("x"); };',
+];
 
 test("every read of the console accumulator outside its two owners goes through the shared drop, read across lines, through the context, or handed on", async () => {
   assert.deepEqual(await houseReports(CLEAN_READS, "e2e/suites/home.ts"), []);
@@ -169,7 +173,7 @@ test("every read of the console accumulator outside its two owners goes through 
     [],
     "an import or export specifier binds the name and reads nothing",
   );
-  assert.deepEqual(await houseReports(OWNER_SHAPE, "e2e/suites/home.ts"), at(READS, [1]));
+  assert.deepEqual(await houseReports(OWNER_SHAPE, "e2e/suites/home.ts"), at(READS, [1, 2, 3]));
   for (const owner of ["e2e/run.ts", "e2e/harness.ts"])
     assert.deepEqual(
       await houseReports(OWNER_SHAPE, owner),
