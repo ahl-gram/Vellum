@@ -16,11 +16,14 @@ the section it belongs to there (`handbook/specs/conventions.md`, Where a rule l
 ## Worktrees
 
 - **EnterWorktree is the normal way in.** It branches from `origin/main` rather than local HEAD, so
-  the tree is current without a pull. One thing needs fixing by hand: any `/` in the name becomes `+`,
+  the tree is current without a pull once `origin/main` is: fetch first
+  (`handbook/specs/orchestration.md`, Merging). One thing needs fixing by hand: any `/` in the name becomes `+`,
   in the branch AND the directory, and the branch takes a `worktree-` prefix on top. Rename the branch
   before the first commit, or the PR carries the harness's name instead of yours.
 - **`vellum-planner` and `vellum-implementer` get their trees through `isolation: worktree`**
-  in their frontmatter, so the harness builds and locks one at dispatch, a separate one for each. Inside such a tree, and inside any EnterWorktree tree,
+  in their frontmatter, so the harness builds and locks one at dispatch, a separate one for each, cut
+  from `origin/main` as the last fetch left it, since the harness does not fetch (measured 2026-12-02,
+  Issue #1419): fetch before the dispatch (`handbook/specs/orchestration.md`, Merging). Inside such a tree, and inside any EnterWorktree tree,
   the harness is a fence: it refuses a compound command whose `cd` goes to a shell variable, any `git`
   run in a directory other than that worktree, a `for` loop around `git`, some quoted `jq` or `sed`
   constructs it cannot parse, and a call that names git (a `.git` path or the bare word `gitdir`
