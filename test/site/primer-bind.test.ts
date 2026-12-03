@@ -8,6 +8,7 @@ import { chartOfLessons, type ChartRoom } from "../../src/layouts/chart-of-lesso
 import { chartOfLessonsSvg } from "../../src/layouts/chart-of-lessons-svg.ts";
 import { FakeStore } from "../../test-support/fake-store.ts";
 import { recordFocus } from "../../test-support/focus-record.ts";
+import { addressWindow } from "../../test-support/address-window.ts";
 
 const lesson = (id: string, steps: string): string => `<section class="lesson" id="${id}"><ol>${steps}</ol></section>`;
 const room = (id: string, steps: string, more = ""): string =>
@@ -34,8 +35,6 @@ function load(chart: string, hash: string, sealed: string) {
   const scrolled: string[] = [];
   const tops: unknown[][] = [];
   const pushed: string[] = [];
-  const replaced: string[] = [];
-  const timers: Array<() => void> = [];
   const listeners = new Map<string, Listener[]>();
   Element.prototype.scrollIntoView = function (this: Element) {
     scrolled.push(this.id);
@@ -43,24 +42,25 @@ function load(chart: string, hash: string, sealed: string) {
   const focused = recordFocus(document, Element);
   const store = new FakeStore(sealed === "" ? {} : { [PRIMER_STORE_KEY]: sealed });
   const g = globalThis as unknown as Record<string, unknown>;
-  const where = { hash, pathname: "/primer/", search: "" };
+  const { win: address, replaced, timers } = addressWindow("/primer/", hash);
   const win = {
+    ...address,
     matchMedia: () => ({ matches: false }),
     addEventListener: (type: string, run: Listener) => listeners.set(type, [...(listeners.get(type) ?? []), run]),
     scrollTo: (...at: unknown[]) => tops.push(at),
-    location: where,
-    setTimeout: (run: () => void) => timers.push(run),
     history: {
-      state: null,
+      ...address.history,
       scrollRestoration: "auto",
       pushState: (_state: unknown, _title: string, url: string) => pushed.push(url),
-      replaceState: (_state: unknown, _title: string, url: string) => {
-        replaced.push(url);
-        where.hash = url.includes("#") ? url.slice(url.indexOf("#")) : "";
-      },
     },
   };
-  Object.assign(g, { location: where, window: win, matchMedia: win.matchMedia, localStorage: store, Element });
+  Object.assign(g, {
+    location: address.location,
+    window: win,
+    matchMedia: win.matchMedia,
+    localStorage: store,
+    Element,
+  });
   let error: unknown = null;
   try {
     bindPrimer(document);

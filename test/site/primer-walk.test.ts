@@ -5,6 +5,7 @@ import type { ArrivalRoom } from "../../src/site/primer/arrival.ts";
 import { landing, stepAfter, stepBefore } from "../../src/site/primer/walk.ts";
 import { buildDone, buildRow } from "../../src/site/primer/walk-row.ts";
 import { holdAddress } from "../../src/site/primer/hold-address.ts";
+import { addressWindow } from "../../test-support/address-window.ts";
 
 const A: ArrivalRoom = { id: "A", steps: [{ id: "a1" }, { id: "a2", only: "touch" }, { id: "a3" }] };
 const B: ArrivalRoom = { id: "B", steps: [{ id: "b1" }, { id: "b2" }] };
@@ -86,24 +87,11 @@ test("PW7 the Done line carries the step's seal and the sentence it is given (Is
 });
 
 function held(hash: string) {
-  const replaced: string[] = [];
-  const timers: Array<() => void> = [];
+  const { win, replaced, timers } = addressWindow("/primer/", hash);
   const loaded: Array<() => void> = [];
-  const where = { pathname: "/primer/", search: "", hash };
-  const win = {
-    location: where,
-    history: {
-      state: null,
-      replaceState: (_data: unknown, _unused: string, url: string) => {
-        replaced.push(url);
-        where.hash = url.includes("#") ? url.slice(url.indexOf("#")) : "";
-      },
-    },
-    setTimeout: (run: () => void) => timers.push(run),
-  };
   const doc = { addEventListener: (_type: "DOMContentLoaded", run: () => void) => loaded.push(run) };
   holdAddress(win, doc);
-  return { replaced, timers, loaded, where };
+  return { replaced, timers, loaded, where: win.location };
 }
 
 test("PW8 an address is held out of the window's location from the landing until a task after DOMContentLoaded, past the browser's own read of it for its jump, and put back only where nothing has replaced it since (Issue #1392 C24)", () => {
