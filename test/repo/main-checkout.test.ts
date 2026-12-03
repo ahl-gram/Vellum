@@ -40,6 +40,16 @@ test("a checkout on another branch is left where it stands", () => {
   });
 });
 
+test("an untracked file in a checkout behind origin does not stop the fast-forward", () => {
+  withOrigin((main, push) => {
+    writeFileSync(join(main, "untracked.txt"), "mine\n");
+    const pushed = push({ "a.txt": "two\n" });
+    const result = catchUp(main);
+    assert.equal(result.kind, "moved");
+    assert.equal(git(["rev-parse", "HEAD"], main), pushed);
+  });
+});
+
 test("the fetch runs even when the checkout is left", () => {
   withOrigin((main, push) => {
     writeFileSync(join(main, "b.txt"), "local\n");

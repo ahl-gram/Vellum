@@ -95,6 +95,25 @@ test("a command with no gh pr merge segment does nothing", () => {
   });
 });
 
+test("a tool other than Bash carrying a gh pr merge command does nothing", () => {
+  withOrigin((main, push) => {
+    const before = git(["rev-parse", "HEAD"], main);
+    push({ "a.txt": "two\n" });
+    assert.equal(afterMerge({ ...MERGE, tool_name: "Write" }, main), null);
+    assert.equal(git(["rev-parse", "HEAD"], main), before);
+  });
+});
+
+test("a merge with no project folder does nothing", () => {
+  withOrigin((main, push) => {
+    const before = git(["rev-parse", "HEAD"], main);
+    push({ "a.txt": "two\n" });
+    assert.equal(afterMerge(MERGE, undefined), null);
+    assert.equal(afterMerge(MERGE, ""), null);
+    assert.equal(git(["rev-parse", "HEAD"], main), before);
+  });
+});
+
 test("a failure inside the hook is reported, not swallowed", () => {
   const made = mkdtempSync(join(tmpdir(), "after-merge-missing-"));
   try {
