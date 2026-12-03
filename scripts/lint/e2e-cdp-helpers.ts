@@ -1,8 +1,6 @@
 import type { Rule } from "eslint";
-import { relative, resolve, sep } from "node:path";
-import { wholeString } from "./source-shape.ts";
+import { repoPath, wholeString } from "./source-shape.ts";
 
-const ROOT = resolve(import.meta.dirname, "..", "..");
 export const CDP_HOMES: ReadonlyMap<string, string> = new Map([
   ["Input.dispatchKeyEvent", "e2e/support/input.ts"],
   ["Input.dispatchMouseEvent", "e2e/support/input.ts"],
@@ -26,7 +24,7 @@ const cdpThroughHelper: Rule.RuleModule = {
     },
   },
   create(context) {
-    const file = relative(ROOT, context.filename).split(sep).join("/");
+    const file = repoPath(context.filename);
     const refuse = (node: Rule.Node): void => {
       const spelling = wholeString(node);
       if (spelling === null) return;

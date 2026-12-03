@@ -1,6 +1,7 @@
 import type { Rule } from "eslint";
 import { dirname, resolve } from "node:path";
 import { CANCELLATION_PREFIXES } from "../../e2e/support/console.ts";
+import { isFn } from "./node-kinds.ts";
 import { VALUE_WRAPPERS, inTypePosition, isName, problem, repoPath, reportFound, wholeString } from "./source-shape.ts";
 
 type Node = Rule.Node;
@@ -61,7 +62,6 @@ const e2eCancellationRoster: Rule.RuleModule = {
 
 const ACCUMULATOR = "consoleErrors";
 const OWNERS = new Set(["e2e/run.ts", "e2e/harness.ts"]);
-const FUNCTIONS = new Set(["ArrowFunctionExpression", "FunctionDeclaration", "FunctionExpression"]);
 const BINDINGS = new Set(["ImportSpecifier", "ExportSpecifier"]);
 
 const readOf = (id: Node): Node | null => {
@@ -80,7 +80,7 @@ const readOf = (id: Node): Node | null => {
     (parent.type === "AssignmentPattern" && parent.left === id)
   )
     return null;
-  return FUNCTIONS.has(kind) && (parent as unknown as { params: readonly unknown[] }).params.includes(id) ? null : id;
+  return isFn(parent) && (parent as unknown as { params: readonly unknown[] }).params.includes(id) ? null : id;
 };
 
 const unwrapped = (node: Node): Node =>
