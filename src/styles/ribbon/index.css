@@ -102,6 +102,10 @@
   content: " lg";
   font-size: 0.8em;
 }
+.itinerary li .cr-num {
+  /* 2026-12-03, Issue #1203: three digits and " lg" set 39.38px at the row's size, 2.22px inside 2.6rem; the longest road over seeds 1 to 400, and over every map type at its default and at the largest land share on seeds 1 to 40, is 377.3 leagues, so no mark reaches four digits. */
+  flex-basis: 2.6rem;
+}
 .itinerary li.waypoint .cr-num {
   color: var(--ink-dark);
 }
