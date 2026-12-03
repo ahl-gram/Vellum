@@ -44,6 +44,26 @@ test("run with a linked worktree as the project folder, it moves the main checko
   });
 });
 
+test("a helper agent's gh pr merge does nothing", () => {
+  withOrigin((main, push) => {
+    const before = git(["rev-parse", "HEAD"], main);
+    push({ "a.txt": "two\n" });
+    assert.equal(afterMerge({ ...MERGE, agent_id: "agent-x" }, main), null);
+    assert.equal(git(["rev-parse", "HEAD"], main), before);
+  });
+});
+
+test("a command with no gh pr merge segment does nothing", () => {
+  withOrigin((main, push) => {
+    const before = git(["rev-parse", "HEAD"], main);
+    push({ "a.txt": "two\n" });
+    for (const command of ["gh pr view 5", 'echo "gh pr merge 5"']) {
+      assert.equal(afterMerge({ ...MERGE, tool_input: { command } }, main), null, command);
+    }
+    assert.equal(git(["rev-parse", "HEAD"], main), before);
+  });
+});
+
 test("a failure inside the hook is reported, not swallowed", () => {
   const made = mkdtempSync(join(tmpdir(), "after-merge-missing-"));
   try {
