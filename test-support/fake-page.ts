@@ -1,4 +1,5 @@
 import vm from "node:vm";
+import { rect } from "./rect-shim.ts";
 
 export type FakeNode = {
   readonly rect?: readonly [number, number, number, number];
@@ -21,7 +22,7 @@ export type FakePage = {
 const element = (selector: string, node: FakeNode, asked: Asked[], clicked: (selector: string) => void) => ({
   getBoundingClientRect: () => {
     const [x, y, width, height] = node.rect ?? [0, 0, 0, 0];
-    return { x, y, width, height, left: x, top: y, right: x + width, bottom: y + height };
+    return rect(x, y, width, height);
   },
   getAnimations: () => {
     asked.push({ selector, anims: node.anims ?? [] });
