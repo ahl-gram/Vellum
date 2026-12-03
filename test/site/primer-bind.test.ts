@@ -8,6 +8,7 @@ import { chartOfLessons, type ChartRoom } from "../../src/layouts/chart-of-lesso
 import { chartOfLessonsSvg } from "../../src/layouts/chart-of-lessons-svg.ts";
 import { FakeStore } from "../../test-support/fake-store.ts";
 import { recordFocus } from "../../test-support/focus-record.ts";
+import { addressWindow } from "../../test-support/address-window.ts";
 
 const lesson = (id: string, steps: string): string => `<section class="lesson" id="${id}"><ol>${steps}</ol></section>`;
 const room = (id: string, steps: string, more = ""): string =>
@@ -34,8 +35,6 @@ function load(chart: string, hash: string, sealed: string) {
   const scrolled: string[] = [];
   const tops: unknown[][] = [];
   const pushed: string[] = [];
-  const replaced: string[] = [];
-  const timers: Array<() => void> = [];
   const listeners = new Map<string, Listener[]>();
   Element.prototype.scrollIntoView = function (this: Element) {
     scrolled.push(this.id);
@@ -43,31 +42,33 @@ function load(chart: string, hash: string, sealed: string) {
   const focused = recordFocus(document, Element);
   const store = new FakeStore(sealed === "" ? {} : { [PRIMER_STORE_KEY]: sealed });
   const g = globalThis as unknown as Record<string, unknown>;
-  const where = { hash, pathname: "/primer/", search: "" };
+  const { win: address, replaced, timers } = addressWindow("/primer/", hash);
   const win = {
+    ...address,
     matchMedia: () => ({ matches: false }),
     addEventListener: (type: string, run: Listener) => listeners.set(type, [...(listeners.get(type) ?? []), run]),
     scrollTo: (...at: unknown[]) => tops.push(at),
-    location: where,
-    setTimeout: (run: () => void) => timers.push(run),
     history: {
-      state: null,
+      ...address.history,
       scrollRestoration: "auto",
       pushState: (_state: unknown, _title: string, url: string) => pushed.push(url),
-      replaceState: (_state: unknown, _title: string, url: string) => {
-        replaced.push(url);
-        where.hash = url.includes("#") ? url.slice(url.indexOf("#")) : "";
-      },
     },
   };
-  Object.assign(g, { location: where, window: win, matchMedia: win.matchMedia, localStorage: store, Element });
+  Object.assign(g, {
+    location: address.location,
+    window: win,
+    matchMedia: win.matchMedia,
+    localStorage: store,
+    Element,
+  });
+  const press = (el: Element | null): void => void el?.dispatchEvent(new Event("click", { bubbles: true }));
   let error: unknown = null;
   try {
     bindPrimer(document);
   } catch (e) {
     error = e;
   }
-  return { document, Event, scrolled, tops, pushed, replaced, timers, listeners, focused, store, win, error };
+  return { document, press, scrolled, tops, pushed, replaced, timers, listeners, focused, store, win, error };
 }
 
 const foldedOf = (document: Document) =>
@@ -76,10 +77,9 @@ const foldedOf = (document: Document) =>
     r.classList.contains("folded"),
   ]);
 
-function bound(hash: string, sealed: string, press?: string) {
-  const { document, Event, scrolled, tops, replaced, error } = load("", hash, sealed);
-  if (press !== undefined)
-    document.querySelector(`#index a.sec[href="#${press}"]`)?.dispatchEvent(new Event("click", { bubbles: true }));
+function bound(hash: string, sealed: string, sec?: string) {
+  const { document, press, scrolled, tops, replaced, error } = load("", hash, sealed);
+  if (sec !== undefined) press(document.querySelector(`#index a.sec[href="#${sec}"]`));
   const folded = foldedOf(document);
   const lessons = [...document.querySelectorAll("#index .index > li")].map((li) => [
     li.getAttribute("data-sec"),
@@ -105,14 +105,12 @@ const CHART_ROOMS: ChartRoom[] = [
 ];
 const CHART = chartOfLessonsSvg(chartOfLessons(CHART_ROOMS));
 
-function chartBound(sealed: string, press?: string) {
-  const { document, Event, error: bindError } = load(CHART, "", sealed);
+function chartBound(sealed: string, link?: string) {
+  const { document, press, error: bindError } = load(CHART, "", sealed);
   let error = bindError;
-  if (press !== undefined) {
+  if (link !== undefined) {
     try {
-      document
-        .querySelector(`.col-chart a[href="#${press}"] text.name`)
-        ?.dispatchEvent(new Event("click", { bubbles: true }));
+      press(document.querySelector(`.col-chart a[href="#${link}"] text.name`));
     } catch (e) {
       error = e;
     }
@@ -230,25 +228,22 @@ test("PB7 a press on a room's link on the chart opens that room as a link in the
 });
 
 test("PB8 the page walks: its first step alone and its lesson marked, the chart moved under the rooms, the opening in the walk's words; Skip shows the next step, a tablet step included, Back the one before, Back absent at the room's first step, and Skip at the room's last step its end (Issue #1392 D1, D2, D6, comment 7199849912)", () => {
-  const { document, Event, error } = load(`<nav class="col-head">${CHART}</nav>`, "", "");
+  const { document, press, error } = load(`<nav class="col-head">${CHART}</nav>`, "", "");
   assert.equal(error, null);
   const primer = document.querySelector(".primer")!;
   const nowIds = (): string[] => [...document.querySelectorAll(".now[id]")].map((e) => e.id);
-  const press = (selector: string): void => {
-    document.querySelector(selector)?.dispatchEvent(new Event("click", { bubbles: true }));
-  };
   assert.equal(primer.classList.contains("walking"), true);
   assert.deepEqual(nowIds(), ["a-one", "a1"]);
   assert.equal(document.querySelector(".walk .walk-back") === null, true, "no Back at the room's first step");
   assert.equal(document.querySelector(".closing")?.previousElementSibling?.matches("nav.col-head"), true);
   assert.equal(document.querySelector(".opening p:not(.lede)")?.textContent, WALK_OPENING);
-  press(".walk-skip");
+  press(document.querySelector(".walk-skip"));
   assert.notEqual(document.querySelector(".walk .walk-back"), null);
   assert.deepEqual(nowIds(), ["a-one", "a2"]);
-  press(".walk-back");
+  press(document.querySelector(".walk-back"));
   assert.deepEqual(nowIds(), ["a-one", "a1"]);
-  press(".walk-skip");
-  press(".walk-skip");
+  press(document.querySelector(".walk-skip"));
+  press(document.querySelector(".walk-skip"));
   assert.equal(primer.classList.contains("room-end"), true);
   assert.equal(document.querySelector("li.now"), null);
 });
@@ -261,21 +256,20 @@ test("PB9 a hash naming a sealed step lands past it with a Done line holding its
 });
 
 test("PB11 Back stands beside Skip on every step of a room but its first, a later lesson's first step included (Issue #1392 comment 7199849912)", () => {
-  const { document, Event } = load("", "#b", "");
+  const { document, press } = load("", "#b", "");
   const ids = (): string[] => [...document.querySelectorAll(".now[id]")].map((e) => e.id);
   assert.deepEqual(ids(), ["b-one", "b1"]);
   assert.equal(document.querySelector(".walk .walk-back") === null, true);
-  document.querySelector(".walk-skip")?.dispatchEvent(new Event("click", { bubbles: true }));
+  press(document.querySelector(".walk-skip"));
   assert.deepEqual(ids(), ["b-two", "b2"]);
   assert.notEqual(document.querySelector(".walk .walk-back"), null);
 });
 
 test("PB21 a room's end keeps Back a step beside its road onward, and a press on it shows the room's last step again with its Done line gone; a room with no road shows Back a step alone at its end; the walk's end, where the closing stands, shows none (Issue #1258 ruling 4)", () => {
-  const { document, Event } = load("", "#a1", "a1");
+  const { document, press } = load("", "#a1", "a1");
   const primer = document.querySelector(".primer")!;
   const at = (selector: string): Element | null => document.querySelector(selector);
   const now = (): string[] => [...document.querySelectorAll("li.now")].map((li) => li.id);
-  const press = (el: Element | null): void => void el?.dispatchEvent(new Event("click", { bubbles: true }));
   assert.equal(primer.classList.contains("room-end"), true);
   assert.equal(at(".walk-done") === null, false, "the end carries the Done line");
   const back = at("#a-steps > .next > button.walk-back");
@@ -303,10 +297,7 @@ test("PB21 a room's end keeps Back a step beside its road onward, and a press on
 });
 
 test("PB10 Skip and Back keep the keyboard on the walk: the press used takes the focus in the new row, Skip where Back has gone at the room's first step, the room's road at its end, Back a step at the end the last step's Back, and Back a step where a room's end has no road; and a press that held no focus hands none (Issue #1392, review of PR #1496; Issue #1258 ruling 4)", () => {
-  const { document, Event, focused } = load("", "", "");
-  const click = (el: Element | null): void => {
-    el?.dispatchEvent(new Event("click", { bubbles: true }));
-  };
+  const { document, press, focused } = load("", "", "");
   const hold = (selector: string): Element | null => {
     const el = document.querySelector(selector);
     (el as HTMLElement | null)?.focus();
@@ -315,31 +306,31 @@ test("PB10 Skip and Back keep the keyboard on the walk: the press used takes the
   const last = (): { el: Element; opts: unknown } | undefined => focused[focused.length - 1];
 
   const skip = hold(".walk-skip");
-  click(skip);
+  press(skip);
   assert.equal(last()?.el.matches(".walk .walk-skip"), true, "Skip hands the focus to the new row's Skip");
   assert.equal(last()?.el !== skip, true, "the new row's Skip, not the one pressed");
   assert.deepEqual(last()?.opts, { preventScroll: true });
 
-  click(hold(".walk-back"));
+  press(hold(".walk-back"));
   assert.equal(last()?.el.matches(".walk .walk-skip"), true, "Back at the room's first step hands the focus to Skip");
 
-  click(hold(".walk-skip"));
-  click(hold(".walk-skip"));
+  press(hold(".walk-skip"));
+  press(hold(".walk-skip"));
   assert.equal(document.querySelector(".walk") === null, true, "the room's last step leaves no row");
   assert.equal(
     last()?.el.matches("section.room:not(.folded) .room-body > .next a"),
     true,
     "the room's road takes the focus",
   );
-  click(hold(".next > .walk-back"));
+  press(hold(".next > .walk-back"));
   assert.equal(
     last()?.el.matches(".walk .walk-back"),
     true,
     "Back a step at the end hands the focus to the last step's Back",
   );
-  click(document.querySelector('.next a[href="#b"]'));
-  click(hold(".walk-skip"));
-  click(hold(".walk-skip"));
+  press(document.querySelector('.next a[href="#b"]'));
+  press(hold(".walk-skip"));
+  press(hold(".walk-skip"));
   assert.equal(
     last()?.el.matches("section.room:not(.folded) .room-body > .next.walk-tail > .walk-back"),
     true,
@@ -347,7 +338,7 @@ test("PB10 Skip and Back keep the keyboard on the walk: the press used takes the
   );
 
   const fresh = load("", "", "");
-  fresh.document.querySelector(".walk-skip")?.dispatchEvent(new fresh.Event("click", { bubbles: true }));
+  fresh.press(fresh.document.querySelector(".walk-skip"));
   assert.deepEqual(
     fresh.focused.map((f) => f.el.className),
     [],
