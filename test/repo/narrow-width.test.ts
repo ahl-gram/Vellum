@@ -62,6 +62,7 @@ const TS_PLANT: Plant = [
   ['export const b = (): boolean => window.matchMedia("(min-width: 1024px)").matches;', REFUSE],
   ['export const c = (): boolean => globalThis.matchMedia("(width < 1024px)").matches;', REFUSE],
   ["export const d = (): boolean => matchMedia(`(max-width: 900px)`).matches;", REFUSE],
+  ["export const da = (): boolean => matchMedia(`(prefers-reduced-motion: reduce)`).matches;", PASS],
   [
     'const NARROW_QUERY = "(max-width: 900px)"; export const e = (): boolean => matchMedia(NARROW_QUERY).matches;',
     REFUSE,
