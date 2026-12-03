@@ -31,6 +31,42 @@ export const withRepo = (body: (main: string, linked: string) => void): void => 
   }
 };
 
+export const withOrigin = (
+  body: (main: string, push: (files: Readonly<Record<string, string>>) => string) => void,
+): void => {
+  const made = mkdtempSync(join(tmpdir(), "main-checkout-"));
+  const dir = realpathSync(made); // as withRepo: git reports realpaths
+
+  try {
+    const main = join(dir, "main");
+    const origin = join(dir, "origin.git");
+    const pusher = join(dir, "pusher");
+    git(["init", "-q", "-b", "main", "main"], dir);
+    git(["config", "user.email", "t@t"], main);
+    git(["config", "user.name", "t"], main);
+    writeFileSync(join(main, "a.txt"), "one\n");
+    writeFileSync(join(main, "b.txt"), "one\n");
+    git(["add", "-A"], main);
+    git(["commit", "-qm", "c1"], main);
+    git(["init", "-q", "--bare", "-b", "main", "origin.git"], dir);
+    git(["remote", "add", "origin", origin], main);
+    git(["push", "-q", "-u", "origin", "main"], main);
+    git(["clone", "-q", origin, "pusher"], dir);
+    git(["config", "user.email", "t@t"], pusher);
+    git(["config", "user.name", "t"], pusher);
+    const push = (files: Readonly<Record<string, string>>): string => {
+      for (const [name, text] of Object.entries(files)) writeFileSync(join(pusher, name), text);
+      git(["add", "-A"], pusher);
+      git(["commit", "-qm", Object.keys(files).join(" ")], pusher);
+      git(["push", "-q", "origin", "main"], pusher);
+      return git(["rev-parse", "HEAD"], pusher);
+    };
+    body(main, push);
+  } finally {
+    rmSync(made, { recursive: true, force: true });
+  }
+};
+
 export const cli = (args: string[], cwd: string): { status: number; out: string; err: string } => {
   const r: { status: number | null; stdout: string | undefined; stderr: string | undefined } = spawnSync(
     process.execPath,

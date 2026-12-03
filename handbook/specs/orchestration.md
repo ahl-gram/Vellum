@@ -362,6 +362,28 @@ home's line wins for the lane and this file's for the orchestrator.
   commits; and grep it for an em-dash before
   merging, since the hook reads no merge body. Write the file in one call and merge in the next (the
   Never list's last line).
+- **The main checkout is brought current after each merge.** The session's own reads, its `npm run`
+  scripts and the footgun hook run from that checkout, and every new tree is cut from `origin/main`
+  as the last fetch left it. After a `gh pr merge` that a main Claude Code session ran and that
+  exited 0, the `PostToolUse` hook in `.claude/settings.json` does it (`afterMerge` in
+  `scripts/agent-infra/after-merge.ts`) and prints one line saying how far it moved the
+  checkout or why it left it where it stands: tell Alex that line. Merge only once no agent the
+  session dispatched to work in the main checkout's own files is still running, since the hook
+  moves them at once. Where no such line came (a merge Alex reports, one made another way, any
+  merge a Codex session makes, which has no such hook, or a session the hook has not reached), and
+  at the start of a session standing in the main checkout,
+  run the same steps by hand, each alone with its exit code read, never through a pipe:
+  `git -C <main checkout> fetch origin`; `git -C <main checkout> branch --show-current`, which must
+  print `main`; `git -C <main checkout> status --porcelain --untracked-files=no`, which must print
+  nothing; then `git -C <main checkout> merge --ff-only origin/main`. Before dispatching a lane or
+  building a tree from `origin/main`, run the fetch alone. Where a check fails or the merge refuses,
+  leave the checkout as it stands and tell Alex which, and how far behind it stays
+  (`git -C <main checkout> rev-list --count HEAD..origin/main`): a fast-forward carries a changed
+  tracked file forward under the new code without a word, while git itself refuses to overwrite an
+  untracked one. Where the merge moved it, tell Alex its `Updating <old>..<new>` line. Where the
+  lockfile changed, by the hook's line or by
+  `git -C <main checkout> diff --quiet <old> <new> -- package-lock.json` exiting 1, the main checkout
+  owes the `npm ci` the dependency bullet below gives.
 - **Merge in the stated order** where two lanes edit the same lines (Gate 5 item 9). Two pull
   requests that both append rows to one `handbook/errata/` file conflict on the second merge, every
   time: brief the second lane up front to `git merge origin/main` once the first lands, keep both
@@ -374,8 +396,8 @@ home's line wins for the lane and this file's for the orchestrator.
   lanes' `package.json` files name: npm brings each package's pinned family along, and listing that
   family beside it can make npm refuse the whole call against what is installed. A second
   `--no-save` install removes the package the first one added. Run it, and the one `npm ci` in the
-  main checkout after the merge, only while no lane or sandbox is running a suite, since every one of
-  them links that install.
+  main checkout once the fast-forward above has brought the merge in, only while no lane or sandbox
+  is running a suite, since every one of them links that install.
 - **A lane's next pull request for the same issue starts on a fresh branch from `origin/main`**,
   never by merging main into a branch whose pull request squash-merged.
 

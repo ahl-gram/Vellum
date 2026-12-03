@@ -183,7 +183,7 @@ tree was made, and the gitignored `out/` never prints there. So an agent that wo
 harness tree but whose only deliverable is files under `out/`, such as `vellum-designer` running a
 design round, or a measurement, is dispatched WITHOUT isolation, by a session standing in the main
 checkout:
-- The dispatcher builds its tree with `git -C <main checkout> worktree add --detach <main checkout>/.claude/worktrees/<name> origin/main` and links `node_modules` into it by path, with no `cd`, as `scripts/agent-infra/agent-sandbox.ts` does.
+- The dispatcher runs `git -C <main checkout> fetch origin`, then builds its tree with `git -C <main checkout> worktree add --detach <main checkout>/.claude/worktrees/<name> origin/main` and links `node_modules` into it by path, with no `cd`, as `scripts/agent-infra/agent-sandbox.ts` does.
 - The agent writes straight to the main checkout's `out/<issue>/`, names the sha it ran at, and gives the folder its page by running `node scripts/agent-infra/delivery/main.ts` from its own tree with the folder's absolute path.
 - The dispatcher removes the tree once the stills have been ruled, or the report it was built for is in.
 
@@ -437,7 +437,9 @@ cold skeptic as usual, then treat its report as documentation rather than a fix 
 finding in a comment with its disposition, which is one of already recorded on a sub, parked on a
 ratified future sub, or new and worth its own issue.
 
-**16. Leave the PR open. Alex reviews and merges.** Never merge for him unless he asks you to.
+**16. Leave the PR open. Alex reviews and merges.** Never merge for him unless he asks you to. After
+a merge, the main checkout is brought current, by the hook or by hand
+(`handbook/specs/orchestration.md`, Merging).
 
 **17. Hand off.** The roadmap Project first, since the global `session-handoff` skill does not know
 it exists: newly filed issues added and phased, shipped issues closed. Then the session ritual.

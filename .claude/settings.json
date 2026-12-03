@@ -11,6 +11,19 @@
           }
         ]
       }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "if": "Bash(gh pr merge *)",
+            "command": "F=\"${CLAUDE_PROJECT_DIR}/scripts/agent-infra/after-merge.ts\"; if [ -f \"$F\" ]; then exec node \"$F\"; fi; exit 0",
+            "timeout": 90
+          }
+        ]
+      }
     ]
   },
   "subagentPromptCacheTtl": "1h"

@@ -41,7 +41,7 @@ The rules below refine the workspace rules in `~/CodeProjects/CLAUDE.md` for thi
 
 **This file is TRACKED in the repo.** `RESUME-HERE.md`, `session-notes/` and
 `.claude/settings.local.json` stay gitignored: per-session state and personal settings, not
-instructions. `.claude/agents/`, `.claude/rules/`, `.claude/skills/` and `.claude/settings.json` (the footgun hook and the subagent cache lifetime) are
+instructions. `.claude/agents/`, `.claude/rules/`, `.claude/skills/` and `.claude/settings.json` (the footgun hook, the after-merge hook and the subagent cache lifetime) are
 tracked, and so are Codex's `.codex/` (its agents and its hook) and `.agents/` (its links to the skills, and the model policy). Because it is tracked, **editing it costs a branch and a PR** (main requires its CI checks
 and enforces them for admins); budget for that before adding a rule mid-session.
 
@@ -310,6 +310,10 @@ makes one as `handbook/specs/development-workflow.md` step 7 says.
 - **A dispatched review agent may not move or restore the tree it was dispatched from**, normally your
   live worktree. Commit before you dispatch one: `git restore` and `git checkout -- <path>` discard
   without leaving a reflog entry, so there is nothing to recover from afterwards.
+- **The main checkout falls behind `origin/main`**, since every pull request is built and merged
+  from a worktree. A session standing in it brings it current at its start, before it reads code
+  there, as `handbook/specs/orchestration.md` (Merging) says, which also names the other moments
+  that owe it and the commands.
 - **Never remove the worktree the session is standing in.** Name it for Alex and leave it; the shell
   recovers to the parent when a worktree vanishes underneath it, but the cwd is lost mid-task.
 - **Other sessions hold their own worktrees here.** Leave them alone, and never `git stash` bare: the
