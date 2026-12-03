@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { catchUp, sentence } from "../../scripts/agent-infra/main-checkout.ts";
+import { catchUp, liveGit, sentence } from "../../scripts/agent-infra/main-checkout.ts";
 import { git, withOrigin } from "../../test-support/sandbox-repo.ts";
 
 test("a clean main checkout behind origin moves to origin's head and counts the commits", () => {
@@ -24,6 +24,33 @@ test("a checkout with a changed tracked file is left where it stands and names t
     const result = catchUp(main);
     assert.equal(result.kind, "left");
     assert.match(result.why, /b\.txt/);
+    assert.equal(git(["rev-parse", "HEAD"], main), before);
+  });
+});
+
+test("a checkout with a staged change is left where it stands and names the file", () => {
+  withOrigin((main, push) => {
+    writeFileSync(join(main, "b.txt"), "staged\n");
+    git(["add", "b.txt"], main);
+    const before = git(["rev-parse", "HEAD"], main);
+    push({ "a.txt": "two\n" });
+    const result = catchUp(main);
+    assert.equal(result.kind, "left");
+    assert.match(result.why, /b\.txt/);
+    assert.equal(git(["rev-parse", "HEAD"], main), before);
+  });
+});
+
+test("a status check that fails leaves the checkout where it stands", () => {
+  withOrigin((main, push) => {
+    writeFileSync(join(main, "b.txt"), "local\n");
+    const before = git(["rev-parse", "HEAD"], main);
+    push({ "a.txt": "two\n" });
+    const result = catchUp(main, (args, cwd) =>
+      args[0] === "status" ? { status: -1, out: "", err: "" } : liveGit(args, cwd),
+    );
+    assert.equal(result.kind, "left");
+    assert.match(result.why, /^the status check failed:/);
     assert.equal(git(["rev-parse", "HEAD"], main), before);
   });
 });

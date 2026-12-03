@@ -53,7 +53,9 @@ export const catchUp = (root: string, run: GitRun = liveGit): CatchUp => {
     return left(behind, branch === "" ? "it is on a detached HEAD, not main" : `it is on ${branch}, not main`);
   }
 
-  const status = run(["status", "--porcelain", "--untracked-files=no"], root).out;
+  const dirty = run(["status", "--porcelain", "--untracked-files=no"], root);
+  if (dirty.status !== 0) return left(behind, `the status check failed: ${firstLine(dirty.err)}`);
+  const status = dirty.out;
   if (status !== "") {
     const paths = status.split("\n").map((line) => line.slice(3));
     return left(behind, `tracked changes in ${paths.join(", ")}`);

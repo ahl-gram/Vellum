@@ -41,7 +41,7 @@ The rules below refine the workspace rules in `~/CodeProjects/CLAUDE.md` for thi
 
 **This file is TRACKED in the repo.** `RESUME-HERE.md`, `session-notes/` and
 `.claude/settings.local.json` stay gitignored: per-session state and personal settings, not
-instructions. `.claude/agents/`, `.claude/rules/`, `.claude/skills/` and `.claude/settings.json` (the footgun hook and the subagent cache lifetime) are
+instructions. `.claude/agents/`, `.claude/rules/`, `.claude/skills/` and `.claude/settings.json` (the footgun hook, the after-merge hook and the subagent cache lifetime) are
 tracked, and so are Codex's `.codex/` (its agents and its hook) and `.agents/` (its links to the skills, and the model policy). Because it is tracked, **editing it costs a branch and a PR** (main requires its CI checks
 and enforces them for admins); budget for that before adding a rule mid-session.
 
