@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { writeFileSync } from "node:fs";
+import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { catchUp, sentence } from "../../scripts/agent-infra/main-checkout.ts";
 import { git, withOrigin } from "../../test-support/sandbox-repo.ts";
@@ -81,6 +82,20 @@ test("a fast-forward git refuses is left, with git's reason", () => {
     if (result.kind === "left") assert.match(result.why, /^the fast-forward refused:/);
     assert.equal(git(["rev-parse", "HEAD"], main), before);
   });
+});
+
+test("a folder that is not a checkout is left with an empty sha", () => {
+  const made = mkdtempSync(join(tmpdir(), "main-checkout-missing-"));
+  try {
+    const result = catchUp(join(made, "missing"));
+    assert.equal(result.kind, "left");
+    if (result.kind === "left") {
+      assert.equal(result.at, "");
+      assert.equal(result.why, "it is not a git checkout");
+    }
+  } finally {
+    rmSync(made, { recursive: true, force: true });
+  }
 });
 
 test("each result reads as one line", () => {
