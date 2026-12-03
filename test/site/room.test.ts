@@ -14,6 +14,7 @@ import { bindRoom } from "../../src/site/shared/room.ts";
 import { CHROME_GAP } from "../../src/site/shared/stage-fit.ts";
 import { El } from "../../test-support/element-shim.ts";
 import { press } from "../../test-support/press-button.ts";
+import { RectShim } from "../../test-support/rect-shim.ts";
 
 test("the Glass's computed seat beside an open slip is the sheet's own arithmetic (atelier.css: --slip-w + --slip-right + 1.4rem)", () => {
   const css = readFileSync(resolve(import.meta.dirname, "..", "..", "src/styles/shared/atelier.css"), "utf8");
@@ -191,24 +192,7 @@ function installDesk(
   g.ResizeObserver = class {
     observe() {}
   };
-  g.DOMRect = class {
-    readonly x: number;
-    readonly y: number;
-    readonly width: number;
-    readonly height: number;
-    readonly left: number;
-    readonly top: number;
-    readonly right: number;
-    readonly bottom: number;
-    constructor(x: number, y: number, width: number, height: number) {
-      this.x = this.left = x;
-      this.y = this.top = y;
-      this.width = width;
-      this.height = height;
-      this.right = x + width;
-      this.bottom = y + height;
-    }
-  };
+  g.DOMRect = RectShim;
   g.getComputedStyle = (el?: El) => ({
     getPropertyValue: (p: string) => (p === "--desk-frame-h" ? `${FRAME_H}px` : ""),
     fontSize: "16px",

@@ -9,7 +9,8 @@ import { stepAddress, type HandStep } from "../../src/site/shared/primer/hand-st
 import { LADDERS } from "../../src/site/shared/primer/ladders.ts";
 import { PRIMER_STORE_KEY } from "../../src/site/shared/primer/seals.ts";
 import type { HandEnv } from "../../src/site/shared/primer-hand.ts";
-import { booted, placeAt, rect } from "../../test-support/hand-boot.ts";
+import { booted, placeAt } from "../../test-support/hand-boot.ts";
+import { rect } from "../../test-support/rect-shim.ts";
 import { HAND_ROOMS, SLIDER_STEPS, STEPS, stepOf } from "../../test-support/hand-steps.ts";
 
 const noteOf = (
