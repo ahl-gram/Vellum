@@ -11,7 +11,7 @@ test("a clean main checkout behind origin moves to origin's head and counts the 
     const pushed = push({ "a.txt": "two\n" });
     const result = catchUp(main);
     assert.equal(result.kind, "moved");
-    if (result.kind === "moved") assert.equal(result.count, 1);
+    assert.equal(result.count, 1);
     assert.equal(git(["rev-parse", "HEAD"], main), pushed);
   });
 });
@@ -23,7 +23,7 @@ test("a checkout with a changed tracked file is left where it stands and names t
     push({ "a.txt": "two\n" });
     const result = catchUp(main);
     assert.equal(result.kind, "left");
-    if (result.kind === "left") assert.match(result.why, /b\.txt/);
+    assert.match(result.why, /b\.txt/);
     assert.equal(git(["rev-parse", "HEAD"], main), before);
   });
 });
@@ -35,7 +35,7 @@ test("a checkout on another branch is left where it stands", () => {
     push({ "a.txt": "two\n" });
     const result = catchUp(main);
     assert.equal(result.kind, "left");
-    if (result.kind === "left") assert.match(result.why, /topic/);
+    assert.match(result.why, /topic/);
     assert.equal(git(["rev-parse", "HEAD"], main), before);
   });
 });
@@ -53,7 +53,7 @@ test("a checkout already at origin's head reads as current", () => {
   withOrigin((main) => {
     const result = catchUp(main);
     assert.equal(result.kind, "current");
-    if (result.kind === "current") assert.equal(result.at, git(["rev-parse", "HEAD"], main));
+    assert.equal(result.at, git(["rev-parse", "HEAD"], main));
   });
 });
 
@@ -65,8 +65,8 @@ test("a merge that brings a changed package-lock.json says so, and one that does
     const second = catchUp(main);
     assert.equal(first.kind, "moved");
     assert.equal(second.kind, "moved");
-    if (first.kind === "moved") assert.equal(first.lockfile, true);
-    if (second.kind === "moved") assert.equal(second.lockfile, false);
+    assert.equal(first.lockfile, true);
+    assert.equal(second.lockfile, false);
   });
 });
 
@@ -79,7 +79,7 @@ test("a fast-forward git refuses is left, with git's reason", () => {
     push({ "a.txt": "two\n" });
     const result = catchUp(main);
     assert.equal(result.kind, "left");
-    if (result.kind === "left") assert.match(result.why, /^the fast-forward refused:/);
+    assert.match(result.why, /^the fast-forward refused:/);
     assert.equal(git(["rev-parse", "HEAD"], main), before);
   });
 });
@@ -89,10 +89,8 @@ test("a folder that is not a checkout is left with an empty sha", () => {
   try {
     const result = catchUp(join(made, "missing"));
     assert.equal(result.kind, "left");
-    if (result.kind === "left") {
-      assert.equal(result.at, "");
-      assert.equal(result.why, "it is not a git checkout");
-    }
+    assert.equal(result.at, "");
+    assert.equal(result.why, "it is not a git checkout");
   } finally {
     rmSync(made, { recursive: true, force: true });
   }

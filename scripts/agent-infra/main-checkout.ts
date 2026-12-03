@@ -20,12 +20,16 @@ export type CatchUp =
   | { readonly kind: "left"; readonly at: string; readonly behind: number | null; readonly why: string };
 
 export const liveGit: GitRun = (args, cwd) => {
-  const r = spawnSync("git", [...args], {
-    cwd,
-    encoding: "utf8",
-    timeout: GIT_TIMEOUT_MS,
-    env: { ...process.env, GIT_TERMINAL_PROMPT: "0" },
-  });
+  const r: { status: number | null; stdout: string | undefined; stderr: string | undefined } = spawnSync(
+    "git",
+    [...args],
+    {
+      cwd,
+      encoding: "utf8",
+      timeout: GIT_TIMEOUT_MS,
+      env: { ...process.env, GIT_TERMINAL_PROMPT: "0" },
+    },
+  );
   return { status: r.status ?? -1, out: (r.stdout ?? "").trimEnd(), err: (r.stderr ?? "").trimEnd() };
 };
 
