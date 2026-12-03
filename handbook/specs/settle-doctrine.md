@@ -460,8 +460,10 @@ section points there rather than restating it.
 - **Two builds are compared by the sweep, row by row, against two runs of the unchanged build.**
   `node scripts/design/oracle.ts <dist> <out> [label]` shoots every page of a built site at 1280x800
   and at 1024x768, the narrowest the site is laid out for: a page that runs a live chart app as its head box, the Specimen Book
-  as one screen, every other page whole down to 16000px, with motion reduced unless `--motion` is
-  passed; below that cap only the page height the probe records is compared. Shoot the
+  as one screen, every other page whole down to 16000px, and home and the atlas once more as one
+  screen at each width under names of their own (`planSweep` in `scripts/design/oracle.ts`), with
+  motion reduced unless `--motion` is passed; below that cap only the page height the probe
+  records is compared. Shoot the
   unchanged build twice and the branch once, then run
   `node scripts/design/compare.ts <control-a> <control-b> <branch>`. A row
   whose two control shots differ is UNTRUSTED and is not compared, because a page can disagree with
@@ -477,8 +479,9 @@ section points there rather than restating it.
   is for a scrolling page alone, for these reasons: it drops a chart room's bottom-left fixed
   furniture; it lays the page out at its document height, not at the viewport a visitor sees; and
   it CHANGES the page it photographs, so it is taken once per page and a page is never polled that
-  way; and on home and the atlas at 1280 it varies between runs where a viewport capture of the
-  same page does not, so their rows are often untrusted (measured 2026-10-02, cause unverified);
+  way; and on home, at both widths, it varies between runs where a viewport capture of the same
+  page does not, so home's whole-page rows are often untrusted and its one-screen rows are the
+  ones the compare can trust (measured 2026-12-02, cause unverified);
   and on a freshly loaded page whose items use `content-visibility: auto` it paints the first few
   items and then empty ground (measured 2026-10-08: a 1280 by 6691 image of a page 5935 px tall,
   three of eight figures drawn), so such a page is stitched from viewport shots instead.

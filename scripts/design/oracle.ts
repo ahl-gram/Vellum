@@ -3,7 +3,7 @@ import { dirname, join, resolve, sep } from "node:path";
 import { BUNDLE_ENTRIES } from "../build/build-app-bundles.ts";
 import { shootAll, type Shot, type ShotResult } from "./shoot.ts";
 
-/** The screenshot sweep (the Issue #465 closing review's oracle, ported by Issue #706): every built page at a desktop window and at 1024, the narrowest the site is laid out for, for comparing two builds through `scripts/design/compare.ts`; the method is `handbook/specs/settle-doctrine.md`'s. */
+/** The screenshot sweep (the Issue #465 closing review's oracle, ported by Issue #706): every built page at a desktop window and at 1024, the narrowest the site is laid out for, and home and the atlas once more as one screen at each width (Issue #733), for comparing two builds through `scripts/design/compare.ts`; the method is `handbook/specs/settle-doctrine.md`'s. */
 
 export type Mode = "full" | "head" | "view";
 
@@ -38,10 +38,37 @@ const KEPT_MODES: Readonly<Record<string, Mode>> = { "/": "full", "/gallery/": "
 
 export const modeOf = (route: string): Mode => KEPT_MODES[route] ?? (APP_ROUTES.has(route) ? "head" : "full");
 
+const slugOf = (route: string): string => (route === "/" ? "home" : route.replace(/\//g, ""));
+
 const shotName = (route: string, width: number, mode: Mode): string =>
-  `${route === "/" ? "home" : route.replace(/\//g, "")}-${width}${mode === "head" ? "-head" : ""}.png`;
+  `${slugOf(route)}-${width}${mode === "head" ? "-head" : ""}.png`;
+
+const ONE_SCREEN_ROUTES: ReadonlySet<string> = new Set(["/", "/atlas/"]);
+
+const oneScreenName = (route: string, width: number): string => `${slugOf(route)}-${width}-view.png`;
 
 type PlannedShot = Shot & { readonly route: string; readonly mode: Mode; readonly name: string };
+type Viewport = (typeof VIEWPORTS)[number];
+
+const plannedShot = (route: string, mode: Mode, name: string, viewport: Viewport, out: string): PlannedShot => {
+  const { width, height, mobile } = viewport;
+  return {
+    route,
+    mode,
+    name,
+    url: route,
+    width,
+    height,
+    mobile,
+    out: join(out, name),
+    waitMs: mode === "head" ? HEAD_WAIT_MS : PAGE_WAIT_MS,
+    script: PIN,
+    scriptWaitMs: PIN_WAIT_MS,
+    probe: PROBE,
+    full: mode === "full",
+    ...(mode === "head" ? { clip: { x: 0, y: 0, width, height: BAND } } : {}),
+  };
+};
 
 export function planSweep(routes: readonly string[], out: string): PlannedShot[] {
   const ordered = MODE_ORDER.flatMap((m) => routes.filter((r) => modeOf(r) === m));
@@ -53,28 +80,18 @@ export function planSweep(routes: readonly string[], out: string): PlannedShot[]
       throw new Error(`${other} and ${route} would both be shot as ${name}, so one page would go unphotographed`);
     named.set(name, route);
   }
-  return VIEWPORTS.flatMap(({ width, height, mobile }) =>
+  const pages = VIEWPORTS.flatMap((viewport) =>
     ordered.map((route) => {
       const mode = modeOf(route);
-      const name = shotName(route, width, mode);
-      return {
-        route,
-        mode,
-        name,
-        url: route,
-        width,
-        height,
-        mobile,
-        out: join(out, name),
-        waitMs: mode === "head" ? HEAD_WAIT_MS : PAGE_WAIT_MS,
-        script: PIN,
-        scriptWaitMs: PIN_WAIT_MS,
-        probe: PROBE,
-        full: mode === "full",
-        ...(mode === "head" ? { clip: { x: 0, y: 0, width, height: BAND } } : {}),
-      };
+      return plannedShot(route, mode, shotName(route, viewport.width, mode), viewport, out);
     }),
   );
+  const oneScreen = VIEWPORTS.flatMap((viewport) =>
+    ordered
+      .filter((route) => ONE_SCREEN_ROUTES.has(route))
+      .map((route) => plannedShot(route, "view", oneScreenName(route, viewport.width), viewport, out)),
+  );
+  return [...pages, ...oneScreen];
 }
 
 type ManifestRow = { readonly name: string; readonly route: string; readonly w: number; readonly mode: Mode } & Omit<
