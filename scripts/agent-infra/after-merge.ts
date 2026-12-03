@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import { resolveRoot } from "./agent-sandbox.ts";
+import { commandSegments } from "./hooks/shell-text.ts";
 import { catchUp, type GitRun, liveGit, sentence } from "./main-checkout.ts";
 
 export type MergePayload = {
@@ -15,14 +16,17 @@ export type AfterMergeOutput = {
 
 export const GH_PR_MERGE = /^gh pr merge\b/;
 
-export const isMainSessionMerge = (_payload: MergePayload): boolean => true;
+export const isMainSessionMerge = (payload: MergePayload): boolean =>
+  payload.tool_name === "Bash" &&
+  payload.agent_id === undefined &&
+  commandSegments(payload.tool_input?.command ?? "").some((segment) => GH_PR_MERGE.test(segment));
 
 export const afterMerge = (
-  _payload: MergePayload,
+  payload: MergePayload,
   projectDir: string | undefined,
   run: GitRun = liveGit,
 ): AfterMergeOutput | null => {
-  if (projectDir === undefined || projectDir === "") return null;
+  if (!isMainSessionMerge(payload) || projectDir === undefined || projectDir === "") return null;
   let line: string;
   try {
     line = sentence(catchUp(resolveRoot(projectDir), run));
