@@ -58,22 +58,8 @@ test("a quarry near (not exactly at) the chart's center reads central, not west/
     realms: { labels: new Int16Array(w * h), seats: [] },
     names: { rivers: new Map(), lakes: [], realms: [] },
   } as unknown as World;
-  const at = (x: number, y: number): Quarry => ({
-    idx: 0,
-    settlement: {
-      x,
-      y,
-      kind: "village",
-      harbor: false,
-      onRiver: false,
-      score: 0,
-      name: "Midmark",
-      founded: 500,
-      ruined: false,
-    },
-  });
   const subjects = (x: number, y: number) => {
-    const compass = buildClueFacts(world, at(x, y)).compass;
+    const compass = buildClueFacts(world, villageAt(x, y)).compass;
     return {
       ew: compass.find((c) => c.clue.kind === "ew")!.clue.subject,
       ns: compass.find((c) => c.clue.kind === "ns")!.clue.subject,
