@@ -34,8 +34,9 @@ import sheetMotion, {
   TIPPING_LINKS,
   TIPS_AWAITING_A_RULING,
 } from "./scripts/lint/sheet-motion.ts";
+import sheetInk, { FADED_SIGNS } from "./scripts/lint/sheet-ink.ts";
 
-const vellum = { meta: cssCommentForm.meta, rules: { ...cssCommentForm.rules, ...tsCommentForm.rules, ...sourceShape.rules, ...sourceShapeConsole.rules, ...errorCast.rules, ...emDashString.rules, ...narrowWidth.rules, ...e2eCdpHelpers.rules, ...importBounds.rules, ...siteShape.rules, ...paramExcuse.rules, ...commentCitation.rules, ...splitArguments.rules, ...e2eSteps.rules, ...e2eSleep.rules, ...e2eRenderJobs.rules, ...sheetTokens.rules, ...sheetOwners.rules, ...sheetMotion.rules, ...sharedBindings.rules, ...packageImports.rules, ...skippableChecks.rules, ...wordForWord.rules, ...entryGuard.rules } };
+const vellum = { meta: cssCommentForm.meta, rules: { ...cssCommentForm.rules, ...tsCommentForm.rules, ...sourceShape.rules, ...sourceShapeConsole.rules, ...errorCast.rules, ...emDashString.rules, ...narrowWidth.rules, ...e2eCdpHelpers.rules, ...importBounds.rules, ...siteShape.rules, ...paramExcuse.rules, ...commentCitation.rules, ...splitArguments.rules, ...e2eSteps.rules, ...e2eSleep.rules, ...e2eRenderJobs.rules, ...sheetTokens.rules, ...sheetOwners.rules, ...sheetMotion.rules, ...sheetInk.rules, ...sharedBindings.rules, ...packageImports.rules, ...skippableChecks.rules, ...wordForWord.rules, ...entryGuard.rules } };
 const TS_ROOTS = ["e2e/**/*.ts", "scripts/**/*.ts", "src/**/*.ts", "test/**/*.ts", "test-support/**/*.ts"];
 const PAGE_ELEMENT_PARAMETERS = ["drawerEls", "ghostEl", "innerEl", "legendEl", "logEls", "mapEl", "noteEl", "pillEl", "roomEls", "sheetEl", "slipEl", "statusEl", "targetEl", "viewportEl"];
 const site = (...paths: string[]): string[][] => paths.map((path) => ["src/**/*.ts", path]);
@@ -118,6 +119,7 @@ export default defineConfig(
       "vellum/css-token-by-name": "error",
       "vellum/css-shadow-by-token": "error",
       "vellum/css-var-declared": "error",
+      "vellum/css-no-faded-word": ["error", { signs: FADED_SIGNS }],
       "vellum/css-house-owns-intro": "error",
       "vellum/css-house-owns-controls": "error",
       "vellum/css-kit-not-redressed": "error",

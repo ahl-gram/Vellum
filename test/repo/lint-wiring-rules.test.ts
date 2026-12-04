@@ -11,6 +11,7 @@ import {
   TIPPING_LINKS,
   TIPS_AWAITING_A_RULING,
 } from "../../scripts/lint/sheet-motion.ts";
+import { FADED_SIGNS } from "../../scripts/lint/sheet-ink.ts";
 import { LINT_SCOPE, REFUSED, blocks, shortName, type Resolved } from "../../test-support/lint-wiring-scope.ts";
 
 const ROOT = resolve(import.meta.dirname, "..", "..");
@@ -71,6 +72,7 @@ const SHEET_RULES: Readonly<Record<string, unknown>> = {
   "vellum/css-token-by-name": [2],
   "vellum/css-shadow-by-token": [2],
   "vellum/css-var-declared": [2],
+  "vellum/css-no-faded-word": [2, { signs: FADED_SIGNS }],
   "vellum/css-house-owns-intro": [2],
   "vellum/css-house-owns-controls": [2],
   "vellum/css-kit-not-redressed": [2],
