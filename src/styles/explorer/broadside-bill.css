@@ -90,20 +90,20 @@
   right: 0.2rem;
 }
 
-#broadside .panel + .panel > .panel-head,
-#broadside .panel + .panel > .panel-gloss {
+#broadside .panel > .panel-head,
+#broadside .panel > .panel-gloss {
   display: flex;
   align-items: center;
   gap: 0.5rem;
 }
-#broadside .panel + .panel > .panel-head::before {
+#broadside .panel > .panel-head::before {
   content: "";
   width: 0.9rem;
   height: 7px;
   flex: none;
   border-top: 3px double var(--chart-ink);
 }
-#broadside .panel + .panel > .panel-gloss::after {
+#broadside .panel > .panel-gloss::after {
   content: "";
   flex: 1;
   height: 7px;
