@@ -239,6 +239,8 @@
   margin-top: 0.3rem;
   padding: 0.16rem 0.55rem;
   font-style: normal;
+  font-family: var(--font-display, "Iowan Old Style", "Palatino", Georgia, serif);
+  font-weight: 400;
   font-size: 0.82rem;
   letter-spacing: 0.03em;
   text-decoration: none;
