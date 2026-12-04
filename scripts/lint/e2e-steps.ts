@@ -1,6 +1,6 @@
 import type { Rule } from "eslint";
 import ts from "typescript";
-import { peeled } from "../shared/peeled.ts";
+import { isWrapper, peeled } from "../shared/peeled.ts";
 import { repoPath } from "./source-shape.ts";
 
 export const CTX_THROWING_WAITS: readonly string[] = ["waitSettled", "waitTurned", "settle"];
@@ -10,29 +10,32 @@ type Services = { program: ts.Program; esTreeNodeToTSNodeMap: { get(node: unknow
 const isFunctionLike = (n: ts.Node): n is ts.FunctionLikeDeclaration =>
   ts.isFunctionDeclaration(n) || ts.isFunctionExpression(n) || ts.isArrowFunction(n) || ts.isMethodDeclaration(n);
 
-const isStepBody = (n: ts.Node): boolean =>
-  (ts.isArrowFunction(n) || ts.isFunctionExpression(n)) &&
-  ts.isCallExpression(n.parent) &&
-  n.parent.arguments[1] === n &&
-  ts.isIdentifier(n.parent.expression) &&
-  n.parent.expression.text === "step";
+const outermost = (n: ts.Node): ts.Node => (isWrapper(n.parent) ? outermost(n.parent) : n);
+
+const isStepBody = (n: ts.Node): boolean => {
+  if (!(ts.isArrowFunction(n) || ts.isFunctionExpression(n))) return false;
+  const top = outermost(n);
+  return (
+    ts.isCallExpression(top.parent) &&
+    top.parent.arguments[1] === top &&
+    ts.isIdentifier(top.parent.expression) &&
+    top.parent.expression.text === "step"
+  );
+};
 
 const runsInPlace = (n: ts.Node): boolean => {
-  let child: ts.Node = n;
-  let p = n.parent;
-  while (ts.isParenthesizedExpression(p)) {
-    child = p;
-    p = p.parent;
-  }
-  return ts.isCallExpression(p) && (p.expression === child || p.arguments.includes(child as ts.Expression));
+  const top = outermost(n);
+  const p = top.parent;
+  return ts.isCallExpression(p) && (p.expression === top || p.arguments.includes(top as ts.Expression));
 };
 
 const functionName = (n: ts.Node): string | null => {
   if ((ts.isFunctionDeclaration(n) || ts.isMethodDeclaration(n)) && n.name && ts.isIdentifier(n.name))
     return n.name.text;
-  const p = n.parent as ts.Node | undefined;
-  if (!(ts.isArrowFunction(n) || ts.isFunctionExpression(n)) || !p) return null;
-  if ((ts.isVariableDeclaration(p) || ts.isPropertyAssignment(p)) && p.initializer === n && ts.isIdentifier(p.name))
+  if (!(ts.isArrowFunction(n) || ts.isFunctionExpression(n))) return null;
+  const top = outermost(n);
+  const p = top.parent;
+  if ((ts.isVariableDeclaration(p) || ts.isPropertyAssignment(p)) && p.initializer === top && ts.isIdentifier(p.name))
     return p.name.text;
   return null;
 };
