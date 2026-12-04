@@ -64,7 +64,7 @@
   font-variant-caps: small-caps;
   letter-spacing: 0.3em;
   font-size: 0.8em;
-  color: var(--ink-faded);
+  color: var(--ink-brown);
   margin: 0 0 1.5em;
 }
 .matter-page section > h2 {
@@ -430,7 +430,7 @@ body.has-atlas .slip .intro {
 #pr-atlas .atlas-head .chartno {
   letter-spacing: 0.3em;
   font-size: 0.8rem;
-  color: var(--ink-faded);
+  color: var(--ink-brown);
   margin: 0.5rem 0 0;
 }
 

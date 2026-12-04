@@ -9,7 +9,6 @@
 
 .status {
   font-style: italic;
-  color: var(--ink-faded);
   text-align: center;
   min-height: 1.4em;
 }

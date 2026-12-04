@@ -2,7 +2,7 @@
 :root {
   --ink-dark: #4a3826; /* dark walnut ink: borders, buttons, prose, emphasis */
   --ink-brown: #6b5a40; /* flourish brown: taglines, captions, asides */
-  --ink-faded: #857257; /* faded ink: nav, footer, small labels */
+  --ink-faded: #857257; /* faded ink: rules, borders and strokes, never a word (Issue #1190) */
   --line-tan: #b9a77f; /* pale tan hairline: rules and frame borders */
   --parchment: #efe6cf; /* the sheet ground */
   --parchment-panel: #f4ecd8; /* raised panels, cards, and pinned slips */
@@ -17,7 +17,6 @@
   --lessons-road: rgb(from var(--ink-faded) r g b / 0.75);
   --ink-annals: #3f3122; /* the chronicler's iron-gall: journal entries */
   --ink-surveyor: #7a5f38; /* the surveyor's walnut italic: journal prologue */
-  --ink-surveyor-faded: #99855f; /* the surveyor's unbolded gutter days */
   --control-cream: #f8f1e0; /* the control idiom's cream fill */
   --ink-press: #5d4831; /* the dark primary pressed (hover) */
   --control-gold: #f0e3bd; /* the featured controls' parchment gold */
@@ -107,12 +106,11 @@ header.chrome :is(a, summary) {
 .rooms {
   font-size: 0.72rem;
   letter-spacing: 0.14em;
-  color: var(--ink-faded);
+  color: var(--parchment);
   margin: 0.55rem 0 0;
 }
 .rooms .sep {
   margin: 0 0.3em;
-  opacity: 0.7;
 }
 .rooms a {
   color: var(--parchment);

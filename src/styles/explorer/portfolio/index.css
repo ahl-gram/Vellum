@@ -141,7 +141,7 @@
   font-style: italic;
   letter-spacing: 0;
   font-size: 0.78rem;
-  color: var(--ink-faded);
+  color: var(--ink-brown);
   text-align: right;
 }
 
@@ -166,7 +166,7 @@
   grid-area: num;
   font-variant-caps: small-caps;
   letter-spacing: 0.06em;
-  color: var(--ink-faded);
+  color: var(--ink-brown);
   font-size: 0.82rem;
 }
 .contents .thumb {
@@ -240,7 +240,7 @@
   box-shadow: none;
 }
 .contents .row .row-download:disabled {
-  color: var(--ink-faded);
+  color: var(--ink-brown);
   cursor: default;
   text-decoration: none;
 }
