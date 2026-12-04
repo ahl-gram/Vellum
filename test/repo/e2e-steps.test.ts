@@ -158,3 +158,37 @@ test("a thrower held behind as, !, satisfies or an angle-bracket assertion is re
   ];
   assert.deepEqual(await reports(plant, "e2e/suites/health.ts"), [6, 8, 10, 12, 14, 15]);
 });
+
+test("a function literal behind as, satisfies, ! or an angle-bracket assertion is read where it runs in place or is handed to a call, and is a step's body where it is step's second argument (Issue #1574)", async () => {
+  const plant = [
+    'import type { SuiteContext } from "../types.ts";',
+    'import { makeStep } from "../support/step.ts";',
+    "export async function run(ctx: SuiteContext): Promise<void> {",
+    "  const step = makeStep(ctx);",
+    "  await ((async () => { await ctx.waitSettled(); }) as () => Promise<void>)();",
+    "  await ((async () => { await ctx.waitSettled(); }) satisfies () => Promise<void>)();",
+    "  await ((async () => { await ctx.waitSettled(); })!)();",
+    "  await (<() => Promise<void>>(async () => { await ctx.waitSettled(); }))();",
+    "  [1].map((async () => { await ctx.waitSettled(); }) as () => Promise<void>);",
+    "  [1].map((async () => { await ctx.waitSettled(); }) satisfies () => Promise<void>);",
+    "  [1].map((async () => { await ctx.waitSettled(); })!);",
+    "  [1].map(<() => Promise<void>>(async () => { await ctx.waitSettled(); }));",
+    '  await step("A", (async () => { await ctx.waitSettled(); }));',
+    '  await step("B", (async () => { await ctx.waitSettled(); }) as () => Promise<void>);',
+    '  await step("C", (async () => { await ctx.waitSettled(); }) satisfies () => Promise<void>);',
+    '  await step("D", (async () => { await ctx.waitSettled(); })!);',
+    '  await step("E", <() => Promise<void>>(async () => { await ctx.waitSettled(); }));',
+    "}",
+  ];
+  assert.deepEqual(await reports(plant, "e2e/suites/health.ts"), [5, 6, 7, 8, 9, 10, 11, 12]);
+});
+
+test("a run held behind satisfies is a run (Issue #1574)", async () => {
+  const plant = [
+    'import type { SuiteContext } from "../types.ts";',
+    "export const run = (async (ctx: SuiteContext): Promise<void> => {",
+    "  await ctx.waitSettled();",
+    "}) satisfies (ctx: SuiteContext) => Promise<void>;",
+  ];
+  assert.deepEqual(await reports(plant, "e2e/suites/health.ts"), [3]);
+});
