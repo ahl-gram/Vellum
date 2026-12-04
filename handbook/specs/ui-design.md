@@ -77,8 +77,9 @@ Every colour is a named token, declared once in `src/styles/shared/shell.css` an
 The roles are what to design against:
 
 **Inks.** `--ink-dark` is the dark walnut of borders, buttons, prose and emphasis. `--ink-brown` is
-the flourish brown of taglines, captions and asides. `--ink-faded` is the faded ink of rules, borders
-and strokes, and never a word's colour (Colour, contrast and legibility). Two journal inks stand
+the flourish brown of taglines, captions and asides. `--ink-faded` is the faded ink of marks that
+are not words, such as rules, borders, strokes, underlines and a slider's resting thumb, and never a
+word's colour (Colour, contrast and legibility). Two journal inks stand
 apart, chosen by eye from a rendered contact sheet: the chronicler's iron-gall for annals entries
 and the surveyor's walnut italic for the prologue, whose gutter days take the same walnut since its
 faded companion read 3.04:1 on the panel (Alex, 2026-12-03, Issue #1190 comment 7396281523, D5 and

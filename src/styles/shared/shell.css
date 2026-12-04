@@ -2,7 +2,7 @@
 :root {
   --ink-dark: #4a3826; /* dark walnut ink: borders, buttons, prose, emphasis */
   --ink-brown: #6b5a40; /* flourish brown: taglines, captions, asides */
-  --ink-faded: #857257; /* faded ink: rules, borders and strokes, never a word (Issue #1190) */
+  --ink-faded: #857257; /* faded ink: every mark but a word, save a ruled sign (Issue #1190) */
   --line-tan: #b9a77f; /* pale tan hairline: rules and frame borders */
   --parchment: #efe6cf; /* the sheet ground */
   --parchment-panel: #f4ecd8; /* raised panels, cards, and pinned slips */
