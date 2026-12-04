@@ -85,7 +85,7 @@ export async function run(ctx: SuiteContext): Promise<void> {
   await step("BR16 to BR19", () => br16To19(k));
   await step("BR20", () => br20Twins(k));
   await step("BR23", () => br23Imprint(k));
-  await step("BR25, BR25b", () => br25Grows(k));
+  await step("BR25b", () => br25Grows(k));
   await step("BR25d, BR25f, BR25h, BR25i", () => br25dZoomed(k));
   gate.check("BR8 the broadside flow is clean (no console errors, no 4xx)");
 }

@@ -1,4 +1,4 @@
-// The Broadside grown into a tall window's free height (BR25 to BR25i, Issue #1260): every box is read from the run, and the literals are the ruled start, pace and stop.
+// The Broadside grown into the free height under it (BR25b to BR25i, Issue #1260 and Issue #1262): every box is read from the run.
 import { ZOOM_STEP } from "../../../src/site/shared/zoom-keys.ts";
 import { deskWindow } from "../../support/desk-window.ts";
 import { sendClick, sendKey } from "../../support/input.ts";
@@ -6,9 +6,6 @@ import { makeSettle, makeStable } from "../../support/settle.ts";
 import type { Payload, Point } from "../../types.ts";
 import { onSlipFloor, type BroadsideKit } from "./kit.ts";
 
-// 2026-11-05: Alex's ruling 2, Issue #1260 comment 6666875967: the bill starts growing above a 768 page and takes two pixels per pixel.
-const START = 768;
-const PACE = 2;
 // 2026-11-05: a relation over at most eight rect edges, laid out in 1/64 px units, drifts at most 0.125 px; headroom 0.075, the largest read 0.03.
 const NEAR = 0.2;
 // 2026-11-06: the house's half-pixel relation for a foot against its floor; the foot stands short of it by under a 64th for each share the room is divided into and one for the paper (22 held, 0.34 px) and two edges drift at most 1/32 px, the largest read 0.31 (Issue #1260 plan revision 3).
@@ -95,13 +92,13 @@ async function pickTexas(k: BroadsideKit): Promise<void> {
   await settle<{ open: boolean; first: string }>(
     `(()=>{const p=document.getElementById("place-list"),n=document.querySelector("#place-options > li .pl-name");return{open:p.matches(":popover-open"),first:n?n.textContent:""};})()`,
     (d) => d.open && d.first === "Texas",
-    "BR25 the list offers Texas",
+    "BR25b the list offers Texas",
   );
   await sendKey(k.send, "Enter", "Enter", 13);
   await settle<{ status: string; outline: string | null; land: boolean; strand: boolean }>(
     `(()=>{const s=document.querySelector("#map > svg[data-vellum-style]");const v=(id)=>{const e=document.getElementById(id);return !!e&&e.getClientRects().length>0;};return{status:document.getElementById("status").textContent,outline:s?s.getAttribute("data-vellum-outline"):null,land:v("land-held"),strand:v("strand-held")};})()`,
     (d) => d.status === "" && d.outline === TEXAS && d.land && d.strand,
-    "BR25 the pick draws, both boxes held",
+    "BR25b the pick draws, both boxes held",
   );
   await k.evaluate(`(()=>{document.getElementById("place").blur();return true;})()`);
 }
@@ -114,7 +111,7 @@ async function seatReads(k: BroadsideKit, seat: "default" | "held", sizes: reado
   const reads: Record<string, Bill> = {};
   for (const [w, h] of sizes) {
     await deskWindow(k.send, w, h);
-    reads[`${w}x${h}`] = await read(w, h, `BR25 the ${seat} seat at ${w}x${h}`);
+    reads[`${w}x${h}`] = await read(w, h, `BR25b the ${seat} seat at ${w}x${h}`);
   }
   return reads;
 }
@@ -128,7 +125,6 @@ export async function br25Grows(k: BroadsideKit): Promise<void> {
   try {
     seats["default"] = await seatReads(k, "default", [
       [1024, 768],
-      [1280, 800],
       [1512, 882],
     ]);
     seats["held"] = await seatReads(k, "held", [
@@ -138,15 +134,8 @@ export async function br25Grows(k: BroadsideKit): Promise<void> {
   } finally {
     await send("Emulation.clearDeviceMetricsOverride");
   }
-  const d = seats["default"];
-  const pace = d["1280x800"]!.slip.h - d["1024x768"]!.slip.h;
   check(
-    "BR25 at 1024 by 768 the Broadside opens no gap and lays no blank paper, in the default seat and with both held boxes shown, and above 768 it grows two pixels for every pixel of window (Alex, 2026-11-05, Issue #1260 rulings 1 and 2)",
-    Object.values(seats).every((s) => zeroed(s["1024x768"]!)) && Math.abs(pace - PACE * (800 - START)) <= ON,
-    JSON.stringify({ at768: Object.values(seats).map((s) => s["1024x768"]), pace }),
-  );
-  check(
-    "BR25b at 1512 by 882, past the fill, the Broadside's foot stands on its floor with nothing in it scrolling, a gap between the groups opens twice what a gap between rows opens, the masthead takes a row's share above it, and a held box's note stays tucked under its row, in both seats (rulings 1, 2 and 6)",
+    "BR25b at 1512 by 882 the Broadside's foot stands on its floor with nothing in it scrolling, a gap between the groups opens twice what a gap between rows opens, the masthead takes a row's share above it, and a held box's note stays tucked under its row, in both seats (Issue #1260 rulings 1 and 6; its foot on the floor at every window, Issue #1262 comment 7420328790)",
     Object.values(seats).every((s) => br25bHolds(s["1024x768"]!, s["1512x882"]!)),
     JSON.stringify({
       at768: Object.values(seats).map((s) => s["1024x768"]),
@@ -206,21 +195,19 @@ async function br25dZoom(k: BroadsideKit) {
   const { send, check, goto, EXP } = k;
   const read = reader(k);
   try {
-    await deskWindow(k.send, 1024, 768);
-    await goto(EXP + DEFAULT, "broadside-grow-zoom");
-    const h0 = (await read(1024, 768, "BR25d the bill at 1024x768")).slip.h;
     await deskWindow(k.send, 1512, 882);
+    await goto(EXP + DEFAULT, "broadside-grow-zoom");
     const rest = await read(1512, 882, "BR25d the bill at rest at 1512x882");
     const pressed = await moveAndRest(k, pressing(k, "zoom-in"), "BR25d the camera at rest after the first press");
     const zoomed = await read(1512, 882, "BR25d the bill zoomed", (d) => d.zoomed);
     const homed = await moveAndRest(k, pressing(k, "zoom-reset"), "BR25d the camera at rest on the whole sheet");
     const home = await read(1512, 882, "BR25d the bill back on the whole sheet", (d) => !d.zoomed);
     check(
-      "BR25d zoomed in, the Broadside stands at its content's height, as at 1024 by 768, and at the whole sheet it grows back to its floor (ruling 5)",
-      Math.abs(zoomed.slip.h - h0) <= ON && zoomed.opened.every((v) => v === "0px") && onFloor(rest) && onFloor(home),
-      JSON.stringify({ h0, rest, zoomed, home }),
+      "BR25d zoomed in, the Broadside stands at its content's height, opening no gap and laying no paper, and at the whole sheet it grows back to its floor (ruling 5)",
+      zeroed(zoomed) && onFloor(rest) && onFloor(home),
+      JSON.stringify({ rest, zoomed, home }),
     );
-    await br25hGlides(k, { h0, grown: rest.slip.h, pressed, homed });
+    await br25hGlides(k, { h0: zoomed.slip.h, grown: rest.slip.h, pressed, homed });
     const chosen = await k.evaluate(CHOOSE_ARCHIPELAGO);
     await k.waitSettled("BR25f the archipelago's draw lands");
     check(

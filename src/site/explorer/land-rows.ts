@@ -20,13 +20,19 @@ export const GROUP_OF: Readonly<Record<LandRow, Group>> = {
   looseness: "strand",
 };
 
-export const HELD_NOTES: Readonly<Record<"plain" | "exact" | "loose" | "counted" | "count" | "written", string>> = {
+export const HELD_NOTES: Readonly<
+  Record<"plain" | "exact" | "loose" | "exactOverCount" | "looseOverCount" | "counted" | "count" | "written", string>
+> = {
   written: "the sentence holds the land; to change it,",
-  plain: "the looseness waits for a place to loosen",
-  exact: "the outline holds the sea level and the coast; loosen it to free the coast",
-  loose: "the outline holds the sea level",
-  counted: "the count holds the sea level, and the looseness waits for a place",
-  count: "the outline holds the count; clear the place to free the islands",
+  plain: "the looseness waits for a shape to loosen",
+  exact: "the outline holds the sea level and the coast; loosen it to free the coast, or clear the shape to free both",
+  loose: "the outline holds the sea level; clear the shape to free it",
+  exactOverCount:
+    "the outline holds the sea level and the coast; loosen it to free the coast, or clear the shape and slide the islands back to free both",
+  looseOverCount: "the outline holds the sea level; clear the shape and slide the islands back to free it",
+  counted:
+    "the count holds the sea level; slide the islands back to the seed's choice to free it, and the looseness waits for a shape",
+  count: "the outline holds the count; clear the shape to free the islands",
 };
 
 export const WRITE_ANEW = "write it anew in the Writing Room";
@@ -52,12 +58,18 @@ export function seatOf(type: string, choice: ShapeOverrides, written: Written | 
   };
 }
 
+function outlineNote(loose: boolean, overCount: boolean): string {
+  if (overCount) return loose ? HELD_NOTES.looseOverCount : HELD_NOTES.exactOverCount;
+  return loose ? HELD_NOTES.loose : HELD_NOTES.exact;
+}
+
 function seatPlain(type: string, choice: ShapeOverrides): LandSeat {
   const drawn = drawnShape(choice, type);
   const arch = type === "archipelago";
   const outline = drawn.outline !== undefined;
   const counted = drawn.islands !== undefined;
   const loose = drawn.looseness !== undefined;
+  const overCount = outline && arch && choice.islands !== undefined;
   const rows: Record<LandRow, RowState> = {
     type: "live",
     band: "live",
@@ -71,7 +83,7 @@ function seatPlain(type: string, choice: ShapeOverrides): LandSeat {
   };
   const notes = {
     land: outline && arch ? HELD_NOTES.count : "",
-    strand: outline ? (loose ? HELD_NOTES.loose : HELD_NOTES.exact) : counted ? HELD_NOTES.counted : HELD_NOTES.plain,
+    strand: outline ? outlineNote(loose, overCount) : counted ? HELD_NOTES.counted : HELD_NOTES.plain,
   };
   return { rows, notes };
 }

@@ -223,7 +223,7 @@ const bill = (over: Partial<Bill>): Bill => ({
   ...over,
 });
 
-test("BR25's reader takes a window's read only once the slip stands on that window's floor: the runner's 882 read in the 800 layout, and a read a pixel short, are refused (Issue #1260 plan revision 5)", () => {
+test("BR25b's reader takes a window's read only once the slip stands on that window's floor: the runner's 882 read in the 800 layout, and a read a pixel short, are refused (Issue #1260 plan revision 5)", () => {
   assert.equal(laidOut(1512, 882)(bill({})), true);
   assert.equal(laidOut(1512, 882)(bill({ floor: 778 })), false, "the read laid out at 1280x800");
   assert.equal(laidOut(1512, 883)(bill({ h: 883 })), false, "the read laid out at 1512x882");

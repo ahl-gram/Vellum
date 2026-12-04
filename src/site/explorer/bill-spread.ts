@@ -1,8 +1,6 @@
-// How the Broadside shares a tall window's free height among its gaps (Issue #1260 comment 6666875967): pure arithmetic over what bill-grow.ts measures.
+// How the Broadside shares the free height under it among its gaps (Issue #1260 comment 6666875967, Issue #1262 comment 7420328790): pure arithmetic over what bill-grow.ts measures.
 import { ZOOM_STEP } from "../shared/zoom-keys.ts";
 
-export const SPREAD_START = 768;
-export const SPREAD_PACE = 2;
 export const SPREAD_STOP = 2;
 export const ROW_SHARE = 1;
 export const GROUP_SHARE = 2;
@@ -20,7 +18,6 @@ export interface Ledger {
 export interface BillRoom {
   readonly natural: number;
   readonly room: number;
-  readonly page: number;
   readonly width: number;
   readonly rows: number;
   readonly groups: number;
@@ -64,16 +61,14 @@ export function closingOf({ was, from, k, to }: Closing): number {
 
 export function spreadOf(b: BillRoom): BillSpread {
   if (!(b.room > 0)) return NO_SPREAD;
-  const allow = Math.max(0, SPREAD_PACE * (b.page - SPREAD_START));
-  const opened = Math.max(0, Math.min(b.room - b.natural, allow, SPREAD_STOP * b.width - b.natural));
+  const opened = Math.max(0, Math.min(b.room - b.natural, SPREAD_STOP * b.width - b.natural));
   const units = (b.rows + b.groups) * ROW_SHARE + (b.groups + 1) * GROUP_SHARE + 2 * HEAD_SHARE;
-  const frame = Math.max(b.natural + opened, Math.min(b.room, b.natural + allow));
   const open = 1 - Math.min(1, Math.max(0, b.closed));
   const share = units > 0 ? onGrid((opened / units) * open) : 0;
   return {
     row: share * ROW_SHARE,
     group: share * GROUP_SHARE,
     head: share * HEAD_SHARE,
-    paper: onGrid(Math.max(0, frame - b.natural - opened) * open),
+    paper: onGrid(Math.max(0, b.room - b.natural - opened) * open),
   };
 }
