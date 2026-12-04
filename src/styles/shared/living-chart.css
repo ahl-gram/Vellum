@@ -156,21 +156,27 @@
   gap: 0.3rem;
   margin-top: 0.45rem;
 }
-/* The card's roads out, to the prospect page and to the Ribbon; pointer-events restored because the card box is pointer-events: none. */
+/* The card's actions; pointer-events restored because the card box is pointer-events: none. */
+.pc-prospect,
+.pc-ribbon,
+.pc-lay {
+  padding: 0.16rem 0.55rem;
+  pointer-events: auto;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+  color: var(--ink-dark);
+  background: var(--control-gold);
+  border: 1px solid var(--line-tan);
+  border-radius: 4px;
+}
 .pc-prospect,
 .pc-ribbon {
   display: inline-block;
   vertical-align: top;
   margin-top: 0;
-  padding: 0.16rem 0.55rem;
-  pointer-events: auto;
-  font-size: 0.82rem;
-  letter-spacing: 0.03em;
   text-decoration: none;
-  color: var(--ink-dark);
-  background: var(--control-gold);
-  border: 1px solid var(--line-tan);
-  border-radius: 4px;
   transition:
     transform 160ms ease,
     border-color 160ms ease;
@@ -184,16 +190,7 @@
 }
 /* The filing press acts on the sheet and goes nowhere, so it wears the button dress (motion.css's lift), not the navigation tip's rotate. */
 .pc-lay {
-  padding: 0.16rem 0.55rem;
-  pointer-events: auto;
-  font-family: var(--font-display);
-  font-size: 0.82rem;
-  letter-spacing: 0.03em;
   text-align: left;
-  color: var(--ink-dark);
-  background: var(--control-gold);
-  border: 1px solid var(--line-tan);
-  border-radius: 4px;
 }
 #place-card .pc-lay:hover,
 #place-card .pc-lay:focus-visible {
