@@ -6,8 +6,10 @@ import {
   childrenOf,
   collapse,
   declarationsOf,
+  locOf,
   sheetKey,
   sourceOf,
+  staleEntries,
   walkValue,
   type RuleNode,
 } from "./sheet-tokens.ts";
@@ -19,9 +21,6 @@ export const FADED_SIGNS: Readonly<Record<string, string>> = {
   "index.css :: .stamp-body":
     "Issue #454 decision 2, Issue #1190 comment 7396281523 D4: home's Notice to Mariners, a decoration and not a line to read",
 };
-
-type Loc = NonNullable<CssNode["loc"]>;
-const locOf = (node: unknown): Loc => (node as { loc: Loc }).loc;
 
 export const fadedIn = (value: CssNode): string[] => {
   const names: string[] = [];
@@ -75,9 +74,8 @@ const noFadedWord: CSSRuleDefinition = {
         }
       },
       "StyleSheet:exit"(node) {
-        for (const entry of Object.keys(signs))
-          if (entry.startsWith(`${key} :: `) && !used.has(entry))
-            context.report({ loc: locOf(node), messageId: "stale", data: { entry } });
+        for (const entry of staleEntries(key, Object.keys(signs), used))
+          context.report({ loc: locOf(node), messageId: "stale", data: { entry } });
       },
     };
   },

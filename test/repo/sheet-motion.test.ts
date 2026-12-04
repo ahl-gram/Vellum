@@ -13,13 +13,7 @@ import { sheetsOnDisk, SRC_CSS_FILES } from "../../scripts/lint/sheet-tokens.ts"
 import { STYLES } from "../../scripts/build/served-sources.ts";
 import { lintTsRoots } from "../../test-support/lint-roots.ts";
 import { WITNESSES } from "../../test-support/lint-witnesses.ts";
-import {
-  type Plant,
-  eslint,
-  plantMessages,
-  refusedLines,
-  resolvedRule,
-} from "../../test-support/source-shape-reports.ts";
+import { type Plant, found, refusedLines, resolvedRule } from "../../test-support/source-shape-reports.ts";
 
 const ROOT = resolve(import.meta.dirname, "..", "..");
 const LIFT = "vellum/css-lift-by-token";
@@ -35,23 +29,6 @@ const lintWith = (rule: string, options: unknown): ESLint =>
     flags: ["unstable_native_nodejs_ts_config"],
     overrideConfig: { files: ["src/styles/**/*.css"], rules: { [rule]: ["error", options] } },
   });
-
-type Found = { readonly lines: number[]; readonly stale: string[] };
-
-const found = async (plant: Plant, path: string, rule: string, options?: unknown): Promise<Found> => {
-  const linter = options === undefined ? eslint : lintWith(rule, options);
-  const mine = (
-    await plantMessages(
-      plant.map(([line]) => line),
-      path,
-      linter,
-    )
-  ).filter((m) => m.ruleId === rule);
-  return {
-    lines: [...new Set(mine.filter((m) => m.messageId !== "stale").map((m) => m.line))],
-    stale: mine.filter((m) => m.messageId === "stale").map((m) => m.message.slice(0, m.message.indexOf(" is "))),
-  };
-};
 
 const reported = async (plant: Plant, path: string, rule: string): Promise<number[]> =>
   (await found(plant, path, rule)).lines;
@@ -93,12 +70,12 @@ test("no hover or active rule lifts by a literal: the raise is a token, and a li
     [".x:hover { transform: translateY(-6px); }", REFUSE],
   ];
   assert.deepEqual(
-    await found(listed, "src/styles/shared/motion.css", LIFT, { sanctioned }),
+    await found(listed, "src/styles/shared/motion.css", LIFT, lintWith(LIFT, { sanctioned })),
     { lines: [2, 3], stale: ["shared/motion.css :: .gone:hover"] },
     "every arm is sanctioned at that value in this file, and only the entry that matched nothing is stale",
   );
   assert.deepEqual(
-    await found(listed, "src/styles/shared/house.css", LIFT, { sanctioned }),
+    await found(listed, "src/styles/shared/house.css", LIFT, lintWith(LIFT, { sanctioned })),
     { lines: [1, 2, 3], stale: [] },
     "an entry for another file sanctions nothing here, and is not this file's to call stale",
   );
@@ -130,12 +107,12 @@ test("every hover tip goes somewhere: a rotate() on hover stands only as a TIPPI
     [".z:hover { transform: rotate(1deg); }", REFUSE],
   ];
   assert.deepEqual(
-    await found(listed, "src/styles/shared/motion.css", TIP, lists),
+    await found(listed, "src/styles/shared/motion.css", TIP, lintWith(TIP, lists)),
     { lines: [4], stale: ["shared/motion.css :: .gone:hover"] },
     "a listed tip passes, the unlisted tip on 4 reds, and only the entry that matched nothing is stale",
   );
   assert.deepEqual(
-    (await found(listed, "src/styles/shared/house.css", TIP, lists)).stale,
+    (await found(listed, "src/styles/shared/house.css", TIP, lintWith(TIP, lists))).stale,
     [],
     "another file's entries are not this file's to call stale",
   );
@@ -169,9 +146,12 @@ test("an inline-block keeps its bullet on line one: a subject that settles displ
     [".v { display: inline-block; }", REFUSE],
   ];
   assert.deepEqual(
-    await found(listed, "src/styles/shared/motion.css", BULLET, {
-      outside: ["shared/motion.css :: .w a", "shared/motion.css :: .gone"],
-    }),
+    await found(
+      listed,
+      "src/styles/shared/motion.css",
+      BULLET,
+      lintWith(BULLET, { outside: ["shared/motion.css :: .w a", "shared/motion.css :: .gone"] }),
+    ),
     { lines: [2], stale: ["shared/motion.css :: .gone"] },
     "a listed inline-block passes, the unlisted one on 2 reds, and only the entry that matched nothing is stale",
   );

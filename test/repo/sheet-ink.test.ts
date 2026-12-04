@@ -5,27 +5,12 @@ import { sheetsOnDisk, SRC_CSS_FILES } from "../../scripts/lint/sheet-tokens.ts"
 import { STYLES } from "../../scripts/build/served-sources.ts";
 import { lintTsRoots } from "../../test-support/lint-roots.ts";
 import { WITNESSES } from "../../test-support/lint-witnesses.ts";
-import { type Plant, plantMessages, refusedLines, resolvedRule } from "../../test-support/source-shape-reports.ts";
+import { type Plant, found, refusedLines, resolvedRule } from "../../test-support/source-shape-reports.ts";
 
 const FADED = "vellum/css-no-faded-word";
 
 const REFUSE = true;
 const PASS = false;
-
-type Found = { readonly lines: number[]; readonly stale: string[] };
-
-const found = async (plant: Plant, path: string): Promise<Found> => {
-  const mine = (
-    await plantMessages(
-      plant.map(([line]) => line),
-      path,
-    )
-  ).filter((m) => m.ruleId === FADED);
-  return {
-    lines: [...new Set(mine.filter((m) => m.messageId !== "stale").map((m) => m.line))],
-    stale: mine.filter((m) => m.messageId === "stale").map((m) => m.message.slice(0, m.message.indexOf(" is "))),
-  };
-};
 
 test("no sheet and no CSS the code builds sets a faded ink as a word's colour: color or -webkit-text-fill-color naming --ink-faded or --ink-surveyor-faded in a var(), with or without a fallback, nested in rgb(from ...) or in another var()'s fallback, in any rule, pseudo-element or media block, while a border, a background, a stroke, a decoration or a custom property may still carry one (Issue #1190)", async () => {
   const plant: Plant = [
@@ -55,7 +40,7 @@ test("no sheet and no CSS the code builds sets a faded ink as a word's colour: c
   const refused = refusedLines(plant);
   assert.ok(refused.length > 0 && refused.length < plant.length, "the plant cannot tell the rule from its negation");
   assert.deepEqual(
-    (await found(plant, "src/styles/shared/house.css")).lines,
+    (await found(plant, "src/styles/shared/house.css", FADED)).lines,
     refused,
     "BLIND SPOTS, declared, each a miss: a faded ink reaching color through a custom property of another name (--x: var(--ink-faded); color: var(--x)); a faded ink written raw, which vellum/css-token-by-name refuses instead; fill on SVG text, left alone because fill paints shapes too; a passing ink made faint by opacity, alpha or color-mix(); a passing ink on a ground it fails; CSS built outside SRC_CSS_FILES (a style a script writes inline, the handbook book's sheet in scripts/book/house.ts). It errs toward refusing: a color that paints no word, a container whose words all take their own ink or a currentColor feeding a border, is refused too, and is rewritten to name the ink on the property that paints",
   );
@@ -68,17 +53,17 @@ test("a FADED_SIGNS entry lets a faded word stand only in its own file and only 
     [".stamp-body, .x { color: var(--ink-faded); }", REFUSE],
   ];
   assert.deepEqual(
-    await found(listed, "src/styles/index.css"),
+    await found(listed, "src/styles/index.css", FADED),
     { lines: [2, 3], stale: [] },
     "a listed rule passes, one unlisted arm reds the rule, and a listed entry the file still sets is not stale",
   );
   assert.deepEqual(
-    await found([[".x { color: var(--ink-brown); }", PASS]], "src/styles/index.css"),
+    await found([[".x { color: var(--ink-brown); }", PASS]], "src/styles/index.css", FADED),
     { lines: [], stale: ["index.css :: .stamp-body"] },
     "an entry whose rule no longer sets a faded ink is stale",
   );
   assert.deepEqual(
-    await found([[".stamp-body { color: var(--ink-faded); }", REFUSE]], "src/styles/shared/house.css"),
+    await found([[".stamp-body { color: var(--ink-faded); }", REFUSE]], "src/styles/shared/house.css", FADED),
     { lines: [1], stale: [] },
     "an entry for another file sanctions nothing here, and is not this file's to call stale",
   );

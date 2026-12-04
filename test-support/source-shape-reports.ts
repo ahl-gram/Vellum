@@ -49,6 +49,22 @@ export const reportedLines = async (plant: Plant, path: string, rule: string): P
   ),
 ];
 
+export type Found = { readonly lines: number[]; readonly stale: string[] };
+
+export const found = async (plant: Plant, path: string, rule: string, linter: ESLint = eslint): Promise<Found> => {
+  const mine = (
+    await plantMessages(
+      plant.map(([line]) => line),
+      path,
+      linter,
+    )
+  ).filter((m) => m.ruleId === rule);
+  return {
+    lines: [...new Set(mine.filter((m) => m.messageId !== "stale").map((m) => m.line))],
+    stale: mine.filter((m) => m.messageId === "stale").map((m) => m.message.slice(0, m.message.indexOf(" is "))),
+  };
+};
+
 export const refusedLines = (plant: Plant): number[] => plant.flatMap(([, refused], i) => (refused ? [i + 1] : []));
 
 const rulesOf = async (file: string): Promise<Record<string, unknown> | undefined> =>
