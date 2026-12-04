@@ -228,6 +228,7 @@ test("every way a held note gives to free a row frees it, each step pressed in t
     const where = `${type} ${JSON.stringify(choice)}`;
     assert.equal(seat.rows.land, "held", `the witness: ${where} holds the sea level`);
     const freed: LandRow[] = [];
+    const keepingShape: LandRow[] = [];
     for (const note of [seat.notes.land, seat.notes.strand]) {
       const head = /^the (?:outline|count) holds (.+?); (.+)$/.exec(note);
       if (head === null) continue;
@@ -247,9 +248,12 @@ test("every way a held note gives to free a row frees it, each step pressed in t
           assert.ok(r !== undefined, `${where}: "${clause}" frees a row by a name no note uses`);
           assert.equal(seatOf(type, c).rows[r], "live", `${where}: "${clause}" leaves ${r} unfreed`);
           freed.push(r);
+          if (!m[1]!.includes("clear the shape")) keepingShape.push(r);
         }
       }
     }
     assert.ok(freed.includes("land"), `${where}: the sea level is held and no note frees it`);
+    if (seat.rows.coast === "held" && seat.rows.looseness === "live")
+      assert.ok(keepingShape.includes("coast"), `${where}: the coast is held and no note frees it with the shape kept`);
   }
 });

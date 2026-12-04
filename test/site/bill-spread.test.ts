@@ -62,7 +62,7 @@ test("SP1 at every page from 680 to 1250 whose room holds the content, the bill 
       );
       if (page < 857) below857++;
     }
-  assert.ok(below857 > 0, "the witness: a page below 857 is read, where the old pace left a gap under the sheet");
+  assert.ok(below857 > 0, "the witness: a page below 857 is read");
 });
 
 test("SP2 the room's excess over the content is shared out, a gap between groups twice a row's and the masthead a row's", () => {
@@ -148,9 +148,10 @@ test("SP10 every length the bill writes is a whole number of the 64ths of a pixe
   let opened = 0;
   let papered = 0;
   for (const seat of [DEFAULT_SEAT, HELD_SEAT])
-    for (let page = 769; page <= 1250; page++)
+    for (let page = 680; page <= 1250; page++)
       for (const closed of [0, 0.37, 0.5, 0.999]) {
         const r = room(seat, page, closed);
+        if (r.room < seat.natural) continue;
         const s = spreadOf(r);
         for (const key of ["row", "group", "head", "paper"] as const)
           assert.ok(

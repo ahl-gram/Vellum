@@ -135,7 +135,7 @@ export async function br25Grows(k: BroadsideKit): Promise<void> {
     await send("Emulation.clearDeviceMetricsOverride");
   }
   check(
-    "BR25b at 1512 by 882, past the fill, the Broadside's foot stands on its floor with nothing in it scrolling, a gap between the groups opens twice what a gap between rows opens, the masthead takes a row's share above it, and a held box's note stays tucked under its row, in both seats (rulings 1, 2 and 6)",
+    "BR25b at 1512 by 882 the Broadside's foot stands on its floor with nothing in it scrolling, a gap between the groups opens twice what a gap between rows opens, the masthead takes a row's share above it, and a held box's note stays tucked under its row, in both seats (Issue #1260 rulings 1 and 6; its foot on the floor at every window, Issue #1262 comment 7420328790)",
     Object.values(seats).every((s) => br25bHolds(s["1024x768"]!, s["1512x882"]!)),
     JSON.stringify({
       at768: Object.values(seats).map((s) => s["1024x768"]),
