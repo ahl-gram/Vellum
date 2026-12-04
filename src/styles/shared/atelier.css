@@ -757,7 +757,7 @@ body.chart-room .stage {
 .index .terms a:not(.miss) ~ a:not(.miss)::before {
   content: "\00b7";
   margin: 0 0.35em 0 0.1em;
-  color: var(--ink-faded);
+  color: var(--ink-brown);
 }
 .index .terms a.now {
   color: var(--ink-dark);

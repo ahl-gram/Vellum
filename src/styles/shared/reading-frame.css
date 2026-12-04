@@ -202,7 +202,7 @@
 .rf-log-strip li.prologue .cr-year {
   font-weight: 400;
   font-style: italic;
-  color: var(--ink-surveyor-faded);
+  color: var(--ink-surveyor);
 }
 .rf-log-strip li.annals-head {
   display: block;
@@ -228,7 +228,7 @@
   text-align: right;
   font-variant-numeric: tabular-nums;
   font-weight: 600;
-  color: var(--ink-faded);
+  color: var(--ink-brown);
 }
 .rf-log-strip .cr-text {
   color: var(--ink-annals);

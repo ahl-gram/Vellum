@@ -30,7 +30,7 @@ export const ATLAS_SHEET_CSS = `.atlas-sheet figure { margin: 1.5rem 0; }
    download's: a lazy below-fold plate there shows it briefly though the bytes are local. */
 .atlas-sheet figure a::before { content: "Drafting…"; position: absolute; inset: 0; z-index: -1;
   display: grid; place-items: center; font-style: italic;
-  background: var(--parchment-panel); color: var(--ink-faded); }
+  background: var(--parchment-panel); color: var(--ink-brown); }
 .atlas-sheet h2 { letter-spacing: 0.06em; border-bottom: 1px solid var(--line-tan); padding-bottom: 0.3rem;
   font-family: var(--font-display, 'Iowan Old Style', 'Palatino', Georgia, serif); }
 .atlas-sheet figure img { width: 100%; height: auto; display: block; box-sizing: border-box;
@@ -64,7 +64,7 @@ export const ATLAS_SHEET_CSS = `.atlas-sheet figure { margin: 1.5rem 0; }
 .atlas-sheet ol.chronicle { list-style: none; padding: 0; margin: 1rem 0 0; max-width: 48rem; }
 .atlas-sheet ol.chronicle li { padding: 0.4rem 0; border-bottom: 1px solid var(--line-faint); display: flex; gap: 0.9rem; }
 .atlas-sheet ol.chronicle .year { flex: 0 0 3.2rem; text-align: right; font-variant-numeric: tabular-nums;
-  font-weight: 600; color: var(--ink-faded); }`;
+  font-weight: 600; color: var(--ink-brown); }`;
 
 // STANDALONE documents only, never injected into a host page: h2 margin-top sits here, off the shared block, so each host keeps its own spacing.
 const PAGE_CHROME_CSS = `:root { color-scheme: light; }
@@ -88,9 +88,9 @@ header { text-align: center; margin-bottom: 2rem; }
 h1 { font-size: 2.4rem; letter-spacing: 0.04em; margin: 0 0 0.4rem; }
 h2 { margin-top: 3rem; }
 .subtitle { font-style: italic; color: var(--ink-brown); max-width: 46rem; margin-inline: auto; }
-.chartno { letter-spacing: 0.3em; font-size: 0.8rem; color: var(--ink-faded); margin-top: 0.6rem; }
+.chartno { letter-spacing: 0.3em; font-size: 0.8rem; color: var(--ink-brown); margin-top: 0.6rem; }
 footer { margin-top: 4rem; text-align: center; letter-spacing: 0.25em;
-  font-size: 0.75rem; color: var(--ink-faded); }
+  font-size: 0.75rem; color: var(--ink-brown); }
 a { color: inherit; }`;
 
 // The served /atlas/ page's screen dress (Issue #464), emitted with `motion` only; the download keeps its paper chrome (print is paper, Issue #454 decision 4). Shipped as page bytes: no process prose here.
@@ -120,7 +120,7 @@ footer { color: var(--line-tan); }
   h1, .subtitle, .chartno { color: var(--ink-dark); }
   .atlas-sheet > figure, .atlas-sheet > section { background: none; border: 0; outline: 0; box-shadow: none; padding: 0; margin: 1.5rem 0; }
   .atlas-sheet > section > h2 { margin-top: 3rem; }
-  footer { color: var(--ink-faded); }
+  footer { color: var(--ink-brown); }
 }`;
 
 // Style plates carry the world- prefix the CLI has always written; theme/region keys already read theme-* / region-*, so they stand alone.

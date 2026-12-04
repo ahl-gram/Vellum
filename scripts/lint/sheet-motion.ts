@@ -6,10 +6,13 @@ import {
   childrenOf,
   collapse,
   declarationsOf,
+  locOf,
   sheetKey,
   sourceOf,
+  staleEntries,
   subjectOf,
   walkValue,
+  type Loc,
   type RuleNode,
 } from "./sheet-tokens.ts";
 
@@ -61,9 +64,6 @@ const objectOf = (properties: Record<string, unknown>) => [
   { type: "object", properties, required: Object.keys(properties), additionalProperties: false },
 ];
 
-type Loc = NonNullable<CssNode["loc"]>;
-const locOf = (node: unknown): Loc => (node as { loc: Loc }).loc;
-
 const functionsNamed = (value: CssNode, name: string): CssNode[] => {
   const found: CssNode[] = [];
   walkValue(value, (n) => {
@@ -84,9 +84,6 @@ const argumentOf = (fn: CssNode & { type: "Function" }): string =>
   generate(fn)
     .slice(fn.name.length + 1, -1)
     .trim();
-
-const staleEntries = (key: string, entries: readonly string[], used: ReadonlySet<string>): string[] =>
-  entries.filter((entry) => entry.startsWith(`${key} :: `) && !used.has(entry));
 
 const liftByToken: CSSRuleDefinition = {
   meta: {

@@ -101,7 +101,7 @@ const frameFaults = (f: Frame): string[] =>
     same(f.log, ["visible", "none", "visible", "none"]) || "the log never scrolls on its own",
     (f.annal?.[0] === "opacity, transform" &&
       same(f.annal.slice(1, 5), ["57.6px", "right", "600", "tabular-nums"]) &&
-      nearRgba(f.annal[5] as number[], tokenRgba("--ink-faded")) &&
+      nearRgba(f.annal[5] as number[], tokenRgba("--ink-brown")) &&
       nearRgba(f.annal[6] as number[], tokenRgba("--ink-annals"))) ||
       "an annal row brightens by opacity, in the shared gutter and the annals ink",
     (same(f.day?.slice(0, 2), ["3px", "solid"]) &&
@@ -110,7 +110,7 @@ const frameFaults = (f: Frame): string[] =>
       f.day![4] === "italic" &&
       nearRgba(f.day![5] as number[], tokenRgba("--ink-surveyor")) &&
       same(f.day!.slice(6, 8), ["italic", "400"]) &&
-      nearRgba(f.day![8] as number[], tokenRgba("--ink-surveyor-faded"))) ||
+      nearRgba(f.day![8] as number[], tokenRgba("--ink-surveyor"))) ||
       "a day row in the surveyor's italic, ruled at its left",
   ]);
 

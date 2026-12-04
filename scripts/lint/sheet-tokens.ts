@@ -99,6 +99,11 @@ export type RuleNode = { prelude: CssNode; block: { children: CssNode[] }; loc?:
 export const declarationsOf = (rule: RuleNode): Array<CssNode & { type: "Declaration" }> =>
   rule.block.children.filter((d): d is CssNode & { type: "Declaration" } => d.type === "Declaration");
 
+export type Loc = NonNullable<CssNode["loc"]>;
+export const locOf = (node: unknown): Loc => (node as { loc: Loc }).loc;
+export const staleEntries = (key: string, entries: readonly string[], used: ReadonlySet<string>): string[] =>
+  entries.filter((entry) => entry.startsWith(`${key} :: `) && !used.has(entry));
+
 const TOKEN_HOMES: ReadonlySet<string> = new Set(["shared/shell.css", "src/atlas/document.ts"]);
 const TOKENS = Object.entries(SITE_PALETTE).map(([name, hex]) => ({
   name,

@@ -1,0 +1,70 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { FADED_SIGNS } from "../../scripts/lint/sheet-ink.ts";
+import { assertEntriesReadable } from "../../test-support/sheet-lists.ts";
+import { type Plant, assertRefuses, found } from "../../test-support/source-shape-reports.ts";
+
+const FADED = "vellum/css-no-faded-word";
+
+const REFUSE = true;
+const PASS = false;
+
+test("no sheet and no CSS the code builds sets a faded ink as a word's colour: color or -webkit-text-fill-color naming --ink-faded or --ink-surveyor-faded in a var(), with or without a fallback, nested in rgb(from ...) or in another var()'s fallback, in any rule, pseudo-element or media block, while a border, a background, a stroke, a decoration or a custom property may still carry one (Issue #1190)", async () => {
+  const plant: Plant = [
+    [".a { color: var(--ink-faded); }", REFUSE],
+    [".a::before { color: var(--ink-faded); }", REFUSE],
+    [".a li::marker { color: var(--ink-faded); }", REFUSE],
+    [".a { color: var(--ink-faded, black); }", REFUSE],
+    [".a { color: rgb(from var(--ink-faded) r g b / 0.8); }", REFUSE],
+    [".a { -webkit-text-fill-color: var(--ink-faded); }", REFUSE],
+    [".a { color: var(--ink-surveyor-faded); }", REFUSE],
+    ["@media print { .a { color: var(--ink-faded); } }", REFUSE],
+    [".a, .b { color: var(--ink-faded); }", REFUSE],
+    [".a { color: var(--x, var(--ink-faded)); }", REFUSE],
+    [".a { COLOR: var(--ink-faded); }", REFUSE],
+    [".a { color: VAR(--ink-faded); }", REFUSE],
+    [".a { -WEBKIT-TEXT-FILL-COLOR: var(--ink-faded); }", REFUSE],
+    [".a { border: 1px solid var(--ink-faded); }", PASS],
+    [".a { background: var(--ink-faded); }", PASS],
+    [".a { text-decoration-color: var(--ink-faded); }", PASS],
+    [".a { stroke: var(--ink-faded); }", PASS],
+    [".a { outline-color: var(--ink-faded); }", PASS],
+    [":root { --road: rgb(from var(--ink-faded) r g b / 0.75); }", PASS],
+    [".a { color: var(--ink-brown); }", PASS],
+    [".a { color: var(--ink-faded-ish); }", PASS],
+    ["/* color: var(--ink-faded), named in a comment */", PASS],
+  ];
+  await assertRefuses(
+    plant,
+    "src/styles/shared/house.css",
+    FADED,
+    "BLIND SPOTS, declared, each a miss: a faded ink reaching color through a custom property of another name (--x: var(--ink-faded); color: var(--x)); a faded ink written raw, which vellum/css-token-by-name refuses instead; fill on SVG text, left alone because fill paints shapes too; a passing ink made faint by opacity, alpha or color-mix(); a passing ink on a ground it fails; CSS built outside SRC_CSS_FILES (a style a script writes inline, the handbook book's sheet in scripts/book/house.ts). It errs toward refusing: a color that paints no word, a container whose words all take their own ink or a currentColor feeding a border, is refused too, and is rewritten to name the ink on the property that paints",
+  );
+});
+
+test("a FADED_SIGNS entry lets a faded word stand only in its own file and only where every arm of the rule is listed, and an entry that matches nothing in its file is stale (Issue #1190)", async () => {
+  const listed: Plant = [
+    [".stamp-body { color: var(--ink-faded); }", PASS],
+    [".stamp-head { color: var(--ink-faded); }", REFUSE],
+    [".stamp-body, .x { color: var(--ink-faded); }", REFUSE],
+  ];
+  assert.deepEqual(
+    await found(listed, "src/styles/index.css", FADED),
+    { lines: [2, 3], stale: [] },
+    "a listed rule passes, one unlisted arm reds the rule, and a listed entry the file still sets is not stale",
+  );
+  assert.deepEqual(
+    await found([[".x { color: var(--ink-brown); }", PASS]], "src/styles/index.css", FADED),
+    { lines: [], stale: ["index.css :: .stamp-body"] },
+    "an entry whose rule no longer sets a faded ink is stale",
+  );
+  assert.deepEqual(
+    await found([[".stamp-body { color: var(--ink-faded); }", REFUSE]], "src/styles/shared/house.css", FADED),
+    { lines: [1], stale: [] },
+    "an entry for another file sanctions nothing here, and is not this file's to call stale",
+  );
+});
+
+test("every FADED_SIGNS entry names a sheet under src/styles/ or a module that builds CSS, so none names a file the lint never reads and so never reports stale (Issue #1190)", () => {
+  assertEntriesReadable(Object.keys(FADED_SIGNS), "FADED_SIGNS");
+});

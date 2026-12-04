@@ -64,7 +64,7 @@ body {
 .clues li::marker {
   font-family: var(--font-body, "Iowan Old Style", "Palatino", Georgia, serif);
   font-style: normal;
-  color: var(--ink-faded);
+  color: var(--ink-brown);
   font-size: 0.85em;
 }
 .hunt-status {

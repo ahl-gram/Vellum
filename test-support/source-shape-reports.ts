@@ -49,7 +49,32 @@ export const reportedLines = async (plant: Plant, path: string, rule: string): P
   ),
 ];
 
+export type Found = { readonly lines: number[]; readonly stale: string[] };
+
+export const found = async (plant: Plant, path: string, rule: string, linter: ESLint = eslint): Promise<Found> => {
+  const mine = (
+    await plantMessages(
+      plant.map(([line]) => line),
+      path,
+      linter,
+    )
+  ).filter((m) => m.ruleId === rule);
+  return {
+    lines: [...new Set(mine.filter((m) => m.messageId !== "stale").map((m) => m.line))],
+    stale: mine.filter((m) => m.messageId === "stale").map((m) => m.message.slice(0, m.message.indexOf(" is "))),
+  };
+};
+
 export const refusedLines = (plant: Plant): number[] => plant.flatMap(([, refused], i) => (refused ? [i + 1] : []));
+
+export const assertRefuses = async (plant: Plant, path: string, rule: string, blindSpots: string): Promise<void> => {
+  const refused = refusedLines(plant);
+  assert.ok(
+    refused.length > 0 && refused.length < plant.length,
+    `the plant at ${path} holds no line to refuse or none to pass, so it cannot tell ${rule} from its negation`,
+  );
+  assert.deepEqual(await reportedLines(plant, path, rule), refused, blindSpots);
+};
 
 const rulesOf = async (file: string): Promise<Record<string, unknown> | undefined> =>
   ((await eslint.calculateConfigForFile(file)) as { rules?: Record<string, unknown> }).rules;

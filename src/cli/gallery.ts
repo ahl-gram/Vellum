@@ -76,7 +76,7 @@ figcaption span { font-variant-caps: small-caps; font-size: 0.8rem; letter-spaci
 .grid a { color: inherit; text-decoration: none; display: block; position: relative; }
 .grid a::before { content: "Drafting…"; position: absolute; inset: 0; z-index: -1;
   display: grid; place-items: center; background: var(--parchment-panel);
-  font-style: italic; color: var(--ink-faded); }
+  font-style: italic; color: var(--ink-brown); }
 .legend { left: 50%; }
 @media screen {
   body:has(.trail) main { padding-top: calc(var(--band-h) + 1.2rem + var(--trail-line) + var(--trail-gap) + var(--primer-slip-h) + var(--primer-press-h)); }

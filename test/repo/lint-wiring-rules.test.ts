@@ -11,6 +11,7 @@ import {
   TIPPING_LINKS,
   TIPS_AWAITING_A_RULING,
 } from "../../scripts/lint/sheet-motion.ts";
+import { FADED_SIGNS } from "../../scripts/lint/sheet-ink.ts";
 import { LINT_SCOPE, REFUSED, blocks, shortName, type Resolved } from "../../test-support/lint-wiring-scope.ts";
 
 const ROOT = resolve(import.meta.dirname, "..", "..");
@@ -71,6 +72,7 @@ const SHEET_RULES: Readonly<Record<string, unknown>> = {
   "vellum/css-token-by-name": [2],
   "vellum/css-shadow-by-token": [2],
   "vellum/css-var-declared": [2],
+  "vellum/css-no-faded-word": [2, { signs: FADED_SIGNS }],
   "vellum/css-house-owns-intro": [2],
   "vellum/css-house-owns-controls": [2],
   "vellum/css-kit-not-redressed": [2],
@@ -258,6 +260,16 @@ test("through ESLint itself, one witness file per ruled glob resolves to rules t
     true,
     "the root config lints itself, so the scope leaked past the ruled roots",
   );
+});
+
+test("a sheet in a room written tomorrow resolves as the CSS witness does, every sheet rule at its ruled options and none off the ruled set, so no block narrows a sheet rule to the folders that exist today (Issue #1190)", async () => {
+  const room = "src/styles/zz-new-room/index.css";
+  const config = (await eslint.calculateConfigForFile(room)) as Resolved | undefined;
+  assert.ok(
+    config?.rules,
+    `${room} resolves to no config, so the stylesheet block does not reach a sheet a new room adds`,
+  );
+  pinCss(room, config, config.rules);
 });
 
 test("only typescript-eslint's recommended-type-checked block sets a rule Issue #654 turned on, each at error, and it reaches every TypeScript root unnarrowed with no ignores, so no block can take one back by setting it or by narrowing the preset", () => {

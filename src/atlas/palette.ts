@@ -10,7 +10,6 @@ export const SITE_PALETTE = {
   "--line-faint": "#cdbd97",
   "--ink-annals": "#3f3122",
   "--ink-surveyor": "#7a5f38",
-  "--ink-surveyor-faded": "#99855f",
   "--control-cream": "#f8f1e0",
   "--ink-press": "#5d4831",
   "--control-gold": "#f0e3bd",
