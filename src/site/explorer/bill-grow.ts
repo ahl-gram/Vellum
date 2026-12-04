@@ -1,6 +1,5 @@
 // The Broadside measured and spread on every room layout, every change of seat and every camera depth (Issue #1260): DOM-bound at module scope by design, never imported from a unit test.
 import { $ } from "../shared/by-id.ts";
-import { pageBox } from "../shared/page-box.ts";
 import {
   NO_SPREAD,
   closingOf,
@@ -52,7 +51,6 @@ function measure(): Measured | null {
   return {
     natural,
     room,
-    page: pageBox().h,
     width: bill.offsetWidth,
     rows: rowGapsOf(ledgersOf()),
     groups: bill.querySelectorAll(".broadside > .panel").length,

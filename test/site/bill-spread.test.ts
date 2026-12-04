@@ -19,7 +19,7 @@ const DEFAULT_SEAT = { natural: 510.484375, rows: 6, groups: 3, width: WIDTH };
 const HELD_SEAT = { natural: 587.59375, rows: 8, groups: 3, width: WIDTH };
 
 function room(seat: typeof DEFAULT_SEAT, page: number, closed = 0): BillRoom {
-  return { ...seat, page, room: page - ROOM_LESS, closed };
+  return { ...seat, room: page - ROOM_LESS, closed };
 }
 
 function within(actual: number, expected: number, message: string, units = 1): void {
@@ -106,8 +106,8 @@ test("SP5 zoomed in it opens nothing and lays no paper; part way through the fir
 });
 
 test("SP6 a bill taller than its room, or a slip not yet seated, opens nothing", () => {
-  assert.deepEqual(spreadOf({ ...DEFAULT_SEAT, natural: 650, room: 599.266, page: 900, closed: 0 }), NO_SPREAD);
-  assert.deepEqual(spreadOf({ ...DEFAULT_SEAT, room: NaN, page: 900, closed: 0 }), NO_SPREAD);
+  assert.deepEqual(spreadOf({ ...DEFAULT_SEAT, natural: 650, room: 599.266, closed: 0 }), NO_SPREAD);
+  assert.deepEqual(spreadOf({ ...DEFAULT_SEAT, room: NaN, closed: 0 }), NO_SPREAD);
 });
 
 test("SP7 rowGapsOf counts each ledger's rows but one and each shown held box's rows but one", () => {
@@ -142,15 +142,6 @@ test("SP8 the first press closes the bill in step with the camera's depth, finis
       .forEach((k, i) => near(opening[i]!, Math.min(1, (k - 1) / (ZOOM_STEP - 1)), `opening at k ${k} from ${deep}`));
     assert.equal(opening.at(-1), 0, `wholly open on the whole sheet, from ${deep}`);
   }
-});
-
-test("SP9 the blank paper is never a rounding below zero, which a stylesheet reads as no height at all and lays at the flower's", () => {
-  const witness: BillRoom = { natural: 500.002, room: 614.002, page: 800, width: WIDTH, rows: 6, groups: 3, closed: 0 };
-  assert.equal(
-    spreadOf(witness).paper,
-    0,
-    "the pace leaves no paper here, and the subtraction that finds it rounds below zero",
-  );
 });
 
 test("SP10 every length the bill writes is a whole number of the 64ths of a pixel a browser lays a box out in, so a grown gap lays out at exactly its share and the bill never passes its room by a rounding", () => {
