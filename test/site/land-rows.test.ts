@@ -194,3 +194,13 @@ test("every held note calls the shape box by its label, shape (Alex, 2026-12-04,
   assert.ok(named.length >= 4, `the witness: ${named.length} words named`);
   assert.deepEqual([...new Set(named)], ["shape"]);
 });
+
+test("every seat that holds the sea level says how to free it: a place by clearing the shape, a count by sliding the islands back to the seed's choice (Alex, 2026-12-04, Issue #1262 comment 7420328790)", () => {
+  for (const s of OUTLINE_SEATS) {
+    assert.equal(s.rows.land, "held", JSON.stringify(s));
+    assert.match(s.notes.strand, /clear the shape to free (?:it|both)$/);
+  }
+  const counted = seatOf("archipelago", { islands: 20 });
+  assert.equal(counted.rows.land, "held");
+  assert.match(counted.notes.strand, /^the count holds the sea level; slide the islands back to the seed's choice to free it/);
+});
