@@ -202,5 +202,8 @@ test("every seat that holds the sea level says how to free it: a place by cleari
   }
   const counted = seatOf("archipelago", { islands: 20 });
   assert.equal(counted.rows.land, "held");
-  assert.match(counted.notes.strand, /^the count holds the sea level; slide the islands back to the seed's choice to free it/);
+  assert.match(
+    counted.notes.strand,
+    /^the count holds the sea level; slide the islands back to the seed's choice to free it/,
+  );
 });
