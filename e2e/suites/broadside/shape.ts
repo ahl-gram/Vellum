@@ -119,7 +119,7 @@ export async function br16To19(k: BroadsideKit): Promise<void> {
     const archFit = await fits("BR16 the slip with a place on the archipelago at rest");
     check(
       "BR17 a place on the archipelago holds the count: the place and looseness live; islands, sizes, sea level and coast held; the Land's note is the count's and the Strand's the outline's",
-      same(onArch.notes, { land: HELD_NOTES.count, strand: HELD_NOTES.exact }) &&
+      same(onArch.notes, { land: HELD_NOTES.count, strand: HELD_NOTES.exactOverCount }) &&
         onArch.readouts.islands === "held" &&
         onArch.landDisabled === "true",
       JSON.stringify(onArch),

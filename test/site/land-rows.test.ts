@@ -65,7 +65,7 @@ test("the five ruled B states seat as the stills drew them (Issue #854)", () => 
     onArch.rows,
     rows(["type", "band", "place", "looseness"], ["islands", "sizes", "land", "coast"], ["ragged"]),
   );
-  assert.deepEqual(onArch.notes, { land: HELD_NOTES.count, strand: HELD_NOTES.exact });
+  assert.deepEqual(onArch.notes, { land: HELD_NOTES.count, strand: HELD_NOTES.exactOverCount });
 });
 
 test("the states no still drew follow from the same table (Issue #854)", () => {
@@ -81,7 +81,7 @@ test("the states no still drew follow from the same table (Issue #854)", () => {
     archLoose.rows,
     rows(["type", "band", "place", "looseness", "coast"], ["islands", "sizes", "land"], ["ragged"]),
   );
-  assert.deepEqual(archLoose.notes, { land: HELD_NOTES.count, strand: HELD_NOTES.loose });
+  assert.deepEqual(archLoose.notes, { land: HELD_NOTES.count, strand: HELD_NOTES.looseOverCount });
 
   assert.deepEqual(seatOf("island", { islands: 20 }), seatOf("island", {}));
   assert.deepEqual(seatOf("", { outline: TX }), seatOf("island", { outline: TX }));
