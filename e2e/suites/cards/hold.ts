@@ -169,6 +169,7 @@ export async function p28Travel(k: Kit, marks: Mark[]): Promise<void> {
     rows.push(
       `${widest.m.name} at 0.1 px/ms over a ${s.gapPx.toFixed(1)}px gap: arrived on ${s.arrived}, press took ${s.took}`,
     );
+  // Dynbryk's stretch, the slow witness on seed 4294967295 at 1024x768, reads 2.35 px on the Mac harness browser and 2.3 px on GitHub's runner in CI run 47350749631, each layout's margin over the witness's 0 (measured 2026-12-04).
   k.check(
     "P28 a reader's pointer travels from a town to its card's button across other towns, hovered or pinned, and the button opens that town (#750)",
     crossing === 1 && s.gapPx > 0 && rows.length === 0,
