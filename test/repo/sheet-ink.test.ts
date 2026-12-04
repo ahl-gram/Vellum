@@ -40,6 +40,7 @@ test("no sheet and no CSS the code builds sets a faded ink as a word's colour: c
     [".a, .b { color: var(--ink-faded); }", REFUSE],
     [".a { color: var(--x, var(--ink-faded)); }", REFUSE],
     [".a { COLOR: var(--ink-faded); }", REFUSE],
+    [".a { color: VAR(--ink-faded); }", REFUSE],
     [".a { -WEBKIT-TEXT-FILL-COLOR: var(--ink-faded); }", REFUSE],
     [".a { border: 1px solid var(--ink-faded); }", PASS],
     [".a { background: var(--ink-faded); }", PASS],
