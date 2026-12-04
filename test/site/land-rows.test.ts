@@ -248,8 +248,8 @@ test("every way a held note gives to free a row frees it, each step pressed in t
           assert.ok(r !== undefined, `${where}: "${clause}" frees a row by a name no note uses`);
           assert.equal(seatOf(type, c).rows[r], "live", `${where}: "${clause}" leaves ${r} unfreed`);
           freed.push(r);
-          if (!m[1]!.includes("clear the shape")) keepingShape.push(r);
         }
+        if (!m[1]!.includes("clear the shape")) keepingShape.push(...(rows as LandRow[]));
       }
     }
     assert.ok(freed.includes("land"), `${where}: the sea level is held and no note frees it`);
