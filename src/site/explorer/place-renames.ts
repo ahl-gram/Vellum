@@ -51,7 +51,10 @@ export const EXPLORER_NAMES: ReadonlyMap<string, string> = new Map([
 ]);
 
 export function explorerRows(rows: ReadonlyArray<NameRow>): ReadonlyArray<NameRow> {
-  return rows.map((row): NameRow => row);
+  return rows.map((row): NameRow => {
+    const name = EXPLORER_NAMES.get(row[0]);
+    return name === undefined ? row : [row[0], name, row[2], row[3]];
+  });
 }
 
 export interface ShownNames {
