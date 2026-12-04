@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   GROUP_OF,
   HELD_NOTES,
+  ISLANDS_SEEDS_CHOICE,
   LAND_ROWS,
   islandsWord,
   looseWord,
@@ -13,7 +14,9 @@ import {
   type Group,
   type LandRow,
   type RowState,
+  type ShapeEdit,
 } from "../../src/site/explorer/land-rows.ts";
+import type { ShapeOverrides } from "../../src/site/shared/shape-address.ts";
 import { placeId } from "../../src/world/outline-ids.ts";
 import { writtenHash } from "../../src/site/shared/written-address.ts";
 
@@ -195,15 +198,56 @@ test("every held note calls the shape box by its label, shape (Alex, 2026-12-04,
   assert.deepEqual([...new Set(named)], ["shape"]);
 });
 
-test("every seat that holds the sea level says how to free it: a place by clearing the shape, a count by sliding the islands back to the seed's choice (Alex, 2026-12-04, Issue #1262 comment 7420328790)", () => {
-  for (const s of OUTLINE_SEATS) {
-    assert.equal(s.rows.land, "held", JSON.stringify(s));
-    assert.match(s.notes.strand, /clear the shape to free (?:it|both)$/);
+const STEPS: Readonly<Record<string, readonly [LandRow, ShapeEdit]>> = {
+  "loosen it": ["looseness", { kind: "looseness", slider: 50 }],
+  "clear the shape": ["place", { kind: "place", id: null }],
+  "slide the islands back": ["islands", { kind: "islands", slider: ISLANDS_SEEDS_CHOICE }],
+  "slide the islands back to the seed's choice": ["islands", { kind: "islands", slider: ISLANDS_SEEDS_CHOICE }],
+};
+const ROW_WORDS: Readonly<Record<string, LandRow>> = {
+  "the sea level": "land",
+  "the coast": "coast",
+  "the count": "islands",
+  "the islands": "islands",
+};
+const FREEING_SEATS: ReadonlyArray<readonly [string, ShapeOverrides]> = [
+  ["island", { outline: TX }],
+  ["island", { outline: TX, looseness: 0.75 }],
+  ["archipelago", { outline: TX }],
+  ["archipelago", { outline: TX, looseness: 0.5 }],
+  ["archipelago", { islands: 20 }],
+  ["archipelago", { outline: TX, islands: 20 }],
+  ["archipelago", { outline: TX, looseness: 0.5, islands: 20 }],
+];
+
+test("every way a held note gives to free a row frees it, each step pressed in the note's order while its own row is live, and every held sea level is given one (Alex, 2026-12-04, Issue #1262 comments 7420328790 and 7422722365)", () => {
+  for (const [type, choice] of FREEING_SEATS) {
+    const seat = seatOf(type, choice);
+    const where = `${type} ${JSON.stringify(choice)}`;
+    assert.equal(seat.rows.land, "held", `the witness: ${where} holds the sea level`);
+    const freed: LandRow[] = [];
+    for (const note of [seat.notes.land, seat.notes.strand]) {
+      const head = /^the (?:outline|count) holds (.+?); (.+)$/.exec(note);
+      if (head === null) continue;
+      const held = head[1]!.split(" and ").map((w) => ROW_WORDS[w]);
+      for (const clause of head[2]!.split(/, (?:or|and) /)) {
+        const m = /^(.+) to free (it|both|the \w+)$/.exec(clause);
+        if (m === null) continue;
+        const rows = m[2] === "it" || m[2] === "both" ? held : [ROW_WORDS[m[2]!]];
+        let c = choice;
+        for (const step of m[1]!.split(" and ")) {
+          const known = STEPS[step];
+          assert.ok(known !== undefined, `${where}: "${step}" is no step the Broadside offers`);
+          assert.equal(seatOf(type, c).rows[known[0]], "live", `${where}: "${step}" asked while its row is held`);
+          c = nextChoice(c, known[1]);
+        }
+        for (const r of rows) {
+          assert.ok(r !== undefined, `${where}: "${clause}" frees a row by a name no note uses`);
+          assert.equal(seatOf(type, c).rows[r], "live", `${where}: "${clause}" leaves ${r} unfreed`);
+          freed.push(r);
+        }
+      }
+    }
+    assert.ok(freed.includes("land"), `${where}: the sea level is held and no note frees it`);
   }
-  const counted = seatOf("archipelago", { islands: 20 });
-  assert.equal(counted.rows.land, "held");
-  assert.match(
-    counted.notes.strand,
-    /^the count holds the sea level; slide the islands back to the seed's choice to free it/,
-  );
 });
