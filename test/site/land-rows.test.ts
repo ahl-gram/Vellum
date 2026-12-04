@@ -213,6 +213,8 @@ const ROW_WORDS: Readonly<Record<string, LandRow>> = {
 const FREEING_SEATS: ReadonlyArray<readonly [string, ShapeOverrides]> = [
   ["island", { outline: TX }],
   ["island", { outline: TX, looseness: 0.75 }],
+  ["island", { outline: TX, islands: 20 }],
+  ["island", { outline: TX, looseness: 0.75, islands: 20 }],
   ["archipelago", { outline: TX }],
   ["archipelago", { outline: TX, looseness: 0.5 }],
   ["archipelago", { islands: 20 }],
