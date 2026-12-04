@@ -91,17 +91,20 @@ async function reach(
   m: Mark,
   pinned: boolean,
   pace: number,
-): Promise<{ took: string | null; arrived: string | null }> {
+): Promise<{ took: string | null; arrived: string | null; gapPx: number }> {
   await k.reset();
   await k.move(m);
   if (pinned) await k.press(m);
   const c0 = await k.atRest(`P28 the card for ${m.name}`);
   if (!c0.link) throw new Error(`P28 ${m.name}'s card has no prospect link`);
-  await k.travel(m, c0.link, pace);
+  const gap = gapOf(m, c0.link, c0);
+  // The harness sends a move about every 17 ms, 1.7 to 2.3 px at 0.1 px/ms (measured 2026-12-04 on the Mac harness browser), so the hand also stops in the middle of the gap, or a gap narrower than one step is crossed with no move in it.
+  if (gap.mid) await k.travel(m, gap.mid, pace);
+  await k.travel(gap.mid ?? m, c0.link, pace);
   const arrived = (await k.card()).name;
   await k.evaluate(CATCH);
   await k.press(c0.link);
-  return { took: await k.evaluate(CAUGHT), arrived };
+  return { took: await k.evaluate(CAUGHT), arrived, gapPx: gap.px };
 }
 
 type Box = Pick<Card, "left" | "top" | "right" | "bottom">;
@@ -113,17 +116,22 @@ const SEEN: Payload<Seen[]> = `(() => { const out = [], card = document.getEleme
     out.push({ idx: Number(h.dataset.idx), name: (card.querySelector(".pc-name") || {}).textContent, left: c.left, top: c.top, right: c.right, bottom: c.bottom, link: lr ? { x: lr.x + lr.width / 2, y: lr.y + lr.height / 2 } : null }); h.blur(); }
   return out; })()`;
 
-const gapOf = (m: Point, link: Point, c: Box): number => {
-  let gap = 0;
+const gapOf = (m: Point, link: Point, c: Box): { px: number; mid: Point | null } => {
+  let px = 0,
+    first: Point | null = null,
+    last: Point | null = null;
   const len = Math.hypot(link.x - m.x, link.y - m.y);
   for (let i = 0; i < 200; i++) {
     const x = m.x + ((link.x - m.x) * (i + 0.5)) / 200,
       y = m.y + ((link.y - m.y) * (i + 0.5)) / 200;
     const inBox = Math.abs(x - m.x) < 13 && Math.abs(y - m.y) < 13,
       inCard = x >= c.left && x <= c.right && y >= c.top && y <= c.bottom;
-    if (!inBox && !inCard) gap += len / 200;
+    if (inBox || inCard) continue;
+    px += len / 200;
+    first ??= { x, y };
+    last = { x, y };
   }
-  return gap;
+  return { px, mid: first && last ? { x: (first.x + last.x) / 2, y: (first.y + last.y) / 2 } : null };
 };
 
 const outsideCrossing = (m: Mark, link: Point, c: Box, marks: Mark[]): boolean => {
@@ -146,7 +154,7 @@ export async function p28Travel(k: Kit, marks: Mark[]): Promise<void> {
     const c = seen.find((s) => s.idx === m.idx);
     if (!c || !c.link || c.name !== m.name) continue;
     const link = c.link,
-      gap = gapOf(m, link, c);
+      gap = gapOf(m, link, c).px;
     if (gap > widest.gap && !outsideCrossing(m, link, c, marks)) widest = { m, gap };
     if (crossing === 1 || !marks.some((o) => o.idx !== m.idx && crossesBox(m, link, o))) continue;
     crossing++;
@@ -156,19 +164,18 @@ export async function p28Travel(k: Kit, marks: Mark[]): Promise<void> {
         rows.push(`${m.name}${pinned ? " pinned" : ""}: arrived on ${r.arrived}, press took ${r.took}`);
     }
   }
-  // The slow hand (0.1 px/ms) on the widest gap, on a path that crosses no town outside the card, is what a grace shorter than the measured bound fails.
   const s = await reach(k, widest.m, false, 0.1);
   if (s.took !== String(widest.m.idx))
     rows.push(
-      `${widest.m.name} at 0.1 px/ms over a ${widest.gap.toFixed(1)}px gap: arrived on ${s.arrived}, press took ${s.took}`,
+      `${widest.m.name} at 0.1 px/ms over a ${s.gapPx.toFixed(1)}px gap: arrived on ${s.arrived}, press took ${s.took}`,
     );
   k.check(
     "P28 a reader's pointer travels from a town to its card's button across other towns, hovered or pinned, and the button opens that town (#750)",
-    crossing === 1 && widest.gap > 3 && rows.length === 0,
+    crossing === 1 && s.gapPx > 0 && rows.length === 0,
     JSON.stringify({
       crossingPathsTried: crossing,
       slowWitness: widest.m.name,
-      gapPx: +widest.gap.toFixed(1),
+      gapPx: +s.gapPx.toFixed(1),
       failures: rows,
     }),
   );
