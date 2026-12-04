@@ -1,10 +1,10 @@
 import { POSTER_PRESETS, type PosterPreset } from "../../print-room/poster-presets.ts";
 import { pressesFor, pressVerb, ROAD_CHOICE, ROAD_PRESETS } from "../../print-room/road-press.ts";
+import { countWord } from "../count-words.ts";
 import {
   aria,
   choose,
   click,
-  countWord,
   option,
   PLAIN_DRESS,
   road,

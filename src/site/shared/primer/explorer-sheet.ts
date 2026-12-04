@@ -1,12 +1,12 @@
 import { countLine, LAY_ON_CARD } from "../../explorer/chart-drawer.ts";
 import { PLATE_TAB, PLATE_VERB } from "../../explorer/portfolio/how-plate.ts";
+import { countWord } from "../count-words.ts";
 import { PROSPECT_ON_CARD, ROAD_ON_CARD } from "../living-chart/place-overlay-card.ts";
 import { parseTableValue, TABLE_CAP } from "../table-address.ts";
 import {
   aria,
   choose,
   click,
-  countWord,
   option,
   road,
   roomOf,

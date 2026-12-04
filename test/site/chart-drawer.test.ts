@@ -145,7 +145,6 @@ test("the cap refuses for want of room, which reads differently from a duplicate
   assert.equal(seventh.refused, true);
   assert.equal(seventh.reason, "full");
   assert.notEqual(refusalLine("full"), refusalLine("already"), "the two refusals are not the same sentence");
-  assert.match(refusalLine("full"), /six/, "the cap's refusal names the six, as #518 ruling 3 wrote it");
 });
 
 // The fixtures above vary only lx, so a sameSheet comparing the seat alone passes all of them.

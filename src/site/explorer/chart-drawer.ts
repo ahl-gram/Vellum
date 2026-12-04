@@ -11,6 +11,7 @@ import {
   type ProspectItem,
   type TableOverrides,
 } from "../shared/table-address.ts";
+import { countWord, sheetCount } from "../shared/count-words.ts";
 import { LOD_BANDS, type LodBand } from "../../world/lod.ts";
 import { plateDressFor } from "../../prospect/dress/context.ts";
 import { prospectTitle } from "../prospect/note-lines.ts";
@@ -34,23 +35,22 @@ export function layOnTable(
   return { items: [...items, item], refused: false, reason: null };
 }
 
-const WORDS = ["no", "one", "two", "three", "four", "five", "six"] as const;
-const sheets = (n: number): string => `${WORDS[n] ?? String(n)} ${n === 1 ? "sheet" : "sheets"}`;
-
 export function countLine(items: ReadonlyArray<TableItem>): string {
   const n = items.length;
   if (n === 0) return "the table is bare";
-  const laid = `${sheets(n)} laid`;
+  const laid = `${sheetCount(n)} laid`;
   const room = roomOnTable(items);
-  return room === 0 ? `${laid} · the table is full` : `${laid} · room for ${WORDS[room] ?? String(room)} more`;
+  return room === 0 ? `${laid} · the table is full` : `${laid} · room for ${countWord(room)} more`;
 }
 
 export function tabLine(items: ReadonlyArray<TableItem>): string {
-  return `The Drawer · ${items.length === 0 ? "the table is bare" : sheets(items.length)}`;
+  return `The Drawer · ${items.length === 0 ? "the table is bare" : sheetCount(items.length)}`;
 }
 
+export const fullLine = (cap: number): string => `the table is full: ${sheetCount(cap)} lie on it`;
+
 export function refusalLine(why: Refusal, kind: TableItem["kind"] = "survey"): string {
-  if (why === "full") return "the table is full: six sheets lie on it";
+  if (why === "full") return fullLine(TABLE_CAP);
   return `this ${kind} is already on the table`;
 }
 
