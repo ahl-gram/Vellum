@@ -78,7 +78,7 @@ test("in a suite's own run, a wait or a throw that can fail stands inside a step
   assert.deepEqual(
     await reports([...HEAD, ...BODY], "e2e/suites/health.ts"),
     REPORTED,
-    "BLIND SPOTS, declared, each with its direction: a function-typed member of a hand-written type, evaluate among them, is not followed (a miss); nor a function passed by reference, as to .then(fn) (a miss); nor .call and .bind (a miss); nor a new expression (a miss); nor a function reassigned after its declaration (a miss); nor a callee built by any operator but ?: (a miss); nor a function held behind an instantiation expression, as pick<number> (a miss); nor a function literal run in place or handed to a call behind as, satisfies or ! (a miss, Issue #1574); a member read that throws on a missing value is no call (a miss, the PR #680, #681, #682 and #725 rows' class); a step reached by any name but step is not a step (a false red); a function handed to a call that runs it later, as setTimeout does, is read as run in place (a false red); a rejection swallowed by .catch is not read as contained, as a swallowing try is (a false red)",
+    "BLIND SPOTS, declared, each with its direction: a function-typed member of a hand-written type, evaluate among them, is not followed (a miss); nor a function passed by reference, as to .then(fn) (a miss); nor .call and .bind (a miss); nor a new expression (a miss); nor a function reassigned after its declaration (a miss); nor a callee built by any operator but ?: (a miss); nor a function held behind an instantiation expression, as pick<number> (a miss); a member read that throws on a missing value is no call (a miss, the PR #680, #681, #682 and #725 rows' class); a step reached by any name but step is not a step (a false red); a function handed to a call that runs it later, as setTimeout does, is read as run in place (a false red); a rejection swallowed by .catch is not read as contained, as a swallowing try is (a false red)",
   );
 });
 
@@ -157,4 +157,38 @@ test("a thrower held behind as, !, satisfies or an angle-bracket assertion is re
     "}",
   ];
   assert.deepEqual(await reports(plant, "e2e/suites/health.ts"), [6, 8, 10, 12, 14, 15]);
+});
+
+test("a function literal behind as, satisfies, ! or an angle-bracket assertion is read where it runs in place or is handed to a call, and is a step's body where it is step's second argument (Issue #1574)", async () => {
+  const plant = [
+    'import type { SuiteContext } from "../types.ts";',
+    'import { makeStep } from "../support/step.ts";',
+    "export async function run(ctx: SuiteContext): Promise<void> {",
+    "  const step = makeStep(ctx);",
+    "  await ((async () => { await ctx.waitSettled(); }) as () => Promise<void>)();",
+    "  await ((async () => { await ctx.waitSettled(); }) satisfies () => Promise<void>)();",
+    "  await ((async () => { await ctx.waitSettled(); })!)();",
+    "  await (<() => Promise<void>>(async () => { await ctx.waitSettled(); }))();",
+    "  [1].map((async () => { await ctx.waitSettled(); }) as () => Promise<void>);",
+    "  [1].map((async () => { await ctx.waitSettled(); }) satisfies () => Promise<void>);",
+    "  [1].map((async () => { await ctx.waitSettled(); })!);",
+    "  [1].map(<() => Promise<void>>(async () => { await ctx.waitSettled(); }));",
+    '  await step("A", (async () => { await ctx.waitSettled(); }));',
+    '  await step("B", (async () => { await ctx.waitSettled(); }) as () => Promise<void>);',
+    '  await step("C", (async () => { await ctx.waitSettled(); }) satisfies () => Promise<void>);',
+    '  await step("D", (async () => { await ctx.waitSettled(); })!);',
+    '  await step("E", <() => Promise<void>>(async () => { await ctx.waitSettled(); }));',
+    "}",
+  ];
+  assert.deepEqual(await reports(plant, "e2e/suites/health.ts"), [5, 6, 7, 8, 9, 10, 11, 12]);
+});
+
+test("a run held behind satisfies is a run (Issue #1574)", async () => {
+  const plant = [
+    'import type { SuiteContext } from "../types.ts";',
+    "export const run = (async (ctx: SuiteContext): Promise<void> => {",
+    "  await ctx.waitSettled();",
+    "}) satisfies (ctx: SuiteContext) => Promise<void>;",
+  ];
+  assert.deepEqual(await reports(plant, "e2e/suites/health.ts"), [3]);
 });
