@@ -11,6 +11,7 @@ import {
   type ProspectItem,
   type TableOverrides,
 } from "../shared/table-address.ts";
+import { sheetCount } from "../shared/count-words.ts";
 import { LOD_BANDS, type LodBand } from "../../world/lod.ts";
 import { plateDressFor } from "../../prospect/dress/context.ts";
 import { prospectTitle } from "../prospect/note-lines.ts";
@@ -48,6 +49,8 @@ export function countLine(items: ReadonlyArray<TableItem>): string {
 export function tabLine(items: ReadonlyArray<TableItem>): string {
   return `The Drawer · ${items.length === 0 ? "the table is bare" : sheets(items.length)}`;
 }
+
+export const fullLine = (cap: number): string => `the table is full: ${sheetCount(cap + 1)} lie on it`;
 
 export function refusalLine(why: Refusal, kind: TableItem["kind"] = "survey"): string {
   if (why === "full") return "the table is full: six sheets lie on it";

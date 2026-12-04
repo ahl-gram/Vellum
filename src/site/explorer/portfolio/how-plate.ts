@@ -1,4 +1,5 @@
 // The plate a Portfolio with nothing gathered shows on its stage (Issue #670).
+import { countWord } from "../../shared/count-words.ts";
 import { PLATE_TITLE } from "./folio-lines.ts";
 
 export const PLATE_CHART = "../../charts/chart-42-antique.svg";
@@ -8,6 +9,8 @@ export interface PlateStep {
   readonly head: string;
   readonly lines: readonly [string, string, string];
 }
+
+export const plateCapLine = (cap: number): string => `chart's right edge, up to ${countWord(cap + 1)}.`;
 
 export const PLATE_STEPS: readonly [PlateStep, PlateStep, PlateStep] = [
   {
