@@ -9,11 +9,10 @@ import {
   TIPPING_LINKS,
   TIPS_AWAITING_A_RULING,
 } from "../../scripts/lint/sheet-motion.ts";
-import { sheetsOnDisk, SRC_CSS_FILES } from "../../scripts/lint/sheet-tokens.ts";
-import { STYLES } from "../../scripts/build/served-sources.ts";
 import { lintTsRoots } from "../../test-support/lint-roots.ts";
 import { WITNESSES } from "../../test-support/lint-witnesses.ts";
-import { type Plant, found, refusedLines, resolvedRule } from "../../test-support/source-shape-reports.ts";
+import { type Plant, assertRefuses, found, resolvedRule } from "../../test-support/source-shape-reports.ts";
+import { assertEntriesReadable } from "../../test-support/sheet-lists.ts";
 
 const ROOT = resolve(import.meta.dirname, "..", "..");
 const LIFT = "vellum/css-lift-by-token";
@@ -29,18 +28,6 @@ const lintWith = (rule: string, options: unknown): ESLint =>
     flags: ["unstable_native_nodejs_ts_config"],
     overrideConfig: { files: ["src/styles/**/*.css"], rules: { [rule]: ["error", options] } },
   });
-
-const reported = async (plant: Plant, path: string, rule: string): Promise<number[]> =>
-  (await found(plant, path, rule)).lines;
-
-const assertRefuses = async (plant: Plant, rule: string, blind: string): Promise<void> => {
-  const refused = refusedLines(plant);
-  assert.ok(
-    refused.length > 0 && refused.length < plant.length,
-    `${rule}'s plant cannot tell the rule from its negation`,
-  );
-  assert.deepEqual(await reported(plant, "src/styles/shared/house.css", rule), refused, blind);
-};
 
 test("no hover or active rule lifts by a literal: the raise is a token, and a literal stands only as a SANCTIONED_LIFTS entry for its own file (Issue #405, Issue #779 part 2d)", async () => {
   const plant: Plant = [
@@ -60,6 +47,7 @@ test("no hover or active rule lifts by a literal: the raise is a token, and a li
   ];
   await assertRefuses(
     plant,
+    "src/styles/shared/house.css",
     LIFT,
     "BLIND SPOTS, declared, each a miss (Issue #779 D3: the check reads what it read): the translate property, translate() and translate3d(); a lift in a custom property consumed by var()",
   );
@@ -92,6 +80,7 @@ test("every hover tip goes somewhere: a rotate() on hover stands only as a TIPPI
   ];
   await assertRefuses(
     plant,
+    "src/styles/shared/house.css",
     TIP,
     "BLIND SPOTS, declared, each a miss (Issue #779 D3): the rotate property, rotateZ() and rotate3d(); a tip in a custom property consumed by var(); a comma-joined selector list is one key, so a navigating and a non-navigating arm in one rule are judged together (handbook/errata/site.md, PR #479)",
   );
@@ -138,6 +127,7 @@ test("an inline-block keeps its bullet on line one: a subject that settles displ
   ];
   await assertRefuses(
     plant,
+    "src/styles/shared/house.css",
     BULLET,
     "a subject with a pseudo-class or a pseudo-element is not a list item's box, as the old sweep read it; declarations merge over the whole file, at-rules included, a later one winning. BLIND SPOT, declared, a miss: a selector css-tree cannot parse has no arm to read (a browser drops such a rule)",
   );
@@ -158,23 +148,16 @@ test("an inline-block keeps its bullet on line one: a subject that settles displ
 });
 
 test("every list entry names a sheet under src/styles/ or a module that builds CSS, so none names a file the lint never reads and so never reports stale (Issue #779 part 2d, D2)", () => {
-  const readable = new Set([...sheetsOnDisk().map((p) => p.slice(`${STYLES}/`.length)), ...SRC_CSS_FILES]);
-  const entries = [
-    ...Object.keys(SANCTIONED_LIFTS),
-    ...TIPPING_LINKS,
-    ...CHART_INSTRUMENTS,
-    ...TIPS_AWAITING_A_RULING,
-    ...INLINE_BLOCKS_OUTSIDE_MARKER_LISTS,
-  ];
-  assert.ok(entries.length > 0, "the lists are empty, so this check reads nothing");
-  for (const entry of entries) {
-    const [file, selector] = entry.split(" :: ");
-    assert.ok(selector, `${entry} is not written <file> :: <selector>`);
-    assert.ok(
-      readable.has(file!),
-      `${entry} names ${file}, which is no sheet under src/styles/ and no module that builds CSS`,
-    );
-  }
+  assertEntriesReadable(
+    [
+      ...Object.keys(SANCTIONED_LIFTS),
+      ...TIPPING_LINKS,
+      ...CHART_INSTRUMENTS,
+      ...TIPS_AWAITING_A_RULING,
+      ...INLINE_BLOCKS_OUTSIDE_MARKER_LISTS,
+    ],
+    "the motion rules' lists",
+  );
 });
 
 test("the three motion rules resolve at error with the lists as their options on every sheet, and on no script (Issue #779 part 2d)", async () => {

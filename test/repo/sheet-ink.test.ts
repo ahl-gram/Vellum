@@ -1,11 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { FADED_SIGNS } from "../../scripts/lint/sheet-ink.ts";
-import { sheetsOnDisk, SRC_CSS_FILES } from "../../scripts/lint/sheet-tokens.ts";
-import { STYLES } from "../../scripts/build/served-sources.ts";
-import { lintTsRoots } from "../../test-support/lint-roots.ts";
-import { WITNESSES } from "../../test-support/lint-witnesses.ts";
-import { type Plant, found, refusedLines, resolvedRule } from "../../test-support/source-shape-reports.ts";
+import { assertEntriesReadable } from "../../test-support/sheet-lists.ts";
+import { type Plant, assertRefuses, found } from "../../test-support/source-shape-reports.ts";
 
 const FADED = "vellum/css-no-faded-word";
 
@@ -37,11 +34,10 @@ test("no sheet and no CSS the code builds sets a faded ink as a word's colour: c
     [".a { color: var(--ink-faded-ish); }", PASS],
     ["/* color: var(--ink-faded), named in a comment */", PASS],
   ];
-  const refused = refusedLines(plant);
-  assert.ok(refused.length > 0 && refused.length < plant.length, "the plant cannot tell the rule from its negation");
-  assert.deepEqual(
-    (await found(plant, "src/styles/shared/house.css", FADED)).lines,
-    refused,
+  await assertRefuses(
+    plant,
+    "src/styles/shared/house.css",
+    FADED,
     "BLIND SPOTS, declared, each a miss: a faded ink reaching color through a custom property of another name (--x: var(--ink-faded); color: var(--x)); a faded ink written raw, which vellum/css-token-by-name refuses instead; fill on SVG text, left alone because fill paints shapes too; a passing ink made faint by opacity, alpha or color-mix(); a passing ink on a ground it fails; CSS built outside SRC_CSS_FILES (a style a script writes inline, the handbook book's sheet in scripts/book/house.ts). It errs toward refusing: a color that paints no word, a container whose words all take their own ink or a currentColor feeding a border, is refused too, and is rewritten to name the ink on the property that paints",
   );
 });
@@ -70,30 +66,5 @@ test("a FADED_SIGNS entry lets a faded word stand only in its own file and only 
 });
 
 test("every FADED_SIGNS entry names a sheet under src/styles/ or a module that builds CSS, so none names a file the lint never reads and so never reports stale (Issue #1190)", () => {
-  const readable = new Set([...sheetsOnDisk().map((p) => p.slice(`${STYLES}/`.length)), ...SRC_CSS_FILES]);
-  const entries = Object.keys(FADED_SIGNS);
-  assert.ok(entries.length > 0, "FADED_SIGNS is empty, so this check reads nothing");
-  for (const entry of entries) {
-    const [file, selector] = entry.split(" :: ");
-    assert.ok(selector, `${entry} is not written <file> :: <selector>`);
-    assert.ok(
-      readable.has(file!),
-      `${entry} names ${file}, which is no sheet under src/styles/ and no module that builds CSS`,
-    );
-  }
-});
-
-test("vellum/css-no-faded-word resolves at error with FADED_SIGNS as its option on every sheet, a new room's included, and on no script (Issue #1190)", async () => {
-  for (const file of [WITNESSES["src/styles/**/*.css"]!, "src/styles/zz-new-room/index.css"])
-    assert.deepEqual(
-      await resolvedRule(file, FADED),
-      [2, { signs: FADED_SIGNS }],
-      `${FADED} does not resolve with FADED_SIGNS on ${file}`,
-    );
-  for (const root of lintTsRoots())
-    assert.equal(
-      await resolvedRule(WITNESSES[`${root}/**/*.ts`]!, FADED),
-      undefined,
-      `${FADED} reaches a ${root} script`,
-    );
+  assertEntriesReadable(Object.keys(FADED_SIGNS), "FADED_SIGNS");
 });

@@ -6,7 +6,7 @@ import { dirname, join } from "node:path";
 import { declaredIn, sheetsOnDisk, SRC_CSS_FILES, type ReadDir } from "../../scripts/lint/sheet-tokens.ts";
 import { lintTsRoots } from "../../test-support/lint-roots.ts";
 import { WITNESSES } from "../../test-support/lint-witnesses.ts";
-import { type Plant, refusedLines, reportedLines, resolvedRule } from "../../test-support/source-shape-reports.ts";
+import { type Plant, assertRefuses, reportedLines, resolvedRule } from "../../test-support/source-shape-reports.ts";
 
 const TOKEN = "vellum/css-token-by-name";
 const SHADOW = "vellum/css-shadow-by-token";
@@ -15,15 +15,6 @@ const BUILDER = "vellum/css-builder-token-by-name";
 
 const REFUSE = true;
 const PASS = false;
-
-const assertRefuses = async (plant: Plant, path: string, rule: string, blindSpots: string): Promise<void> => {
-  const refused = refusedLines(plant);
-  assert.ok(
-    refused.length > 0 && refused.length < plant.length,
-    `the plant at ${path} holds no line to refuse or none to pass, so it cannot tell ${rule} from its negation`,
-  );
-  assert.deepEqual(await reportedLines(plant, path, rule), refused, blindSpots);
-};
 
 const COLOUR_PLANT = (home: boolean): Plant => [
   [".a { color: #4a3826; }", REFUSE],
