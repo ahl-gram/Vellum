@@ -38,10 +38,22 @@ picks a map tint, not a colour scheme.)
 Three faces, three roles, self-hosted, ratified as the Punchcutter's Case (#228). The face files and
 the role variables are declared in `src/styles/shared/fonts.css`:
 
-- **Display: IM Fell English SC.** The wordmark, room names, section heads, the nav, the footer.
+- **Display: IM Fell English SC.** The wordmark, room names, section heads, the nav, the footer,
+  and every press whose face is words but the plain buttons the Body line names: a room's primary
+  press, a tab, a press that switches what the sheet shows, the actions a card, a row or the
+  Primer's note offers, and the presses that walk the Primer's steps, wherever each stands.
 - **Flourish: IM Fell English italic.** Taglines, intros, captions, asides. The voice that speaks
   around the work rather than in it.
-- **Body: EB Garamond.** Prose, controls, tables, everything that is read at length.
+- **Body: EB Garamond.** Prose, tables, everything that is read at length, every control a reader
+  types into or picks from, a field, a select or a text area, with the words in it, and a plain
+  button, cream or dark, in a slip or the desk notice, that is none of the kinds the Display line
+  names.
+
+**Three kinds of press keep the faces they have.** A press whose only face is a glyph keeps the face
+its glyph needs (below, for a manicule or an ornament). A press in two lines, a road out of a room or
+a press in its dress, keeps the two faces its lines wear (The voice). An entry in a list a reader
+picks from, a contents line, an itinerary row or a sheet's title, is the list's own text and wears
+the list's face.
 
 **The chart's own lettering is not in this case.** The renderer sets its SVG text in the Iowan serif
 stack, and that side is the byte-determinism contract: changing it owes a regen. A guard refuses any

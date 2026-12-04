@@ -226,7 +226,8 @@
   border-radius: 0;
   padding: 0;
   box-shadow: none;
-  font-variant-caps: small-caps;
+  font-family: var(--font-display);
+  font-weight: 400;
   letter-spacing: 0.06em;
   font-size: 0.76rem;
   color: var(--ink-brown);
