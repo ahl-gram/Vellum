@@ -22,11 +22,11 @@ export const GROUP_OF: Readonly<Record<LandRow, Group>> = {
 
 export const HELD_NOTES: Readonly<Record<"plain" | "exact" | "loose" | "counted" | "count" | "written", string>> = {
   written: "the sentence holds the land; to change it,",
-  plain: "the looseness waits for a place to loosen",
+  plain: "the looseness waits for a shape to loosen",
   exact: "the outline holds the sea level and the coast; loosen it to free the coast",
   loose: "the outline holds the sea level",
-  counted: "the count holds the sea level, and the looseness waits for a place",
-  count: "the outline holds the count; clear the place to free the islands",
+  counted: "the count holds the sea level, and the looseness waits for a shape",
+  count: "the outline holds the count; clear the shape to free the islands",
 };
 
 export const WRITE_ANEW = "write it anew in the Writing Room";
