@@ -48,19 +48,30 @@ function grown(seat: typeof DEFAULT_SEAT, s: BillSpread): number {
   return seat.natural + (seat.rows + seat.groups) * s.row + (seat.groups + 1) * s.group + 2 * s.head;
 }
 
-test("SP1 a page 768 tall opens no gap and lays no paper, in the default seat and with both boxes held", () => {
-  assert.deepEqual(spreadOf(room(DEFAULT_SEAT, 768)), NO_SPREAD);
-  assert.deepEqual(spreadOf(room(HELD_SEAT, 768)), NO_SPREAD);
+test("SP1 at every page from 680 to 1250 whose room holds the content, the bill reaches its floor, short of it by under a 64th of a pixel for each share and one for the paper, in the default seat and with both boxes held (Alex, 2026-12-04, Issue #1262 comment 7420328790)", () => {
+  let below857 = 0;
+  for (const seat of [DEFAULT_SEAT, HELD_SEAT])
+    for (let page = 680; page <= 1250; page++) {
+      const r = room(seat, page);
+      if (r.room < seat.natural) continue;
+      const s = spreadOf(r);
+      const short = r.room - (grown(seat, s) + s.paper);
+      assert.ok(
+        short >= 0 && short < (unitsOf(seat) + 1) / LAYOUT_UNITS_PER_PX,
+        `${short} px short of the floor at page ${page}, ${unitsOf(seat)} units`,
+      );
+      if (page < 857) below857++;
+    }
+  assert.ok(below857 > 0, "the witness: a page below 857 is read, where the old pace left a gap under the sheet");
 });
 
-test("SP2 above 768 the bill takes two pixels of room for every pixel of page, a gap between groups twice a row's and the masthead a row's", () => {
+test("SP2 the room's excess over the content is shared out, a gap between groups twice a row's and the masthead a row's", () => {
   const s = spreadOf(room(DEFAULT_SEAT, 800));
   assert.equal(unitsOf(DEFAULT_SEAT), 19, "the default seat holds 19 units");
-  within(s.row, 64 / 19, "a row's share");
+  within(s.row, (800 - ROOM_LESS - DEFAULT_SEAT.natural) / 19, "a row's share");
   assert.equal(s.group, 2 * s.row, "a group's share is two of a row's");
   assert.equal(s.head, s.row, "the masthead takes a row's share");
   assert.equal(s.paper, 0, "no paper before the stop");
-  within(grown(DEFAULT_SEAT, s) - DEFAULT_SEAT.natural, 64, "the shares add to the pace times the page's excess", 19);
 });
 
 test("SP3 it takes no more than the room placeSlip leaves", () => {
