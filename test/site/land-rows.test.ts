@@ -176,3 +176,21 @@ test("a written world holds every row it shows, the type and the climate among t
   assert.deepEqual(seatOf("", {}, null), seatOf("", {}));
   assert.equal(seatOf("", {}).road, undefined);
 });
+
+const OUTLINE_SEATS = [
+  seatOf("island", { outline: TX }),
+  seatOf("island", { outline: TX, looseness: 0.75 }),
+  seatOf("archipelago", { outline: TX, islands: 20 }),
+  seatOf("archipelago", { outline: TX, looseness: 0.5, islands: 20 }),
+];
+
+test("every held note calls the shape box by its label, shape (Alex, 2026-12-04, Issue #1262 comment 7420328790)", () => {
+  const named: string[] = [];
+  for (const s of [seatOf("", {}), seatOf("archipelago", { islands: 20 }), ...OUTLINE_SEATS]) {
+    for (const note of [s.notes.land, s.notes.strand]) {
+      for (const m of note.matchAll(/\b(?:clear the|waits for a) (\w+)/g)) named.push(m[1]!);
+    }
+  }
+  assert.ok(named.length >= 4, `the witness: ${named.length} words named`);
+  assert.deepEqual([...new Set(named)], ["shape"]);
+});
