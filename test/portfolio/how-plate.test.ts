@@ -3,7 +3,6 @@ import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { tabLine } from "../../src/site/explorer/chart-drawer.ts";
-import { TABLE_CAP } from "../../src/site/shared/table-address.ts";
 import { PLATE_TITLE } from "../../src/site/explorer/portfolio/folio-lines.ts";
 import {
   PLATE_CHART,
@@ -59,7 +58,6 @@ test("PL1 the plate says the three steps in the words ruled from its stills, eac
     ...iii.lines,
   ]);
   assert.ok(tabLine([]).startsWith(`${PLATE_TAB} · `), "the plate's tab reads as the Explorer's drawer tab does");
-  assert.equal(TABLE_CAP, 6, `the plate's row ii says "up to six"; rewrite it with the cap`);
 });
 
 test("PL2 the plate writes no colour and no face of its own, so the page's tokens dress every mark (Issue #670)", () => {

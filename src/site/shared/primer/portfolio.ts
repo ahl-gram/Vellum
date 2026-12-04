@@ -1,7 +1,8 @@
 import { PLATE_STEPS, PLATE_TAB, PLATE_VERB } from "../../explorer/portfolio/how-plate.ts";
+import { countWord } from "../count-words.ts";
 import { TABLE_CAP } from "../table-address.ts";
 import { DOG_EAR, LAID, ONE_SHEET, SURVEYED } from "./explorer-sheet.ts";
-import { aria, click, countWord, road, roomOf, text, wait, type Ladder } from "./shape.ts";
+import { aria, click, road, roomOf, text, wait, type Ladder } from "./shape.ts";
 
 const TO_PORTFOLIO = `${PLATE_VERB} ${roomOf("/explorer/portfolio/")}`;
 const TWO_SHEETS = `/explorer/portfolio/#table=${ONE_SHEET}_k-p.seed-42.i-0.style-antique`;

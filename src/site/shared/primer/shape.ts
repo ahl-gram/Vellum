@@ -63,9 +63,6 @@ export const roomOf = (route: string): string => {
   return name;
 };
 
-const COUNT = ["no", "one", "two", "three", "four", "five", "six"] as const;
-export const countWord = (n: number): string => COUNT[n] ?? String(n);
-
 export function phrasesOf(sentence: string): readonly string[] {
   return [...sentence.matchAll(/\{([^{}]+)\}/g)].map((m) => m[1] ?? "");
 }
