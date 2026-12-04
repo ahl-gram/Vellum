@@ -120,7 +120,10 @@ every old version stays foundable, so an old sentence keeps its world; the pins 
 `test/world/founding-shape-covenant.test.ts` and `test/world/founding-sample.test.ts` hold version 1 and
 never move. The place names come from the gazetteer the host installs, so the name index
 `src/world/outline-place-names.json` is part of version 1 with them: renaming, adding or removing a place
-changes what an old sentence founds, and is version 2's.
+changes what an old sentence founds, and is version 2's. The Explorer's shape box alone lists and names
+a place the index misnames by the name `EXPLORER_NAMES` in `src/site/explorer/place-renames.ts` gives
+it, over the fetched rows: the index, what a sentence founds and the Writing Room keep version 1's names
+(Alex, 2026-12-04, Issue #1142 comments 7410936151 and 7412618397).
 
 **The constants and the rules in plain words live with the code, as data a page can render**: the
 exports of `src/world/founding/lexicon.ts` and `src/world/founding/lexicon-shapes.ts`, `FOUNDING_RULES`

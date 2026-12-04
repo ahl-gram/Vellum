@@ -3,8 +3,9 @@ import { $ } from "../shared/by-id.ts";
 import { isFormId, type OutlineId } from "../../world/outline-ids.ts";
 import { nextChoice } from "./land-rows.ts";
 import { lightRow, renderList, seatList } from "./place-list.ts";
-import { createMatcher, nameOf, type NameRow, type PlaceHit, type PlaceList } from "./place-match.ts";
+import { nameOf, type PlaceHit, type PlaceList } from "./place-match.ts";
 import { createNameLoader } from "./place-names.ts";
+import { createShownNames } from "./place-renames.ts";
 import { chooseShape, shapeChoice } from "./shape-choice.ts";
 import { loadPlace } from "./worker-client.ts";
 import { holdValue, refuses } from "./land-seat.ts";
@@ -17,16 +18,10 @@ const ledger = box.closest<HTMLElement>(".ledger") as HTMLElement;
 const slipBody = document.querySelector("#broadside .slip-body");
 
 export const placeNames = createNameLoader((url) => fetch(url));
-let built: { rows: ReadonlyArray<NameRow>; match: (query: string) => PlaceList } | null = null;
+const ready = createShownNames(placeNames);
 let hits: ReadonlyArray<PlaceHit> = [];
 let lit = 0;
 let edited = false;
-
-const ready = (): Promise<NonNullable<typeof built>> =>
-  placeNames().then((rows) => {
-    if (built === null || built.rows !== rows) built = { rows, match: createMatcher(rows) };
-    return built;
-  });
 
 const isOpen = (): boolean => panel.matches(":popover-open");
 

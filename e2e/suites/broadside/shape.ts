@@ -273,32 +273,73 @@ async function br19Clears({ evaluate, send, sleep, check }: BroadsideKit): Promi
   );
 }
 
-type Twins = { witness: number; rows: number; subs: string[]; foot: string; scrolls: boolean };
+type Twins = {
+  witness: number;
+  rows: number;
+  names: string[];
+  subs: string[];
+  foot: string;
+  scrolls: boolean;
+  drawn: number;
+};
 export async function br20Twins({ evaluate, send, sleep, check, goto, EXP }: BroadsideKit): Promise<void> {
   const settle = makeSettle({ evaluate, sleep });
-  await goto(EXP + "#seed=42&style=antique", "broadside-twins");
-  await evaluate(`(()=>{document.getElementById("place").focus();return true;})()`);
-  await send("Input.insertText", { text: "valmiera" });
-  const list = await settle(
-    LIST,
-    (d) => d.open && d.names.length > 6 && d.drawn.every(Boolean),
-    "BR20 the list for valmiera, every outline drawn",
-  );
-  const witness = await evaluate<number>(
-    `fetch("/outlines/names.json").then((r)=>r.json()).then((rows)=>rows.filter((r)=>r[1]==="Valmiera").length)`,
-    true,
-  );
-  const read: Twins = {
-    witness,
-    rows: list.names.length,
-    subs: [...new Set(list.subs)],
-    foot: list.foot,
-    scrolls: list.scrolls,
+  const listFor = async (text: string, witness: string, label: string): Promise<Twins> => {
+    await evaluate(`(()=>{document.getElementById("place").focus();return true;})()`);
+    await send("Input.insertText", { text });
+    const list = await settle(
+      LIST,
+      (d) => d.open && (d.names.length > 0 ? d.drawn.every(Boolean) : d.foot !== ""),
+      label,
+    );
+    const count = await evaluate<number>(
+      `fetch("/outlines/names.json").then((r)=>r.json()).then((rows)=>rows.filter((r)=>${witness}).length)`,
+      true,
+    );
+    await sendKey(send, "Escape", "Escape", 27);
+    return {
+      witness: count,
+      rows: list.names.length,
+      names: list.names,
+      subs: [...new Set(list.subs)],
+      foot: list.foot,
+      scrolls: list.scrolls,
+      drawn: list.drawn.filter(Boolean).length,
+    };
   };
-  await sendKey(send, "Escape", "Escape", 27);
+  await goto(EXP + "#seed=42&style=antique", "broadside-twins");
+  const george = await listFor(
+    "saint george",
+    `r[1].toLowerCase().includes("saint george")`,
+    "BR20 the list for saint george",
+  );
+  const dead = await listFor("dead sea", `r[1]==="Dead Sea"`, "BR20b the list for dead sea");
+  const rujiena = await listFor("rujiena", `r[0]==="ne-1159317685"`, "BR20c the list for rujiena");
   check(
-    "BR20 places alike in name, kind and country all list, each with its own outline, and the list scrolls to them rather than asking for more letters",
-    witness > 6 && read.rows === witness && same(read.subs, ["in Latvia"]) && read.foot === "" && read.scrolls,
-    JSON.stringify(read),
+    "BR20 every place a query names lists past the list's screenful, each with its own outline, and the list scrolls to them rather than asking for more letters",
+    george.witness > 6 &&
+      george.rows === george.witness &&
+      george.foot === "" &&
+      george.scrolls &&
+      george.drawn === george.rows,
+    JSON.stringify(george),
+  );
+  check(
+    "BR20b places alike in name, kind and country all list, each with its own outline",
+    dead.witness > 1 &&
+      dead.rows === dead.witness &&
+      same(dead.subs, ["a lake"]) &&
+      dead.foot === "" &&
+      dead.drawn === dead.rows,
+    JSON.stringify(dead),
+  );
+  check(
+    "BR20c the shape box lists a place by the Explorer's own name for it: Rūjiena, which the name index calls Valmiera (Issue #1142)",
+    rujiena.witness === 1 &&
+      same(rujiena.names, ["Rūjiena"]) &&
+      same(rujiena.subs, ["in Latvia"]) &&
+      rujiena.foot === "" &&
+      rujiena.drawn === 1,
+    JSON.stringify(rujiena),
   );
 }
