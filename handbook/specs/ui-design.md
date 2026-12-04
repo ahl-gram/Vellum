@@ -77,10 +77,12 @@ Every colour is a named token, declared once in `src/styles/shared/shell.css` an
 The roles are what to design against:
 
 **Inks.** `--ink-dark` is the dark walnut of borders, buttons, prose and emphasis. `--ink-brown` is
-the flourish brown of taglines, captions and asides. `--ink-faded` is the faded ink of nav, footer
-and small labels. Three journal inks stand apart, chosen by eye from a rendered contact sheet: the
-chronicler's iron-gall for annals entries, the surveyor's walnut italic for the prologue, and its
-faded companion for the gutter days. `--ink-tale` is the note ink of place-card tales and atlas
+the flourish brown of taglines, captions and asides. `--ink-faded` is the faded ink of rules, borders
+and strokes, and never a word's colour (Colour, contrast and legibility). Two journal inks stand
+apart, chosen by eye from a rendered contact sheet: the chronicler's iron-gall for annals entries
+and the surveyor's walnut italic for the prologue, whose gutter days take the same walnut since its
+faded companion read 3.04:1 on the panel (Alex, 2026-12-03, Issue #1190 comment 7396281523, D5 and
+D6). `--ink-tale` is the note ink of place-card tales and atlas
 notes. `--iron-red` is the ink red of the hunt star and statuses, and of a step the Primer sees done: its seal is that red under a cream shine written as alpha over `--parchment-bright`, never a lighter red of its own (`.primer-seal` in `src/styles/shared/primer-marks.css`; Alex, 2026-11-09, Issue #1155 comment 6754142680, ruling 7), and the chart of lessons inks each sealed step's mark, and the road from home to each room holding a seal, in it (Issue #1155 comment 7136681098, Q2 and Q3).
 
 **Papers.** `--parchment` is the sheet ground; `--parchment-panel` the raised panels, cards and
@@ -433,7 +435,9 @@ face is `--ink-faded` or `--line-tan`, and at small sizes on the deep or on a pa
 between 2.8:1 and 4.0:1, so **the shipped face goes up a step, to parchment on the deep or ink-brown
 on a panel.** Assume a small label taken from a mockup needs this until you have measured it.
 
-**Make a word quieter by setting it smaller, never in a fainter ink** (ruled with the nav round's stills, Alex, 2026-09-22, Issue #513 comment 5781877210): a link or a label that must recede beside its neighbours steps down a size and keeps an ink that clears the floor, as the trail's links do under the nav (The room and its furniture). What ink a separator between links takes is not ruled here; it is Issue #1190's open question.
+**Make a word quieter by setting it smaller, never in a fainter ink** (ruled with the nav round's stills, Alex, 2026-09-22, Issue #513 comment 5781877210): a link or a label that must recede beside its neighbours steps down a size and keeps an ink that clears the floor, as the trail's links do under the nav (The room and its furniture). A separator between links is a word for this rule too: it takes its links' ink, or the brown on a panel, at full size and full strength (Alex, 2026-12-03, Issue #1190 comment 7396281523, D1).
+
+**Neither faded ink is a word's colour**, in a sheet or in the CSS the code builds (Alex, 2026-12-03, Issue #1190 comment 7396281523, D6): `--ink-faded` reads 3.93:1 on the panel and 4.33:1 at best on bright parchment, `--ink-surveyor-faded` read 3.04:1 on the panel, so neither clears the floor on any ground the screen paints. `vellum/css-no-faded-word` (`scripts/lint/sheet-ink.ts`) refuses one, and a ruled sign stands only as a `FADED_SIGNS` entry there. What that rule cannot see, an ink dimmed by opacity or alpha, an ink reaching a word through a custom property, a passing ink on a ground it fails, is `vellum-plate-reader`'s to measure.
 
 **A press whose only face is a glyph is held to the same 4.5:1**, the slip's fold mark among them
 (Alex, 2026-11-02, Issue #1160 comment 6569036260): the house keeps one floor for every glyph a
@@ -444,7 +448,7 @@ on white, so it clears the floor over any chart that runs under them, zoomed, fl
 (Alex, 2026-12-01, Issue #1098 comment 7329411632; `EZ5` in `e2e/suites/stage/glass-presses.ts`).
 **Provisional until the post-use review:** the Glass's deeper fill.
 
-**The floor has two exceptions, each a sign and not a line to read** (Alex, 2026-11-12, on PR
+**The floor has three exceptions, each a sign and not a line to read** (Alex, 2026-11-12, on PR
 #1368). **The words inside the index slip's fade** (Issue #1363 comment 6836048723) fall under 4.5:1
 on purpose, to about 1:1 at the fade's very edge, as the sign that more of the list lies beyond, and
 the slip is scrolled to bring a line to full ink before it is read. Every line wholly outside the
@@ -452,6 +456,11 @@ fade still reads 4.5:1 or better, which `vellum-plate-reader` measures whenever 
 slip's inks change. **The journal strip's rows not yet inked** (`.rf-log-strip li` in
 `src/styles/shared/reading-frame.css`, Issue #434) are dimmed under the floor on purpose, as the
 sign of rows not yet reached, and come to full ink as each is inked.
+**Home's Notice to Mariners** (`.notice-stamp` in `src/styles/index.css`), the mockup's decorative
+stamp over the chart's sea, is kept at half strength in its pale inks on purpose, its words about
+1.7:1 and its head about 1.3:1, as the ruled decoration it is (Issue #454 decision 2; Alex,
+2026-12-03, Issue #1190 comment 7396281523, D4): it is hidden from screen readers and not a line to
+read, and `FADED_SIGNS` in `scripts/lint/sheet-ink.ts` names it.
 
 **Sample a ground with the median of a wide run**, never a single point, and never a maximum or a
 minimum: a maximum passes on one bright control sitting under the sample, a minimum fails on one
