@@ -143,7 +143,8 @@
 .itinerary .row-prospect {
   flex: none;
   align-self: center;
-  font-family: var(--font-body, "Iowan Old Style", "Palatino", Georgia, serif);
+  font-family: var(--font-display, "Iowan Old Style", "Palatino", Georgia, serif);
+  font-weight: 400;
   font-size: 0.74rem;
   letter-spacing: 0.03em;
   color: var(--ink-dark);
