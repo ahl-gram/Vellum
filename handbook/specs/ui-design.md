@@ -79,12 +79,11 @@ The roles are what to design against:
 **Inks.** `--ink-dark` is the dark walnut of borders, buttons, prose and emphasis. `--ink-brown` is
 the flourish brown of taglines, captions and asides. `--ink-faded` is the faded ink of marks that
 are not words, such as rules, borders, strokes, underlines and a slider's resting thumb, and never a
-word's colour (Colour, contrast and legibility). Two journal inks stand
-apart, chosen by eye from a rendered contact sheet: the chronicler's iron-gall for annals entries
-and the surveyor's walnut italic for the prologue, whose gutter days take the same walnut since its
-faded companion read 3.04:1 on the panel (Alex, 2026-12-03, Issue #1190 comment 7396281523, D5 and
-D6). `--ink-tale` is the note ink of place-card tales and atlas
-notes. `--iron-red` is the ink red of the hunt star and statuses, and of a step the Primer sees done: its seal is that red under a cream shine written as alpha over `--parchment-bright`, never a lighter red of its own (`.primer-seal` in `src/styles/shared/primer-marks.css`; Alex, 2026-11-09, Issue #1155 comment 6754142680, ruling 7), and the chart of lessons inks each sealed step's mark, and the road from home to each room holding a seal, in it (Issue #1155 comment 7136681098, Q2 and Q3).
+word's colour (Colour, contrast and legibility). Two journal inks stand apart, chosen by eye from a
+rendered contact sheet: the chronicler's iron-gall for annals entries and the surveyor's walnut
+italic for the prologue, whose gutter days take the same walnut since its faded companion read
+3.04:1 on the panel (Alex, 2026-12-03, Issue #1190 comment 7396281523, D5 and D6). `--ink-tale` is
+the note ink of place-card tales and atlas notes. `--iron-red` is the ink red of the hunt star and statuses, and of a step the Primer sees done: its seal is that red under a cream shine written as alpha over `--parchment-bright`, never a lighter red of its own (`.primer-seal` in `src/styles/shared/primer-marks.css`; Alex, 2026-11-09, Issue #1155 comment 6754142680, ruling 7), and the chart of lessons inks each sealed step's mark, and the road from home to each room holding a seal, in it (Issue #1155 comment 7136681098, Q2 and Q3).
 
 **Papers.** `--parchment` is the sheet ground; `--parchment-panel` the raised panels, cards and
 pinned slips; `--parchment-bright` the lit cream of hovers and reveals; `--parchment-deep` the
@@ -450,18 +449,18 @@ on white, so it clears the floor over any chart that runs under them, zoomed, fl
 **Provisional until the post-use review:** the Glass's deeper fill.
 
 **The floor has three exceptions, each a sign and not a line to read** (Alex, 2026-11-12, on PR
-#1368). **The words inside the index slip's fade** (Issue #1363 comment 6836048723) fall under 4.5:1
+#1368, for the first two, and Alex, 2026-12-03, Issue #1190 comment 7396281523, D4, for the third).
+**The words inside the index slip's fade** (Issue #1363 comment 6836048723) fall under 4.5:1
 on purpose, to about 1:1 at the fade's very edge, as the sign that more of the list lies beyond, and
 the slip is scrolled to bring a line to full ink before it is read. Every line wholly outside the
 fade still reads 4.5:1 or better, which `vellum-plate-reader` measures whenever the fade or the
 slip's inks change. **The journal strip's rows not yet inked** (`.rf-log-strip li` in
 `src/styles/shared/reading-frame.css`, Issue #434) are dimmed under the floor on purpose, as the
-sign of rows not yet reached, and come to full ink as each is inked.
-**Home's Notice to Mariners** (`.notice-stamp` in `src/styles/index.css`), the mockup's decorative
-stamp over the chart's sea, is kept at half strength in its pale inks on purpose, its words about
-1.7:1 and its head about 1.3:1, as the ruled decoration it is (Issue #454 decision 2; Alex,
-2026-12-03, Issue #1190 comment 7396281523, D4): it is hidden from screen readers and not a line to
-read, and `FADED_SIGNS` in `scripts/lint/sheet-ink.ts` names it.
+sign of rows not yet reached, and come to full ink as each is inked. **Home's Notice to Mariners**
+(`.notice-stamp` in `src/styles/index.css`), the mockup's decorative stamp over the chart's sea, is
+kept at half strength in its pale inks on purpose, its words about 1.7:1 and its head about 1.3:1,
+as the ruled decoration it is (Issue #454 decision 2): it is hidden from screen readers and not a
+line to read, and `FADED_SIGNS` in `scripts/lint/sheet-ink.ts` names it.
 
 **Sample a ground with the median of a wide run**, never a single point, and never a maximum or a
 minimum: a maximum passes on one bright control sitting under the sample, a minimum fails on one
