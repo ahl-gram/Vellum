@@ -10,7 +10,7 @@ browser does to the declaration you write to get the look ruled here.
 
 Where this file names a measured value, a guard pins that value, and **the guard is right if they
 disagree.** Where it names a role, the role is the durable thing and the value behind it may be
-re-ratified on #324. The ruled pixels live under `design/`, one directory per design round.
+re-ratified. The ruled pixels live under `design/`, one directory per design round.
 
 ## The ground
 

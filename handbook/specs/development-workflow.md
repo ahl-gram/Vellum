@@ -37,8 +37,8 @@ its definition under `.claude/agents/`.
 `vellum-planner` and `vellum-implementer` are not reviewers: between them they take one issue through
 this sequence, and together they are a lane. The planner runs steps 1 to 6 on the most capable model,
 takes every design decision or puts it to Alex, and folds his rulings into a plan with no decision
-left open. The implementer runs a less capable model, builds that plan from step 7 in its own tree up
-to an open pull request with CI green, and hands back rather than decides wherever the plan is wrong
+left open. The implementer runs a less capable model, builds that plan by steps 7 to 15 in its own tree up
+to an open, cold-reviewed pull request, and hands back rather than decides wherever the plan is wrong
 or silent. Both leave merging and the hand-off to whoever dispatched them, an orchestrating session
 (`handbook/specs/orchestration.md`) or Alex directly, and each calls the review agents above at its
 steps.
@@ -386,9 +386,9 @@ head out in two live ones (#573). No dispatched review agent may move or restore
 dispatched from. `vellum-pr-skeptic` goes further and runs NOTHING in it, suites included, because a
 suite run there deletes the generated assets under `generated/` (Alex, 2026-09-12); both it and
 `vellum-guard-prover` build their sandbox with `scripts/agent-infra/agent-sandbox.ts` rather than a recipe of
-their own (#575). The other three keep their documented work in the dispatch tree, `vellum-plate-reader`'s
-`out/` samples included, because its own boundary writes only into `out/` and the other two hold no
-write tool at all. That is where Alex looks when the dispatch tree is the main checkout; when it is a
+their own (Issue #575). The other two keep their documented work in the dispatch tree, because each
+writes only into its `out/`: `vellum-plate-reader` its samples, `vellum-spec-recon` its claims file.
+That is where Alex looks when the dispatch tree is the main checkout; when it is a
 lane's worktree, whoever dispatched the lane copies the samples across and gives them their page, as step 6 says.
 
 **A review run by any agent outside the house's set, a Workflow script's subagent included, gets a

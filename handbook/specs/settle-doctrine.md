@@ -264,7 +264,7 @@ suite has no skip list, and this section sets no rule for deleting a unit test.
   each claim, whether another browser check or a unit test also fails when the claim breaks.
   Find a holder with `git grep` for the selector, symbol or constant the claim turns on, then
   read it: a mention is not a hold, and a unit test of the arithmetic behind a claim, or of the
-  helper that measures it (`squeezes` in `test/e2e/corners.test.ts`), does not hold the claim on
+  helper that measures it (`nearest` in `test/e2e/corners.test.ts`), does not hold the claim on
   the page. A holder a plan names as the reason a claim is not lost, or a check not needed, is
   confirmed by running the claim's mutation and seeing the holder red, and the plan quotes that red
   line.
@@ -731,7 +731,7 @@ section points there rather than restating it.
 - **The harness ASKS for a window far taller than a screen**, `--window-size=1280,2400` in
   `e2e/harness.ts`. What it lays out at is a different question, for the reason the width
   bullet above gives, and no CHECK in this repo asserts the answer: the nearest instrument is the
-  `innerHeight` carried in `legendRoom` in `e2e/suites/broadside.ts`, which is captured and
+  `innerHeight` carried in `LEGEND_ROOM` in `e2e/suites/broadside.ts`, which is captured and
   printed on failure but never asserted. `e2e/suites/reading-room.ts` does reason from
   the requested figure in a comment at its own override, which is a suite explaining its choice and
   not a measurement of the effective height. So the height is stated here as the REQUEST and no

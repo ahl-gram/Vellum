@@ -14,9 +14,7 @@ and `handbook/specs/cascade-traps.md` what the browser does to a declaration tha
 order of work; `handbook/specs/explorer-doctrine.md` and `handbook/specs/region-and-voyage.md` what an app surface
 draws once it is mounted; `handbook/specs/settle-doctrine.md` how a wait on it is written; and
 `.claude/skills/vellum-footguns/SKILL.md` the imperatives keyed to the moment of typing. Where this
-file and the rulebook disagree about a rule, the rulebook wins, with ONE known exception: the
-rulebook's retired-rules line that a page is one `.astro` file plus one nav entry describes a
-reading page, and what a working page costs is this file's rule below. #590 scopes that line.
+file and the rulebook disagree about a rule, the rulebook wins.
 
 **No counts live here.** Not the number of pages, sheets, bundles or suites. A count in a durable
 document rots silently, because nothing in this repo sweeps a claim in markdown (only a backticked path is scanned). The rosters below are named by
@@ -78,8 +76,9 @@ symbol and path so the reader goes and looks.
   gallery's sheet is generated into `generated/gallery/` and is on neither, its CSS linted through `src/cli/gallery.ts`.
   The authored CSS under `src/` closes by a `deepEqual` between `SRC_CSS_FILES` and a fingerprint
   walk of `src/`, which reds by name and tells you what to add. A discovery route closes too, at
-  build time, by throwing when it has no blurb. The page, bundle, cleaning and lane rosters are
-  hand-kept and silent when missed, which is why the grep comes first, and so are the lists that
+  build time, by throwing when it has no blurb. The lanes close against `E2E_SUITE_ORDER`
+  (`test/e2e/lanes.test.ts`). The page and bundle rosters are hand-kept, and silent when missed save
+  where this section names the test that reds, which is why the grep comes first, and so are the lists that
   name a sheet for what it does rather than for being a sheet: `HOUSE_SHEETS` in
   `scripts/lint/sheet-owners.ts`, the sheets linked on every page, which `vellum/css-kit-not-redressed`
   does not read as a page's own.

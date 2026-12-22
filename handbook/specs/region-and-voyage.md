@@ -123,8 +123,8 @@ about a rule, the rulebook wins.
   river's name grazing within its allowance, are the exceptions), and their names claim after the
   feature labels, so they are the first words a crowded sheet drops
   (`handbook/specs/chart-dress.md`). Never put one on a world sheet or on a seat, and never wire a
-  road to one: a through road may pass it, but no road departs from or arrives at one. Fords are not
-  drawn here: they are Issue #966's.
+  road to one: a through road may pass it, but no road departs from or arrives at one. Roads cross
+  rivers unmarked: no ford is drawn on a close-up (Alex, 2026-10-27, Issue #966 comment 6452075723).
 - **A projected harbour or river town stands on the region's own shore or river.** A world town
   stands beside water or a river at world resolution, and at depth the close-up's shore and the
   rivers it lays from the world lie up to a few world cells from the town's cell, so a projected
