@@ -267,34 +267,16 @@ byte-identical, and the drift guard is green.**
   PR #1321). Any other newly filed issue goes into the theme phase it belongs to, meaning any phase
   on the board but Horizon and Parked, numbered or named (Alex, 2026-11-10); Parked takes only an
   issue moved there later. The session filing it names that phase to Alex.
-- **#395 (The Farther Interior) HAS ITS SLOT, ratified 2026-08-23.** It enters the strategic order.
-  The trigger the epic named for itself was met:
-  #376 shipped all five subs and closed, and Alex used the shallow detailed coast in the Explorer and
-  confirmed it reads right, then ratified going deeper rather than settling at four bands. **Sub 0 is
-  a spike and it gates the rest**: render band-4 and band-5 windows with the detailed coast beside
-  today's world-resolution rivers and roads, across several seeds, so the mismatch is seen rather than
-  imagined, then prototype one layer's re-derivation (rivers first) and measure its schedule.
-  **Go or no-go per layer, recorded on #395**, and the epic stops and reports rather than joining the
-  golden tail if the spike moves it out of the cheap tier. The band 5-6 ceiling is respected, not fought:
-  #376 measured the parent-dominated fraction compounding 50% at band 1 to 92% at band 7, and lifting
-  that means local guarantee enforcement, which is a separate ratification and not this epic's to
-  take. **One piece of it is ratified for this epic** (Alex, 2026-10-27, Issue #1036): the bridge
-  rule cuts a fused bridge at its narrowest neck instead of sinking the whole patch a finer survey
-  gained. The floor and its nearest-cell gate stay as they are, and nothing else of local guarantee
-  enforcement is taken. **The Glass descends to band 5 and no further**: `LOD_BANDS` in `src/world/lod.ts` ends
-  there, and a deeper band is a separate ratification under the ceiling above. The held sheet
-  magnifies the deepest drawn sheet three times and adds no band.
-- **#401 (The Chart Table) HAS ITS SLOT, ratified 2026-09-05**, with its own board phase and its subs
-  filed the same day against a spec-recon re-baseline. Sub 0 (#518) was the mockup sitting and gated
-  the rest. It ruled the full table as a drawer in the Explorer, by the exception recorded on the
-  destinations rule above; the count-and-button minimum was drawn and passed on. The destination
-  complies: the gathered sheets land on The Portfolio, its own page, under the Explorer.
-- **Issue #844 (Shape and count) HAS ITS SLOT, ratified 2026-10-10**, with its own board phase and
-  label. Its founding words are part of version 1 of the founding: they landed before Issue #393 made
-  the written-world link public and locked that version. The typed, combined place request is version 2's
-  (Alex, 2026-10-31, Issue #393 comment 6550522707 ruling 1, reversing Issue #844 comment 6281800234).
-  What the epic carries past the lock is version 2 of the word list. Sub 0 (Issue #849) was the
-  design sitting and gated the rest.
+- **The Glass descends to band 5 and no further**: `LOD_BANDS` in `src/world/lod.ts` ends there, and a
+  deeper band is a separate ratification. Issue #376 measured the parent-dominated fraction
+  compounding 50% at band 1 to 92% at band 7, and lifting that means local guarantee enforcement. One
+  piece of that enforcement is ratified (Alex, 2026-10-27, Issue #1036): the bridge rule cuts a fused
+  bridge at its narrowest neck instead of sinking the whole patch a finer survey gained. The floor and
+  its nearest-cell gate stay as they are, and nothing else of that enforcement is taken. The held
+  sheet magnifies the deepest drawn sheet three times and adds no band.
+- **The typed, combined place request is version 2's of the founding**, as is any change to its word
+  list, since version 1 is locked (`handbook/specs/engine-invariants.md`; Alex, 2026-10-31, Issue #393
+  comment 6550522707 ruling 1, reversing Issue #844 comment 6281800234).
 - Each epic carries its own contract, sub shape (a Sub 0 spike or mockup round first), open decisions,
   and golden or regen posture in its own issue, per the house pattern.
 - **Delight and anytime work interleaves but never leads.** It is not the lead lane, and a delight

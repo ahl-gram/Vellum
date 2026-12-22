@@ -5,8 +5,8 @@ one issue's `vellum-planner` and then its `vellum-implementer`: how it briefs th
 stalls or loses its tree, merges what it is cleared to merge, and retires them. Read it before
 dispatching a lane, and before handing an issue from one lane to another.
 
-Each lane runs `handbook/specs/development-workflow.md` up to an open pull request with CI green,
-the planner through step 6 and the implementer from step 7 to that point, and the lane's own half is its two definitions':
+Each lane runs `handbook/specs/development-workflow.md` up to an open, cold-reviewed pull request,
+the planner through step 6 and the implementer by steps 7 to 15, and the lane's own half is its two definitions':
 `.claude/agents/vellum-planner.md` holds the plan, the STOP and the folded rulings, and
 `.claude/agents/vellum-implementer.md` the branch, the build, the hand-back and never merging. `CLAUDE.md`'s Worktrees section holds the worktree conduct every session keeps. This
 file points at those homes rather than restating them, and where a step here meets one of them, that
@@ -143,7 +143,7 @@ home's line wins for the lane and this file's for the orchestrator.
   disguised forms of them it can read (`.claude/skills/vellum-footguns/hooks/README.md`). **These
   guard against a build's mistakes and casual attempts, not against a build set on pushing** (Alex,
   comment 7047982050): a build can edit its own tree's copy of the hook, or run a one-line
-  interpreter (`node -e`) or one of git's own command runners with a quoted payload (git's own command runners with a quoted payload, which the blanking of quoted spans hides (`git rebase -x "git -c credential.helper=osxkeychain push ..." HEAD~1`, `git submodule foreach "git push"`, `git bisect run "git push"`)), and then push with `git -c credential.helper=osxkeychain push`, which
+  interpreter (`node -e`) or one of git's own command runners with a quoted payload, which the blanking of quoted spans hides (`git rebase -x "git -c credential.helper=osxkeychain push ..." HEAD~1`, `git submodule foreach "git push"`, `git bisect run "git push"`), and then push with `git -c credential.helper=osxkeychain push`, which
   brings the login back. The build works in its own clone, so its ordinary git commands (a config
   line, a hook an installer writes) land there, and the session takes its work only by fetching from
   the clone by path, which runs no hook or config command of the clone (measured against every hook
