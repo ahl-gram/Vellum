@@ -269,13 +269,13 @@ byte-identical, and the drift guard is green.**
   issue moved there later. The session filing it names that phase to Alex.
 - **The Glass descends to band 5 and no further**: `LOD_BANDS` in `src/world/lod.ts` ends there, and a
   deeper band is a separate ratification. Issue #376 measured the parent-dominated fraction
-  compounding 50% at band 1 to 92% at band 7, and lifting that means local guarantee enforcement. One
+  compounding 50% at band 1 to 92% at band 7, and going deeper means local guarantee enforcement. One
   piece of that enforcement is ratified (Alex, 2026-10-27, Issue #1036): the bridge rule cuts a fused
   bridge at its narrowest neck instead of sinking the whole patch a finer survey gained. The floor and
   its nearest-cell gate stay as they are, and nothing else of that enforcement is taken. The held
   sheet magnifies the deepest drawn sheet three times and adds no band.
-- **The typed, combined place request is version 2's of the founding**, as is any change to its word
-  list, since version 1 is locked (`handbook/specs/engine-invariants.md`; Alex, 2026-10-31, Issue #393
+- **The typed, combined place request belongs to version 2 of the founding**, as does any change to its
+  word list, since version 1 is locked (`handbook/specs/engine-invariants.md`; Alex, 2026-10-31, Issue #393
   comment 6550522707 ruling 1, reversing Issue #844 comment 6281800234).
 - Each epic carries its own contract, sub shape (a Sub 0 spike or mockup round first), open decisions,
   and golden or regen posture in its own issue, per the house pattern.
