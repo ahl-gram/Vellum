@@ -128,8 +128,9 @@ export function windStreamsLayer(ctx: RenderCtx): SvgNode | null {
   if (streaks.length === 0) return null;
 
   const coastD = ctx.coastRings.map((r) => pathFrom(r, true)).join("");
+  const clip = coastId(coastD, "wind-streams-clip");
   return el("g", { id: "layer-wind-streams" }, [
-    el("clipPath", { id: "wind-streams-clip" }, [el("use", { href: `#${coastId(coastD)}`, "clip-rule": "evenodd" })]),
-    el("g", { "clip-path": "url(#wind-streams-clip)" }, streaks),
+    el("clipPath", { id: clip }, [el("use", { href: `#${coastId(coastD)}`, "clip-rule": "evenodd" })]),
+    el("g", { "clip-path": `url(#${clip})` }, streaks),
   ]);
 }

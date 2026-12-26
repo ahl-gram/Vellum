@@ -15,8 +15,8 @@ export function coastRingsGrid(world: World, coastIters: number): Array<Readonly
   return filledIsoRings(elev, seaLevel, (p) => chaikinSmoothPinned(p, coastIters, onFrame));
 }
 
-export function coastId(d: string): string {
-  return `coast-${hashString(d).toString(16).padStart(8, "0")}`;
+export function coastId(d: string, name = "coast"): string {
+  return `${name}-${hashString(d).toString(16).padStart(8, "0")}`;
 }
 
 export function frameVertexPredicate(w: number, h: number): (p: Point) => boolean {
