@@ -210,9 +210,12 @@ home's line wins for the lane and this file's for the orchestrator.
   resumes the build on it, which proves any guard it adds or changes as the bullet above says; the
   session pushes, and nobody runs the skeptic or a used prover again.
 - **After the merge, the session retires the build** as `next` prints: it removes the review tree's
-  `node_modules` link, the review tree and `refs/handoff/<issue>`, and moves the record's folder
-  aside under the pull request's number, where it stays as the build's record. The build's clone
-  stays until the next build replaces it.
+  `node_modules` link, the review tree, `refs/handoff/<issue>` and the issue's local branch, and
+  moves the record's folder aside under the pull request's number, where it stays as the build's
+  record and tells `next` that this pull request belongs to an earlier build. The branch goes with
+  `git branch -d`, never `-D`: where git refuses, the branch may hold a commit that was never
+  pushed, so the session leaves it and asks Alex. The build's clone stays until the next build
+  replaces it.
 
 ## While lanes run
 
