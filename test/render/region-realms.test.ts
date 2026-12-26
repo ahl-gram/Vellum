@@ -38,7 +38,7 @@ const regionSvg = (world: World, window: ReturnType<typeof borderWindow>, legend
 test("a border-straddling region sheet draws both realm tints inside the land clip (#423)", () => {
   const svg = regionSvg(world42, borderWindow(world42, 2));
   const clippedTints = svg.match(
-    /<g clip-path="url\(#region-land-clip\)"><g id="layer-realm-tints">([\s\S]*?)<\/g><\/g>/,
+    /<g clip-path="url\(#region-land-clip-[0-9a-f]{8}\)"><g id="layer-realm-tints">([\s\S]*?)<\/g><\/g>/,
   );
   assert.ok(clippedTints, "the tint layer must render inside the region land clip");
   const fills = [...clippedTints[1]!.matchAll(/fill="(#[0-9a-fA-F]{6})"/g)].map((m) => m[1]);
@@ -64,7 +64,7 @@ test("the interior border strokes each seam ONCE, inside the land clip (#423)", 
   const svg = regionSvg(world42, window);
   assert.match(
     svg,
-    /<g clip-path="url\(#region-land-clip\)"><g id="layer-realm-borders">/,
+    /<g clip-path="url\(#region-land-clip-[0-9a-f]{8}\)"><g id="layer-realm-borders">/,
     "the border layer must render inside the region land clip, which is what keeps ink off the coastline",
   );
   const borders = svg.match(/<g id="layer-realm-borders">([\s\S]*?)<\/g>/);
@@ -99,7 +99,7 @@ test("the world sheet's realm layers are untouched: no clip wrapper, label-deriv
   const svg = renderMap(world42, { style: "antique" });
   assert.ok(svg.includes('<g id="layer-realm-tints">'), "the world tint layer still renders");
   assert.ok(
-    !svg.includes('<g clip-path="url(#region-land-clip)">'),
+    !svg.includes('<g clip-path="url(#region-land-clip'),
     "a world sheet has no region land clip; the wrapper must be the identity there",
   );
 });

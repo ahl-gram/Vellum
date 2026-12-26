@@ -112,10 +112,10 @@ test("pinned region coast holds across seeds and an edge-clamped window (#223)",
 test("region survey clips rivers to the drawn coast (#223)", () => {
   const region = capitalRegion(42);
   const svg = renderMap(region, { style: "antique", widthPx: 1500 });
-  assert.match(svg, /<clipPath id="region-land-clip">/, "region-land-clip must be defined");
-  assert.match(
-    svg,
-    /<g clip-path="url\(#region-land-clip\)"><g id="layer-rivers"/,
+  const clip = /<clipPath id="(region-land-clip-[0-9a-f]{8})">/.exec(svg)?.[1];
+  assert.ok(clip !== undefined, "region-land-clip must be defined");
+  assert.ok(
+    svg.includes(`<g clip-path="url(#${clip})"><g id="layer-rivers"`),
     "the rivers layer must be wrapped in the region clip, not just declared",
   );
 });
@@ -234,7 +234,10 @@ test("the drawn close-up opens its land fill and its land clip with the frame (I
     firstPathIn(svg, '<g id="layer-land">').startsWith(FRAME_D),
     "the land fill must open on the frame, so the lake is cut out of the land",
   );
-  const clip = /<clipPath id="region-land-clip"><use href="#([^"]+)" clip-rule="evenodd"\/><\/clipPath>/.exec(svg)?.[1];
+  const clip =
+    /<clipPath id="region-land-clip-[0-9a-f]{8}"><use href="#([^"]+)" clip-rule="evenodd"\/><\/clipPath>/.exec(
+      svg,
+    )?.[1];
   assert.ok(clip !== undefined, "the land clip draws from the sheet's coast copy");
   assert.ok(
     svg.includes(`<path id="${clip}" d="${FRAME_D}`),

@@ -116,8 +116,11 @@ test("the temperature plate carries coastline-clipped isotherms in every style",
     const svg = renderMap(world, { style, theme: "climate" });
     const layer = svg.match(/<g id="layer-iso">[\s\S]*?<\/g><\/g>/)?.[0];
     assert.ok(layer, `${style}: isotherm layer present`);
-    assert.match(layer, /<clipPath id="iso-clip">/, `${style}: clip defined`);
-    assert.match(layer, /<g clip-path="url\(#iso-clip\)">/, `${style}: clip applied, not just defined`);
+    assert.match(
+      layer,
+      /<clipPath id="(iso-clip-[0-9a-f]{8})"><use [^>]*\/><\/clipPath><g clip-path="url\(#\1\)">/,
+      `${style}: clip defined, and applied under the same name`,
+    );
     const strokes = layer.match(/stroke="#[0-9a-f]{6}"/gi) ?? [];
     assert.equal(strokes.length, 9, `${style}: nine visibly stroked levels`);
     if (style === "antique") {
@@ -133,8 +136,11 @@ test("the rainfall plate carries coastline-clipped isohyets in every style", () 
     const svg = renderMap(world, { style, theme: "moisture" });
     const layer = svg.match(/<g id="layer-iso">[\s\S]*?<\/g><\/g>/)?.[0];
     assert.ok(layer, `${style}: isohyet layer present`);
-    assert.match(layer, /<clipPath id="iso-clip">/, `${style}: clip defined`);
-    assert.match(layer, /<g clip-path="url\(#iso-clip\)">/, `${style}: clip applied, not just defined`);
+    assert.match(
+      layer,
+      /<clipPath id="(iso-clip-[0-9a-f]{8})"><use [^>]*\/><\/clipPath><g clip-path="url\(#\1\)">/,
+      `${style}: clip defined, and applied under the same name`,
+    );
     const strokes = layer.match(/stroke="#[0-9a-f]{6}"/gi) ?? [];
     assert.equal(strokes.length, 9, `${style}: nine visibly stroked levels`);
     const streamsAt = svg.indexOf('id="layer-wind-streams"');
