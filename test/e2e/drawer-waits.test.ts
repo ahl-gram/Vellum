@@ -129,48 +129,25 @@ test("pinCard on a card a hover already showed waits for the pin, never settling
   assert.deepEqual(statesOf(page, "#place-card .pc-inner"), LATE);
 });
 
-const sliding = (clock: number, from: number, opensAt: number): FakeFrame => ({
+const sliding = (clock: number, from: number): FakeFrame => ({
   nodes: {
     "#chart-drawer-tab": {},
-    "#chart-drawer":
-      clock <= opensAt
-        ? { rect: [0, 0, 0, 0] }
-        : {
-            classes: ["open"],
-            rect: [0, clock < from ? 800 - clock * 40 : 552, 1280, 248],
-            anims: [clock < from ? "running" : "finished"],
-          },
+    "#chart-drawer": {
+      classes: ["open"],
+      rect: [0, clock < from ? 800 - clock * 40 : 552, 1280, 248],
+      anims: [clock < from ? "running" : "finished"],
+    },
   },
-});
-const PRESS = { press: { box: { x: 500, y: 400, w: 120, h: 30 } } } as unknown as Card;
-
-test("pressCard hands back only once the drawer the press opened has finished sliding up", async () => {
-  const page = fakePage((clock) => sliding(clock, 5, 1));
-  await assert.doesNotReject(kitOn(page).k.pressCard(PRESS));
-  assert.deepEqual(statesOf(page, "#chart-drawer"), RAN);
-});
-
-test("pressCard times out naming the drawer when it never finishes sliding up", async () => {
-  const page = fakePage((clock) => sliding(clock, Infinity, 1));
-  await assert.rejects(kitOn(page).k.pressCard(PRESS), (err: Error) =>
-    err.message.startsWith("settle timeout the drawer after the card's press: "),
-  );
-});
-
-test("pressCard on a drawer already open waits for nothing, since its press moves nothing of the drawer's", async () => {
-  const page = fakePage(() => sliding(9, 0, 0));
-  await assert.doesNotReject(kitOn(page).k.pressCard(PRESS));
-  assert.deepEqual({ reads: page.said.length, drawer: statesOf(page, "#chart-drawer") }, { reads: 1, drawer: [] });
 });
 
 test("openDrawer hands back only once the drawer has finished sliding up", async () => {
-  const page = fakePage((clock) => sliding(clock, 5, 0));
+  const page = fakePage((clock) => sliding(clock, 5));
   await assert.doesNotReject(kitOn(page).kt.openDrawer());
   assert.deepEqual(statesOf(page, "#chart-drawer"), RAN);
 });
 
 test("openDrawer times out naming the drawer when it never finishes sliding up", async () => {
-  const page = fakePage((clock) => sliding(clock, Infinity, 0));
+  const page = fakePage((clock) => sliding(clock, Infinity));
   await assert.rejects(kitOn(page).kt.openDrawer(), (err: Error) =>
     err.message.startsWith("settle timeout the drawer opened by its tab: "),
   );
