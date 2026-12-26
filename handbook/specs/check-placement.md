@@ -68,12 +68,6 @@ belongs in.
   The audit decides, not one package's declared range, since `@eslint/config-array` asks for
   `minimatch` as well. Any change to the entry compares what the lint reaches before and after: the
   files ESLint lints and the rules `calculateConfigForFile` gives each.
-- **`domutils` and `css-what` are held past advisories by `overrides` in `package.json`**, because
-  `svgo`, which `astro` carries, and `linkedom` still ask for versions the advisories name (Issue
-  #1609). At each `astro` or `linkedom` upgrade the two entries are removed, `npm install` and `npm
-  audit` are run, and an entry is kept if its findings return; it leaves when they do not. The audit
-  decides, not one package's declared range. Any change to an entry runs the unit suite on a real
-  install and compares the built site with main's, file by file.
 
 ## The unit suite
 
@@ -221,6 +215,12 @@ belongs in.
   with `npm audit`, and acts on them as an issue (Issue #1174). `npm audit --omit=dev` reads only the
   libraries the pages ship, the `dependencies` in `package.json`, since the tools that build the site
   are `devDependencies`.
+- **`domutils` and `css-what` are held past advisories by `overrides` in `package.json`**, because
+  `svgo`, which `astro` carries, and `linkedom` still ask for versions the advisories name (Issue
+  #1609). At each `astro` or `linkedom` upgrade the two entries are removed, `npm install` and `npm
+  audit` are run, and an entry is kept if its findings return; it leaves when they do not. The audit
+  decides, not one package's declared range. Any change to an entry runs the unit suite on a real
+  install and compares the built site with main's, file by file.
 - **No check holds a judgment that rests on a probability.** These commands ask TypeSafe's Jev:
   - `npm run comment-judge` (`scripts/review/comment-judge/main.ts`), whether each comment a diff adds
     only restates its code or is already pinned by a test (Issue #1304);
