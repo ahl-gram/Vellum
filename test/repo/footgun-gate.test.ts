@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { execFileSync } from "node:child_process";
+import { execFileSync, spawnSync } from "node:child_process";
 import { mkdtempSync, readFileSync, readdirSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
@@ -284,6 +284,41 @@ test("a bare import of the fixture table runs nothing and mints nothing", () => 
       env: { ...process.env, TMPDIR: own },
     });
     assert.equal(out, "", `run() executed on import and printed ${out.length} bytes`);
+    assert.deepEqual(readdirSync(own), []);
+  } finally {
+    rmSync(own, { recursive: true, force: true });
+  }
+});
+
+const spawnIn = (own: string, file: string, args: string[], env: NodeJS.ProcessEnv = {}) =>
+  spawnSync(file, args, { encoding: "utf8", timeout: BOUND_MS, env: { ...process.env, TMPDIR: own, ...env } });
+const inRootlessHook = (does: string): NodeJS.ProcessEnv => ({
+  NODE_OPTIONS: `--import=data:text/javascript,${encodeURIComponent(`if (process.argv[1]?.includes("/rootless/")) { ${does} }`)}`,
+});
+
+test("a run that gets a killed run's process id passes over the folder that run left, and leaves nothing (Issue #1407)", () => {
+  const own = mkdtempSync(join(tmpdir(), "footgun-killed-run-"));
+  try {
+    const kill = 'const run = process.ppid; process.once("exit", () => process.kill(run, "SIGKILL"));';
+    const killed = spawnIn(own, process.execPath, [SELFTEST], inRootlessHook(kill));
+    assert.equal(killed.signal, "SIGKILL", killed.stderr);
+    const folder = readdirSync(own).find((name) => /^footgun-selftest-\d+$/.test(name));
+    assert.ok(folder, "the killed run left no scratch folder, so the next run meets nothing");
+    const underItsId = 'mv "$2" "$TMPDIR/footgun-selftest-$$" && exec "$0" "$1"';
+    const reused = spawnIn(own, "sh", ["-c", underItsId, process.execPath, SELFTEST, join(own, folder)]);
+    assert.equal(reused.status, 0, `${reused.stderr}\n${reused.stdout}`);
+    assert.deepEqual(readdirSync(own), []);
+  } finally {
+    rmSync(own, { recursive: true, force: true });
+  }
+});
+
+test("a hook that crashes on a row stops the run and leaves nothing in the temp folder (Issue #1407)", () => {
+  const own = mkdtempSync(join(tmpdir(), "footgun-crashed-run-"));
+  try {
+    const crashed = spawnIn(own, process.execPath, [SELFTEST], inRootlessHook('throw new Error("crashed on a row");'));
+    assert.match(crashed.stderr, /crashed on a row/);
+    assert.match(crashed.stdout, /^ok +git push gets gate 5 once: /m, "the run stopped before it reached its table");
     assert.deepEqual(readdirSync(own), []);
   } finally {
     rmSync(own, { recursive: true, force: true });
