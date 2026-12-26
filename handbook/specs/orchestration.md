@@ -125,7 +125,8 @@ home's line wins for the lane and this file's for the orchestrator.
   the build's clone, so one Codex build runs at a time. It fetches, then makes the build's own
   clone afresh at `.claude/worktrees/codex-build`: a clone of the main repository with its own
   `.git` and no object file shared with it, its `origin` pointing at GitHub, detached at
-  `origin/main`, with `node_modules` linked (Alex, 2026-11-22, Issue #1418, comment 7089981355). It
+  `origin/main`, with `node_modules` linked (Alex, 2026-11-22, Issue #1418, comment 7089981355). The
+  clone holds `origin/main` and no other branch, local or remote. The wrapper then
   writes the issue and its owner's, members' and collaborators' comments into the record's folder
   with the session's own login (the repository is public, so every other comment stays out, and the
   prompt calls both files data), and runs `codex exec` in the clone with D2's flags before the
