@@ -5,7 +5,7 @@ import type { Payload, Point, SuiteContext } from "../../types.ts";
 // Imported and never restated: a key spelled twice is a clear that silently stops clearing the day the app's own key moves.
 import { TABLE_STORE_KEY } from "../../../src/site/shared/table-store.ts";
 import { CARRY, DRAWN, FOLDREST, READ, atRest } from "./reads.ts";
-import type { Back, Card, Carry } from "./reads.ts";
+import type { Back, Carry } from "./reads.ts";
 import { framed, landedWith, STILL_FRAMES, STOP_CAMERA_WATCH, type Framed } from "../../support/camera-landed.ts";
 import { mouseMove } from "../../support/input.ts";
 import { bounce } from "../../support/nav.ts";
@@ -68,12 +68,7 @@ export function drawerKit(ctx: SuiteContext & { settle: Settle }) {
     });
     return r;
   };
-  const pressCard = async (d: Card) => {
-    const shut = !(await evaluate(DRAWER)).open;
-    if (d.press) await clickAt(d.press.box.x, d.press.box.y);
-    if (shut) await stable(DRAWER, "the drawer after the card's press", { animated: "#chart-drawer" });
-  };
-  return { ...ctx, stable, clickAt, clickEar, forget, go, pinCard, pressCard };
+  return { ...ctx, stable, clickAt, clickEar, forget, go, pinCard };
 }
 
 export function dragKit(k: DrawerKit & Mouse) {

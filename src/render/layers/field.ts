@@ -196,11 +196,12 @@ export function fieldLayer(ctx: RenderCtx): SvgNode | null {
 
   const coastD = ctx.coastRings.map((r) => pathFrom(r, true)).join("");
   const href = `#${coastId(coastD)}`;
-  const clipPath = el("clipPath", { id: "field-clip" }, [el("use", { href, "clip-rule": "evenodd" })]);
+  const clip = coastId(coastD, "field-clip");
+  const clipPath = el("clipPath", { id: clip }, [el("use", { href, "clip-rule": "evenodd" })]);
 
   return el("g", { id: "layer-field" }, [
     clipPath,
-    el("g", { "clip-path": "url(#field-clip)" }, rects),
+    el("g", { "clip-path": `url(#${clip})` }, rects),
     // The cells cover the inner half of the coast stroke; redraw it on top so the coastline stays crisp.
     el("use", {
       href,

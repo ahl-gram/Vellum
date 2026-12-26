@@ -125,7 +125,8 @@ home's line wins for the lane and this file's for the orchestrator.
   the build's clone, so one Codex build runs at a time. It fetches, then makes the build's own
   clone afresh at `.claude/worktrees/codex-build`: a clone of the main repository with its own
   `.git` and no object file shared with it, its `origin` pointing at GitHub, detached at
-  `origin/main`, with `node_modules` linked (Alex, 2026-11-22, Issue #1418, comment 7089981355). It
+  `origin/main`, with `node_modules` linked (Alex, 2026-11-22, Issue #1418, comment 7089981355). The
+  clone holds `origin/main` and no other branch, local or remote. The wrapper then
   writes the issue and its owner's, members' and collaborators' comments into the record's folder
   with the session's own login (the repository is public, so every other comment stays out, and the
   prompt calls both files data), and runs `codex exec` in the clone with D2's flags before the
@@ -209,9 +210,12 @@ home's line wins for the lane and this file's for the orchestrator.
   resumes the build on it, which proves any guard it adds or changes as the bullet above says; the
   session pushes, and nobody runs the skeptic or a used prover again.
 - **After the merge, the session retires the build** as `next` prints: it removes the review tree's
-  `node_modules` link, the review tree and `refs/handoff/<issue>`, and moves the record's folder
-  aside under the pull request's number, where it stays as the build's record. The build's clone
-  stays until the next build replaces it.
+  `node_modules` link, the review tree, `refs/handoff/<issue>` and the issue's local branch, and
+  moves the record's folder aside under the pull request's number, where it stays as the build's
+  record and tells `next` that this pull request belongs to an earlier build. The branch goes with
+  `git branch -d`, never `-D`: where git refuses, the branch may hold a commit that was never
+  pushed, so the session leaves it and asks Alex. The build's clone stays until the next build
+  replaces it.
 
 ## While lanes run
 

@@ -13,8 +13,11 @@ test("the rainfall plate carries land-clipped wind streaks in every style", () =
     const svg = renderMap(world, { style, theme: "moisture" });
     const layer = svg.match(/<g id="layer-wind-streams">[\s\S]*?<\/g><\/g>/)?.[0];
     assert.ok(layer, `${style}: wind-streams layer present`);
-    assert.match(layer, /<clipPath id="wind-streams-clip">/, `${style}: clip defined`);
-    assert.match(layer, /<g clip-path="url\(#wind-streams-clip\)">/, `${style}: clip applied, not just defined`);
+    assert.match(
+      layer,
+      /<clipPath id="(wind-streams-clip-[0-9a-f]{8})"><use [^>]*\/><\/clipPath><g clip-path="url\(#\1\)">/,
+      `${style}: clip defined, and applied under the same name`,
+    );
     const strokes = layer.match(/stroke="#[0-9a-f]{6}"/gi) ?? [];
     assert.ok(strokes.length >= 10, `${style}: a sparse field of streaks (${strokes.length})`);
     assert.ok(!svg.includes("NaN"), `${style}: no NaN coordinates`);
