@@ -209,13 +209,12 @@ const FIXTURES: Fixture[] = [
   ...DEPLOYED_ROWS,
 ];
 
-const run = async (): Promise<number> => {
+const table = async (): Promise<number> => {
   let fails = 0;
   const report = (ok: boolean, line: string): void => {
     fails += ok ? 0 : 1;
     console.log(`${ok ? "ok  " : "FAIL"} ${line}`);
   };
-  mkdirSync(SCRATCH, { recursive: true });
   writeFileSync(join(SCRATCH, "body.md"), "a — b\n");
   writeFileSync(join(SCRATCH, "headingless.md"), "# a template with no sections\n\nprose only.\n");
   writeFileSync(join(SCRATCH, "no-ran.md"), bodyWith(SECTIONS.filter((x) => x !== "## Ran")));
@@ -260,8 +259,18 @@ const run = async (): Promise<number> => {
   }
   await codexChecks(report, FIXTURES);
   await patchSizeCheck(report);
-  rmSync(SCRATCH, { recursive: true, force: true });
   return fails;
+};
+
+const run = async (): Promise<number> => {
+  rmSync(SCRATCH, { recursive: true, force: true });
+  mkdirSync(SCRATCH, { recursive: true });
+  process.env.TMPDIR = SCRATCH;
+  try {
+    return await table();
+  } finally {
+    rmSync(SCRATCH, { recursive: true, force: true });
+  }
 };
 
 if (import.meta.main) process.exitCode = await run();

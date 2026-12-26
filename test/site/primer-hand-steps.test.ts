@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { parseHTML } from "linkedom";
 import { LADDERS } from "../../src/site/shared/primer/ladders.ts";
 import {
   handStepFor,
@@ -11,6 +12,7 @@ import {
   withoutStep,
 } from "../../src/site/shared/primer/hand-steps.ts";
 import { refusalLine } from "../../src/site/explorer/chart-drawer.ts";
+import { buildNote, markDone } from "../../src/site/shared/primer/hand-note.ts";
 import { headOf, onward } from "../../src/site/shared/primer/hand-words.ts";
 import { EAR_OPEN } from "../../src/site/shared/primer/explorer-sheet.ts";
 import { wordsHold } from "../../src/site/shared/primer/judge.ts";
@@ -320,4 +322,27 @@ test("PK8 the note's words: the lesson and the place, and the press onward", () 
   assert.equal(headOf("The Land", 2, 6), "The Land, step 2 of 6");
   assert.equal(onward("sizes"), "Next, sizes ›");
   assert.equal(onward(null), "Next step ›");
+});
+
+// 2026-12-26, Issue #1458: the narrowest note is the Explorer's at 1024, 470.6 px inside (PH9's room, on the Mac and in CI run 50936744189); swept over every run of words in the ladders' own sentences, the widest press of this length reads 449.15 px with every word capitalised, 21.45 px to spare, and at 74 characters one runs past. Blind spots: words set all in capitals run wider and pass (476.02 px at 61 characters), and a longer press of narrow letters that would fit is refused.
+const ONWARD_MAX = 70;
+
+test("PK53 the press onward each step's done note carries is at most seventy characters, so its one line stays inside the narrowest note a room lays (Issue #1458)", () => {
+  const { document } = parseHTML("<!doctype html><html><body></body></html>");
+  const presses = STEPS.flatMap((s) => {
+    if (s.next === null) return [];
+    const note = buildNote(document, s, new Set(), "outcome");
+    markDone(note, s, new Set([s.id]));
+    const press = note.querySelector("a.primer-slip-next.go");
+    assert.ok(press !== null, `${s.id}'s done note carries no press onward`);
+    return [{ to: s.next.id, words: press.textContent }];
+  });
+  assert.ok(
+    presses.some((p) => p.to === "prospect-road" && p.words !== onward(null)),
+    "the press onto the Prospect's road, the longest as this was written, is among those read, in its step's words",
+  );
+  assert.deepEqual(
+    presses.filter((p) => p.words.length > ONWARD_MAX).map((p) => `${p.to}: ${p.words.length} characters, ${p.words}`),
+    [],
+  );
 });
