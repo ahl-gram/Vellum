@@ -68,6 +68,12 @@ belongs in.
   The audit decides, not one package's declared range, since `@eslint/config-array` asks for
   `minimatch` as well. Any change to the entry compares what the lint reaches before and after: the
   files ESLint lints and the rules `calculateConfigForFile` gives each.
+- **`domutils` and `css-what` are held past advisories by `overrides` in `package.json`**, because
+  `svgo`, which `astro` carries, and `linkedom` still ask for versions the advisories name (Issue
+  #1609). At each `astro` or `linkedom` upgrade the two entries are removed, `npm install` and `npm
+  audit` are run, and an entry is kept if its findings return; it leaves when they do not. The audit
+  decides, not one package's declared range. Any change to an entry runs the unit suite on a real
+  install and compares the built site with main's, file by file.
 
 ## The unit suite
 
