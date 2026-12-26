@@ -1,6 +1,6 @@
 import type { Outcome } from "./launch.ts";
 import { slotOf } from "./slot.ts";
-import { isIssueBranch, lastRun, runFiles, stateProblem, type HandoffState } from "./state.ts";
+import { isIssueBranch, lastRun, retiredOf, runFiles, stateProblem, type HandoffState } from "./state.ts";
 
 export type PullRequest = { readonly number: number; readonly state: "OPEN" | "MERGED" | "CLOSED" };
 export type Snapshot = {
@@ -99,7 +99,7 @@ const stepOf = (s: Snapshot): Step => {
   if (pr?.state === "MERGED") {
     return {
       id: "retire",
-      text: `Pull request #${pr.number} merged. Retire Issue #${issue}'s build: rm ${tree}/node_modules, then git -C ${root} worktree remove --force ${tree}, then git -C ${root} update-ref -d refs/handoff/${issue}, then move ${folder} aside as ${folder}-${pr.number}, which keeps the record and lets a later pull request of the issue build. The build's clone stays until the next build replaces it.`,
+      text: `Pull request #${pr.number} merged. Retire Issue #${issue}'s build: rm ${tree}/node_modules, then git -C ${root} worktree remove --force ${tree}, then git -C ${root} update-ref -d refs/handoff/${issue}, then git -C ${root} branch -d ${branch}, then move ${folder} aside as ${retiredOf(folder, pr.number)}, which keeps the record and lets a later pull request of the issue build. If git refuses the branch -d, the branch may hold a commit that was never pushed: leave the branch and ask Alex. The build's clone stays until the next build replaces it.`,
     };
   }
   if (pr?.state === "CLOSED") {
