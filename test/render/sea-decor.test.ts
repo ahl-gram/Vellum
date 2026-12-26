@@ -49,9 +49,14 @@ const decorOn = (ctx: RenderCtx, k: number, decor: { serpent?: boolean } = {}) =
   };
 };
 
+const fromA = (dx: number, dy: number): Pt => ({ x: A.x + dx, y: A.y + dy });
 const seatOf = (o: Pt, k: number) => ({ x: o.x * k, y: o.y * k });
-const freeRightOfA = (ctx: RenderCtx, k: number, off: number) =>
-  ctx.labels.tryClaim({ x: (A.x + off) * k, y: A.y * k - 1, w: 2, h: 2 }, 0);
+const HAIR = 0.01;
+const SIDES = { left: [-1, 0], right: [1, 0], above: [0, -1], below: [0, 1] } as const;
+const freeSidesOfA = (ctx: RenderCtx, k: number, reach: number): string[] =>
+  Object.entries(SIDES)
+    .filter(([, [dx, dy]]) => ctx.labels.tryClaim({ ...seatOf(fromA(dx * reach, dy * reach), k), w: 0, h: 0 }, 0))
+    .map(([side]) => side);
 
 test("the decor ship walks past a taken berth to the next free one, and claims that one alone", () => {
   const labels = createLabelArena();
@@ -88,30 +93,36 @@ test("a walked ship keeps its distance from the decor serpent (seed 98, antique,
 });
 
 test("the decor serpent tries the deepest berth alone", () => {
-  assert.deepEqual(decorOn(seaOpenOnlyAt(1, [A, C]), 1).serpent, A, "the serpent left a free deepest berth");
-  const taken = seaOpenOnlyAt(1, [A, C]);
-  taken.labels.claim(squareAt(A));
-  const { serpent, ship } = decorOn(taken, 1);
-  assert.equal(serpent, null, "the serpent walked on to the next berth");
-  assert.deepEqual(ship, C, "fixture drift: the next berth was not free");
+  for (const [deepest, next] of [
+    [A, C],
+    [C, A],
+  ] as const) {
+    const free = seaOpenOnlyAt(1, [deepest, next]);
+    assert.deepEqual(decorOn(free, 1).serpent, deepest, "the serpent left a free deepest berth");
+    const taken = seaOpenOnlyAt(1, [deepest, next]);
+    taken.labels.claim(squareAt(deepest));
+    const { serpent, ship } = decorOn(taken, 1);
+    assert.equal(serpent, null, "the serpent walked on to the next berth");
+    assert.deepEqual(ship, next, "fixture drift: the next berth was not free");
+  }
 });
 
 test("the decor ship's square ends 45 px from its centre on a 1500 px sheet, and in proportion on a wider one", () => {
   for (const k of [1, 2]) {
     const ctx = seaOpenOnlyAt(k, [A]);
     assert.deepEqual(decorOn(ctx, k, { serpent: false }).ship, seatOf(A, k), `fixture drift: no ship at k ${k}`);
-    assert.equal(freeRightOfA(ctx, k, 44), false, `the ship's square stops short of 45 px at k ${k}`);
-    assert.equal(freeRightOfA(ctx, k, 45), true, `the ship's square runs past 45 px at k ${k}`);
+    assert.deepEqual(freeSidesOfA(ctx, k, 45 - HAIR), [], `the ship's square stops short of 45 px at k ${k}`);
+    assert.deepEqual(freeSidesOfA(ctx, k, 45), Object.keys(SIDES), `the ship's square runs past 45 px at k ${k}`);
   }
 });
 
 test("the decor ship passes a berth 260 px from the decor serpent for one farther off, in proportion on a wider sheet", () => {
-  const near = { x: A.x + 260, y: A.y };
-  const far = { x: A.x + 262, y: A.y };
+  const near = [fromA(260, 0), fromA(240, 98)];
+  const past = fromA(260, 2);
   for (const k of [1, 2]) {
-    const { serpent, ship } = decorOn(seaOpenOnlyAt(k, [A, near, far]), k);
+    const { serpent, ship } = decorOn(seaOpenOnlyAt(k, [A, ...near, past]), k);
     assert.deepEqual(serpent, seatOf(A, k), `fixture drift: no serpent at k ${k}`);
-    assert.deepEqual(ship, seatOf(far, k), `the ship did not keep 260 px from the serpent at k ${k}`);
+    assert.deepEqual(ship, seatOf(past, k), `the ship does not stand just past 260 px from the serpent at k ${k}`);
   }
 });
 
@@ -119,7 +130,7 @@ test("the decor serpent's square ends 60 px from its centre on a 1500 px sheet, 
   for (const k of [1, 2]) {
     const ctx = seaOpenOnlyAt(k, [A]);
     assert.deepEqual(decorOn(ctx, k).serpent, seatOf(A, k), `fixture drift: no serpent at k ${k}`);
-    assert.equal(freeRightOfA(ctx, k, 59), false, `the serpent's square stops short of 60 px at k ${k}`);
-    assert.equal(freeRightOfA(ctx, k, 60), true, `the serpent's square runs past 60 px at k ${k}`);
+    assert.deepEqual(freeSidesOfA(ctx, k, 60 - HAIR), [], `the serpent's square stops short of 60 px at k ${k}`);
+    assert.deepEqual(freeSidesOfA(ctx, k, 60), Object.keys(SIDES), `the serpent's square runs past 60 px at k ${k}`);
   }
 });
