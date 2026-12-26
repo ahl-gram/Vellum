@@ -165,16 +165,20 @@ function labelledLayers(ctx: RenderCtx, plans: ChartPlans, opts: RenderOptions):
   return { settlements: placed.node, featureLabels, bestiary, seaDecor, heraldry, nameBoxes };
 }
 
-function clipRegionLand(world: World, node: SvgNode): SvgNode {
-  return world.region ? el("g", { "clip-path": "url(#region-land-clip)" }, [node]) : node;
+function clipRegionLand(landClip: string | null, node: SvgNode): SvgNode {
+  return landClip === null ? node : el("g", { "clip-path": `url(#${landClip})` }, [node]);
 }
 
-function clipRegionLandMaybe(world: World, node: SvgNode | null): SvgNode | null {
-  return node === null ? null : clipRegionLand(world, node);
+function clipRegionLandMaybe(landClip: string | null, node: SvgNode | null): SvgNode | null {
+  return node === null ? null : clipRegionLand(landClip, node);
 }
 
-function mapLayersFor(ctx: RenderCtx, plans: ChartPlans, labelled: LabelledLayers): Array<SvgNode | null> {
-  const { world } = ctx;
+function mapLayersFor(
+  ctx: RenderCtx,
+  plans: ChartPlans,
+  labelled: LabelledLayers,
+  landClip: string | null,
+): Array<SvgNode | null> {
   const { cartouche: cartouchePlan, compass: compassPlan } = plans;
   const themed = ctx.theme !== undefined;
   return [
@@ -187,11 +191,11 @@ function mapLayersFor(ctx: RenderCtx, plans: ChartPlans, labelled: LabelledLayer
     themed ? isoLayer(ctx) : null,
     themed ? null : hypsometricLayer(ctx),
     themed ? null : contoursLayer(ctx),
-    themed ? null : clipRegionLandMaybe(world, realmTintsLayer(ctx)),
-    clipRegionLand(world, riversLayer(ctx)),
+    themed ? null : clipRegionLandMaybe(landClip, realmTintsLayer(ctx)),
+    clipRegionLand(landClip, riversLayer(ctx)),
     themed ? null : glyphsLayer(ctx, labelled.nameBoxes),
     roadsLayer(ctx),
-    clipRegionLandMaybe(world, realmBordersLayer(ctx)),
+    clipRegionLandMaybe(landClip, realmBordersLayer(ctx)),
     soundingsLayer(ctx, cartouchePlan, compassPlan),
     currentsLayer(ctx, cartouchePlan, compassPlan),
     windsLayer(ctx, cartouchePlan, compassPlan),
@@ -212,10 +216,9 @@ function furnitureFor(ctx: RenderCtx, plans: ChartPlans): Array<SvgNode | null> 
   ];
 }
 
-function chartDefs(ctx: RenderCtx): SvgNode {
-  const { world, style, proj, coastRings } = ctx;
+function chartDefs(ctx: RenderCtx, coastD: string, landClip: string | null): SvgNode {
+  const { style, proj } = ctx;
   const margin = proj.margin;
-  const coastD = coastRings.map((r) => pathFrom(r, true)).join("");
   const id = coastId(coastD);
   return el("defs", {}, [
     el("path", { id, d: coastD }),
@@ -227,9 +230,9 @@ function chartDefs(ctx: RenderCtx): SvgNode {
         height: proj.heightPx - 2 * margin,
       }),
     ]),
-    ...(world.region
-      ? [el("clipPath", { id: "region-land-clip" }, [el("use", { href: `#${id}`, "clip-rule": "evenodd" })])]
-      : []),
+    ...(landClip === null
+      ? []
+      : [el("clipPath", { id: landClip }, [el("use", { href: `#${id}`, "clip-rule": "evenodd" })])]),
     ...(style.glyphs ? glyphSymbolDefs(style) : []),
     ...textureDefs(ctx),
   ]);
@@ -298,9 +301,11 @@ export function renderMap(world: World, opts: RenderOptions = {}): string {
 
   const plans = planFurniture(ctx, opts);
   const labelled = labelledLayers(ctx, plans, opts);
-  const mapLayers = mapLayersFor(ctx, plans, labelled);
+  const coastD = ctx.coastRings.map((r) => pathFrom(r, true)).join("");
+  const landClip = world.region ? coastId(coastD, "region-land-clip") : null;
+  const mapLayers = mapLayersFor(ctx, plans, labelled, landClip);
   const furniture = furnitureFor(ctx, plans);
-  const defs = chartDefs(ctx);
+  const defs = chartDefs(ctx, coastD, landClip);
 
   return renderSvg(chartRoot(ctx, opts, { description, defs, mapLayers, furniture }));
 }

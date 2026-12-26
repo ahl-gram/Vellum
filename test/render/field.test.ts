@@ -14,7 +14,11 @@ test("each theme paints a land-clipped field layer", () => {
   for (const theme of THEME_NAMES) {
     const svg = renderMap(world, { theme, legend: true });
     assert.match(svg, /id="layer-field"/, `${theme}: field layer present`);
-    assert.match(svg, /<clipPath id="field-clip">/, `${theme}: clipped to land`);
+    assert.match(
+      svg,
+      /<clipPath id="(field-clip-[0-9a-f]{8})"><use [^>]*\/><\/clipPath><g clip-path="url\(#\1\)">/,
+      `${theme}: clipped to land`,
+    );
     assert.ok(svg.includes("<rect"), `${theme}: paints cells`);
     assert.ok(!svg.includes("NaN"), `${theme}: no NaN coordinates`);
   }

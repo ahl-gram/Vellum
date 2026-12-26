@@ -98,8 +98,9 @@ export function isoLayer(ctx: RenderCtx): SvgNode | null {
   );
 
   const coastD = ctx.coastRings.map((r) => pathFrom(r, true)).join("");
+  const clip = coastId(coastD, "iso-clip");
   return el("g", { id: "layer-iso" }, [
-    el("clipPath", { id: "iso-clip" }, [el("use", { href: `#${coastId(coastD)}`, "clip-rule": "evenodd" })]),
-    el("g", { "clip-path": "url(#iso-clip)" }, lines),
+    el("clipPath", { id: clip }, [el("use", { href: `#${coastId(coastD)}`, "clip-rule": "evenodd" })]),
+    el("g", { "clip-path": `url(#${clip})` }, lines),
   ]);
 }
