@@ -5,7 +5,7 @@ import { git } from "../agent-sandbox.ts";
 import { isTrusted } from "../issue-reader/thread.ts";
 import { outcomeOf } from "./launch.ts";
 import type { PullRequest, Snapshot } from "./next.ts";
-import { FILES, folderOf, lastRun, readState, runFiles, treeOf, type RunRecord } from "./state.ts";
+import { FILES, folderOf, lastRun, readState, retiredOf, runFiles, treeOf, type RunRecord } from "./state.ts";
 
 export const BUILDER_LABEL = "builder:codex";
 const REPO = "ahl-gram/Vellum";
@@ -65,6 +65,7 @@ export const snapshotOf = (issue: number, root: string, reads: GhReads): Snapsho
   const last = run === null ? null : runFiles(folder, run.n).last;
   const branch = existsSync(tree) ? git(["branch", "--show-current"], tree) || null : null;
   const remote = branch === null ? "" : git(["ls-remote", "origin", `refs/heads/${branch}`], tree);
+  const found = branch === null ? null : reads.pullRequest(branch);
   return {
     issue,
     root,
@@ -77,6 +78,6 @@ export const snapshotOf = (issue: number, root: string, reads: GhReads): Snapsho
     treeHead: existsSync(tree) ? git(["rev-parse", "HEAD"], tree) : null,
     remoteHead: remote === "" ? null : (remote.split(/\s/)[0] ?? null),
     proverReported: existsSync(join(folder, FILES.proverReport)),
-    pr: branch === null ? null : reads.pullRequest(branch),
+    pr: found !== null && existsSync(retiredOf(folder, found.number)) ? null : found,
   };
 };

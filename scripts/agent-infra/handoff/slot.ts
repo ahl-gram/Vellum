@@ -28,11 +28,15 @@ export const makeSlotPlan = (
   root: string,
   sha: string,
 ): { readonly inRoot: string[][]; readonly inSlot: string[][] } => ({
-  inRoot: [["clone", "-q", "--no-hardlinks", "--no-checkout", root, slotOf(root)]],
+  inRoot: [
+    ["clone", "-q", "--no-hardlinks", "--no-checkout", "--single-branch", "--branch", "main", root, slotOf(root)],
+  ],
   inSlot: [
     ["remote", "set-url", "origin", ORIGIN_URL],
+    ["remote", "set-branches", "origin", "*"],
     ["update-ref", "refs/remotes/origin/main", sha],
     ["checkout", "-q", "--detach", sha],
+    ["branch", "-q", "-D", "main"],
   ],
 });
 

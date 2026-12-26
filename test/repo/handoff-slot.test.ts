@@ -65,6 +65,19 @@ test("the build's clone is made from origin/main with its own git folder, node_m
   );
 });
 
+test("the build's clone carries origin/main and no other branch, whatever the main repository has checked out (Issue #1430)", () => {
+  git(["commit", "-q", "--allow-empty", "-m", "never pushed"], main);
+  git(["switch", "-q", "-c", "fix/7-wip"], main);
+  const sha = git(["rev-parse", "origin/main"], main);
+  assert.notEqual(git(["rev-parse", "main"], main), sha, "the main repository's own main must differ from origin/main");
+  const slot = makeSlot(main);
+  assert.equal(
+    git(["for-each-ref", "--format=%(objectname) %(refname)", "refs/heads", "refs/remotes"], slot),
+    `${sha} refs/remotes/origin/main`,
+  );
+  assert.equal(git(["config", "--get-all", "remote.origin.fetch"], slot), "+refs/heads/*:refs/remotes/origin/*");
+});
+
 const TEXT = "ref: refs/heads/chore/9-x\n";
 const PREFIX = "ref: refs/heads/chore/9-";
 const clone = (name: string): string => {

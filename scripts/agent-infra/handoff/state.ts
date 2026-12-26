@@ -62,6 +62,7 @@ export const stateProblem = (state: HandoffState, root: string, issue: number): 
 };
 
 export const folderOf = (root: string, issue: number): string => join(root, "out", `${issue}-handoff`);
+export const retiredOf = (folder: string, pullRequest: number): string => `${folder}-${pullRequest}`;
 export const treeOf = (root: string, issue: number): string => join(root, ".claude", "worktrees", `codex-${issue}`);
 export const runFiles = (folder: string, n: number): RunFiles => ({
   stream: join(folder, `run-${n}.jsonl`),
