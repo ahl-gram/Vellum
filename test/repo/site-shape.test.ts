@@ -10,10 +10,11 @@ test("a prospect table item is built only by prospectItemFrom: no other site scr
     'export const d = { kind: "survey", style: "antique" };',
     'const style = "ink"; export const e = { kind: "prospect", style };',
     'export const f = { "kind": "prospect", "style": "ink" };',
+    'export const g = { kind: `prospect`, style: "ink" };',
   ];
   const rule = "vellum/prospect-item-through-builder";
-  assert.deepEqual(await ruleLines(plant, "src/site/prospect/app.ts", rule), [1, 2, 5, 6]);
-  assert.deepEqual(await ruleLines(plant, "src/site/explorer/app.ts", rule), [1, 2, 5, 6], "the other door");
+  assert.deepEqual(await ruleLines(plant, "src/site/prospect/app.ts", rule), [1, 2, 5, 6, 7]);
+  assert.deepEqual(await ruleLines(plant, "src/site/explorer/app.ts", rule), [1, 2, 5, 6, 7], "the other door");
   assert.deepEqual(await ruleLines(plant, "src/site/shared/table-address.ts", rule), [], "the builder's own file");
 });
 
@@ -67,9 +68,10 @@ test("the prospect stage writes nothing to the status line: no status element by
     'declare const $: (id: string) => HTMLElement; export const d = (): HTMLElement => $("status");',
     'export const e = (): HTMLElement | null => document.getElementById("stage");',
     "// the #status line, named in a comment",
+    "declare const $: (id: string) => HTMLElement; export const f = (): HTMLElement => $(`status`);",
   ];
   const rule = "vellum/stage-no-status";
-  assert.deepEqual(await ruleLines(plant, "src/site/reading-room/prospect-stage.ts", rule), [1, 1, 2, 3, 4]);
+  assert.deepEqual(await ruleLines(plant, "src/site/reading-room/prospect-stage.ts", rule), [1, 1, 2, 3, 4, 7]);
   assert.deepEqual(
     await ruleLines(plant, "src/site/reading-room/told-plate.ts", rule),
     [],
