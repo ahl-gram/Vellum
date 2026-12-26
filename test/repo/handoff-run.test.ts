@@ -1,6 +1,6 @@
 import { after, before, test } from "node:test";
 import assert from "node:assert/strict";
-import { spawn } from "node:child_process";
+import { execFileSync, spawn } from "node:child_process";
 import {
   existsSync,
   mkdirSync,
@@ -8,17 +8,18 @@ import {
   readFileSync,
   readlinkSync,
   realpathSync,
+  renameSync,
   rmSync,
   writeFileSync,
 } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { main } from "../../scripts/agent-infra/handoff/main.ts";
-import { nextStep } from "../../scripts/agent-infra/handoff/next.ts";
+import { nextStep, type PullRequest } from "../../scripts/agent-infra/handoff/next.ts";
 import { snapshotOf, type GhReads } from "../../scripts/agent-infra/handoff/snapshot.ts";
 import { slotOf } from "../../scripts/agent-infra/handoff/slot.ts";
 import { folderOf, readState, treeOf, writeState, type HandoffState } from "../../scripts/agent-infra/handoff/state.ts";
-import { git } from "../../test-support/sandbox-repo.ts";
+import { BOUND_MS, git } from "../../test-support/sandbox-repo.ts";
 
 const STUB = `#!/bin/sh
 IDENT="-c user.name=t -c user.email=t@t -c commit.gpgsign=false"
@@ -66,9 +67,10 @@ const env = {
   SSH_AUTH_SOCK: "/tmp/fake-sock",
 };
 let issueReads = 0;
+let found: PullRequest | null = null;
 const gh: GhReads = {
   labels: () => ["builder:codex"],
-  pullRequest: () => null,
+  pullRequest: () => found,
   issueJson: () => {
     issueReads += 1;
     return '{"number":9}\n';
@@ -267,4 +269,29 @@ test("a build refuses a plan path that next would later refuse, and builds nothi
 test("a second build of the same issue is refused while its record stands (Issue #1409)", async () => {
   assert.equal(await main(["build", "9", "--plan", plan, "--session", "https://s"], mainRepo, env, gh), 2);
   assert.equal(readState(folder)?.runs.length, 2);
+});
+
+const retireAsPrinted = (text: string): void => {
+  const [, link] = /build: rm (\S+), then /.exec(text) ?? [];
+  const [, from, to] = /, then move (\S+) aside as (\S+), which/.exec(text) ?? [];
+  assert.ok(link !== undefined && from !== undefined && to !== undefined, text);
+  rmSync(link);
+  for (const command of text.split(", then ").filter((part) => part.startsWith("git "))) {
+    execFileSync("git", command.split(" ").slice(1), { encoding: "utf8", timeout: BOUND_MS, stdio: "pipe" });
+  }
+  renameSync(from, to);
+};
+
+test("once a merged build is retired as next prints, a second build on the same branch name is collected and reads as unpushed (Issue #1430)", async () => {
+  git(["push", "-q", "-u", "origin", "feat/9-stub"], tree);
+  git(["update-ref", "-d", "refs/heads/feat/9-stub"], join(dir, "origin.git"));
+  found = { number: 7, state: "MERGED" };
+  const merged = nextStep(snapshotOf(9, mainRepo, gh));
+  assert.equal(merged.id, "retire");
+  retireAsPrinted(merged.text);
+  assert.equal(existsSync(folder), false);
+  assert.equal(await main(["build", "9", "--plan", plan, "--session", "https://s"], mainRepo, env, gh), 0);
+  assert.ok(existsSync(tree), "the second build was not collected into a review tree");
+  assert.equal(git(["rev-parse", "HEAD"], tree), git(["rev-parse", "HEAD"], slot));
+  assert.equal(nextStep(snapshotOf(9, mainRepo, gh)).id, "push");
 });
