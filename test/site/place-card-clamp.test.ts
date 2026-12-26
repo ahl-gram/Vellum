@@ -179,23 +179,28 @@ test("#633 a sliver under the threshold is not a tail: half a pixel of scroll is
   assert.equal(card.classList.contains("pc-scrolls"), false);
 });
 
-const stopsOver = (inner: El, type: string, tail: number): number => {
-  withScroll(inner, 300 + tail, 300);
-  let stops = 0;
-  inner.fire(type, {
-    stopPropagation: () => {
-      stops += 1;
-    },
+const stopsOver = (inner: El, type: string, box: number, edge: "top" | "end"): number[] =>
+  [0, 1, 2, 61].map((tail) => {
+    withScroll(inner, box + tail, box, edge === "end" ? tail : 0);
+    let stops = 0;
+    inner.fire(type, {
+      deltaY: edge === "end" ? 40 : -40,
+      stopPropagation: () => {
+        stops += 1;
+      },
+    });
+    return stops;
   });
-  return stops;
-};
 
-test("a card with a tail to scroll keeps the wheel and the touch, and one without lets them through to the camera (Issue #1220)", async () => {
+test("a card with a tail to scroll keeps the wheel and the touch, at its top and at its end, and one without lets them through to the camera (Issue #1220)", async () => {
   const { inner } = await overlayOver(() => CHART);
-  const stops = (type: string) => [0, 1, 2].map((tail) => stopsOver(inner, type, tail));
+  const stopped = (box: number, edge: "top" | "end") => ({
+    touchstart: stopsOver(inner, "touchstart", box, edge),
+    touchmove: stopsOver(inner, "touchmove", box, edge),
+    wheel: stopsOver(inner, "wheel", box, edge),
+  });
+  const held = { touchstart: [0, 0, 1, 1], touchmove: [0, 0, 1, 1], wheel: [0, 0, 1, 1] };
 
-  assert.deepEqual(
-    { touchstart: stops("touchstart"), touchmove: stops("touchmove"), wheel: stops("wheel") },
-    { touchstart: [0, 0, 1], touchmove: [0, 0, 1], wheel: [0, 0, 1] },
-  );
+  assert.deepEqual(stopped(300, "top"), held, "a 300 px card at its top, wheeled up");
+  assert.deepEqual(stopped(600, "end"), held, "a 600 px card at its end, wheeled down");
 });
