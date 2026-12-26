@@ -321,3 +321,18 @@ test("PK8 the note's words: the lesson and the place, and the press onward", () 
   assert.equal(onward("sizes"), "Next, sizes ›");
   assert.equal(onward(null), "Next step ›");
 });
+
+// 2026-12-26, Issue #1458: the narrowest note is the Explorer's at 1024, 470.6 px inside (PH9's room, on the Mac and in CI run 50936744189); swept over every run of words in the ladders' own sentences, the widest press of this length reads 449.15 px with every word capitalised, 21.45 px to spare, and at 74 characters one runs past. Blind spots: words set all in capitals run wider and pass (476.02 px at 61 characters), and a longer press of narrow letters that would fit is refused.
+const ONWARD_MAX = 70;
+
+test("PK53 every step's press onward is at most seventy characters, so its one line stays inside the narrowest note a room lays (Issue #1458)", () => {
+  const presses = STEPS.flatMap((s) => (s.next === null ? [] : [{ to: s.next.id, words: onward(s.next.word) }]));
+  assert.ok(
+    presses.some((p) => p.to === "prospect-road" && p.words !== onward(null)),
+    "the press onto the Prospect's road, the longest as this was written, is among those read, in its step's words",
+  );
+  assert.deepEqual(
+    presses.filter((p) => p.words.length > ONWARD_MAX).map((p) => `${p.to}: ${p.words.length} characters, ${p.words}`),
+    [],
+  );
+});
