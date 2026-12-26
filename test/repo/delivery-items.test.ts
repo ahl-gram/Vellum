@@ -30,8 +30,19 @@ test("a delivery page escapes the file names and file bodies it writes, the apos
   put(`code${RAW}.ts`, `code ${RAW}`);
   put(`other${RAW}.pdf`, "not a real pdf");
   symlinkSync(`target${RAW}`, join(dir, `link${RAW}`));
+  put("notes.md", `# title ${RAW}\n`);
+  const blocks = [
+    `# heading ${RAW}`,
+    `- bullet ${RAW}`,
+    `1. numbered ${RAW}`,
+    `| head ${RAW} |\n|---|\n| row ${RAW} |`,
+  ];
+  put(`prose${RAW}.md`, [...blocks, `paragraph ${RAW}`].join("\n\n"));
+  put(`rows${RAW}.json`, JSON.stringify([{ [`key${RAW}`]: "value" }]));
+  mkdirSync(join(dir, `folder${RAW}`));
+  put(join(`folder${RAW}`, `inside${RAW}.txt`), "inside");
 
-  const html = deliveryPage(walkDelivery(dir, "items"));
+  const html = deliveryPage(walkDelivery(dir, `items${RAW}`));
 
   assert.equal(
     written(html, /<figure class="item picture".*?<figcaption><a href="[^"]*">(.*?)<\/a>/),
@@ -82,6 +93,7 @@ test("the list of deliveries escapes each delivery's title and folder name, the 
   mkdirSync(delivered);
   writeFileSync(join(delivered, "index.html"), MARK);
   writeFileSync(join(delivered, "notes.md"), `# title ${RAW}\n`);
+  writeFileSync(join(delivered, `shot${RAW}.png`), "not a real picture");
   mkdirSync(join(out, `pageless${RAW}`));
 
   const html = indexPage(out);
