@@ -1,0 +1,256 @@
+{"seed":1,"band":0,"cx":0.5,"cy":0.5,"seaName":"The Gulf of Tlo","seaLand":0,"seaCells":552,"cap":260,"drawn":180,"spaced":193}
+{"seed":1,"band":1,"cx":0.625,"cy":0.5,"seaName":"The Gulf of Tlo","seaLand":1,"seaCells":552,"cap":260,"drawn":169,"spaced":182}
+{"seed":1,"band":2,"cx":0.65625,"cy":0.5,"seaName":"The Gulf of Tlo","seaLand":0,"seaCells":552,"cap":260,"drawn":194,"spaced":210}
+{"seed":1,"band":1,"cx":0.5,"cy":0.74,"seaName":"The Gulf of Tlo","seaLand":0,"seaCells":552,"cap":260,"drawn":128,"spaced":158}
+{"seed":1,"band":2,"cx":0.5,"cy":0.8125,"seaName":"The Gulf of Tlo","seaLand":0,"seaCells":552,"cap":260,"drawn":117,"spaced":122}
+{"seed":1,"band":1,"cx":0.74,"cy":0.5625,"seaName":"The Gulf of Tlo","seaLand":0,"seaCells":552,"cap":260,"drawn":85,"spaced":90}
+{"seed":1,"band":2,"cx":0.71875,"cy":0.5625,"seaName":"The Gulf of Tlo","seaLand":0,"seaCells":552,"cap":260,"drawn":43,"spaced":45}
+{"seed":1,"band":1,"cx":0.5,"cy":0.3125,"seaName":"The Gulf of Tlo","seaLand":50,"seaCells":552,"cap":260,"drawn":212,"spaced":234}
+{"seed":1,"band":2,"cx":0.5,"cy":0.34375,"seaName":"The Gulf of Tlo","seaLand":-1,"seaCells":0,"cap":260,"drawn":148,"spaced":153}
+{"seed":1,"band":1,"cx":0.26,"cy":0.4375,"seaName":"The Gulf of Tlo","seaLand":0,"seaCells":552,"cap":260,"drawn":120,"spaced":134}
+{"seed":1,"band":2,"cx":0.135,"cy":0.46875,"seaName":"The Gulf of Tlo","seaLand":0,"seaCells":552,"cap":260,"drawn":18,"spaced":20}
+{"seed":1,"band":1,"cx":0.6875,"cy":0.6875,"seaName":"The Gulf of Tlo","seaLand":0,"seaCells":552,"cap":260,"drawn":59,"spaced":76}
+{"seed":1,"band":2,"cx":0.6875,"cy":0.6875,"seaName":"The Gulf of Tlo","seaLand":0,"seaCells":552,"cap":260,"drawn":108,"spaced":114}
+{"seed":1,"band":1,"cx":0.5625,"cy":0.74,"seaName":"The Gulf of Tlo","seaLand":0,"seaCells":552,"cap":260,"drawn":98,"spaced":107}
+{"seed":1,"band":2,"cx":0.59375,"cy":0.8125,"seaName":"The Gulf of Tlo","seaLand":0,"seaCells":552,"cap":260,"drawn":163,"spaced":165}
+{"seed":1,"band":1,"cx":0.5625,"cy":0.625,"seaName":"The Gulf of Tlo","seaLand":0,"seaCells":552,"cap":260,"drawn":99,"spaced":108}
+{"seed":1,"band":2,"cx":0.59375,"cy":0.625,"seaName":"The Gulf of Tlo","seaLand":14,"seaCells":552,"cap":260,"drawn":170,"spaced":186}
+{"seed":1,"band":1,"cx":0.4375,"cy":0.4375,"seaName":"The Gulf of Tlo","seaLand":305,"seaCells":552,"cap":260,"drawn":122,"spaced":138}
+{"seed":1,"band":2,"cx":0.40625,"cy":0.4375,"seaName":"The Gulf of Tlo","seaLand":-1,"seaCells":0,"cap":260,"drawn":147,"spaced":159}
+{"seed":1,"band":1,"cx":0.26,"cy":0.625,"seaName":"The Gulf of Tlo","seaLand":0,"seaCells":552,"cap":260,"drawn":123,"spaced":153}
+{"seed":1,"band":2,"cx":0.21875,"cy":0.625,"seaName":"The Gulf of Tlo","seaLand":0,"seaCells":552,"cap":260,"drawn":69,"spaced":70}
+{"seed":2,"band":0,"cx":0.5,"cy":0.5,"seaName":"The Grozo Gulf","seaLand":0,"seaCells":504,"cap":260,"drawn":78,"spaced":82}
+{"seed":2,"band":1,"cx":0.5,"cy":0.625,"seaName":"The Grozo Gulf","seaLand":56,"seaCells":504,"cap":260,"drawn":119,"spaced":134}
+{"seed":2,"band":2,"cx":0.5,"cy":0.625,"seaName":"The Grozo Gulf","seaLand":-1,"seaCells":0,"cap":260,"drawn":98,"spaced":108}
+{"seed":2,"band":1,"cx":0.5625,"cy":0.4375,"seaName":"The Grozo Gulf","seaLand":5,"seaCells":504,"cap":260,"drawn":101,"spaced":113}
+{"seed":2,"band":2,"cx":0.53125,"cy":0.46875,"seaName":"The Grozo Gulf","seaLand":0,"seaCells":504,"cap":260,"drawn":86,"spaced":89}
+{"seed":2,"band":1,"cx":0.3125,"cy":0.4375,"seaName":"The Grozo Gulf","seaLand":0,"seaCells":504,"cap":260,"drawn":88,"spaced":110}
+{"seed":2,"band":2,"cx":0.34375,"cy":0.4375,"seaName":"The Grozo Gulf","seaLand":0,"seaCells":504,"cap":260,"drawn":162,"spaced":175}
+{"seed":2,"band":1,"cx":0.6875,"cy":0.74,"seaName":"The Grozo Gulf","seaLand":0,"seaCells":504,"cap":260,"drawn":74,"spaced":93}
+{"seed":2,"band":2,"cx":0.65625,"cy":0.78125,"seaName":"The Grozo Gulf","seaLand":0,"seaCells":504,"cap":260,"drawn":155,"spaced":162}
+{"seed":2,"band":1,"cx":0.4375,"cy":0.74,"seaName":"The Grozo Gulf","seaLand":0,"seaCells":504,"cap":260,"drawn":99,"spaced":108}
+{"seed":2,"band":2,"cx":0.40625,"cy":0.8125,"seaName":"The Grozo Gulf","seaLand":0,"seaCells":504,"cap":260,"drawn":110,"spaced":120}
+{"seed":2,"band":1,"cx":0.5,"cy":0.5,"seaName":"The Grozo Gulf","seaLand":13,"seaCells":504,"cap":260,"drawn":102,"spaced":116}
+{"seed":2,"band":2,"cx":0.53125,"cy":0.53125,"seaName":"The Grozo Gulf","seaLand":0,"seaCells":504,"cap":260,"drawn":108,"spaced":114}
+{"seed":2,"band":1,"cx":0.5,"cy":0.6875,"seaName":"The Grozo Gulf","seaLand":0,"seaCells":504,"cap":260,"drawn":103,"spaced":121}
+{"seed":2,"band":2,"cx":0.5,"cy":0.6875,"seaName":"The Grozo Gulf","seaLand":0,"seaCells":504,"cap":260,"drawn":143,"spaced":141}
+{"seed":2,"band":2,"cx":0.5,"cy":0.5,"seaName":"The Grozo Gulf","seaLand":127,"seaCells":504,"cap":260,"drawn":143,"spaced":145}
+{"seed":2,"band":1,"cx":0.5,"cy":0.26,"seaName":"The Grozo Gulf","seaLand":0,"seaCells":504,"cap":260,"drawn":59,"spaced":62}
+{"seed":2,"band":2,"cx":0.53125,"cy":0.135,"seaName":"The Grozo Gulf","seaLand":0,"seaCells":504,"cap":260,"drawn":212,"spaced":230}
+{"seed":2,"band":1,"cx":0.625,"cy":0.625,"seaName":"The Grozo Gulf","seaLand":0,"seaCells":504,"cap":260,"drawn":76,"spaced":87}
+{"seed":2,"band":2,"cx":0.65625,"cy":0.625,"seaName":"The Grozo Gulf","seaLand":135,"seaCells":504,"cap":260,"drawn":98,"spaced":101}
+{"seed":3,"band":0,"cx":0.5,"cy":0.5,"seaName":"The Sea of Sahash","seaLand":0,"seaCells":616,"cap":260,"drawn":260,"spaced":291}
+{"seed":3,"band":1,"cx":0.26,"cy":0.3125,"seaName":"The Sea of Sahash","seaLand":0,"seaCells":616,"cap":260,"drawn":260,"spaced":684}
+{"seed":3,"band":2,"cx":0.28125,"cy":0.34375,"seaName":"The Sea of Sahash","seaLand":0,"seaCells":616,"cap":260,"drawn":260,"spaced":675}
+{"seed":3,"band":1,"cx":0.5,"cy":0.74,"seaName":"The Sea of Sahash","seaLand":0,"seaCells":616,"cap":260,"drawn":252,"spaced":284}
+{"seed":3,"band":2,"cx":0.5,"cy":0.75,"seaName":"The Sea of Sahash","seaLand":0,"seaCells":616,"cap":260,"drawn":46,"spaced":49}
+{"seed":3,"band":1,"cx":0.3125,"cy":0.5625,"seaName":"The Sea of Sahash","seaLand":0,"seaCells":616,"cap":260,"drawn":260,"spaced":554}
+{"seed":3,"band":2,"cx":0.3125,"cy":0.5625,"seaName":"The Sea of Sahash","seaLand":113,"seaCells":616,"cap":260,"drawn":260,"spaced":347}
+{"seed":4,"band":0,"cx":0.5,"cy":0.5,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":91,"spaced":98}
+{"seed":4,"band":1,"cx":0.3125,"cy":0.74,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":184,"spaced":210}
+{"seed":4,"band":2,"cx":0.34375,"cy":0.75,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":76,"spaced":80}
+{"seed":4,"band":1,"cx":0.4375,"cy":0.5,"seaName":"The Kauki Vast","seaLand":77,"seaCells":504,"cap":260,"drawn":129,"spaced":141}
+{"seed":4,"band":2,"cx":0.4375,"cy":0.5,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":258,"spaced":333}
+{"seed":4,"band":1,"cx":0.375,"cy":0.26,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":94,"spaced":105}
+{"seed":4,"band":2,"cx":0.375,"cy":0.25,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":74,"spaced":82}
+{"seed":4,"band":1,"cx":0.5,"cy":0.4375,"seaName":"The Kauki Vast","seaLand":96,"seaCells":504,"cap":260,"drawn":139,"spaced":149}
+{"seed":4,"band":2,"cx":0.5,"cy":0.4375,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":149,"spaced":159}
+{"seed":4,"band":1,"cx":0.74,"cy":0.625,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":96,"spaced":109}
+{"seed":4,"band":2,"cx":0.71875,"cy":0.59375,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":78,"spaced":79}
+{"seed":4,"band":1,"cx":0.625,"cy":0.5625,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":131,"spaced":147}
+{"seed":4,"band":2,"cx":0.625,"cy":0.5625,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":256,"spaced":327}
+{"seed":4,"band":1,"cx":0.375,"cy":0.5625,"seaName":"The Kauki Vast","seaLand":76,"seaCells":504,"cap":260,"drawn":102,"spaced":117}
+{"seed":4,"band":2,"cx":0.34375,"cy":0.5625,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":61,"spaced":67}
+{"seed":4,"band":1,"cx":0.5625,"cy":0.6875,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":240,"spaced":268}
+{"seed":4,"band":2,"cx":0.5625,"cy":0.6875,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":226,"spaced":243}
+{"seed":4,"band":1,"cx":0.5,"cy":0.74,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":188,"spaced":208}
+{"seed":4,"band":2,"cx":0.5,"cy":0.75,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":106,"spaced":113}
+{"seed":4,"band":1,"cx":0.26,"cy":0.4375,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":112,"spaced":127}
+{"seed":4,"band":2,"cx":0.28125,"cy":0.4375,"seaName":"The Kauki Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":60,"spaced":62}
+{"seed":5,"band":0,"cx":0.5,"cy":0.5,"seaName":"The Cold Sea of Kin","seaLand":0,"seaCells":696,"cap":260,"drawn":219,"spaced":232}
+{"seed":5,"band":1,"cx":0.74,"cy":0.74,"seaName":"The Cold Sea of Kin","seaLand":0,"seaCells":696,"cap":260,"drawn":201,"spaced":232}
+{"seed":5,"band":2,"cx":0.75,"cy":0.71875,"seaName":"The Cold Sea of Kin","seaLand":0,"seaCells":696,"cap":260,"drawn":35,"spaced":38}
+{"seed":5,"band":1,"cx":0.6875,"cy":0.625,"seaName":"The Cold Sea of Kin","seaLand":0,"seaCells":696,"cap":260,"drawn":222,"spaced":258}
+{"seed":5,"band":2,"cx":0.6875,"cy":0.59375,"seaName":"The Cold Sea of Kin","seaLand":88,"seaCells":696,"cap":260,"drawn":260,"spaced":323}
+{"seed":5,"band":1,"cx":0.6875,"cy":0.5,"seaName":"The Cold Sea of Kin","seaLand":1,"seaCells":696,"cap":260,"drawn":232,"spaced":278}
+{"seed":5,"band":2,"cx":0.71875,"cy":0.46875,"seaName":"The Cold Sea of Kin","seaLand":0,"seaCells":696,"cap":260,"drawn":220,"spaced":239}
+{"seed":5,"band":1,"cx":0.26,"cy":0.5,"seaName":"The Cold Sea of Kin","seaLand":0,"seaCells":696,"cap":260,"drawn":225,"spaced":246}
+{"seed":5,"band":2,"cx":0.28125,"cy":0.5,"seaName":"The Cold Sea of Kin","seaLand":0,"seaCells":696,"cap":260,"drawn":203,"spaced":215}
+{"seed":5,"band":1,"cx":0.5,"cy":0.6875,"seaName":"The Cold Sea of Kin","seaLand":0,"seaCells":696,"cap":260,"drawn":251,"spaced":310}
+{"seed":5,"band":2,"cx":0.5,"cy":0.65625,"seaName":"The Cold Sea of Kin","seaLand":0,"seaCells":696,"cap":260,"drawn":229,"spaced":236}
+{"seed":5,"band":1,"cx":0.4375,"cy":0.5625,"seaName":"The Cold Sea of Kin","seaLand":2,"seaCells":696,"cap":260,"drawn":252,"spaced":364}
+{"seed":5,"band":2,"cx":0.40625,"cy":0.59375,"seaName":"The Cold Sea of Kin","seaLand":66,"seaCells":696,"cap":260,"drawn":176,"spaced":192}
+{"seed":5,"band":1,"cx":0.375,"cy":0.4375,"seaName":"The Cold Sea of Kin","seaLand":96,"seaCells":696,"cap":260,"drawn":260,"spaced":354}
+{"seed":5,"band":2,"cx":0.40625,"cy":0.40625,"seaName":"The Cold Sea of Kin","seaLand":171,"seaCells":696,"cap":260,"drawn":260,"spaced":278}
+{"seed":5,"band":1,"cx":0.4375,"cy":0.625,"seaName":"The Cold Sea of Kin","seaLand":0,"seaCells":696,"cap":260,"drawn":248,"spaced":293}
+{"seed":5,"band":2,"cx":0.46875,"cy":0.625,"seaName":"The Cold Sea of Kin","seaLand":0,"seaCells":696,"cap":260,"drawn":226,"spaced":244}
+{"seed":5,"band":1,"cx":0.5,"cy":0.4375,"seaName":"The Cold Sea of Kin","seaLand":2,"seaCells":696,"cap":260,"drawn":257,"spaced":429}
+{"seed":5,"band":2,"cx":0.53125,"cy":0.4375,"seaName":"The Cold Sea of Kin","seaLand":0,"seaCells":696,"cap":260,"drawn":260,"spaced":302}
+{"seed":5,"band":1,"cx":0.375,"cy":0.6875,"seaName":"The Cold Sea of Kin","seaLand":0,"seaCells":696,"cap":260,"drawn":200,"spaced":230}
+{"seed":5,"band":2,"cx":0.375,"cy":0.6875,"seaName":"The Cold Sea of Kin","seaLand":4,"seaCells":696,"cap":260,"drawn":115,"spaced":135}
+{"seed":6,"band":0,"cx":0.5,"cy":0.5,"seaName":"The Feinwe Shallows","seaLand":3,"seaCells":696,"cap":260,"drawn":260,"spaced":347}
+{"seed":6,"band":1,"cx":0.625,"cy":0.74,"seaName":"The Feinwe Shallows","seaLand":1,"seaCells":696,"cap":260,"drawn":149,"spaced":165}
+{"seed":6,"band":2,"cx":0.625,"cy":0.75,"seaName":"The Feinwe Shallows","seaLand":42,"seaCells":696,"cap":260,"drawn":58,"spaced":60}
+{"seed":6,"band":1,"cx":0.5625,"cy":0.5625,"seaName":"The Feinwe Shallows","seaLand":0,"seaCells":696,"cap":260,"drawn":242,"spaced":368}
+{"seed":6,"band":2,"cx":0.53125,"cy":0.5625,"seaName":"The Feinwe Shallows","seaLand":0,"seaCells":696,"cap":260,"drawn":227,"spaced":246}
+{"seed":6,"band":1,"cx":0.3125,"cy":0.375,"seaName":"The Feinwe Shallows","seaLand":92,"seaCells":696,"cap":260,"drawn":260,"spaced":564}
+{"seed":6,"band":2,"cx":0.34375,"cy":0.375,"seaName":"The Feinwe Shallows","seaLand":-1,"seaCells":0,"cap":260,"drawn":260,"spaced":445}
+{"seed":6,"band":1,"cx":0.74,"cy":0.26,"seaName":"The Feinwe Shallows","seaLand":0,"seaCells":696,"cap":260,"drawn":182,"spaced":199}
+{"seed":6,"band":2,"cx":0.75,"cy":0.21875,"seaName":"The Feinwe Shallows","seaLand":0,"seaCells":696,"cap":260,"drawn":257,"spaced":337}
+{"seed":6,"band":1,"cx":0.5625,"cy":0.625,"seaName":"The Feinwe Shallows","seaLand":2,"seaCells":696,"cap":260,"drawn":242,"spaced":356}
+{"seed":6,"band":2,"cx":0.53125,"cy":0.625,"seaName":"The Feinwe Shallows","seaLand":0,"seaCells":696,"cap":260,"drawn":101,"spaced":106}
+{"seed":6,"band":1,"cx":0.5625,"cy":0.26,"seaName":"The Feinwe Shallows","seaLand":56,"seaCells":696,"cap":260,"drawn":256,"spaced":415}
+{"seed":6,"band":2,"cx":0.5625,"cy":0.25,"seaName":"The Feinwe Shallows","seaLand":0,"seaCells":696,"cap":260,"drawn":152,"spaced":162}
+{"seed":6,"band":1,"cx":0.625,"cy":0.375,"seaName":"The Feinwe Shallows","seaLand":119,"seaCells":696,"cap":260,"drawn":249,"spaced":358}
+{"seed":6,"band":2,"cx":0.625,"cy":0.34375,"seaName":"The Feinwe Shallows","seaLand":0,"seaCells":696,"cap":260,"drawn":229,"spaced":242}
+{"seed":6,"band":1,"cx":0.74,"cy":0.3125,"seaName":"The Feinwe Shallows","seaLand":57,"seaCells":696,"cap":260,"drawn":193,"spaced":219}
+{"seed":6,"band":2,"cx":0.865,"cy":0.3125,"seaName":"The Feinwe Shallows","seaLand":0,"seaCells":696,"cap":260,"drawn":58,"spaced":62}
+{"seed":6,"band":1,"cx":0.6875,"cy":0.375,"seaName":"The Feinwe Shallows","seaLand":60,"seaCells":696,"cap":260,"drawn":246,"spaced":286}
+{"seed":6,"band":2,"cx":0.65625,"cy":0.34375,"seaName":"The Feinwe Shallows","seaLand":0,"seaCells":696,"cap":260,"drawn":254,"spaced":271}
+{"seed":6,"band":1,"cx":0.3125,"cy":0.4375,"seaName":"The Feinwe Shallows","seaLand":73,"seaCells":696,"cap":260,"drawn":258,"spaced":469}
+{"seed":6,"band":2,"cx":0.28125,"cy":0.40625,"seaName":"The Feinwe Shallows","seaLand":81,"seaCells":696,"cap":260,"drawn":260,"spaced":305}
+{"seed":7,"band":0,"cx":0.5,"cy":0.5,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":224,"spaced":236}
+{"seed":7,"band":1,"cx":0.5625,"cy":0.26,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":115,"spaced":127}
+{"seed":7,"band":2,"cx":0.53125,"cy":0.21875,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":114,"spaced":116}
+{"seed":7,"band":1,"cx":0.3125,"cy":0.26,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":115,"spaced":137}
+{"seed":7,"band":2,"cx":0.34375,"cy":0.15625,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":80,"spaced":82}
+{"seed":7,"band":1,"cx":0.4375,"cy":0.6875,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":253,"spaced":353}
+{"seed":7,"band":2,"cx":0.4375,"cy":0.65625,"seaName":"The Matai Vast","seaLand":146,"seaCells":504,"cap":260,"drawn":260,"spaced":371}
+{"seed":7,"band":1,"cx":0.5625,"cy":0.5625,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":260,"spaced":324}
+{"seed":7,"band":2,"cx":0.53125,"cy":0.5625,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":111,"spaced":115}
+{"seed":7,"band":1,"cx":0.375,"cy":0.625,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":249,"spaced":397}
+{"seed":7,"band":2,"cx":0.375,"cy":0.59375,"seaName":"The Matai Vast","seaLand":70,"seaCells":504,"cap":260,"drawn":259,"spaced":319}
+{"seed":7,"band":1,"cx":0.6875,"cy":0.74,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":188,"spaced":207}
+{"seed":7,"band":2,"cx":0.71875,"cy":0.865,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":175,"spaced":191}
+{"seed":7,"band":1,"cx":0.26,"cy":0.6875,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":249,"spaced":305}
+{"seed":7,"band":2,"cx":0.21875,"cy":0.6875,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":254,"spaced":270}
+{"seed":7,"band":1,"cx":0.6875,"cy":0.6875,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":187,"spaced":209}
+{"seed":7,"band":2,"cx":0.71875,"cy":0.71875,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":171,"spaced":184}
+{"seed":7,"band":1,"cx":0.625,"cy":0.74,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":191,"spaced":216}
+{"seed":7,"band":2,"cx":0.65625,"cy":0.75,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":167,"spaced":173}
+{"seed":7,"band":1,"cx":0.74,"cy":0.375,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":60,"spaced":69}
+{"seed":7,"band":2,"cx":0.75,"cy":0.375,"seaName":"The Matai Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":93,"spaced":97}
+{"seed":8,"band":0,"cx":0.5,"cy":0.5,"seaName":"The Sea of Reamare","seaLand":0,"seaCells":648,"cap":260,"drawn":95,"spaced":96}
+{"seed":8,"band":1,"cx":0.74,"cy":0.5,"seaName":"The Sea of Reamare","seaLand":0,"seaCells":648,"cap":260,"drawn":86,"spaced":96}
+{"seed":8,"band":2,"cx":0.8125,"cy":0.46875,"seaName":"The Sea of Reamare","seaLand":0,"seaCells":648,"cap":260,"drawn":109,"spaced":112}
+{"seed":8,"band":1,"cx":0.5,"cy":0.625,"seaName":"The Sea of Reamare","seaLand":278,"seaCells":648,"cap":260,"drawn":186,"spaced":203}
+{"seed":8,"band":2,"cx":0.53125,"cy":0.625,"seaName":"The Sea of Reamare","seaLand":0,"seaCells":648,"cap":260,"drawn":125,"spaced":129}
+{"seed":8,"band":1,"cx":0.5,"cy":0.4375,"seaName":"The Sea of Reamare","seaLand":-1,"seaCells":0,"cap":260,"drawn":161,"spaced":182}
+{"seed":8,"band":2,"cx":0.5,"cy":0.46875,"seaName":"The Sea of Reamare","seaLand":-1,"seaCells":0,"cap":260,"drawn":153,"spaced":165}
+{"seed":8,"band":1,"cx":0.26,"cy":0.3125,"seaName":"The Sea of Reamare","seaLand":0,"seaCells":648,"cap":260,"drawn":143,"spaced":160}
+{"seed":8,"band":2,"cx":0.21875,"cy":0.3125,"seaName":"The Sea of Reamare","seaLand":0,"seaCells":648,"cap":260,"drawn":58,"spaced":63}
+{"seed":8,"band":1,"cx":0.6875,"cy":0.6875,"seaName":"The Sea of Reamare","seaLand":0,"seaCells":648,"cap":260,"drawn":97,"spaced":106}
+{"seed":8,"band":2,"cx":0.65625,"cy":0.6875,"seaName":"The Sea of Reamare","seaLand":0,"seaCells":648,"cap":260,"drawn":164,"spaced":175}
+{"seed":8,"band":1,"cx":0.5,"cy":0.26,"seaName":"The Sea of Reamare","seaLand":0,"seaCells":648,"cap":260,"drawn":152,"spaced":168}
+{"seed":8,"band":2,"cx":0.5,"cy":0.25,"seaName":"The Sea of Reamare","seaLand":48,"seaCells":648,"cap":260,"drawn":154,"spaced":155}
+{"seed":8,"band":1,"cx":0.3125,"cy":0.3125,"seaName":"The Sea of Reamare","seaLand":0,"seaCells":648,"cap":260,"drawn":144,"spaced":155}
+{"seed":8,"band":2,"cx":0.3125,"cy":0.3125,"seaName":"The Sea of Reamare","seaLand":97,"seaCells":648,"cap":260,"drawn":99,"spaced":105}
+{"seed":8,"band":1,"cx":0.6875,"cy":0.5625,"seaName":"The Sea of Reamare","seaLand":38,"seaCells":648,"cap":260,"drawn":131,"spaced":145}
+{"seed":8,"band":2,"cx":0.6875,"cy":0.53125,"seaName":"The Sea of Reamare","seaLand":17,"seaCells":648,"cap":260,"drawn":117,"spaced":123}
+{"seed":8,"band":1,"cx":0.26,"cy":0.625,"seaName":"The Sea of Reamare","seaLand":0,"seaCells":648,"cap":260,"drawn":169,"spaced":193}
+{"seed":8,"band":2,"cx":0.28125,"cy":0.59375,"seaName":"The Sea of Reamare","seaLand":0,"seaCells":648,"cap":260,"drawn":189,"spaced":201}
+{"seed":8,"band":1,"cx":0.74,"cy":0.3125,"seaName":"The Sea of Reamare","seaLand":0,"seaCells":648,"cap":260,"drawn":103,"spaced":117}
+{"seed":8,"band":2,"cx":0.71875,"cy":0.34375,"seaName":"The Sea of Reamare","seaLand":0,"seaCells":648,"cap":260,"drawn":180,"spaced":195}
+{"seed":9,"band":0,"cx":0.5,"cy":0.5,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":86,"spaced":96}
+{"seed":9,"band":1,"cx":0.5625,"cy":0.74,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":137,"spaced":147}
+{"seed":9,"band":2,"cx":0.53125,"cy":0.78125,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":197,"spaced":211}
+{"seed":9,"band":1,"cx":0.625,"cy":0.74,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":139,"spaced":149}
+{"seed":9,"band":2,"cx":0.65625,"cy":0.84375,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":153,"spaced":160}
+{"seed":9,"band":1,"cx":0.5625,"cy":0.5,"seaName":"The Saharasu Mirror","seaLand":23,"seaCells":696,"cap":260,"drawn":132,"spaced":152}
+{"seed":9,"band":2,"cx":0.59375,"cy":0.5,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":256,"spaced":266}
+{"seed":9,"band":1,"cx":0.625,"cy":0.26,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":125,"spaced":138}
+{"seed":9,"band":2,"cx":0.625,"cy":0.21875,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":89,"spaced":88}
+{"seed":9,"band":1,"cx":0.6875,"cy":0.375,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":151,"spaced":176}
+{"seed":9,"band":2,"cx":0.65625,"cy":0.40625,"seaName":"The Saharasu Mirror","seaLand":62,"seaCells":696,"cap":260,"drawn":191,"spaced":201}
+{"seed":9,"band":1,"cx":0.4375,"cy":0.375,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":166,"spaced":183}
+{"seed":9,"band":2,"cx":0.40625,"cy":0.40625,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":104,"spaced":112}
+{"seed":9,"band":1,"cx":0.4375,"cy":0.6875,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":122,"spaced":140}
+{"seed":9,"band":2,"cx":0.40625,"cy":0.6875,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":131,"spaced":133}
+{"seed":9,"band":1,"cx":0.5625,"cy":0.5625,"seaName":"The Saharasu Mirror","seaLand":92,"seaCells":696,"cap":260,"drawn":167,"spaced":175}
+{"seed":9,"band":2,"cx":0.59375,"cy":0.5625,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":66,"spaced":65}
+{"seed":9,"band":1,"cx":0.5625,"cy":0.26,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":121,"spaced":138}
+{"seed":9,"band":2,"cx":0.5625,"cy":0.21875,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":82,"spaced":84}
+{"seed":9,"band":1,"cx":0.5,"cy":0.6875,"seaName":"The Saharasu Mirror","seaLand":0,"seaCells":696,"cap":260,"drawn":138,"spaced":150}
+{"seed":9,"band":2,"cx":0.5,"cy":0.6875,"seaName":"The Saharasu Mirror","seaLand":13,"seaCells":696,"cap":260,"drawn":173,"spaced":182}
+{"seed":10,"band":0,"cx":0.5,"cy":0.5,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":148,"spaced":163}
+{"seed":10,"band":1,"cx":0.5,"cy":0.625,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":122,"spaced":139}
+{"seed":10,"band":2,"cx":0.5,"cy":0.625,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":231,"spaced":247}
+{"seed":10,"band":1,"cx":0.375,"cy":0.5625,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":158,"spaced":176}
+{"seed":10,"band":2,"cx":0.375,"cy":0.53125,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":116,"spaced":119}
+{"seed":10,"band":1,"cx":0.375,"cy":0.6875,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":148,"spaced":166}
+{"seed":10,"band":2,"cx":0.34375,"cy":0.6875,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":67,"spaced":72}
+{"seed":10,"band":1,"cx":0.4375,"cy":0.74,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":150,"spaced":166}
+{"seed":10,"band":2,"cx":0.4375,"cy":0.8125,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":137,"spaced":142}
+{"seed":10,"band":1,"cx":0.6875,"cy":0.375,"seaName":"The Svyddra Gulf","seaLand":22,"seaCells":584,"cap":260,"drawn":105,"spaced":119}
+{"seed":10,"band":2,"cx":0.6875,"cy":0.34375,"seaName":"The Svyddra Gulf","seaLand":410,"seaCells":584,"cap":260,"drawn":52,"spaced":53}
+{"seed":10,"band":1,"cx":0.3125,"cy":0.375,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":240,"spaced":270}
+{"seed":10,"band":2,"cx":0.28125,"cy":0.375,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":238,"spaced":256}
+{"seed":10,"band":1,"cx":0.6875,"cy":0.5,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":117,"spaced":127}
+{"seed":10,"band":2,"cx":0.71875,"cy":0.5,"seaName":"The Svyddra Gulf","seaLand":5,"seaCells":584,"cap":260,"drawn":157,"spaced":162}
+{"seed":10,"band":1,"cx":0.4375,"cy":0.6875,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":147,"spaced":165}
+{"seed":10,"band":2,"cx":0.4375,"cy":0.6875,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":168,"spaced":178}
+{"seed":10,"band":1,"cx":0.4375,"cy":0.5,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":184,"spaced":202}
+{"seed":10,"band":2,"cx":0.46875,"cy":0.5,"seaName":"The Svyddra Gulf","seaLand":44,"seaCells":584,"cap":260,"drawn":39,"spaced":40}
+{"seed":10,"band":1,"cx":0.26,"cy":0.375,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":227,"spaced":272}
+{"seed":10,"band":2,"cx":0.25,"cy":0.375,"seaName":"The Svyddra Gulf","seaLand":0,"seaCells":584,"cap":260,"drawn":175,"spaced":188}
+{"seed":11,"band":0,"cx":0.5,"cy":0.5,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":132,"spaced":145}
+{"seed":11,"band":1,"cx":0.26,"cy":0.4375,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":214,"spaced":243}
+{"seed":11,"band":2,"cx":0.1875,"cy":0.40625,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":155,"spaced":160}
+{"seed":11,"band":1,"cx":0.375,"cy":0.625,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":149,"spaced":163}
+{"seed":11,"band":2,"cx":0.34375,"cy":0.625,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":128,"spaced":132}
+{"seed":11,"band":1,"cx":0.5625,"cy":0.26,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":244,"spaced":345}
+{"seed":11,"band":2,"cx":0.59375,"cy":0.135,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":167,"spaced":183}
+{"seed":11,"band":1,"cx":0.625,"cy":0.26,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":164,"spaced":186}
+{"seed":11,"band":2,"cx":0.65625,"cy":0.135,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":127,"spaced":135}
+{"seed":11,"band":2,"cx":0.5625,"cy":0.25,"seaName":"The Taulu Vast","seaLand":-1,"seaCells":0,"cap":260,"drawn":238,"spaced":253}
+{"seed":11,"band":1,"cx":0.74,"cy":0.26,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":119,"spaced":133}
+{"seed":11,"band":2,"cx":0.78125,"cy":0.1875,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":158,"spaced":162}
+{"seed":11,"band":1,"cx":0.5625,"cy":0.74,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":29,"spaced":31}
+{"seed":11,"band":2,"cx":0.5625,"cy":0.8125,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":223,"spaced":239}
+{"seed":11,"band":1,"cx":0.26,"cy":0.3125,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":244,"spaced":304}
+{"seed":11,"band":2,"cx":0.1875,"cy":0.28125,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":80,"spaced":83}
+{"seed":11,"band":1,"cx":0.74,"cy":0.5625,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":162,"spaced":180}
+{"seed":11,"band":2,"cx":0.78125,"cy":0.5625,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":162,"spaced":173}
+{"seed":11,"band":1,"cx":0.26,"cy":0.5,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":112,"spaced":135}
+{"seed":11,"band":2,"cx":0.25,"cy":0.53125,"seaName":"The Taulu Vast","seaLand":0,"seaCells":504,"cap":260,"drawn":260,"spaced":366}
+{"seed":12,"band":0,"cx":0.5,"cy":0.5,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":156,"spaced":164}
+{"seed":12,"band":1,"cx":0.375,"cy":0.5,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":215,"spaced":235}
+{"seed":12,"band":2,"cx":0.375,"cy":0.5,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":143,"spaced":150}
+{"seed":12,"band":1,"cx":0.375,"cy":0.3125,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":224,"spaced":261}
+{"seed":12,"band":2,"cx":0.375,"cy":0.28125,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":244,"spaced":264}
+{"seed":12,"band":1,"cx":0.26,"cy":0.5625,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":153,"spaced":161}
+{"seed":12,"band":2,"cx":0.25,"cy":0.53125,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":110,"spaced":114}
+{"seed":12,"band":1,"cx":0.3125,"cy":0.4375,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":239,"spaced":251}
+{"seed":12,"band":2,"cx":0.34375,"cy":0.40625,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":201,"spaced":214}
+{"seed":12,"band":1,"cx":0.6875,"cy":0.4375,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":170,"spaced":197}
+{"seed":12,"band":2,"cx":0.71875,"cy":0.46875,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":126,"spaced":137}
+{"seed":12,"band":1,"cx":0.26,"cy":0.4375,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":207,"spaced":233}
+{"seed":12,"band":2,"cx":0.25,"cy":0.40625,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":94,"spaced":101}
+{"seed":12,"band":1,"cx":0.625,"cy":0.74,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":123,"spaced":140}
+{"seed":12,"band":2,"cx":0.59375,"cy":0.84375,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":85,"spaced":91}
+{"seed":12,"band":1,"cx":0.4375,"cy":0.625,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":93,"spaced":105}
+{"seed":12,"band":2,"cx":0.40625,"cy":0.59375,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":169,"spaced":179}
+{"seed":12,"band":1,"cx":0.5,"cy":0.26,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":204,"spaced":224}
+{"seed":12,"band":2,"cx":0.53125,"cy":0.1875,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":221,"spaced":232}
+{"seed":12,"band":1,"cx":0.26,"cy":0.625,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":121,"spaced":136}
+{"seed":12,"band":2,"cx":0.15625,"cy":0.625,"seaName":"The Great Kohoa","seaLand":0,"seaCells":552,"cap":260,"drawn":103,"spaced":105}
+{"seed":34,"band":0,"cx":0.5,"cy":0.5,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":260,"spaced":502}
+{"seed":34,"band":1,"cx":0.625,"cy":0.74,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":251,"spaced":677}
+{"seed":34,"band":2,"cx":0.625,"cy":0.865,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":260,"spaced":391}
+{"seed":34,"band":1,"cx":0.375,"cy":0.4375,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":256,"spaced":669}
+{"seed":34,"band":2,"cx":0.375,"cy":0.4375,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":182,"spaced":198}
+{"seed":34,"band":1,"cx":0.375,"cy":0.74,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":252,"spaced":747}
+{"seed":34,"band":2,"cx":0.40625,"cy":0.84375,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":260,"spaced":355}
+{"seed":34,"band":2,"cx":0.375,"cy":0.8125,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":258,"spaced":268}
+{"seed":34,"band":1,"cx":0.5625,"cy":0.74,"seaName":"The Sea of Lait","seaLand":102,"seaCells":552,"cap":260,"drawn":256,"spaced":732}
+{"seed":34,"band":2,"cx":0.59375,"cy":0.865,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":260,"spaced":477}
+{"seed":34,"band":1,"cx":0.6875,"cy":0.5625,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":255,"spaced":529}
+{"seed":34,"band":2,"cx":0.6875,"cy":0.53125,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":260,"spaced":289}
+{"seed":34,"band":1,"cx":0.74,"cy":0.625,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":252,"spaced":478}
+{"seed":34,"band":2,"cx":0.8125,"cy":0.59375,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":60,"spaced":65}
+{"seed":34,"band":1,"cx":0.5,"cy":0.3125,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":131,"spaced":140}
+{"seed":34,"band":2,"cx":0.5,"cy":0.3125,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":71,"spaced":73}
+{"seed":34,"band":1,"cx":0.5,"cy":0.375,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":260,"spaced":367}
+{"seed":34,"band":2,"cx":0.5,"cy":0.375,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":175,"spaced":185}
+{"seed":34,"band":1,"cx":0.4375,"cy":0.4375,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":255,"spaced":617}
+{"seed":34,"band":2,"cx":0.40625,"cy":0.46875,"seaName":"The Sea of Lait","seaLand":0,"seaCells":552,"cap":260,"drawn":241,"spaced":251}

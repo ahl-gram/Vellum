@@ -1,0 +1,4 @@
+Seed 42: how much strong colour a town plate carries today, beside the painted world sheet. Read off pixels by the first round.
+today-42-prospect               mean saturation 22% pixels in strong colour 24% colours in real use 78
+today-42-birdseye               mean saturation 19% pixels in strong colour 8% colours in real use 82
+painted world, bright sea      mean saturation 57% pixels in strong colour 79% colours in real use 259

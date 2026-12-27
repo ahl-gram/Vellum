@@ -1,0 +1,30 @@
+our encoder, bundled: { min: 4909, gz: 2396 }
+encode.ts [
+  '22: the prospect layer reads no global but a built-in PROSPECT_GLOBALS in scripts/lint/source-',
+  '22: the prospect layer reads no global but a built-in PROSPECT_GLOBALS in scripts/lint/source-',
+  '58: the prospect layer reads no global but a built-in PROSPECT_GLOBALS in scripts/lint/source-',
+  '64: the prospect layer reads no global but a built-in PROSPECT_GLOBALS in scripts/lint/source-',
+  '119: the prospect layer reads no global but a built-in PROSPECT_GLOBALS in scripts/lint/source-',
+  '119: the prospect layer reads no global but a built-in PROSPECT_GLOBALS in scripts/lint/source-',
+  '119: the prospect layer reads no global but a built-in PROSPECT_GLOBALS in scripts/lint/source-',
+  '159: the prospect layer reads no global but a built-in PROSPECT_GLOBALS in scripts/lint/source-',
+  '159: the prospect layer reads no global but a built-in PROSPECT_GLOBALS in scripts/lint/source-'
+]
+witness.ts [
+  '1: the prospect layer reads Math only as an exact member written out, one of EXACT_MATH in sc'
+]
+1x1 q1 612 614
+1x1 q80 615 617
+1x1 q100 618 621
+7x9 q1 626 626
+7x9 q80 733 722
+7x9 q100 931 897
+8x8 q1 616 621
+8x8 q80 698 702
+8x8 q100 874 878
+17x31 q1 729 686
+17x31 q80 1489 1129
+17x31 q100 2990 1881
+160x120 q1 2436 1570
+160x120 q80 27382 13838
+160x120 q100 79422 39591
