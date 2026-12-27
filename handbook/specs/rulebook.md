@@ -267,6 +267,9 @@ byte-identical, and the drift guard is green.**
   PR #1321). Any other newly filed issue goes into the theme phase it belongs to, meaning any phase
   on the board but Horizon and Parked, numbered or named (Alex, 2026-11-10); Parked takes only an
   issue moved there later. The session filing it names that phase to Alex.
+- **Issue #1611 (The Painted Chart) has its slot** (Alex, 2026-12-26, Issue #1611 comment 8108066869):
+  build it beside the upkeep in the board's other phases, and ahead of The Drift of Tongues (Issue #282)
+  and the Horizon epics. What it may and may not do is in that issue's dated comments.
 - **The Glass descends to band 5 and no further**: `LOD_BANDS` in `src/world/lod.ts` ends there, and a
   deeper band is a separate ratification. Issue #376 measured the parent-dominated fraction
   compounding 50% at band 1 to 92% at band 7, and going deeper means local guarantee enforcement. One
