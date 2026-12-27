@@ -1,0 +1,13 @@
+import { shootAll } from "../../../scripts/design/shoot.ts";
+import { execFileSync } from "node:child_process";
+const ROOT = "/Users/ahl/CodeProjects/Vellum", OUT = ROOT + "/out/1611-plates";
+const regions = { coast: [420, 900, 200, 140], mountain: [720, 250, 200, 140], name: [615, 775, 90, 40] } as const;
+const variants: Record<string, string | undefined> = { full: undefined, paint: `const c=document.createElement("style");c.textContent="svg *{visibility:hidden!important} svg clipPath *, svg #layer-paint, svg #layer-paint *{visibility:visible!important}";document.head.append(c)` };
+const shots: any[] = [];
+for (const [r, [x, y, w, h]] of Object.entries(regions)) for (const scale of [1, 2, 4]) for (const [v, script] of Object.entries(variants)) shots.push({ url: `/out/1611-plates/probe/inline.html#42-bright,1500`, width: 1500, height: 1158, mobile: false, waitMs: 1800, clip: { x, y, width: w, height: h, scale }, ...(script ? { script, scriptWaitMs: 500 } : {}), out: `${OUT}/stills/zoom-${r}-${scale}x-${v}.png` });
+await shootAll(shots, { site: ROOT });
+const gray = (p: string) => { const [w, h] = execFileSync("magick", ["identify", "-format", "%w %h", p]).toString().split(" ").map(Number) as [number, number]; return { w, h, d: execFileSync("magick", [p, "-alpha", "off", "-colorspace", "gray", "-depth", "8", "gray:-"], { maxBuffer: 1 << 28 }) }; };
+function widths(p: string, minAmp: number) { const { w, h, d } = gray(p); const out: number[] = []; const amps: number[] = [];
+  for (const [n, m, at] of [[w, h, (i: number, j: number) => d[j * w + i]!], [h, w, (i: number, j: number) => d[i * w + j]!]] as const) for (let j = 0; j < m; j++) { let i = 0; while (i < n - 1) { const dir = Math.sign(at(i + 1, j) - at(i, j)); if (!dir) { i++; continue; } let e = i + 1; while (e < n - 1 && Math.sign(at(e + 1, j) - at(e, j)) === dir) e++; const a = at(i, j), amp = Math.abs(at(e, j) - a); if (amp >= minAmp) { const cross = (f: number) => { const t = a + dir * amp * f; for (let k = i; k < e; k++) { const u = at(k, j), v = at(k + 1, j); if ((t - u) * (t - v) <= 0 && u !== v) return k + (t - u) / (v - u); } return e; }; out.push(cross(0.9) - cross(0.1)); amps.push(amp); } i = e; } }
+  out.sort((a, b) => a - b); return { n: out.length, p10: +(out[Math.floor(out.length * 0.1)] ?? 0).toFixed(2), median: +(out[out.length >> 1] ?? 0).toFixed(2), p90: +(out[Math.floor(out.length * 0.9)] ?? 0).toFixed(2) }; }
+for (const s of shots) if (!s.out.includes("-1x-")) console.log(s.out.split("/").pop(), "amp>=60", JSON.stringify(widths(s.out, 60)), "amp>=120", JSON.stringify(widths(s.out, 120)));
