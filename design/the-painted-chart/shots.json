@@ -1,0 +1,418 @@
+[
+ {
+  "url": "/out/1611/sheets/world-42.html",
+  "width": 2200,
+  "height": 1400,
+  "mobile": false,
+  "full": true,
+  "waitMs": 6000,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/sheet-world-42.png"
+ },
+ {
+  "url": "/out/1611/sheets/world-61.html",
+  "width": 2200,
+  "height": 1400,
+  "mobile": false,
+  "full": true,
+  "waitMs": 6000,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/sheet-world-61.png"
+ },
+ {
+  "url": "/out/1611/sheets/world-47.html",
+  "width": 2200,
+  "height": 1400,
+  "mobile": false,
+  "full": true,
+  "waitMs": 6000,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/sheet-world-47.png"
+ },
+ {
+  "url": "/out/1611/sheets/world-34.html",
+  "width": 2200,
+  "height": 1400,
+  "mobile": false,
+  "full": true,
+  "waitMs": 6000,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/sheet-world-34.png"
+ },
+ {
+  "url": "/out/1611/sheets/close-up.html",
+  "width": 2200,
+  "height": 1400,
+  "mobile": false,
+  "full": true,
+  "waitMs": 6000,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/sheet-close-up.png"
+ },
+ {
+  "url": "/out/1611/sheets/dress-choices.html",
+  "width": 2200,
+  "height": 1400,
+  "mobile": false,
+  "full": true,
+  "waitMs": 6000,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/sheet-dress-choices.png"
+ },
+ {
+  "url": "/out/1611/sheets/small.html",
+  "width": 2200,
+  "height": 1400,
+  "mobile": false,
+  "full": true,
+  "waitMs": 6000,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/sheet-small.png"
+ },
+ {
+  "url": "/out/1611/sheets/stamps.html",
+  "width": 1260,
+  "height": 700,
+  "mobile": false,
+  "full": true,
+  "waitMs": 6000,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/sheet-stamps.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#42-bright",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/42-bright.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#42-deep",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/42-deep.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#42-limned",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/42-limned.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#42-storybook",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/42-storybook.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#42-vector-filtered",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/42-vector-filtered.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#61-bright",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/61-bright.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#61-deep",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/61-deep.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#47-bright",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/47-bright.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#47-deep",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/47-deep.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#34-bright",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/34-bright.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#34-deep",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/34-deep.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#34-close-deep",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/34-close-deep.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#61-close-bright",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/61-close-bright.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#42-autumn",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/42-autumn.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#42-winter",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/42-winter.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#42-hand",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/42-hand.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#42-bright",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "clip": {
+   "x": 640,
+   "y": 380,
+   "width": 620,
+   "height": 480,
+   "scale": 2
+  },
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/crop-42-bright.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#42-deep",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "clip": {
+   "x": 640,
+   "y": 380,
+   "width": 620,
+   "height": 480,
+   "scale": 2
+  },
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/crop-42-deep.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#42-limned",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "clip": {
+   "x": 640,
+   "y": 380,
+   "width": 620,
+   "height": 480,
+   "scale": 2
+  },
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/crop-42-limned.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#42-storybook",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "clip": {
+   "x": 640,
+   "y": 380,
+   "width": 620,
+   "height": 480,
+   "scale": 2
+  },
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/crop-42-storybook.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#42-vector-filtered",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "clip": {
+   "x": 640,
+   "y": 380,
+   "width": 620,
+   "height": 480,
+   "scale": 2
+  },
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/crop-42-vector-filtered.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#today-42-antique",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "clip": {
+   "x": 640,
+   "y": 380,
+   "width": 620,
+   "height": 480,
+   "scale": 2
+  },
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/crop-42-today-antique.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#61-bright",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "clip": {
+   "x": 90,
+   "y": 330,
+   "width": 620,
+   "height": 480,
+   "scale": 2
+  },
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/crop-61-bright.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#47-bright",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "clip": {
+   "x": 780,
+   "y": 520,
+   "width": 620,
+   "height": 480,
+   "scale": 2
+  },
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/crop-47-bright.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#34-bright",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "clip": {
+   "x": 640,
+   "y": 520,
+   "width": 620,
+   "height": 480,
+   "scale": 2
+  },
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/crop-34-bright.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#34-close-deep",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "clip": {
+   "x": 840,
+   "y": 200,
+   "width": 620,
+   "height": 480,
+   "scale": 2
+  },
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/crop-34-close-deep.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#61-close-bright",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "clip": {
+   "x": 80,
+   "y": 100,
+   "width": 620,
+   "height": 480,
+   "scale": 2
+  },
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/crop-61-close-bright.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#42-hand",
+  "width": 1500,
+  "height": 1158,
+  "mobile": false,
+  "waitMs": 3200,
+  "clip": {
+   "x": 440,
+   "y": 640,
+   "width": 620,
+   "height": 480,
+   "scale": 2
+  },
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/crop-42-hand.png"
+ }
+]

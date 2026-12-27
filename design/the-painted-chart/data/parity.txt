@@ -1,0 +1,5 @@
+seed 42 bright at 1x {"paint":true,"jpeg":true,"vectors":true} paint 8a5b91ce99db275f, 939 ms in Chromium
+seed 42 deep at 1x {"paint":true,"jpeg":true,"vectors":true} paint e9f7f537202deeb7, 970 ms in Chromium
+seed 61 bright at 1.5x {"paint":true,"jpeg":true,"vectors":true} paint bc8d231bb463d202, 2028 ms in Chromium
+seed 47 bright at 1x {"paint":true,"jpeg":true,"vectors":true} paint 22279920c8955236, 902 ms in Chromium
+seed 34 deep at 1x {"paint":true,"jpeg":true,"vectors":true} paint 3eeedfde77d8550e, 940 ms in Chromium

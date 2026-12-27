@@ -1,0 +1,30 @@
+[
+ {
+  "url": "/out/1611/sheets/three-ways.html",
+  "width": 2200,
+  "height": 1400,
+  "mobile": false,
+  "full": true,
+  "waitMs": 9000,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/sheet-three-ways.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#today-42-prospect",
+  "width": 1500,
+  "height": 1108,
+  "mobile": false,
+  "waitMs": 2500,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/today-42-prospect.png"
+ },
+ {
+  "url": "/out/1611/sheets/plate.html#today-42-birdseye",
+  "width": 1500,
+  "height": 1108,
+  "mobile": false,
+  "waitMs": 2500,
+  "probe": "document.documentElement.scrollWidth",
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611/stills/today-42-birdseye.png"
+ }
+]

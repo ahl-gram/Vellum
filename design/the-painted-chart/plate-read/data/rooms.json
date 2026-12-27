@@ -1,0 +1,3514 @@
+[
+ {
+  "name": "room-concept-room-1440.png",
+  "http4xx": [],
+  "consoleErrors": [],
+  "p": {
+   "sw": 1440,
+   "cw": 1440,
+   "sh": 900,
+   "ch": 900,
+   "slip": [
+    1056,
+    104.7,
+    1408,
+    878
+   ],
+   "nav": [
+    25.6,
+    87.8,
+    769.4,
+    101.8
+   ],
+   "navItems": [
+    {
+     "t": "Today",
+     "r": [
+      25.6,
+      87.8,
+      63.2,
+      101.8
+     ]
+    },
+    {
+     "t": "Explorer",
+     "r": [
+      74.4,
+      87.8,
+      133.2,
+      101.8
+     ]
+    },
+    {
+     "t": "Writing Room",
+     "r": [
+      144.3,
+      87.8,
+      236.5,
+      101.8
+     ]
+    },
+    {
+     "t": "Limner’s Room",
+     "r": [
+      247.6,
+      87.8,
+      344,
+      101.8
+     ]
+    },
+    {
+     "t": "Reading Room",
+     "r": [
+      355.1,
+      87.8,
+      446.5,
+      101.8
+     ]
+    },
+    {
+     "t": "Print Room",
+     "r": [
+      457.7,
+      87.8,
+      533.4,
+      101.8
+     ]
+    },
+    {
+     "t": "Gallery",
+     "r": [
+      544.5,
+      87.8,
+      595.9,
+      101.8
+     ]
+    },
+    {
+     "t": "Primer",
+     "r": [
+      607.1,
+      87.8,
+      651.3,
+      101.8
+     ]
+    },
+    {
+     "t": "Q & A",
+     "r": [
+      662.4,
+      87.8,
+      701.3,
+      101.8
+     ]
+    },
+    {
+     "t": "Glossary",
+     "r": [
+      712.4,
+      87.8,
+      769.4,
+      101.8
+     ]
+    }
+   ],
+   "navRows": 1,
+   "navHits": [],
+   "scroll": {
+    "scrollHeight": 595,
+    "clientHeight": 592,
+    "scrollWidth": 350,
+    "clientWidth": 350,
+    "overflowY": "auto",
+    "maxScrollTop": 3,
+    "before": 0
+   },
+   "foot": [
+    1057,
+    809.1,
+    1407,
+    877
+   ],
+   "below": [],
+   "map": [
+    89.3,
+    165.2,
+    895.3,
+    787.4
+   ],
+   "mapVB": "0 0 1500 1157.9310344827586",
+   "concept": {
+    "flag": true,
+    "paint": true,
+    "kase": 10
+   },
+   "minHtml": [
+    {
+     "t": "Vellum",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "The Limner’s Room",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "the chart of the atelier",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "learn this room",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "Today",
+     "fs": 11.52,
+     "svg": false
+    },
+    {
+     "t": "·",
+     "fs": 11.52,
+     "svg": false
+    }
+   ],
+   "minSvg": [
+    {
+     "t": "0",
+     "fs": 5.1,
+     "svg": true
+    },
+    {
+     "t": "10",
+     "fs": 5.1,
+     "svg": true
+    },
+    {
+     "t": "20",
+     "fs": 5.1,
+     "svg": true
+    },
+    {
+     "t": "Rauhelunui",
+     "fs": 5.64,
+     "svg": true
+    }
+   ],
+   "n": 190,
+   "clipped": [],
+   "covered": [
+    {
+     "t": "an atelier of imaginary cartography",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      26,
+      61,
+      210,
+      79
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      67,
+      88,
+      71,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      137,
+      88,
+      141,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      240,
+      88,
+      244,
+      102
+     ]
+    },
+    {
+     "t": "Limner’s Room",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      248,
+      88,
+      344,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      347,
+      88,
+      352,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      450,
+      88,
+      454,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      537,
+      88,
+      541,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      599,
+      88,
+      604,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      655,
+      88,
+      659,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      705,
+      88,
+      709,
+      102
+     ]
+    },
+    {
+     "t": "›",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      69,
+      111,
+      73,
+      127
+     ]
+    },
+    {
+     "t": "The Limner’s Room",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      79,
+      113,
+      179,
+      126
+     ]
+    },
+    {
+     "t": "The Limner’s Room",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      1185,
+      21,
+      1414,
+      48
+     ]
+    },
+    {
+     "t": "every chart will take a second hand, len",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      1162,
+      49,
+      1414,
+      67
+     ]
+    },
+    {
+     "t": "the world beneath is never altered",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      1270,
+      74,
+      1414,
+      89
+     ]
+    },
+    {
+     "t": "The Isle of Rahai",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      26,
+      824,
+      176,
+      842
+     ]
+    },
+    {
+     "t": "with eight marks by a later hand",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      26,
+      842,
+      173,
+      859
+     ]
+    },
+    {
+     "t": "Chart № 42 · an island, temperate",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      26,
+      860,
+      250,
+      878
+     ]
+    }
+   ],
+   "struck": []
+  }
+ },
+ {
+  "name": "room-concept-explorer-1440.png",
+  "http4xx": [],
+  "consoleErrors": [],
+  "p": {
+   "sw": 1440,
+   "cw": 1440,
+   "sh": 900,
+   "ch": 900,
+   "slip": [
+    960.6,
+    146.7,
+    1376.6,
+    878
+   ],
+   "nav": [
+    25.6,
+    87.8,
+    661.8,
+    101.8
+   ],
+   "navItems": [
+    {
+     "t": "Today",
+     "r": [
+      25.6,
+      87.8,
+      63.2,
+      101.8
+     ]
+    },
+    {
+     "t": "Explorer",
+     "r": [
+      74.4,
+      87.8,
+      133.2,
+      101.8
+     ]
+    },
+    {
+     "t": "Writing Room",
+     "r": [
+      144.3,
+      87.8,
+      236.5,
+      101.8
+     ]
+    },
+    {
+     "t": "Reading Room",
+     "r": [
+      247.6,
+      87.8,
+      339,
+      101.8
+     ]
+    },
+    {
+     "t": "Print Room",
+     "r": [
+      350.1,
+      87.8,
+      425.8,
+      101.8
+     ]
+    },
+    {
+     "t": "Gallery",
+     "r": [
+      437,
+      87.8,
+      488.4,
+      101.8
+     ]
+    },
+    {
+     "t": "Primer",
+     "r": [
+      499.5,
+      87.8,
+      543.7,
+      101.8
+     ]
+    },
+    {
+     "t": "Q & A",
+     "r": [
+      554.8,
+      87.8,
+      593.7,
+      101.8
+     ]
+    },
+    {
+     "t": "Glossary",
+     "r": [
+      604.8,
+      87.8,
+      661.8,
+      101.8
+     ]
+    }
+   ],
+   "navRows": 1,
+   "navHits": [],
+   "scroll": {
+    "scrollHeight": 631,
+    "clientHeight": 631,
+    "scrollWidth": 412,
+    "clientWidth": 412,
+    "overflowY": "auto",
+    "maxScrollTop": 0,
+    "before": 0
+   },
+   "foot": null,
+   "below": [],
+   "map": [
+    41.6,
+    165.2,
+    847.6,
+    787.4
+   ],
+   "mapVB": "0 0 1500 1157.9310344827586",
+   "concept": {
+    "flag": true,
+    "paint": true,
+    "kase": 10
+   },
+   "minHtml": [
+    {
+     "t": "Vellum",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "The Explorer",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "the chart of the atelier",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "learn this room",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "Today",
+     "fs": 11.52,
+     "svg": false
+    },
+    {
+     "t": "·",
+     "fs": 11.52,
+     "svg": false
+    }
+   ],
+   "minSvg": [
+    {
+     "t": "0",
+     "fs": 5.1,
+     "svg": true
+    },
+    {
+     "t": "10",
+     "fs": 5.1,
+     "svg": true
+    },
+    {
+     "t": "20",
+     "fs": 5.1,
+     "svg": true
+    },
+    {
+     "t": "Rauhelunui",
+     "fs": 5.64,
+     "svg": true
+    }
+   ],
+   "n": 196,
+   "clipped": [],
+   "covered": [
+    {
+     "t": "an atelier of imaginary cartography",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      26,
+      61,
+      210,
+      79
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      67,
+      88,
+      71,
+      102
+     ]
+    },
+    {
+     "t": "Explorer",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      74,
+      88,
+      133,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      137,
+      88,
+      141,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      240,
+      88,
+      244,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      342,
+      88,
+      347,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      429,
+      88,
+      434,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      492,
+      88,
+      496,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      547,
+      88,
+      551,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      597,
+      88,
+      601,
+      102
+     ]
+    },
+    {
+     "t": "›",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      69,
+      111,
+      73,
+      127
+     ]
+    },
+    {
+     "t": "The Explorer",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      79,
+      113,
+      149,
+      126
+     ]
+    },
+    {
+     "t": "The Explorer",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      1254,
+      21,
+      1414,
+      48
+     ]
+    },
+    {
+     "t": "every seed is a world, draw one",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      1253,
+      49,
+      1414,
+      67
+     ]
+    },
+    {
+     "t": "every chart is reproducible from the num",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      1170,
+      116,
+      1414,
+      131
+     ]
+    },
+    {
+     "t": "The Isle of Rahai · Chart № 42",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      26,
+      824,
+      293,
+      842
+     ]
+    },
+    {
+     "t": "surveyed in the year 1059 of the Cedar A",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      26,
+      842,
+      217,
+      859
+     ]
+    },
+    {
+     "t": "island · temperate · drawn in 390ms",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      26,
+      860,
+      253,
+      878
+     ]
+    }
+   ],
+   "struck": []
+  }
+ },
+ {
+  "name": "room-today-explorer-1440.png",
+  "http4xx": [],
+  "consoleErrors": [],
+  "p": {
+   "sw": 1440,
+   "cw": 1440,
+   "sh": 900,
+   "ch": 900,
+   "slip": [
+    960.6,
+    146.7,
+    1376.6,
+    877.8
+   ],
+   "nav": [
+    25.6,
+    87.8,
+    661.8,
+    101.8
+   ],
+   "navItems": [
+    {
+     "t": "Today",
+     "r": [
+      25.6,
+      87.8,
+      63.2,
+      101.8
+     ]
+    },
+    {
+     "t": "Explorer",
+     "r": [
+      74.4,
+      87.8,
+      133.2,
+      101.8
+     ]
+    },
+    {
+     "t": "Writing Room",
+     "r": [
+      144.3,
+      87.8,
+      236.5,
+      101.8
+     ]
+    },
+    {
+     "t": "Reading Room",
+     "r": [
+      247.6,
+      87.8,
+      339,
+      101.8
+     ]
+    },
+    {
+     "t": "Print Room",
+     "r": [
+      350.1,
+      87.8,
+      425.8,
+      101.8
+     ]
+    },
+    {
+     "t": "Gallery",
+     "r": [
+      437,
+      87.8,
+      488.4,
+      101.8
+     ]
+    },
+    {
+     "t": "Primer",
+     "r": [
+      499.5,
+      87.8,
+      543.7,
+      101.8
+     ]
+    },
+    {
+     "t": "Q & A",
+     "r": [
+      554.8,
+      87.8,
+      593.7,
+      101.8
+     ]
+    },
+    {
+     "t": "Glossary",
+     "r": [
+      604.8,
+      87.8,
+      661.8,
+      101.8
+     ]
+    }
+   ],
+   "navRows": 1,
+   "navHits": [],
+   "scroll": {
+    "scrollHeight": 611,
+    "clientHeight": 611,
+    "scrollWidth": 412,
+    "clientWidth": 412,
+    "overflowY": "auto",
+    "maxScrollTop": 0,
+    "before": 0
+   },
+   "foot": null,
+   "below": [],
+   "map": [
+    41.6,
+    165.2,
+    847.6,
+    787.4
+   ],
+   "mapVB": "0 0 1500 1157.9310344827586",
+   "concept": {
+    "flag": false,
+    "paint": false,
+    "kase": 0
+   },
+   "minHtml": [
+    {
+     "t": "Vellum",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "The Explorer",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "the chart of the atelier",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "learn this room",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "Today",
+     "fs": 11.52,
+     "svg": false
+    },
+    {
+     "t": "·",
+     "fs": 11.52,
+     "svg": false
+    }
+   ],
+   "minSvg": [
+    {
+     "t": "italic = water · SPACED CAPS = realm",
+     "fs": 4.57,
+     "svg": true
+    },
+    {
+     "t": "CHART № 42",
+     "fs": 4.84,
+     "svg": true
+    },
+    {
+     "t": "0",
+     "fs": 5.1,
+     "svg": true
+    },
+    {
+     "t": "10",
+     "fs": 5.1,
+     "svg": true
+    }
+   ],
+   "n": 150,
+   "clipped": [],
+   "covered": [
+    {
+     "t": "an atelier of imaginary cartography",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      26,
+      61,
+      210,
+      79
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      67,
+      88,
+      71,
+      102
+     ]
+    },
+    {
+     "t": "Explorer",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      74,
+      88,
+      133,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      137,
+      88,
+      141,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      240,
+      88,
+      244,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      342,
+      88,
+      347,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      429,
+      88,
+      434,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      492,
+      88,
+      496,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      547,
+      88,
+      551,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      597,
+      88,
+      601,
+      102
+     ]
+    },
+    {
+     "t": "›",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      69,
+      111,
+      73,
+      127
+     ]
+    },
+    {
+     "t": "The Explorer",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      79,
+      113,
+      149,
+      126
+     ]
+    },
+    {
+     "t": "The Explorer",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      1254,
+      21,
+      1414,
+      48
+     ]
+    },
+    {
+     "t": "every seed is a world, draw one",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      1253,
+      49,
+      1414,
+      67
+     ]
+    },
+    {
+     "t": "every chart is reproducible from the num",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      1170,
+      116,
+      1414,
+      131
+     ]
+    },
+    {
+     "t": "The Isle of Rahai · Chart № 42",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      26,
+      824,
+      293,
+      842
+     ]
+    },
+    {
+     "t": "surveyed in the year 1059 of the Cedar A",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      26,
+      842,
+      217,
+      859
+     ]
+    },
+    {
+     "t": "island · temperate · drawn in 389ms",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      26,
+      860,
+      253,
+      878
+     ]
+    }
+   ],
+   "struck": []
+  }
+ },
+ {
+  "name": "room-today-writing-room-1440.png",
+  "http4xx": [],
+  "consoleErrors": [],
+  "p": {
+   "sw": 1440,
+   "cw": 1440,
+   "sh": 900,
+   "ch": 900,
+   "slip": [
+    1056,
+    104.7,
+    1408,
+    637.5
+   ],
+   "nav": [
+    25.6,
+    87.8,
+    661.8,
+    101.8
+   ],
+   "navItems": [
+    {
+     "t": "Today",
+     "r": [
+      25.6,
+      87.8,
+      63.2,
+      101.8
+     ]
+    },
+    {
+     "t": "Explorer",
+     "r": [
+      74.4,
+      87.8,
+      133.2,
+      101.8
+     ]
+    },
+    {
+     "t": "Writing Room",
+     "r": [
+      144.3,
+      87.8,
+      236.5,
+      101.8
+     ]
+    },
+    {
+     "t": "Reading Room",
+     "r": [
+      247.6,
+      87.8,
+      339,
+      101.8
+     ]
+    },
+    {
+     "t": "Print Room",
+     "r": [
+      350.1,
+      87.8,
+      425.8,
+      101.8
+     ]
+    },
+    {
+     "t": "Gallery",
+     "r": [
+      437,
+      87.8,
+      488.4,
+      101.8
+     ]
+    },
+    {
+     "t": "Primer",
+     "r": [
+      499.5,
+      87.8,
+      543.7,
+      101.8
+     ]
+    },
+    {
+     "t": "Q & A",
+     "r": [
+      554.8,
+      87.8,
+      593.7,
+      101.8
+     ]
+    },
+    {
+     "t": "Glossary",
+     "r": [
+      604.8,
+      87.8,
+      661.8,
+      101.8
+     ]
+    }
+   ],
+   "navRows": 1,
+   "navHits": [],
+   "scroll": {
+    "scrollHeight": 352,
+    "clientHeight": 352,
+    "scrollWidth": 350,
+    "clientWidth": 350,
+    "overflowY": "auto",
+    "maxScrollTop": 0,
+    "before": 0
+   },
+   "foot": [
+    1057,
+    568.7,
+    1407,
+    636.5
+   ],
+   "below": [],
+   "map": [
+    89.3,
+    165.2,
+    895.3,
+    787.4
+   ],
+   "mapVB": "0 0 1500 1157.9310344827586",
+   "concept": {
+    "flag": false,
+    "paint": false,
+    "kase": 0
+   },
+   "minHtml": [
+    {
+     "t": "Vellum",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "The Writing Room",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "the chart of the atelier",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "learn this room",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "Today",
+     "fs": 11.52,
+     "svg": false
+    },
+    {
+     "t": "·",
+     "fs": 11.52,
+     "svg": false
+    }
+   ],
+   "minSvg": [
+    {
+     "t": "italic = water · SPACED CAPS = realm",
+     "fs": 4.57,
+     "svg": true
+    },
+    {
+     "t": "CHART № 1858074817",
+     "fs": 4.84,
+     "svg": true
+    },
+    {
+     "t": "0",
+     "fs": 5.1,
+     "svg": true
+    },
+    {
+     "t": "10",
+     "fs": 5.1,
+     "svg": true
+    }
+   ],
+   "n": 115,
+   "clipped": [],
+   "covered": [
+    {
+     "t": "an atelier of imaginary cartography",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      26,
+      61,
+      210,
+      79
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      67,
+      88,
+      71,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      137,
+      88,
+      141,
+      102
+     ]
+    },
+    {
+     "t": "Writing Room",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      144,
+      88,
+      236,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      240,
+      88,
+      244,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      342,
+      88,
+      347,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      429,
+      88,
+      434,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      492,
+      88,
+      496,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      547,
+      88,
+      551,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      597,
+      88,
+      601,
+      102
+     ]
+    },
+    {
+     "t": "›",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      69,
+      111,
+      73,
+      127
+     ]
+    },
+    {
+     "t": "The Writing Room",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      79,
+      113,
+      176,
+      126
+     ]
+    },
+    {
+     "t": "The Writing Room",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      1193,
+      21,
+      1414,
+      48
+     ]
+    },
+    {
+     "t": "every sentence is a world, write one",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      1231,
+      49,
+      1414,
+      67
+     ]
+    },
+    {
+     "t": "the same sentence founds the same world,",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      1206,
+      74,
+      1414,
+      89
+     ]
+    },
+    {
+     "t": "The Hjagstenu Archipelago",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      26,
+      806,
+      261,
+      824
+     ]
+    },
+    {
+     "t": "Being a true & faithful chart of these w",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      26,
+      824,
+      403,
+      841
+     ]
+    },
+    {
+     "t": "Being a true & faithful chart of these w",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      26,
+      842,
+      169,
+      859
+     ]
+    },
+    {
+     "t": "Chart № 1858074817 · an archipelago, pol",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      26,
+      860,
+      319,
+      878
+     ]
+    }
+   ],
+   "struck": []
+  }
+ },
+ {
+  "name": "room-concept-room-1024.png",
+  "http4xx": [],
+  "consoleErrors": [],
+  "p": {
+   "sw": 1024,
+   "cw": 1024,
+   "sh": 768,
+   "ch": 768,
+   "slip": [
+    640,
+    104.7,
+    992,
+    746
+   ],
+   "nav": [
+    25.6,
+    87.8,
+    769.4,
+    101.8
+   ],
+   "navItems": [
+    {
+     "t": "Today",
+     "r": [
+      25.6,
+      87.8,
+      63.2,
+      101.8
+     ]
+    },
+    {
+     "t": "Explorer",
+     "r": [
+      74.4,
+      87.8,
+      133.2,
+      101.8
+     ]
+    },
+    {
+     "t": "Writing Room",
+     "r": [
+      144.3,
+      87.8,
+      236.5,
+      101.8
+     ]
+    },
+    {
+     "t": "Limner’s Room",
+     "r": [
+      247.6,
+      87.8,
+      344,
+      101.8
+     ]
+    },
+    {
+     "t": "Reading Room",
+     "r": [
+      355.1,
+      87.8,
+      446.5,
+      101.8
+     ]
+    },
+    {
+     "t": "Print Room",
+     "r": [
+      457.7,
+      87.8,
+      533.4,
+      101.8
+     ]
+    },
+    {
+     "t": "Gallery",
+     "r": [
+      544.5,
+      87.8,
+      595.9,
+      101.8
+     ]
+    },
+    {
+     "t": "Primer",
+     "r": [
+      607.1,
+      87.8,
+      651.3,
+      101.8
+     ]
+    },
+    {
+     "t": "Q & A",
+     "r": [
+      662.4,
+      87.8,
+      701.3,
+      101.8
+     ]
+    },
+    {
+     "t": "Glossary",
+     "r": [
+      712.4,
+      87.8,
+      769.4,
+      101.8
+     ]
+    }
+   ],
+   "navRows": 1,
+   "navHits": [],
+   "scroll": {
+    "scrollHeight": 595,
+    "clientHeight": 460,
+    "scrollWidth": 350,
+    "clientWidth": 350,
+    "overflowY": "auto",
+    "maxScrollTop": 135,
+    "before": 0
+   },
+   "foot": [
+    641,
+    677.1,
+    991,
+    745
+   ],
+   "below": [
+    "a wreckthe Marigold, lost with",
+    "watchtowerLast Watch×",
+    "×",
+    "the great tree×",
+    "×",
+    "a namewhere the war began×",
+    "×",
+    "The marks ride in this sheet’s",
+    "Copy it"
+   ],
+   "map": [
+    9.5,
+    165.2,
+    559.1,
+    589.5
+   ],
+   "mapVB": "0 0 1500 1157.9310344827586",
+   "concept": {
+    "flag": true,
+    "paint": true,
+    "kase": 10
+   },
+   "minHtml": [
+    {
+     "t": "Vellum",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "The Limner’s Room",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "the chart of the atelier",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "learn this room",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "Today",
+     "fs": 11.52,
+     "svg": false
+    },
+    {
+     "t": "·",
+     "fs": 11.52,
+     "svg": false
+    }
+   ],
+   "minSvg": [
+    {
+     "t": "0",
+     "fs": 3.48,
+     "svg": true
+    },
+    {
+     "t": "10",
+     "fs": 3.48,
+     "svg": true
+    },
+    {
+     "t": "20",
+     "fs": 3.48,
+     "svg": true
+    },
+    {
+     "t": "Rauhelunui",
+     "fs": 3.85,
+     "svg": true
+    }
+   ],
+   "n": 190,
+   "clipped": [
+    {
+     "t": "watchtower",
+     "by": "slip-body",
+     "axis": "y",
+     "scrolls": true,
+     "r": [
+      667,
+      679,
+      733,
+      698
+     ],
+     "box": [
+      641,
+      217,
+      991,
+      677
+     ]
+    },
+    {
+     "t": "Last Watch",
+     "by": "slip-body",
+     "axis": "y",
+     "scrolls": true,
+     "r": [
+      795,
+      679,
+      858,
+      698
+     ],
+     "box": [
+      641,
+      217,
+      991,
+      677
+     ]
+    },
+    {
+     "t": "×",
+     "by": "slip-body",
+     "axis": "y",
+     "scrolls": true,
+     "r": [
+      953,
+      678,
+      962,
+      699
+     ],
+     "box": [
+      641,
+      217,
+      991,
+      677
+     ]
+    },
+    {
+     "t": "the great tree",
+     "by": "slip-body",
+     "axis": "y",
+     "scrolls": true,
+     "r": [
+      667,
+      703,
+      739,
+      722
+     ],
+     "box": [
+      641,
+      217,
+      991,
+      677
+     ]
+    },
+    {
+     "t": "×",
+     "by": "slip-body",
+     "axis": "y",
+     "scrolls": true,
+     "r": [
+      953,
+      702,
+      962,
+      723
+     ],
+     "box": [
+      641,
+      217,
+      991,
+      677
+     ]
+    },
+    {
+     "t": "a name",
+     "by": "slip-body",
+     "axis": "y",
+     "scrolls": true,
+     "r": [
+      667,
+      726,
+      706,
+      745
+     ],
+     "box": [
+      641,
+      217,
+      991,
+      677
+     ]
+    },
+    {
+     "t": "where the war began",
+     "by": "slip-body",
+     "axis": "y",
+     "scrolls": true,
+     "r": [
+      795,
+      726,
+      905,
+      745
+     ],
+     "box": [
+      641,
+      217,
+      991,
+      677
+     ]
+    },
+    {
+     "t": "×",
+     "by": "slip-body",
+     "axis": "y",
+     "scrolls": true,
+     "r": [
+      953,
+      725,
+      962,
+      746
+     ],
+     "box": [
+      641,
+      217,
+      991,
+      677
+     ]
+    },
+    {
+     "t": "The marks ride in this sheet’s link.",
+     "by": "slip-body",
+     "axis": "y",
+     "scrolls": true,
+     "r": [
+      667,
+      765,
+      844,
+      783
+     ],
+     "box": [
+      641,
+      217,
+      991,
+      677
+     ]
+    },
+    {
+     "t": "The marks ride in this sheet’s link.",
+     "by": "window",
+     "r": [
+      667,
+      765,
+      844,
+      783
+     ]
+    },
+    {
+     "t": "Copy it",
+     "by": "slip-body",
+     "axis": "y",
+     "scrolls": true,
+     "r": [
+      902,
+      764,
+      955,
+      784
+     ],
+     "box": [
+      641,
+      217,
+      991,
+      677
+     ]
+    },
+    {
+     "t": "Copy it",
+     "by": "window",
+     "r": [
+      902,
+      764,
+      955,
+      784
+     ]
+    }
+   ],
+   "covered": [
+    {
+     "t": "an atelier of imaginary cartography",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      26,
+      61,
+      210,
+      79
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      67,
+      88,
+      71,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      137,
+      88,
+      141,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      240,
+      88,
+      244,
+      102
+     ]
+    },
+    {
+     "t": "Limner’s Room",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      248,
+      88,
+      344,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      347,
+      88,
+      352,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      450,
+      88,
+      454,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      537,
+      88,
+      541,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      599,
+      88,
+      604,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      655,
+      88,
+      659,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      705,
+      88,
+      709,
+      102
+     ]
+    },
+    {
+     "t": "›",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      69,
+      111,
+      73,
+      127
+     ]
+    },
+    {
+     "t": "The Limner’s Room",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      79,
+      113,
+      179,
+      126
+     ]
+    },
+    {
+     "t": "The Limner’s Room",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      769,
+      21,
+      998,
+      48
+     ]
+    },
+    {
+     "t": "every chart will take a second hand, len",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      746,
+      49,
+      998,
+      67
+     ]
+    },
+    {
+     "t": "the world beneath is never altered",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      854,
+      74,
+      998,
+      89
+     ]
+    },
+    {
+     "t": "watchtower",
+     "by": "DIV.slip-foot Lift every mark and the sheet ",
+     "r": [
+      667,
+      679,
+      733,
+      698
+     ]
+    },
+    {
+     "t": "Last Watch",
+     "by": "DIV.slip-foot Lift every mark and the sheet ",
+     "r": [
+      795,
+      679,
+      858,
+      698
+     ]
+    },
+    {
+     "t": "×",
+     "by": "DIV.slip-foot Lift every mark and the sheet ",
+     "r": [
+      953,
+      678,
+      962,
+      699
+     ]
+    },
+    {
+     "t": "the great tree",
+     "by": "P.note Lift every mark and the sheet ",
+     "r": [
+      667,
+      703,
+      739,
+      722
+     ]
+    },
+    {
+     "t": "×",
+     "by": "P.note Lift every mark and the sheet ",
+     "r": [
+      953,
+      702,
+      962,
+      723
+     ]
+    },
+    {
+     "t": "a name",
+     "by": "DIV.slip-foot Lift every mark and the sheet ",
+     "r": [
+      667,
+      726,
+      706,
+      745
+     ]
+    },
+    {
+     "t": "where the war began",
+     "by": "DIV.slip-foot Lift every mark and the sheet ",
+     "r": [
+      795,
+      726,
+      905,
+      745
+     ]
+    },
+    {
+     "t": "×",
+     "by": "DIV.slip-foot Lift every mark and the sheet ",
+     "r": [
+      953,
+      725,
+      962,
+      746
+     ]
+    },
+    {
+     "t": "The Isle of Rahai",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      26,
+      692,
+      176,
+      710
+     ]
+    },
+    {
+     "t": "with eight marks by a later hand",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      26,
+      710,
+      173,
+      727
+     ]
+    },
+    {
+     "t": "Chart № 42 · an island, temperate",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      26,
+      728,
+      250,
+      746
+     ]
+    }
+   ],
+   "struck": []
+  }
+ },
+ {
+  "name": "room-concept-explorer-1024.png",
+  "http4xx": [],
+  "consoleErrors": [],
+  "p": {
+   "sw": 1024,
+   "cw": 1024,
+   "sh": 768,
+   "ch": 768,
+   "slip": [
+    544.6,
+    146.7,
+    960.6,
+    746
+   ],
+   "nav": [
+    25.6,
+    87.8,
+    661.8,
+    101.8
+   ],
+   "navItems": [
+    {
+     "t": "Today",
+     "r": [
+      25.6,
+      87.8,
+      63.2,
+      101.8
+     ]
+    },
+    {
+     "t": "Explorer",
+     "r": [
+      74.4,
+      87.8,
+      133.2,
+      101.8
+     ]
+    },
+    {
+     "t": "Writing Room",
+     "r": [
+      144.3,
+      87.8,
+      236.5,
+      101.8
+     ]
+    },
+    {
+     "t": "Reading Room",
+     "r": [
+      247.6,
+      87.8,
+      339,
+      101.8
+     ]
+    },
+    {
+     "t": "Print Room",
+     "r": [
+      350.1,
+      87.8,
+      425.8,
+      101.8
+     ]
+    },
+    {
+     "t": "Gallery",
+     "r": [
+      437,
+      87.8,
+      488.4,
+      101.8
+     ]
+    },
+    {
+     "t": "Primer",
+     "r": [
+      499.5,
+      87.8,
+      543.7,
+      101.8
+     ]
+    },
+    {
+     "t": "Q & A",
+     "r": [
+      554.8,
+      87.8,
+      593.7,
+      101.8
+     ]
+    },
+    {
+     "t": "Glossary",
+     "r": [
+      604.8,
+      87.8,
+      661.8,
+      101.8
+     ]
+    }
+   ],
+   "navRows": 1,
+   "navHits": [],
+   "scroll": {
+    "scrollHeight": 590,
+    "clientHeight": 503,
+    "scrollWidth": 412,
+    "clientWidth": 412,
+    "overflowY": "auto",
+    "maxScrollTop": 87,
+    "before": 0
+   },
+   "foot": null,
+   "below": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "a name",
+    "a road",
+    "a note"
+   ],
+   "map": [
+    0,
+    194.7,
+    473.2,
+    560
+   ],
+   "mapVB": "0 0 1500 1157.9310344827586",
+   "concept": {
+    "flag": true,
+    "paint": true,
+    "kase": 10
+   },
+   "minHtml": [
+    {
+     "t": "Vellum",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "The Explorer",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "the chart of the atelier",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "learn this room",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "Today",
+     "fs": 11.52,
+     "svg": false
+    },
+    {
+     "t": "·",
+     "fs": 11.52,
+     "svg": false
+    }
+   ],
+   "minSvg": [
+    {
+     "t": "0",
+     "fs": 3,
+     "svg": true
+    },
+    {
+     "t": "10",
+     "fs": 3,
+     "svg": true
+    },
+    {
+     "t": "20",
+     "fs": 3,
+     "svg": true
+    },
+    {
+     "t": "Rauhelunui",
+     "fs": 3.31,
+     "svg": true
+    }
+   ],
+   "n": 196,
+   "clipped": [
+    {
+     "t": "a name",
+     "by": "slip-body",
+     "axis": "y",
+     "scrolls": true,
+     "r": [
+      598,
+      777,
+      639,
+      795
+     ],
+     "box": [
+      547,
+      241,
+      959,
+      744
+     ]
+    },
+    {
+     "t": "a name",
+     "by": "window",
+     "r": [
+      598,
+      777,
+      639,
+      795
+     ]
+    },
+    {
+     "t": "a road",
+     "by": "slip-body",
+     "axis": "y",
+     "scrolls": true,
+     "r": [
+      682,
+      777,
+      717,
+      795
+     ],
+     "box": [
+      547,
+      241,
+      959,
+      744
+     ]
+    },
+    {
+     "t": "a road",
+     "by": "window",
+     "r": [
+      682,
+      777,
+      717,
+      795
+     ]
+    },
+    {
+     "t": "a note",
+     "by": "slip-body",
+     "axis": "y",
+     "scrolls": true,
+     "r": [
+      760,
+      777,
+      796,
+      795
+     ],
+     "box": [
+      547,
+      241,
+      959,
+      744
+     ]
+    },
+    {
+     "t": "a note",
+     "by": "window",
+     "r": [
+      760,
+      777,
+      796,
+      795
+     ]
+    },
+    {
+     "t": "eight marks set down",
+     "by": "slip-body",
+     "axis": "y",
+     "scrolls": true,
+     "r": [
+      828,
+      777,
+      933,
+      795
+     ],
+     "box": [
+      547,
+      241,
+      959,
+      744
+     ]
+    },
+    {
+     "t": "eight marks set down",
+     "by": "window",
+     "r": [
+      828,
+      777,
+      933,
+      795
+     ]
+    },
+    {
+     "t": "Printed at the atelier, for Chart №",
+     "by": "slip-body",
+     "axis": "y",
+     "scrolls": true,
+     "r": [
+      668,
+      809,
+      826,
+      825
+     ],
+     "box": [
+      547,
+      241,
+      959,
+      744
+     ]
+    },
+    {
+     "t": "Printed at the atelier, for Chart №",
+     "by": "window",
+     "r": [
+      668,
+      809,
+      826,
+      825
+     ]
+    },
+    {
+     "t": "42",
+     "by": "slip-body",
+     "axis": "y",
+     "scrolls": true,
+     "r": [
+      826,
+      809,
+      837,
+      825
+     ],
+     "box": [
+      547,
+      241,
+      959,
+      744
+     ]
+    },
+    {
+     "t": "42",
+     "by": "window",
+     "r": [
+      826,
+      809,
+      837,
+      825
+     ]
+    }
+   ],
+   "covered": [
+    {
+     "t": "an atelier of imaginary cartography",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      26,
+      61,
+      210,
+      79
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      67,
+      88,
+      71,
+      102
+     ]
+    },
+    {
+     "t": "Explorer",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      74,
+      88,
+      133,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      137,
+      88,
+      141,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      240,
+      88,
+      244,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      342,
+      88,
+      347,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      429,
+      88,
+      434,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      492,
+      88,
+      496,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      547,
+      88,
+      551,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      597,
+      88,
+      601,
+      102
+     ]
+    },
+    {
+     "t": "›",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      69,
+      111,
+      73,
+      127
+     ]
+    },
+    {
+     "t": "The Explorer",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      79,
+      113,
+      149,
+      126
+     ]
+    },
+    {
+     "t": "The Explorer",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      838,
+      21,
+      998,
+      48
+     ]
+    },
+    {
+     "t": "every seed is a world, draw one",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      837,
+      49,
+      998,
+      67
+     ]
+    },
+    {
+     "t": "every chart is reproducible from the num",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      754,
+      116,
+      998,
+      131
+     ]
+    },
+    {
+     "t": "The Isle of Rahai · Chart № 42",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      26,
+      692,
+      293,
+      710
+     ]
+    },
+    {
+     "t": "surveyed in the year 1059 of the Cedar A",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      26,
+      710,
+      217,
+      727
+     ]
+    },
+    {
+     "t": "island · temperate · drawn in 399ms",
+     "by": "DIV.stage The Isle of RahaiRauhoahai, th",
+     "r": [
+      26,
+      728,
+      253,
+      746
+     ]
+    }
+   ],
+   "struck": []
+  }
+ },
+ {
+  "name": "room-today-explorer-1024.png",
+  "http4xx": [],
+  "consoleErrors": [],
+  "p": {
+   "sw": 1024,
+   "cw": 1024,
+   "sh": 768,
+   "ch": 768,
+   "slip": [
+    544.6,
+    146.7,
+    960.6,
+    745.7
+   ],
+   "nav": [
+    25.6,
+    87.8,
+    661.8,
+    101.8
+   ],
+   "navItems": [
+    {
+     "t": "Today",
+     "r": [
+      25.6,
+      87.8,
+      63.2,
+      101.8
+     ]
+    },
+    {
+     "t": "Explorer",
+     "r": [
+      74.4,
+      87.8,
+      133.2,
+      101.8
+     ]
+    },
+    {
+     "t": "Writing Room",
+     "r": [
+      144.3,
+      87.8,
+      236.5,
+      101.8
+     ]
+    },
+    {
+     "t": "Reading Room",
+     "r": [
+      247.6,
+      87.8,
+      339,
+      101.8
+     ]
+    },
+    {
+     "t": "Print Room",
+     "r": [
+      350.1,
+      87.8,
+      425.8,
+      101.8
+     ]
+    },
+    {
+     "t": "Gallery",
+     "r": [
+      437,
+      87.8,
+      488.4,
+      101.8
+     ]
+    },
+    {
+     "t": "Primer",
+     "r": [
+      499.5,
+      87.8,
+      543.7,
+      101.8
+     ]
+    },
+    {
+     "t": "Q & A",
+     "r": [
+      554.8,
+      87.8,
+      593.7,
+      101.8
+     ]
+    },
+    {
+     "t": "Glossary",
+     "r": [
+      604.8,
+      87.8,
+      661.8,
+      101.8
+     ]
+    }
+   ],
+   "navRows": 1,
+   "navHits": [],
+   "scroll": {
+    "scrollHeight": 493,
+    "clientHeight": 493,
+    "scrollWidth": 412,
+    "clientWidth": 412,
+    "overflowY": "auto",
+    "maxScrollTop": 0,
+    "before": 0
+   },
+   "foot": null,
+   "below": [],
+   "map": [
+    0,
+    194.7,
+    473.2,
+    560
+   ],
+   "mapVB": "0 0 1500 1157.9310344827586",
+   "concept": {
+    "flag": false,
+    "paint": false,
+    "kase": 0
+   },
+   "minHtml": [
+    {
+     "t": "Vellum",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "The Explorer",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "the chart of the atelier",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "learn this room",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "Today",
+     "fs": 11.52,
+     "svg": false
+    },
+    {
+     "t": "·",
+     "fs": 11.52,
+     "svg": false
+    }
+   ],
+   "minSvg": [
+    {
+     "t": "italic = water · SPACED CAPS = realm",
+     "fs": 2.68,
+     "svg": true
+    },
+    {
+     "t": "CHART № 42",
+     "fs": 2.84,
+     "svg": true
+    },
+    {
+     "t": "0",
+     "fs": 3,
+     "svg": true
+    },
+    {
+     "t": "10",
+     "fs": 3,
+     "svg": true
+    }
+   ],
+   "n": 150,
+   "clipped": [],
+   "covered": [
+    {
+     "t": "an atelier of imaginary cartography",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      26,
+      61,
+      210,
+      79
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      67,
+      88,
+      71,
+      102
+     ]
+    },
+    {
+     "t": "Explorer",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      74,
+      88,
+      133,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      137,
+      88,
+      141,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      240,
+      88,
+      244,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      342,
+      88,
+      347,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      429,
+      88,
+      434,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      492,
+      88,
+      496,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      547,
+      88,
+      551,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      597,
+      88,
+      601,
+      102
+     ]
+    },
+    {
+     "t": "›",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      69,
+      111,
+      73,
+      127
+     ]
+    },
+    {
+     "t": "The Explorer",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      79,
+      113,
+      149,
+      126
+     ]
+    },
+    {
+     "t": "The Explorer",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      838,
+      21,
+      998,
+      48
+     ]
+    },
+    {
+     "t": "every seed is a world, draw one",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      837,
+      49,
+      998,
+      67
+     ]
+    },
+    {
+     "t": "every chart is reproducible from the num",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      754,
+      116,
+      998,
+      131
+     ]
+    },
+    {
+     "t": "The Isle of Rahai · Chart № 42",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      26,
+      692,
+      293,
+      710
+     ]
+    },
+    {
+     "t": "surveyed in the year 1059 of the Cedar A",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      26,
+      710,
+      217,
+      727
+     ]
+    },
+    {
+     "t": "island · temperate · drawn in 389ms",
+     "by": "DIV.stage The Isle of RahaiAntique chart",
+     "r": [
+      26,
+      728,
+      253,
+      746
+     ]
+    }
+   ],
+   "struck": []
+  }
+ },
+ {
+  "name": "room-today-writing-room-1024.png",
+  "http4xx": [],
+  "consoleErrors": [],
+  "p": {
+   "sw": 1024,
+   "cw": 1024,
+   "sh": 768,
+   "ch": 768,
+   "slip": [
+    640,
+    104.7,
+    992,
+    637.5
+   ],
+   "nav": [
+    25.6,
+    87.8,
+    661.8,
+    101.8
+   ],
+   "navItems": [
+    {
+     "t": "Today",
+     "r": [
+      25.6,
+      87.8,
+      63.2,
+      101.8
+     ]
+    },
+    {
+     "t": "Explorer",
+     "r": [
+      74.4,
+      87.8,
+      133.2,
+      101.8
+     ]
+    },
+    {
+     "t": "Writing Room",
+     "r": [
+      144.3,
+      87.8,
+      236.5,
+      101.8
+     ]
+    },
+    {
+     "t": "Reading Room",
+     "r": [
+      247.6,
+      87.8,
+      339,
+      101.8
+     ]
+    },
+    {
+     "t": "Print Room",
+     "r": [
+      350.1,
+      87.8,
+      425.8,
+      101.8
+     ]
+    },
+    {
+     "t": "Gallery",
+     "r": [
+      437,
+      87.8,
+      488.4,
+      101.8
+     ]
+    },
+    {
+     "t": "Primer",
+     "r": [
+      499.5,
+      87.8,
+      543.7,
+      101.8
+     ]
+    },
+    {
+     "t": "Q & A",
+     "r": [
+      554.8,
+      87.8,
+      593.7,
+      101.8
+     ]
+    },
+    {
+     "t": "Glossary",
+     "r": [
+      604.8,
+      87.8,
+      661.8,
+      101.8
+     ]
+    }
+   ],
+   "navRows": 1,
+   "navHits": [],
+   "scroll": {
+    "scrollHeight": 352,
+    "clientHeight": 352,
+    "scrollWidth": 350,
+    "clientWidth": 350,
+    "overflowY": "auto",
+    "maxScrollTop": 0,
+    "before": 0
+   },
+   "foot": [
+    641,
+    568.7,
+    991,
+    636.5
+   ],
+   "below": [],
+   "map": [
+    21.1,
+    165.2,
+    547.5,
+    571.6
+   ],
+   "mapVB": "0 0 1500 1157.9310344827586",
+   "concept": {
+    "flag": false,
+    "paint": false,
+    "kase": 0
+   },
+   "minHtml": [
+    {
+     "t": "Vellum",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "The Writing Room",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "the chart of the atelier",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "learn this room",
+     "fs": 9.92,
+     "svg": false
+    },
+    {
+     "t": "Today",
+     "fs": 11.52,
+     "svg": false
+    },
+    {
+     "t": "·",
+     "fs": 11.52,
+     "svg": false
+    }
+   ],
+   "minSvg": [
+    {
+     "t": "italic = water · SPACED CAPS = realm",
+     "fs": 2.98,
+     "svg": true
+    },
+    {
+     "t": "CHART № 1858074817",
+     "fs": 3.16,
+     "svg": true
+    },
+    {
+     "t": "0",
+     "fs": 3.33,
+     "svg": true
+    },
+    {
+     "t": "10",
+     "fs": 3.33,
+     "svg": true
+    }
+   ],
+   "n": 115,
+   "clipped": [],
+   "covered": [
+    {
+     "t": "an atelier of imaginary cartography",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      26,
+      61,
+      210,
+      79
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      67,
+      88,
+      71,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      137,
+      88,
+      141,
+      102
+     ]
+    },
+    {
+     "t": "Writing Room",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      144,
+      88,
+      236,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      240,
+      88,
+      244,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      342,
+      88,
+      347,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      429,
+      88,
+      434,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      492,
+      88,
+      496,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      547,
+      88,
+      551,
+      102
+     ]
+    },
+    {
+     "t": "·",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      597,
+      88,
+      601,
+      102
+     ]
+    },
+    {
+     "t": "›",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      69,
+      111,
+      73,
+      127
+     ]
+    },
+    {
+     "t": "The Writing Room",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      79,
+      113,
+      176,
+      126
+     ]
+    },
+    {
+     "t": "The Writing Room",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      777,
+      21,
+      998,
+      48
+     ]
+    },
+    {
+     "t": "every sentence is a world, write one",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      815,
+      49,
+      998,
+      67
+     ]
+    },
+    {
+     "t": "the same sentence founds the same world,",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      790,
+      74,
+      998,
+      89
+     ]
+    },
+    {
+     "t": "The Hjagstenu Archipelago",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      26,
+      674,
+      261,
+      692
+     ]
+    },
+    {
+     "t": "Being a true & faithful chart of these w",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      26,
+      692,
+      403,
+      709
+     ]
+    },
+    {
+     "t": "Being a true & faithful chart of these w",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      26,
+      710,
+      169,
+      727
+     ]
+    },
+    {
+     "t": "Chart № 1858074817 · an archipelago, pol",
+     "by": "DIV.stage The Hjagstenu ArchipelagoAntiq",
+     "r": [
+      26,
+      728,
+      319,
+      746
+     ]
+    }
+   ],
+   "struck": []
+  }
+ }
+]

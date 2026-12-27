@@ -1,0 +1,6 @@
+146c146
+<     mtn: prunePoints(cands.mtn.map(toPx), MARK_SPACING.mtn * spread, Math.round(260 * capScale)),
+---
+>     mtn: ((m) => { const all = prunePoints(m, MARK_SPACING.mtn * spread, Infinity).length, cap = Math.round(260 * capScale); (globalThis as any).__mtn = { fits: all, cap }; return prunePoints(m, MARK_SPACING.mtn * spread, cap); })(cands.mtn.map(toPx)),
+302a303
+>   (globalThis as any).__plans = { plans, proj, scalebar: scalebarBacking(plans.scalebar.box, proj.widthPx / 1500) };
