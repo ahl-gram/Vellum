@@ -1,4 +1,4 @@
-import { lerp, smoothstep } from "../../core/math.ts";
+import { smoothstep } from "../../core/math.ts";
 import { clamp01, mixRgb, type Rgb } from "./arithmetic.ts";
 import type { PaintLook, Stops } from "./look.ts";
 import { fbm, type Noises } from "./noise.ts";
@@ -10,7 +10,7 @@ const ramp = (stops: Stops, d: number): Rgb => {
   const [d0, a] = stops[i]!;
   const [d1, b] = stops[i + 1]!;
   const t = smoothstep(0, 1, (d - d0) / (d1 - d0)) * 0.5 + clamp01((d - d0) / (d1 - d0)) * 0.5;
-  return [lerp(a[0], b[0], t), lerp(a[1], b[1], t), lerp(a[2], b[2], t)];
+  return mixRgb(a, b, t);
 };
 
 export const seaColour = (planes: Planes, look: PaintLook, noises: Noises): ((px: number, py: number) => Rgb) => {
