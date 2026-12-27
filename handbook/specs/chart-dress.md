@@ -13,11 +13,11 @@ layer's ink, a label's treatment, or how the site mounts a sheet.
 same world; only the colours, the paper and the lettering change. Antique is the default and is what
 a bare request draws.
 
-**A new dress replaces one rather than adding another.** Ruled for the Ribbon's painted plate on
-#426 (2026-09-03): the limner's colour took the place of the antique dress rather than becoming a
-third option, because an Ogilby plate was sold plain or hand-coloured, which is ink and antique
-already. Read as a general rule this is a generalization of that one ruling, not itself ratified, so
-treat it as the question to ask (what does this dress replace?) rather than as a refusal.
+**Ask of a new dress which one it replaces; the answer may be none.** On the Ribbon the limner's
+colour took the place of the antique dress rather than becoming a third option, because an Ogilby
+plate was sold plain or hand-coloured, which is ink and antique already (Alex, 2026-09-03,
+Issue #426). The painted chart is ruled a fifth style beside antique, topographic, ink and nautical,
+replacing none of them (Alex, 2026-12-26, Issue #1611).
 
 **A derived plate falls back through the dresses in order**: an ink chart yields an ink plate,
 anything else yields antique. That two-dress rule is why a mixed collection reads honestly, and each
