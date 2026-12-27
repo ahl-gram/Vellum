@@ -183,6 +183,21 @@ test("every ci.yml job is bounded, so no hung job can hold a runner for hours", 
   }
 });
 
+test("every checkout in ci.yml and deploy.yml has a time limit of its own, so a hung fetch costs minutes and not the job's whole cap (Issue #1606)", () => {
+  for (const workflow of [".github/workflows/ci.yml", ".github/workflows/deploy.yml"]) {
+    const checkouts = ciUncommented(src(workflow).split("\n"))
+      .split(/\n(?= {6}- )/)
+      .filter((step) => step.includes("actions/checkout@"));
+    assert.ok(checkouts.length > 0, `no checkout was read in ${workflow}, so the sweep below covers nothing`);
+    for (const step of checkouts)
+      assert.match(
+        step,
+        /^ {8}timeout-minutes: [1-5]$/m,
+        `a checkout in ${workflow} has no limit of 1 to 5 minutes, so a hung fetch can hold the job far longer`,
+      );
+  }
+});
+
 test("ci.yml runs one job per lane, and its matrix is exactly E2E_LANES", () => {
   const lane = ciJobBlocks().find((j) => j.id === "build-and-e2e");
   assert.ok(lane, "ci.yml has no build-and-e2e job at all, so every assertion below would read an empty block");
