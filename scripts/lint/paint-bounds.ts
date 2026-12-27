@@ -13,7 +13,6 @@ const PAINT_GLOBALS = new Set([
   "Int32Array",
   "Math",
   "Uint8Array",
-  "undefined",
 ]);
 
 const paintLibmClockFree = hostFree(PAINT_GLOBALS, {
