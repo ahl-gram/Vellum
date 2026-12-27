@@ -5,23 +5,11 @@ import { resolve } from "node:path";
 import { offList, plantMessages, real, resolvedRule } from "../../test-support/source-shape-reports.ts";
 
 const ROOT = resolve(import.meta.dirname, "..", "..");
-const EXACT_RULE = "vellum/paint-libm-clock-free";
-const NOISE_RULE = "vellum/paint-no-house-noise";
-const RULES = [EXACT_RULE, NOISE_RULE];
+const RULES = ["vellum/paint-libm-clock-free", "vellum/paint-no-house-noise"];
 const AT = "src/render/paint/arithmetic.ts";
 
-interface Refusal {
-  line: number;
-  messageId: string;
-  message: string;
-}
-
-const refusals = async (lines: readonly string[], rules: readonly string[]): Promise<Refusal[]> =>
-  (await plantMessages(lines, AT))
-    .filter((m) => rules.includes(m.ruleId ?? ""))
-    .map((m): Refusal => ({ line: m.line, messageId: m.messageId ?? "", message: m.message }));
-const reports = async (lines: readonly string[], rule: string): Promise<Array<[number, string]>> =>
-  (await refusals(lines, [rule])).map((r): [number, string] => [r.line, r.messageId]);
+const painterMessages = async (lines: readonly string[]) =>
+  (await plantMessages(lines, AT)).filter((m) => RULES.includes(m.ruleId ?? ""));
 
 const REFUSED: ReadonlyArray<readonly [string, string]> = [
   ["libm", "export const sine = (x: number) => Math.sin(x);"],
@@ -111,7 +99,8 @@ test("the painter refuses libm, the exponent, the clock, chance, the locale, eve
   );
   const plant = [...refused.map(([, line]) => line), ...PASSED, ...ON_LIST];
   const expected = refused.map(([arm], i): [number, string] => [i + 1, arm]);
-  assert.deepEqual(await reports(plant, EXACT_RULE), expected, BLIND_SPOTS);
+  const found = (await painterMessages(plant)).map((m) => [m.line, m.messageId]);
+  assert.deepEqual(found, expected, BLIND_SPOTS);
 });
 
 const NOISE_REFUSED: readonly string[] = [
@@ -128,7 +117,8 @@ const NOISE_PASSED: readonly string[] = [
 
 test("the painter imports nothing under src/noise/, by any form of import, and its own noise passes (Issue #1615)", async () => {
   const expected = NOISE_REFUSED.map((_, i): [number, string] => [i + 1, "found"]);
-  assert.deepEqual(await reports([...NOISE_REFUSED, ...NOISE_PASSED], NOISE_RULE), expected);
+  const found = (await painterMessages([...NOISE_REFUSED, ...NOISE_PASSED])).map((m) => [m.line, m.messageId]);
+  assert.deepEqual(found, expected);
 });
 
 test("both painter rules resolve at error on every file under src/render/paint/ and one nested deeper, and on nothing outside it (Issue #1615)", async () => {
@@ -155,17 +145,14 @@ const ARMS: ReadonlyArray<readonly [string, string]> = [
 ];
 
 test("every refusal of the painter's rules names Painter byte pins, and the two list refusals name their list and the file that holds it (Issue #1615)", async () => {
-  const found = await refusals(
-    ARMS.map(([, line]) => line),
-    RULES,
-  );
+  const found = await painterMessages(ARMS.map(([, line]) => line));
   assert.deepEqual(
-    found.map((r): [number, string] => [r.line, r.messageId]),
-    ARMS.map(([arm], i): [number, string] => [i + 1, arm]),
+    found.map((m) => [m.line, m.messageId]),
+    ARMS.map(([arm], i) => [i + 1, arm]),
   );
   for (const { messageId, message } of found)
     assert.ok(message.includes("Painter byte pins"), `${messageId} does not name Painter byte pins`);
-  const text = (id: string): string => found.find((r) => r.messageId === id)!.message;
-  assert.ok(text("host").includes("PAINT_GLOBALS in scripts/lint/paint-bounds.ts"), "host names no list or file");
-  assert.ok(text("libm").includes("EXACT_MATH in scripts/lint/source-shape.ts"), "libm names no list or file");
+  const [host, libm] = found;
+  assert.ok(host!.message.includes("PAINT_GLOBALS in scripts/lint/paint-bounds.ts"), "host names no list or file");
+  assert.ok(libm!.message.includes("EXACT_MATH in scripts/lint/source-shape.ts"), "libm names no list or file");
 });

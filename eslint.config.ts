@@ -265,6 +265,12 @@ export default defineConfig(
     rules: { "vellum/prospect-libm-clock-free": "error" },
   },
   {
+    name: "Issue #1615: the painter reads no clock, no entropy, nothing libm computes and none of the house noise",
+    files: site("src/render/paint/**"),
+    plugins: { vellum },
+    rules: { "vellum/paint-libm-clock-free": "error", "vellum/paint-no-house-noise": "error" },
+  },
+  {
     name: "the house's rules on every e2e script",
     files: ["e2e/**/*.ts"],
     plugins: { vellum },

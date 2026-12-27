@@ -160,7 +160,8 @@ Keep founding free of any locale-sensitive call, the clock, randomness and any `
 exact: `vellum/founding-locale-clock-free` (`foundingLocaleClockFree` in `scripts/lint/import-bounds.ts`)
 refuses them at lint time, and its approved lists are the list: `FOUNDING_GLOBALS` there, the built-ins
 founding may read, and `EXACT_MATH` in `scripts/lint/source-shape.ts`, the `Math` members, which the
-prospect rule shares and which does not grow for founding alone. A built-in joins `FOUNDING_GLOBALS` only
+prospect rule and the painter's (`vellum/paint-libm-clock-free`) share and which does not grow for any
+one of them alone. A built-in joins `FOUNDING_GLOBALS` only
 with its reason, in the pull request that needs it. The rule reads the founding modules alone, never a
 module they import, so keep what founding calls from elsewhere (`hashString` in `src/core/rng.ts`,
 `defaultRecipe` in `src/world/generate.ts`) free of them too. What no guard can hold is a character whose
