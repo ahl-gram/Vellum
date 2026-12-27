@@ -33,4 +33,7 @@ test("a red names the stage, the sheet, the part, both hashes and what was read,
     faultsOf("stage one", pinned, [sheetOf("7", "aaaaaaaa", "bbbbbbbb"), sheetOf("8", "cccccccc", "dddddddd")]),
     [],
   );
+  assert.deepEqual(faultsOf("stage one", ["7 aaaaaaaa"], [sheetOf("7", "aaaaaaaa", "eeeeeeee")]), [
+    "stage one, sheet 7: coast is eeeeeeee here and not pinned in the pin. Here: coast of 7",
+  ]);
 });
