@@ -53,16 +53,7 @@ const PASSED: readonly string[] = [
 ];
 
 // Restated on purpose, an oracle beside PAINT_GLOBALS in scripts/lint/paint-bounds.ts rather than read from it.
-const APPROVED = [
-  "Array",
-  "Float32Array",
-  "Float64Array",
-  "Int16Array",
-  "Int32Array",
-  "Math",
-  "Uint8Array",
-  "undefined",
-];
+const APPROVED = ["Array", "Float32Array", "Float64Array", "Int16Array", "Int32Array", "Math", "Uint8Array"];
 const BROWSER_SAMPLE = [
   "caches",
   "document",
