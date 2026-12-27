@@ -73,9 +73,9 @@ const pair = (figs: Fig[], w = W): string => `<div class="grid">${figs.map((f) =
 page("world-42", 2120, "The Isle of Rahai, Chart № 42", "One world, six dresses: every name, town, road, border and coast is the engine’s own in all of them. The two at the head are what ships today.", pair([
   { src: "today-42-antique", head: "antique", note: "the default dress, arms and beasts lit", control: true },
   { src: "today-42-topographic", head: "topographic", note: "the nearest kin among today’s four", control: true },
-  { src: "42-bright", head: "A. The bright sea", note: "after the bright world reference: turquoise shallows, green and gold land, a wide rose worn into the water" },
-  { src: "42-deep", head: "B. The deep sea", note: "after the dark world reference: slate water, a narrow glow at the shore, olive land, a dark frame" },
-  { src: "42-limned", head: "C. The limner’s sea", note: "the designer’s own, not in the references: the same painter on vellum, so the sheet still sits in this house" },
+  { src: "42-bright", head: "A. The bright sea", note: "turquoise shallows, green and gold land, a wide rose worn into the water" },
+  { src: "42-deep", head: "B. The deep sea", note: "slate water, a narrow glow at the shore, olive land, a dark frame" },
+  { src: "42-limned", head: "C. The limner’s sea", note: "the designer’s own: the same painter on vellum, so the sheet still sits in this house" },
   { src: "42-storybook", head: "D. The storybook", note: "the designer’s own: no paint at all, flat shapes only, which is as far as a sheet with no pixels goes without filters" },
 ]));
 const others: Array<[number, string, string]> = [

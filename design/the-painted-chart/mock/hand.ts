@@ -1,4 +1,4 @@
-// Issue #1611 spike, CONCEPT ONLY (D6 tier 3, D7): things a reader sets down by hand. Every stamp is drawn here in the round's own idiom; none is anyone else's.
+// Issue #1611 spike, CONCEPT ONLY (D6 tier 3, D7): things a reader sets down by hand. Every stamp is drawn here in the round's own idiom.
 import { el, type SvgNode } from "../../../src/render/svg.ts";
 import type { Look } from "./looks.ts";
 import { lettered, type SheetPlan } from "./sheet.ts";

@@ -17,12 +17,10 @@ Every chart here is a real world from the engine at sha `51485fbe2294b031a16bacb
 | D2, its name | no picture: the margin of every sheet reads PAINTED as a stand-in |
 | D3, how the paint is made | `sheet-three-ways.png`, with its table; `preview-cards.png` (top row: today, shapes blurred; bottom row: baked, laid by the page) |
 | D4, which looks | `sheet-world-42.png`, `sheet-world-61.png`, `sheet-world-47.png`, `sheet-world-34.png`; one look each at full size in `42-bright.png`, `42-deep.png`, `42-limned.png`, `42-storybook.png`; twice the size in the `crop-` files |
-| D5, which scales | `sheet-close-up.png`, `34-close-deep.png`, `61-close-bright.png`, their two crops; the town in `sheet-town-gap.png` |
+| D5, which scales | `sheet-close-up.png`, `34-close-deep.png`, `61-close-bright.png`, their two crops |
 | D6, how far the hand goes | step 1, `sheet-dress-choices.png` (top four); step 2, the same sheet's bottom two, which are dials that exist today; step 3, `42-hand.png`, `crop-42-hand.png`, `sheet-stamps.png` |
 | D7, where the hand lives | `concept-room.png` against `concept-explorer.png`; the same two at 1024 by 768 in `concept-room-1024.png` and `concept-explorer-1024.png`, with today's rooms beside them |
 | D8, libraries | the table below |
-
-`sheet-town-gap.png` and `refs/` hold other people's art. They are for the sitting: never commit, archive or post them.
 
 ## The worlds, and why these
 
