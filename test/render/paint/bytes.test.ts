@@ -1,15 +1,15 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { paint } from "../../../src/render/paint/paint.ts";
+import { encodeJpeg } from "../../../src/render/paint/jpeg.ts";
 import { layPlanes } from "../../../src/render/paint/planes.ts";
 import { READING_STEPS, readSheet, type RoundedPart } from "../../../src/render/paint/reading.ts";
 import { seatStamps } from "../../../src/render/paint/seats.ts";
-import { TEST_LOOK } from "../../../test-support/paint-look.ts";
 import { faultsOf, rowOf, shortHash, totalsOf, type MeasuredSheet } from "../../../test-support/paint-pins.ts";
 import {
   CLOSE_UP,
   PAINTED,
+  paintingOf,
   readingOf,
   sourceOf,
   viewOf,
@@ -183,7 +183,7 @@ test("stage two: five painted sheets are the same on every machine, plane by pla
     const view = viewOf(sheet);
     const planes = layPlanes(reading, view);
     const seats = seatStamps(reading, planes);
-    const { rgb } = paint(reading, TEST_LOOK, view);
+    const { rgb } = paintingOf(sheet);
     const made: Readonly<Record<string, unknown>> = { ...planes, seats, colours: rgb };
     return {
       sheet,
@@ -211,6 +211,31 @@ test("stage two: five painted sheets are the same on every machine, plane by pla
       ...firsts,
       "The rows as read here, to paste only where the change is meant:",
       ...failing.map(rowOf),
+    ].join("\n"),
+  );
+});
+
+const QUALITY = 80;
+const STAGE_THREE = ["42 089c922b", "61 488386fa", "47 21348f12", "34 4d4d022b", "close-up-34 e102e9b3"];
+
+test("stage three: the pictures our encoder writes of the five painted sheets are the same on every machine (Issue #1615)", () => {
+  assert.deepEqual(
+    STAGE_THREE.map((row) => row.split(" ")[0]),
+    [...PAINTED],
+    "a sheet of stage three has no row, or a row has no sheet",
+  );
+  const measured = PAINTED.map((sheet): MeasuredSheet => {
+    const jpeg = encodeJpeg(paintingOf(sheet), QUALITY);
+    return { sheet, parts: [{ name: "jpeg", hash: shortHash(jpeg), reads: totalsOf(jpeg) }] };
+  });
+  const faults = faultsOf("stage three", STAGE_THREE, measured);
+  assert.ok(
+    faults.length === 0,
+    [
+      `${process.platform} ${process.arch}, Node ${process.version}`,
+      ...faults,
+      "The rows as read here, to paste only where the change is meant:",
+      ...measured.map(rowOf),
     ].join("\n"),
   );
 });

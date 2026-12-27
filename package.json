@@ -61,6 +61,7 @@
     "astro": "^7.4.7",
     "eslint": "^10.11.0",
     "fontkit": "^2.0.4",
+    "jpeg-js": "0.4.4",
     "linkedom": "0.18.15",
     "prettier": "3.9.9",
     "smol-toml": "1.9.1",

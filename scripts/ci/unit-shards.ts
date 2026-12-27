@@ -41,6 +41,7 @@ export const UNIT_SECONDS: Readonly<Record<string, number>> = {
   "test/render/legend.test.ts": 10,
   "test/render/mark-sizes.test.ts": 8,
   "test/render/paint/bytes.test.ts": 121,
+  "test/render/paint/jpeg.test.ts": 45,
   "test/render/realm-labels.test.ts": 15,
   "test/render/recipe-meta.test.ts": 48,
   "test/render/region-beasts.test.ts": 14,
