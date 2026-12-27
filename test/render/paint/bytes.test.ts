@@ -1,9 +1,20 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
+import { paint } from "../../../src/render/paint/paint.ts";
+import { layPlanes } from "../../../src/render/paint/planes.ts";
 import { READING_STEPS, readSheet, type RoundedPart } from "../../../src/render/paint/reading.ts";
+import { seatStamps } from "../../../src/render/paint/seats.ts";
+import { TEST_LOOK } from "../../../test-support/paint-look.ts";
 import { faultsOf, rowOf, shortHash, totalsOf, type MeasuredSheet } from "../../../test-support/paint-pins.ts";
-import { CLOSE_UP, readingOf, sourceOf, type SheetReading } from "../../../test-support/paint-sheets.ts";
+import {
+  CLOSE_UP,
+  PAINTED,
+  readingOf,
+  sourceOf,
+  viewOf,
+  type SheetReading,
+} from "../../../test-support/paint-sheets.ts";
 
 const STAGE_ONE_PARTS = ["sheet", "land", "temperature", "growth", "rivers", "coast", "towns", "names"];
 const ROUNDED = Object.keys(READING_STEPS) as RoundedPart[];
@@ -147,4 +158,59 @@ test("every number the reading takes from a world passes through the one roundin
     assert.ok(numbers.length > 0, `${name} holds no number, so this reads nothing`);
     assert.deepEqual([...new Set(numbers)], [7], `${name} holds a number that skipped the rounding`);
   }
+});
+
+const STAGE_TWO_PARTS = ["cover", "shore", "relief", "warmth", "growth", "woods", "sand", "rivers", "seats", "colours"];
+const STAGE_TWO = [
+  "42 0306f896 7bc57a7d 9502d2b7 dca7d51e b1f59050 ab78b646 798e8455 46082b5f 5fdc91ac 8e3cec5a",
+  "61 83f6fcae 2369ce87 06de5f8a dc781e9b d9dbfa0b 773026c8 b914787a 9f73a3af 59ce7aff 17adcb2c",
+  "47 92d7cf2e 55512776 81ba2d15 592aeef4 3589c5e2 531809e6 c9bc123c 7bc88d0e de62a004 99db507d",
+  "34 cf1978d4 c7fc0fb7 964f4eb5 c6bc2f3a 683c87de 51d387e4 798e8455 98a1c984 a11d3a75 927f0b4a",
+  "close-up-34 3e1eeb04 cf1f89c2 dd132be3 f80b6fe4 5ef87ea2 a2a7778d 798e8455 b3df2f5d 00ac5a99 cfd93cec",
+];
+
+const seatsRead = (seats: ReturnType<typeof seatStamps>): string =>
+  ["peak", "hill", "tree"].map((kind) => `${seats.filter((s) => s.kind === kind).length} ${kind}s`).join(", ");
+
+test("stage two: five painted sheets are the same on every machine, plane by plane, seat by seat and colour by colour (Issue #1615)", () => {
+  assert.deepEqual(
+    STAGE_TWO.map((row) => row.split(" ")[0]),
+    [...PAINTED],
+    "a sheet of stage two has no row, or a row has no sheet",
+  );
+  const measured = PAINTED.map((sheet): MeasuredSheet => {
+    const { reading } = readingOf(sheet);
+    const view = viewOf(sheet);
+    const planes = layPlanes(reading, view);
+    const seats = seatStamps(reading, planes);
+    const { rgb } = paint(reading, TEST_LOOK, view);
+    const made: Readonly<Record<string, unknown>> = { ...planes, seats, colours: rgb };
+    return {
+      sheet,
+      parts: STAGE_TWO_PARTS.map((name) => ({
+        name,
+        hash: shortHash(made[name]),
+        reads: name === "seats" ? seatsRead(seats) : totalsOf(made[name]),
+      })),
+    };
+  });
+  const faults = faultsOf("stage two", STAGE_TWO, measured);
+  const failing = measured.filter(({ sheet }) => faults.some((f) => f.startsWith(`stage two, sheet ${sheet}:`)));
+  const firsts = failing.map(({ sheet, parts }) => {
+    const pins =
+      STAGE_TWO.find((row) => row.startsWith(`${sheet} `))
+        ?.split(" ")
+        .slice(1) ?? [];
+    return `sheet ${sheet}, first to differ: ${parts.find((p, i) => p.hash !== pins[i])?.name}`;
+  });
+  assert.ok(
+    faults.length === 0,
+    [
+      `${process.platform} ${process.arch}, Node ${process.version}`,
+      ...faults,
+      ...firsts,
+      "The rows as read here, to paste only where the change is meant:",
+      ...failing.map(rowOf),
+    ].join("\n"),
+  );
 });

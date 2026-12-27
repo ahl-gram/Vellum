@@ -7,6 +7,7 @@ import {
   type PaintSource,
   type RoundedPart,
 } from "../src/render/paint/reading.ts";
+import type { PaintView } from "../src/render/paint/view.ts";
 import { defaultRecipe, generateWorld } from "../src/world/generate.ts";
 import { LOD_BANDS, lodWindowFor } from "../src/world/lod.ts";
 import { generateRegionWorld, regionTitle } from "../src/world/region.ts";
@@ -15,6 +16,7 @@ import { edgeDistance } from "./paint-pins.ts";
 
 export const CLOSE_UP = "close-up-34";
 export const PAINTED = ["42", "61", "47", "34", CLOSE_UP] as const;
+export const viewOf = (sheet: string): PaintView => ({ scale: 1.5, zoom: sheet === CLOSE_UP ? 2.6 : 1 });
 
 const closeUpWorld = (): World => {
   const whole = generateWorld(defaultRecipe(34));
