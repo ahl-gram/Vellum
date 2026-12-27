@@ -17,7 +17,6 @@ import { rr0Boots } from "../../e2e/suites/reading-room/arrival.ts";
 import { readingRoomKit } from "../../e2e/suites/reading-room/kit.ts";
 import { run as fallback } from "../../e2e/suites/fallback.ts";
 import { rr14Fallback } from "../../e2e/suites/reading-room/fallback.ts";
-import { ciJob } from "../../test-support/ci-job.ts";
 
 const ROOT = resolve(import.meta.dirname, "..", "..");
 const src = (p: string) => readE2eSource(join(ROOT, p));
@@ -185,20 +184,17 @@ test("every ci.yml job is bounded, so no hung job can hold a runner for hours", 
 });
 
 test("every checkout in ci.yml and deploy.yml has a time limit of its own, so a hung fetch costs minutes and not the job's whole cap (Issue #1606)", () => {
-  const checkouts = [
-    ciJob("check-and-test"),
-    ciJob("build-and-e2e"),
-    ciJob("build", ".github/workflows/deploy.yml"),
-  ].map((job) => job.split(/\n(?= {6}- )/).filter((step) => step.includes("uses: actions/checkout@")));
-  assert.deepEqual(
-    checkouts.map((steps) => steps.length),
-    [1, 1, 1],
-    "a job no longer has exactly one checkout step, so the sweep below reads the wrong ones",
-  );
-  for (const step of checkouts.flat()) {
-    const limit = step.match(/^ {8}timeout-minutes: (\d+)$/m);
-    assert.ok(limit, `a checkout has no timeout-minutes, so a hung fetch runs to its job's cap:\n${step}`);
-    assert.ok(Number(limit[1]) <= 5, `a checkout may hang for ${limit[1]} minutes`);
+  for (const workflow of [".github/workflows/ci.yml", ".github/workflows/deploy.yml"]) {
+    const checkouts = ciUncommented(src(workflow).split("\n"))
+      .split(/\n(?= {6}- )/)
+      .filter((step) => step.includes("actions/checkout@"));
+    assert.ok(checkouts.length > 0, `no checkout was read in ${workflow}, so the sweep below covers nothing`);
+    for (const step of checkouts)
+      assert.match(
+        step,
+        /^ {8}timeout-minutes: [1-5]$/m,
+        `a checkout in ${workflow} has no limit of 1 to 5 minutes, so a hung fetch runs to its job's cap`,
+      );
   }
 });
 
