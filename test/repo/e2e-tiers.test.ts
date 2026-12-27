@@ -193,7 +193,7 @@ test("every checkout in ci.yml and deploy.yml has a time limit of its own, so a 
       assert.match(
         step,
         /^ {8}timeout-minutes: [1-5]$/m,
-        `a checkout in ${workflow} has no limit of 1 to 5 minutes, so a hung fetch runs to its job's cap`,
+        `a checkout in ${workflow} has no limit of 1 to 5 minutes, so a hung fetch can hold the job far longer`,
       );
   }
 });
