@@ -1,0 +1,18 @@
+out/1611/mock/exact.ts: Float64Array.from x2, Uint8Array x1
+out/1611/mock/plane.ts: Float32Array x4, Float64Array x7, Int32Array x2, Float64Array.from x1
+out/1611/mock/looks.ts: clean
+out/1611/mock/stamps.ts: clean
+out/1611/mock/paint.ts: Int16Array.from x3, Float64Array.from x6, Float32Array x5, performance.now x2, Float64Array x1, Uint8Array x1
+out/1611/mock/png.ts: Uint32Array x1, Uint8Array x6, DataView x2, Uint8Array.of x1
+out/1611/mock/sheet.ts: clean
+out/1611/mock/marks.ts: clean
+out/1611/mock/vector.ts: clean
+out/1611/mock/seasons.ts: clean
+out/1611/mock/hand.ts: encodeURIComponent x2
+src/core/rng.ts: clean
+src/core/grid.ts: Float64Array x2, Float64Array.from x2
+src/noise/gradient.ts: Math.cos x1, Math.sin x1
+src/render/transform.ts: clean
+src/render/coast.ts: clean
+src/terrain/polyline.ts: clean
+src/terrain/contours.ts: Uint8Array x1

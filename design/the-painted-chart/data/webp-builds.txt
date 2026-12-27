@@ -1,0 +1,4 @@
+seed 42 bright webp_enc       181886 bytes cb637299404a4f38 186 ms
+seed 42 bright webp_enc_simd  181886 bytes cb637299404a4f38 132 ms
+seed 61 deep webp_enc       221684 bytes 061e4d9e8be5d191 183 ms
+seed 61 deep webp_enc_simd  221684 bytes 061e4d9e8be5d191 123 ms
