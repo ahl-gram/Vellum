@@ -291,16 +291,20 @@ function chartRoot(ctx: RenderCtx, opts: RenderOptions, body: ChartBody): SvgNod
   );
 }
 
-export function renderMap(world: World, opts: RenderOptions = {}): string {
-  const style = STYLES[opts.style ?? "antique"];
-  const description = describeChart(world, style.name, opts.theme);
-  const widthPx = opts.widthPx ?? 1500;
-  const margin = marginFor(widthPx);
-  const proj = createProjection(world.elev.w, world.elev.h, widthPx, margin);
-  const ctx = renderContext(world, style, proj, projectedCoastRings(world, proj), opts.theme);
+export type SheetLayout = { readonly ctx: RenderCtx; readonly plans: ChartPlans; readonly labelled: LabelledLayers };
 
+export function layOut(world: World, opts: RenderOptions = {}): SheetLayout {
+  const style = STYLES[opts.style ?? "antique"];
+  const widthPx = opts.widthPx ?? 1500;
+  const proj = createProjection(world.elev.w, world.elev.h, widthPx, marginFor(widthPx));
+  const ctx = renderContext(world, style, proj, projectedCoastRings(world, proj), opts.theme);
   const plans = planFurniture(ctx, opts);
-  const labelled = labelledLayers(ctx, plans, opts);
+  return { ctx, plans, labelled: labelledLayers(ctx, plans, opts) };
+}
+
+export function renderMap(world: World, opts: RenderOptions = {}): string {
+  const { ctx, plans, labelled } = layOut(world, opts);
+  const description = describeChart(world, ctx.style.name, opts.theme);
   const coastD = ctx.coastRings.map((r) => pathFrom(r, true)).join("");
   const landClip = world.region ? coastId(coastD, "region-land-clip") : null;
   const mapLayers = mapLayersFor(ctx, plans, labelled, landClip);

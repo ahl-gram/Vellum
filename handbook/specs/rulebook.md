@@ -342,6 +342,18 @@ comment. This is a convenience index, not their home.
   three decimals before the dress reads it, which is what lets `test/prospect/birdseye.test.ts` pin
   its plates' bytes on real worlds, armless; `composePlan` in `src/prospect/plan-view/compose.ts`
   rounds the town in plan's the same way, for the pins in `test/prospect/plan-view.test.ts`.
+- **Painter byte pins:** everything in `src/render/paint/` stays **libm-free, clock-free and free of
+  the house noise**, since what it makes is pinned to the byte on the Mac and on Linux
+  (`test/render/paint/bytes.test.ts`). `vellum/paint-libm-clock-free` and `vellum/paint-no-house-noise`
+  (`scripts/lint/paint-bounds.ts`) refuse the rest at lint time. `EXACT_MATH` is shared with the
+  prospect rule; `PAINT_GLOBALS` is the painter's own list, and a built-in joins it only with its
+  reason, in the pull request that needs it. Both rules read that folder alone, never a module it
+  imports. **`readSheet` in `src/render/paint/reading.ts` is the one door from a world to the paint:**
+  every number that can drift between machines is rounded there, to `READING_STEPS`, and nothing else
+  in the folder takes a world or a projection. The pins stand in stages, so a red says which it was:
+  stage one is the reading, stage two the planes, the seats and the colours. A change to the painter
+  re-pins stage two on purpose and its pull request says so; a red at stage one in a pull request that
+  meant to change no world is a defect. A pin proves the worlds it pins and no other.
 - **Borders (#158):** the border attribute-order invariant is commented at its line; keep it.
 - **The comment citation convention** is `handbook/specs/conventions.md`'s, under how code is cited.
 - **A parameter property is refused by the type check, not by Node.** Node's type stripping accepts
