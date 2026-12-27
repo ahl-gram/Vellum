@@ -15,6 +15,7 @@ import e2eSteps from "./scripts/lint/e2e-steps.ts";
 import e2eSleep from "./scripts/lint/e2e-sleep.ts";
 import e2eRenderJobs from "./scripts/lint/e2e-render-jobs.ts";
 import importBounds from "./scripts/lint/import-bounds.ts";
+import paintBounds from "./scripts/lint/paint-bounds.ts";
 import siteShape from "./scripts/lint/site-shape.ts";
 import paramExcuse from "./scripts/lint/param-excuse.ts";
 import commentCitation from "./scripts/lint/comment-citation.ts";
@@ -36,7 +37,7 @@ import sheetMotion, {
 } from "./scripts/lint/sheet-motion.ts";
 import sheetInk, { FADED_SIGNS } from "./scripts/lint/sheet-ink.ts";
 
-const vellum = { meta: cssCommentForm.meta, rules: { ...cssCommentForm.rules, ...tsCommentForm.rules, ...sourceShape.rules, ...sourceShapeConsole.rules, ...errorCast.rules, ...emDashString.rules, ...narrowWidth.rules, ...e2eCdpHelpers.rules, ...importBounds.rules, ...siteShape.rules, ...paramExcuse.rules, ...commentCitation.rules, ...splitArguments.rules, ...e2eSteps.rules, ...e2eSleep.rules, ...e2eRenderJobs.rules, ...sheetTokens.rules, ...sheetOwners.rules, ...sheetMotion.rules, ...sheetInk.rules, ...sharedBindings.rules, ...packageImports.rules, ...skippableChecks.rules, ...wordForWord.rules, ...entryGuard.rules } };
+const vellum = { meta: cssCommentForm.meta, rules: { ...cssCommentForm.rules, ...tsCommentForm.rules, ...sourceShape.rules, ...sourceShapeConsole.rules, ...errorCast.rules, ...emDashString.rules, ...narrowWidth.rules, ...e2eCdpHelpers.rules, ...importBounds.rules, ...siteShape.rules, ...paramExcuse.rules, ...commentCitation.rules, ...splitArguments.rules, ...e2eSteps.rules, ...e2eSleep.rules, ...e2eRenderJobs.rules, ...sheetTokens.rules, ...sheetOwners.rules, ...sheetMotion.rules, ...sheetInk.rules, ...sharedBindings.rules, ...packageImports.rules, ...skippableChecks.rules, ...wordForWord.rules, ...entryGuard.rules, ...paintBounds.rules } };
 const TS_ROOTS = ["e2e/**/*.ts", "scripts/**/*.ts", "src/**/*.ts", "test/**/*.ts", "test-support/**/*.ts"];
 const PAGE_ELEMENT_PARAMETERS = ["drawerEls", "ghostEl", "innerEl", "legendEl", "logEls", "mapEl", "noteEl", "pillEl", "roomEls", "sheetEl", "slipEl", "statusEl", "targetEl", "viewportEl"];
 const site = (...paths: string[]): string[][] => paths.map((path) => ["src/**/*.ts", path]);
