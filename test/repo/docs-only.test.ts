@@ -171,7 +171,7 @@ test("each e2e lane runs every step after the docs-only verdict unless the verdi
   const at = steps.indexOf(SCOPE_STEP);
   assert.notEqual(at, -1, "the build-and-e2e job has no Docs-only diff step of the shape the plan gives");
   assert.deepEqual(steps.slice(0, at), [
-    "      - uses: actions/checkout@v4\n        with:\n          fetch-depth: 2",
+    "      - uses: actions/checkout@v4\n        timeout-minutes: 5\n        with:\n          fetch-depth: 2",
     "      - uses: actions/setup-node@v4\n        with:\n          node-version: '26'",
   ]);
   const after = steps.slice(at + 1);
