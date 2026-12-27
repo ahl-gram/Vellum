@@ -1,4 +1,9 @@
+import { BIOMES } from "../../climate/biomes.ts";
+import { TREE_BIOMES } from "../layers/glyphs.ts";
+import { coverage, signedCoast } from "./coverage.ts";
 import type { PaintReading } from "./reading.ts";
+import { riverPlane } from "./rivers.ts";
+import { blurGrid, upsampler } from "./upsample.ts";
 import { rasterOf, type PaintView, type Raster } from "./view.ts";
 
 export type Planes = {
@@ -13,18 +18,60 @@ export type Planes = {
   readonly rivers: Float32Array;
 };
 
+const SHORE_PASSES = 8;
+const NEIGHBOURS = [
+  [1, 0],
+  [-1, 0],
+  [0, 1],
+  [0, -1],
+] as const;
+
+const nearestLand = (cur: Int16Array, w: number, h: number, x: number, y: number): number => {
+  for (const [dx, dy] of NEIGHBOURS) {
+    const nx = x + dx,
+      ny = y + dy;
+    if (nx < 0 || ny < 0 || nx >= w || ny >= h) continue;
+    const b = cur[nx + ny * w]!;
+    if (b !== BIOMES.ocean) return b;
+  }
+  return BIOMES.ocean;
+};
+
+const shoreFilled = (values: Int16Array, w: number, h: number): Int16Array => {
+  let cur = Int16Array.from(values);
+  for (let p = 0; p < SHORE_PASSES; p++) {
+    const next = Int16Array.from(cur);
+    for (let y = 0; y < h; y++)
+      for (let x = 0; x < w; x++) if (cur[x + y * w] === BIOMES.ocean) next[x + y * w] = nearestLand(cur, w, h, x, y);
+    cur = next;
+  }
+  return cur;
+};
+
 export const layPlanes = (reading: PaintReading, view: PaintView): Planes => {
   const raster = rasterOf(reading.sheet, view);
-  const plane = (): Float32Array => new Float32Array(raster.w * raster.h);
+  const { gridW, gridH } = reading.sheet;
+  const cover = coverage(reading.coast, raster);
+  const up = upsampler(reading.sheet, raster);
+  const growth = shoreFilled(reading.growth, gridW, gridH);
+  const spread = (is: (biome: number) => boolean): Float32Array =>
+    up(
+      blurGrid(
+        Float64Array.from(growth, (b) => (is(b) ? 1 : 0)),
+        gridW,
+        gridH,
+        1,
+      ),
+    );
   return {
     raster,
-    cover: plane(),
-    shore: plane(),
-    relief: plane(),
-    warmth: plane(),
-    growth: new Int16Array(reading.sheet.gridW * reading.sheet.gridH),
-    woods: plane(),
-    sand: plane(),
-    rivers: plane(),
+    cover,
+    shore: signedCoast(cover, raster),
+    relief: up(reading.land),
+    warmth: up(reading.temperature),
+    growth,
+    woods: spread((b) => TREE_BIOMES.has(b)),
+    sand: spread((b) => b === BIOMES.desert),
+    rivers: riverPlane(reading, raster),
   };
 };
