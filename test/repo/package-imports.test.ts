@@ -82,7 +82,7 @@ const RUNS_IN_SRC: Plant = [
   ['import type { Painting } from "./paint.ts";', false],
 ];
 const INSTALLED_BLIND_SPOTS =
-  "BLIND SPOTS, declared, erring toward passing: a source computed at run time; require and createRequire, which no file under src/ uses as a loader (scan, 2026-12-27); a file the lint does not read, the .astro pages and their inline scripts, none of which names a package (scan, 2026-12-27); a path into node_modules written out; and a package reached through a module outside src/, which vellum/src-no-tooling-import refuses";
+  'BLIND SPOTS, declared, erring toward passing: a source computed at run time; require, createRequire and import.meta.resolve("pkg"), which no file under src/ uses as a loader (scan, 2026-12-27), and import x = require(...), which the type checker refuses here (TS1294 under erasableSyntaxOnly); a subpath import (#name), which package.json\'s own imports field would map and it has none; a bare Node built-in name (punycode, events, buffer, util, url) written in a file Vite bundles for the browser under src/site/, which Vite resolves to an installed package of that name where one is hoisted (punycode) while the rule reads it as the built-in, none under src/ (scan, 2026-12-27); a file the lint does not read, the .astro pages and their inline scripts, none of which names a package (scan, 2026-12-27); a path into node_modules written out; and a package reached through a module outside src/, which vellum/src-no-tooling-import refuses';
 
 test("a file under src/ runs only a package package.json lists in dependencies, and takes a type alone from any other (Issue #1615)", async () => {
   await assertRefuses(RUNS_IN_SRC, "src/render/paint/jpeg.ts", INSTALLED_RULE, INSTALLED_BLIND_SPOTS);
