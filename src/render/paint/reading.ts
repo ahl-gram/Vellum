@@ -18,10 +18,6 @@ export const toStep: Rounding = (part, value) => roundTo(value, READING_STEPS[pa
 export function readSheet({ world, proj, coast, names }: PaintSource, round: Rounding = toStep) {
   const { elev, seaLevel: sea } = world;
   const { min, max } = minMax(elev);
-  const seen: Rounding = (part, value) => {
-    round(part, value);
-    return value;
-  };
   return {
     sheet: {
       seed: world.recipe.seed,
@@ -33,22 +29,23 @@ export function readSheet({ world, proj, coast, names }: PaintSource, round: Rou
       cell: proj.scale,
     },
     land: Float64Array.from(elev.data, (e) =>
-      seen("land", e > sea ? (e - sea) / (max - sea) : (e - sea) / (sea - min)),
+      round("land", e > sea ? (e - sea) / (max - sea) : (e - sea) / (sea - min)),
     ),
-    temperature: Float64Array.from(world.climate.temperature.data, (t) => seen("temperature", t)),
+    temperature: Float64Array.from(world.climate.temperature.data, (t) => round("temperature", t)),
     growth: Int16Array.from(world.biomes),
     rivers: world.rivers.map((r) =>
       r.points.map(
-        (p) => [seen("rivers", proj.px(p.x)), seen("rivers", proj.py(p.y)), seen("rivers", Math.sqrt(p.acc))] as const,
+        (p) =>
+          [round("rivers", proj.px(p.x)), round("rivers", proj.py(p.y)), round("rivers", Math.sqrt(p.acc))] as const,
       ),
     ),
-    coast: coast.map((ring) => ring.map(([x, y]) => [seen("coast", x), seen("coast", y)] as const)),
-    towns: world.settlements.map((s) => [seen("towns", proj.px(s.x)), seen("towns", proj.py(s.y))] as const),
+    coast: coast.map((ring) => ring.map(([x, y]) => [round("coast", x), round("coast", y)] as const)),
+    towns: world.settlements.map((s) => [round("towns", proj.px(s.x)), round("towns", proj.py(s.y))] as const),
     names: names.map((b) => ({
-      x: seen("names", b.x),
-      y: seen("names", b.y),
-      w: seen("names", b.w),
-      h: seen("names", b.h),
+      x: round("names", b.x),
+      y: round("names", b.y),
+      w: round("names", b.w),
+      h: round("names", b.h),
     })),
   };
 }
