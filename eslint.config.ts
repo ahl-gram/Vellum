@@ -296,6 +296,7 @@ export default defineConfig(
     rules: {
       "vellum/no-narrow-width": "error",
       "vellum/src-no-tooling-import": "error",
+      "vellum/src-package-installed": "error",
     },
   },
 );
