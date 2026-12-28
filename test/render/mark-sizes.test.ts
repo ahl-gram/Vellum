@@ -233,7 +233,7 @@ test("the box a name must clear is the box the mark is drawn in, for every tier 
     for (const tier of TIERS) {
       const scale = markScale(tier, deep);
       const drawn = inkExtent(renderSvg(settlementGlyph(tier, 100, 100, glyphCtx(deep, dress), scale)));
-      const box = markBox(tier, 100, 100, scale, dress);
+      const box = markBox(tier, 100, 100, scale, STYLES[dress].seatMark);
       const where = `${dress} ${tier}`;
       for (const [got, want] of [
         [box.x, drawn.x0],

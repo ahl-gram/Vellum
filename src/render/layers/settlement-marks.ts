@@ -2,7 +2,7 @@ import { el, pathFrom, type SvgNode } from "../svg.ts";
 import type { Box } from "../geometry.ts";
 import type { RenderCtx } from "../context.ts";
 import type { NamedSettlement, World } from "../../world/types.ts";
-import type { StyleName } from "../style.ts";
+import type { SeatMark } from "../seat-marks.ts";
 
 export type SettlementTier = NamedSettlement["kind"] | "seat";
 
@@ -54,16 +54,25 @@ export function markGrowthGap(tier: SettlementTier, world: World): number {
   return Math.max(0, markScale(tier, world) - 1) * MARK_HALF_WIDTH[tier];
 }
 
-export function markBox(tier: SettlementTier, px: number, py: number, k: number, styleName: StyleName): Box {
+export function markBox(tier: SettlementTier, px: number, py: number, k: number, seatMark: SeatMark): Box {
   if (tier === "capital" || tier === "seat") {
     const ks = k * (tier === "capital" ? CAPITAL_GLYPH_SCALE : SEAT_GLYPH_SCALE);
-    return styleName === "antique" || styleName === "ink"
-      ? { x: px - 5.5 * ks, y: py - 8 * ks, w: 11 * ks, h: 8 * ks }
-      : { x: px - 6.5 * ks, y: py - 6.5 * ks, w: 13 * ks, h: 13 * ks };
+    const { x, y, w, h } = seatMark.box;
+    return { x: px + x * ks, y: py + y * ks, w: w * ks, h: h * ks };
   }
   if (tier === "farmstead" || tier === "mill") return finerMarkBox(tier, px, py, k);
   const r = MARK_HALF_WIDTH[tier] * k;
   return { x: px - r, y: py - r, w: 2 * r, h: 2 * r };
+}
+
+function seatGlyph(px: number, py: number, ks: number, ctx: RenderCtx): SvgNode {
+  const { style } = ctx;
+  switch (style.seatMark.glyph) {
+    case "castle":
+      return castleGlyph(px, py, ks, style.ink, style.labelHalo);
+    case "star":
+      return starInCircle(px, py, ks, ctx);
+  }
 }
 
 export function settlementGlyph(tier: SettlementTier, px: number, py: number, ctx: RenderCtx, scale: number): SvgNode {
@@ -71,11 +80,7 @@ export function settlementGlyph(tier: SettlementTier, px: number, py: number, ct
   const k = (ctx.proj.widthPx / 1500) * scale;
   if (tier === "capital" || tier === "seat") {
     const ks = k * (tier === "capital" ? CAPITAL_GLYPH_SCALE : SEAT_GLYPH_SCALE);
-    const mark =
-      style.name === "antique" || style.name === "ink"
-        ? castleGlyph(px, py, ks, style.ink, style.labelHalo)
-        : starInCircle(px, py, ks, ctx);
-    return el("g", { class: `settlement-${tier}` }, [mark]);
+    return el("g", { class: `settlement-${tier}` }, [seatGlyph(px, py, ks, ctx)]);
   }
   if (tier === "town") {
     return el("circle", {
@@ -172,12 +177,11 @@ function starInCircle(px: number, py: number, ks: number, ctx: RenderCtx): SvgNo
 }
 
 export function seatHalo(px: number, py: number, tier: SettlementTier, color: string, ctx: RenderCtx): SvgNode {
-  const { style } = ctx;
+  const { halo } = ctx.style.seatMark;
   const k = ctx.proj.widthPx / 1500;
   const ks = k * (tier === "capital" ? CAPITAL_GLYPH_SCALE : SEAT_GLYPH_SCALE);
-  const castle = style.name === "antique" || style.name === "ink";
-  const r = (castle ? 9.5 : 9) * ks;
-  const cy = castle ? py - 3.5 * ks : py;
+  const r = halo.r * ks;
+  const cy = py - halo.lift * ks;
   return el("circle", {
     class: "seat-halo",
     cx: px.toFixed(2),

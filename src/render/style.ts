@@ -1,3 +1,5 @@
+import { SEAT_MARKS, type SeatMark } from "./seat-marks.ts";
+
 export type StyleName = "antique" | "topographic" | "ink" | "nautical";
 
 export type HypsoStop = { readonly t: number; readonly color: string };
@@ -39,6 +41,7 @@ export type MapStyle = {
   readonly realmWash: number;
   readonly realmKeyStroke: string;
   readonly monochrome: boolean;
+  readonly seatMark: SeatMark;
   readonly limner: Limner | null;
   readonly ribbonLimner: RibbonLimner | null;
 };
@@ -102,6 +105,7 @@ const ANTIQUE: MapStyle = {
   realmWash: 0.11,
   realmKeyStroke: "#8a6a4a",
   monochrome: false,
+  seatMark: SEAT_MARKS.castle,
   limner: {
     roof: "#c9553a",
     roofChurch: "#7d93a6",
@@ -170,6 +174,7 @@ const TOPOGRAPHIC: MapStyle = {
   realmWash: 0.16,
   realmKeyStroke: "#3a3a3a",
   monochrome: false,
+  seatMark: SEAT_MARKS.star,
   limner: null,
   ribbonLimner: null,
 };
@@ -210,6 +215,7 @@ const INK: MapStyle = {
   realmWash: 0.11,
   realmKeyStroke: "#241c10",
   monochrome: true,
+  seatMark: SEAT_MARKS.castle,
   limner: null,
   ribbonLimner: null,
 };
@@ -250,6 +256,7 @@ const NAUTICAL: MapStyle = {
   realmWash: 0.11,
   realmKeyStroke: "#8a6a4a",
   monochrome: false,
+  seatMark: SEAT_MARKS.star,
   limner: null,
   ribbonLimner: null,
 };

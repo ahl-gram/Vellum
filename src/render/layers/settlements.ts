@@ -160,7 +160,7 @@ function placeSettlementLabel(ctx: RenderCtx, s: NamedSettlement, tier: Settleme
   const own =
     world.region === undefined || s.ruined
       ? null
-      : markBox(tier, proj.px(s.x), proj.py(s.y), (proj.widthPx / 1500) * markScale(tier, world), ctx.style.name);
+      : markBox(tier, proj.px(s.x), proj.py(s.y), (proj.widthPx / 1500) * markScale(tier, world), ctx.style.seatMark);
   const off = (b: Box): boolean => own === null || !boxesOverlap(b, own);
   const take = (fits: (b: Box) => boolean): NameTry | undefined =>
     tries.find(({ box }) => off(box) && fits(box) && labels.tryClaim(box));
