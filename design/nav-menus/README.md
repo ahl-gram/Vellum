@@ -111,7 +111,7 @@ What the build owes, which the mock only stands in for:
 - **A trail for every room.** `seatOf` in `src/layouts/nav.ts` finds a room by the top line or by `ROUTE_CHILDREN`, so a room that leaves `NAV_ITEMS` with no other seat loses its trail.
 - **The small map's way back on a zoomed chart.** It goes up with the names (`stills/zoomed/explorer-1024-ruled.png`). A mouse brings the head home by resting there; a finger has to zoom out first.
 - **One motion for both.** Issue #905 will unfurl the small map, and the menus should move with it.
-- **The specs that say otherwise today**: `handbook/specs/rulebook.md` (the flat top line over a tree), `handbook/specs/ui-design.md` (the head cluster, the thin top line and the current-page mark) and `handbook/specs/site-architecture.md` (what the top line lists). `handbook/errata/site.md` carries two entries the menus may end: names under a corner with scripts off (PR #1163), which they do at 1024, and names running into a corner at a larger text size (PR #802), which was not measured here.
+- **The specs that say otherwise today**: `handbook/specs/rulebook.md` (the flat top line over a tree), `handbook/specs/ui-design.md` (the head cluster, the thin top line and the current-page mark) and `handbook/specs/site-architecture.md` (what the top line lists). `handbook/errata/site.md` carries four entries the menus end or may end. Three are gone at 1024 in the ruled line: names under a corner with scripts off (one row each from PR #1163 and PR #1355), and "Glossary" running past the panel's frame (the other row from PR #1355). The fourth, names running into a corner at a larger text size (PR #802), was not measured here.
 
 ## What drawing it whole showed
 
@@ -131,7 +131,7 @@ No other chart changes its size at 1024, and none does at 1280. Five things a bu
 - **The Primer's note stands 3.5px from the Ribbon's corner at 1024** (`stills/arrival/ribbon-1024-ruled.png`), where today it is 77px, since that corner fits one row again. It covers no word there or in any other arrival.
 - **The small map stands higher than it did**, its foot at 509 where today's is at 585, so it no longer covers the zoom buttons in the Explorer. It still laps the Explorer's panel by 34px, as today.
 - **The Primer's ring stands above an open menu.** In the 41 arrivals the Primer makes in the Explorer it never meets the Explorer's menu, and it would meet the open small map in 17, where today it would in 19.
-- **The browser's note about a stopped transition**, the one `NO` in each `measure/hands-*.txt`, is not the menus'. In the runs written to `measure/ruled-hands-ruled.txt` and `measure/ruled-hands-today.txt` it was counted around each tap: once for every tap that changes the page, on today's site as on this one, and never when an address is typed. Its cause is not pinned.
+- **The browser's note about a stopped transition**, the one `NO` in each `measure/hands-*.txt`, is not the menus'. In the runs written to `measure/ruled-hands-ruled.txt` and `measure/ruled-hands-today.txt` it was counted around each tap: once for every tap that changes the page, on today's site as on this one, and never when an address is typed. Its cause is not pinned; `e2e/support/console.ts` already lists that sentence among the cancellations the browser suites expect (Issue #613).
 
 `notes.md` has the rest of the figures, and the defects in today's site that the menus take away.
 
@@ -147,7 +147,7 @@ It read the ruled direction in eight rooms at 1024 and 1280, and at 640 with the
 
 One is for the re-review after use: with its menu shut, the name of the menu you are in differs from its neighbours by its underline almost alone, since lit cream against unlit is 1.17 to 1. The trail below it and the corner's title name the room.
 
-It corrects two of the round's figures. The lowest contrast is 5.09 to 1 and not 5.25: a resting name on home while a menu is open. And the check in `mock/hands.ts` that a wheel over an open menu leaves the chart alone was made at a point where the wheel does nothing with the menu shut either, so it could not fail; the plate reader tried it over the chart, and the claim holds.
+It corrects two of the round's figures. The lowest contrast is 5.09 to 1 and not 5.25: a resting name on home while a menu is open. And the check in `mock/ruled-hands.ts` that a wheel over an open menu leaves the chart alone was made at a point where the wheel does nothing with the menu shut either, so it could not fail; the plate reader tried it over the chart, and the claim holds.
 
 It did not read scripts off, touch, the Primer and its arrivals, the Prospect, the Reading Room, the Gallery, the Glossary or the Specimen.
 
@@ -163,11 +163,11 @@ It did not read scripts off, touch, the Primer and its arrivals, the Prospect, t
 
 `notes.md` names some of these, and those names lead nowhere here: every file under sheets/ruled/, the working page, the built sites, and the stills whose names carry `five`, but for the two kept.
 
-**The full pages are not the camera's own bytes.** Everything under `stills/`, with `sheets/rooms/` and `sheets/every-other-state.png`, went through `scripts/design/stills.ts`, the house's reduction to 256 colours, which makes them between a quarter and a half of the weight. Lettering, places and sizes are untouched. The charts' tints come out a little flat and the dark ground a little grained, so take a colour from `mock/menu.css` and a contrast from `measure/ink-ruled.txt`, never from these pictures. The other eight pictures in `sheets/` are byte for byte as delivered.
+**The full pages are not the camera's own bytes.** Everything under `stills/`, with `sheets/rooms/` and `sheets/every-other-state.png`, went through `scripts/design/stills.ts`, the house's reduction to 256 colours, which takes the whole archive's pictures to well under half their weight. Lettering, places and sizes are untouched. The charts' tints come out a little flat and the dark ground a little grained, so take a colour from `mock/menu.css` and a contrast from `measure/ink-ruled.txt`, never from these pictures. The other eight pictures in `sheets/` are byte for byte as delivered.
 
 No file here carries an email address, a credential or a home network address. The tables and the code keep the absolute paths of the checkout they ran in.
 
-The archive is 57 MB, 302 files beside this one: `stills/` 202 files and 33.7 MB, `sheets/` 23 and 21.8 MB, `measure/` 49 and 1.0 MB, `mock/` 27 and 0.1 MB, and `notes.md`. The same files in full colour are 153 MB.
+The archive is 64 MB, 324 files beside this one: `stills/` 202 files and 33.7 MB, `sheets/` 23 and 21.8 MB, `plate-read/` 22 and 7.1 MB, `measure/` 49 and 1.0 MB, `mock/` 27 and 0.1 MB, and `notes.md`. Without the plate read, the same files in full colour are 153 MB.
 
 ## Running it again
 
@@ -175,5 +175,6 @@ The code is a record first. It is neither type-checked nor linted: `design/` is 
 
 - `mock/paths.ts` sends everything to the main checkout's out/1351/, by an absolute path. Change it first, or a run writes over that folder.
 - The order is a build of the site, then `mock/build-sites.ts`, `mock/shut.ts`, `mock/states-shoot.ts`, `mock/questions.ts`, `mock/pocket.ts`, `mock/sheets.ts`, `mock/ink.ts`, `mock/spacing.ts`, `mock/off-check.ts`, `mock/hands.ts` and `mock/pocket-check.ts`. `mock/arrivals.ts` and `mock/style-box.ts` came after the sitting and print to the terminal. For the ruled direction the shooting and measuring ones take `ruled` after their name, and `mock/ruled-states.ts`, `mock/ruled-hands.ts` and `mock/ruled-sheets.ts` do the rest.
+- The plate read's code, under `plate-read/measure/`, names the main checkout by an absolute path too, and writes to its out/1351-plate-read/. Change `plate-read/measure/lib.ts` first.
 - Four files took small changes after the sitting, so that they could be given the ruled direction: `mock/states-shoot.ts`, `mock/spacing.ts`, `mock/ink.ts` and `mock/hands.ts`. `mock/directions.ts` gained one entry. Given what they were given for the sitting, they do what they did then.
 - `mock/serve.ts` serves the sites with a bar to switch between the answers. It answers this machine alone unless it is given `--lan`, which opens it to every device on the network for as long as it runs.
