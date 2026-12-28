@@ -9,6 +9,7 @@ import { createLabelArena, type RenderCtx } from "../../src/render/context.ts";
 import { boxesOverlap, type Box } from "../../src/render/geometry.ts";
 import { createProjection, marginFor } from "../../src/render/transform.ts";
 import { nameSetting, settlementsLayer } from "../../src/render/layers/settlements.ts";
+import { renderMap } from "../../src/render/map-renderer.ts";
 import { glyphPoly, polysOverlap, textNodes } from "../../test-support/label-geometry.ts";
 import { renderSvg } from "../../src/render/svg.ts";
 import { STYLES, type StyleName } from "../../src/render/style.ts";
@@ -22,7 +23,7 @@ import {
   settlementGlyph,
   type SettlementTier,
 } from "../../src/render/layers/settlement-marks.ts";
-import { inkExtent, type Extent } from "../../test-support/dress-svg.ts";
+import { attrsOf, inkExtent, type Extent } from "../../test-support/dress-svg.ts";
 import { sheetOf } from "../../test-support/antique-sheet.ts";
 
 const largerSide = (e: Extent): number => Math.max(e.x1 - e.x0, e.y1 - e.y0);
@@ -202,6 +203,23 @@ for (const tier of ["capital", "seat"] as const) {
     assert.equal(polysOverlap(glyphPoly(names[0]!), castlePoly), false, "the name stands off its own castle");
   });
 }
+
+test("on a close-up a capital's or a seat's name begins past the outer edge of its own mark, a star's ring included, in every dress (Issue #1133)", () => {
+  for (const dress of DRESSES) {
+    for (const [tier, world] of [["capital", DEEP] as const, ["seat", seatedDeep().world] as const]) {
+      const svg = renderMap(world, { style: dress });
+      const at = svg.indexOf(`data-tier="${tier}"`);
+      const outline = /<(?:path|circle)\b[^>]*>/.exec(svg.slice(at))![0];
+      const edge = sheetMark(svg, tier).x1 + Number(attrsOf(outline)["stroke-width"]) / 2;
+      const name = textNodes(svg.slice(at))[0]!;
+      assert.equal(name.anchor, "start", `${dress} ${tier}: its name is set east of its mark`);
+      assert.ok(
+        name.x > edge,
+        `${dress} ${tier}: its name begins ${(name.x - edge).toFixed(2)} px past its mark's edge`,
+      );
+    }
+  }
+});
 
 test("inkExtent reads lines, curves and circles, and refuses an empty fragment (Issue #1104)", () => {
   const e = inkExtent('<path d="M0 0Q5 -9 10 0L10 4Z"/><circle cx="20" cy="2" r="3"/>');
