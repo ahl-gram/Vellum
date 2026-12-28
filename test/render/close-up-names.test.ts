@@ -56,7 +56,7 @@ function drawnCandidate(
   const proj = projOf(region);
   const rivers = { cells: region.riverCells, w: region.elev.w, h: region.elev.h };
   const nodes = textNodes(drawn.slice);
-  const { tries } = nameSetting(region, proj, s, drawn.tier);
+  const { tries } = nameSetting(region, proj, s, drawn.tier, STYLES.antique.seatMark);
   assert.equal(nodes.length, 1, `${s.name}'s name is drawn once`);
   const node = nodes[0]!;
   const index = tries.findIndex(({ at }) => at.x === node.x && at.y === node.y && at.anchor === node.anchor);

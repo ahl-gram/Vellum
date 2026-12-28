@@ -114,7 +114,7 @@ test("on a close-up a forced place name stays whole inside the map", () => {
     const proj = projOf(region);
     const s = region.settlements.find((c) => c.name === name);
     assert.ok(s, `${name} is a settlement of the close-up`);
-    const first = nameSetting(region, proj, s, tier).tries[0]!.box;
+    const first = nameSetting(region, proj, s, tier, STYLES.antique.seatMark).tries[0]!.box;
     assert.equal(inMap(first, proj), false, `${name} (${where}): its first spot leaves the map`);
     assert.equal(inMap(drawnPlace(sheetOf(region), name), proj), true, `${name} (${where}) is drawn inside the map`);
   }
@@ -177,7 +177,7 @@ test("a world sheet forces a capital's name into its first spot, even past the e
   };
   const idx = sheetLike.settlements.findIndex((s) => s.name === "Vunsvyov");
   assert.notEqual(idx, -1, "Vunsvyov is a settlement of the sheet");
-  const { tries } = nameSetting(sheetLike, proj, sheetLike.settlements[idx]!, "capital");
+  const { tries } = nameSetting(sheetLike, proj, sheetLike.settlements[idx]!, "capital", STYLES.antique.seatMark);
   assert.equal(insideSheet(tries[0]!.box, proj), false, "its first spot leaves the sheet");
   assert.equal(insideSheet(tries[1]!.box, proj), true, "its second spot fits");
   for (const t of tries) ctx.labels.claim(t.box);

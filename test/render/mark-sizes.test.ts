@@ -185,7 +185,7 @@ for (const tier of ["capital", "seat"] as const) {
       tier === "seat" ? seatedDeep() : { world: DEEP, seat: DEEP.settlements.find((s) => s.kind === "capital") };
     assert.ok(seat, "the close-up holds the settlement");
     const ctx = layerCtx(world);
-    const { tries } = nameSetting(world, ctx.proj, seat, tier);
+    const { tries } = nameSetting(world, ctx.proj, seat, tier, ctx.style.seatMark);
     ctx.labels.claim(tries[0]!.box);
     ctx.labels.claim(tries[1]!.box);
     const svg = renderSvg(settlementsLayer(ctx).finish().node);
@@ -219,6 +219,27 @@ test("on a close-up a capital's or a seat's name begins past the outer edge of i
         name.x > edge,
         `${dress} ${tier}: its name begins ${(name.x - edge).toFixed(2)} px past its mark's edge`,
       );
+    }
+  }
+});
+
+test("the room between a capital's or a seat's mark and the name east of it is the same at every depth, in every dress (Issue #1133)", () => {
+  const { proj } = layerCtx(BARE);
+  const seat = BARE.settlements.find((s) => s.kind === "capital")!;
+  for (const dress of DRESSES) {
+    const { seatMark } = STYLES[dress];
+    for (const tier of ["capital", "seat"] as const) {
+      const room = (level: number): number => {
+        const world = atDepth(level);
+        const east = nameSetting(world, proj, seat, tier, seatMark).tries.find(({ at }) => at.anchor === "start")!;
+        const { x, w } = markBox(tier, proj.px(seat.x), proj.py(seat.y), markScale(tier, world), seatMark);
+        return east.at.x - (x + w);
+      };
+      for (let level = 1; level <= 5; level++)
+        assert.ok(
+          Math.abs(room(level) - room(0)) < 1e-6,
+          `${dress} ${tier}, level ${level}: ${room(level).toFixed(2)} px of room, ${room(0).toFixed(2)} at level 0`,
+        );
     }
   }
 });

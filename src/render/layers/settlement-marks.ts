@@ -40,9 +40,7 @@ export function markScale(tier: SettlementTier, world: World): number {
   return markLadder(tier, world) * markGrowth(world);
 }
 
-const MARK_HALF_WIDTH: Readonly<Record<SettlementTier, number>> = {
-  capital: 5.5 * CAPITAL_GLYPH_SCALE,
-  seat: 5.5 * SEAT_GLYPH_SCALE,
+const MARK_HALF_WIDTH: Readonly<Record<Exclude<SettlementTier, "capital" | "seat">, number>> = {
   town: 3.4,
   village: 2.3,
   hamlet: 1.5,
@@ -50,8 +48,12 @@ const MARK_HALF_WIDTH: Readonly<Record<SettlementTier, number>> = {
   mill: WHEEL_RADIUS,
 };
 
-export function markGrowthGap(tier: SettlementTier, world: World): number {
-  return Math.max(0, markScale(tier, world) - 1) * MARK_HALF_WIDTH[tier];
+function markHalfWidth(tier: SettlementTier, seatMark: SeatMark): number {
+  return tier === "capital" || tier === "seat" ? markBox(tier, 0, 0, 1, seatMark).w / 2 : MARK_HALF_WIDTH[tier];
+}
+
+export function markGrowthGap(tier: SettlementTier, world: World, seatMark: SeatMark): number {
+  return Math.max(0, markScale(tier, world) - 1) * markHalfWidth(tier, seatMark);
 }
 
 export function markBox(tier: SettlementTier, px: number, py: number, k: number, seatMark: SeatMark): Box {
