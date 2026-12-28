@@ -1,0 +1,3304 @@
+{
+ "explorer-1024-Explorer": {
+  "name": "Explorer",
+  "box": [
+   60.33,
+   109.81,
+   271.52,
+   251
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 7
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 66
+   },
+   {
+    "n": "Kai, Village",
+    "pct": 8
+   },
+   {
+    "n": "Kehenainui, Village",
+    "pct": 49
+   },
+   {
+    "n": "Pale, Village",
+    "pct": 1
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Explorer",
+   "HEAD learn this room",
+   "Kehenainui",
+   "The Roanono Falls"
+  ],
+  "chartPct": 6.9,
+  "panels": {
+   "page sheet sheet": [
+    6.9,
+    [
+     211.19,
+     56.3
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "explorer-1024-Rooms": {
+  "name": "Rooms",
+  "box": [
+   139.81,
+   109.81,
+   351,
+   251
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "Kai, Village",
+    "pct": 8
+   },
+   {
+    "n": "Kehenainui, Village",
+    "pct": 49
+   },
+   {
+    "n": "Pale, Village",
+    "pct": 2
+   }
+  ],
+  "words": [
+   "HEAD The Explorer",
+   "Kehenainui",
+   "The Roanono Falls",
+   "The Isle of Rahai",
+   "Being a true & faithful ",
+   "by Taiki the Wayfarer in"
+  ],
+  "chartPct": 6.9,
+  "panels": {
+   "page sheet sheet": [
+    6.9,
+    [
+     211.19,
+     56.3
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "explorer-1024-Atelier": {
+  "name": "Atelier",
+  "box": [
+   25.59,
+   109.75,
+   569.59,
+   509.27
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 13,
+  "minRowH": 19.12,
+  "dead": [],
+  "total": 13600,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 100
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 100
+   },
+   {
+    "n": "Laukuwelua, Capital",
+    "pct": 100
+   },
+   {
+    "n": "Paukilua, Town",
+    "pct": 100
+   },
+   {
+    "n": "Weki, Realm Seat",
+    "pct": 100
+   },
+   {
+    "n": "Naukoa, Town",
+    "pct": 100
+   },
+   {
+    "n": "Nailo, Town",
+    "pct": 100
+   },
+   {
+    "n": "Loatunui, Town",
+    "pct": 100
+   },
+   {
+    "n": "Lamahai, Town",
+    "pct": 100
+   },
+   {
+    "n": "Noloatatani, Town",
+    "pct": 100
+   },
+   {
+    "n": "Toatauhe, Realm Seat",
+    "pct": 100
+   },
+   {
+    "n": "Waun, Town",
+    "pct": 100
+   },
+   {
+    "n": "Lokai, Village",
+    "pct": 100
+   },
+   {
+    "n": "Rauhelunui, Village",
+    "pct": 100
+   },
+   {
+    "n": "Kai, Village",
+    "pct": 100
+   },
+   {
+    "n": "Pong, Village",
+    "pct": 100
+   },
+   {
+    "n": "Nanawotani, Village",
+    "pct": 100
+   },
+   {
+    "n": "Poalo, Village",
+    "pct": 100
+   },
+   {
+    "n": "Pelo, Village",
+    "pct": 100
+   },
+   {
+    "n": "Won, Village",
+    "pct": 100
+   },
+   {
+    "n": "Nurunui, Village",
+    "pct": 100
+   },
+   {
+    "n": "Laihoanui, Ruin",
+    "pct": 100
+   },
+   {
+    "n": "Kehenainui, Village",
+    "pct": 100
+   },
+   {
+    "n": "Pale, Village",
+    "pct": 100
+   },
+   {
+    "n": "Homaitani, Ruin",
+    "pct": 100
+   },
+   {
+    "n": "Wuwatau, Village",
+    "pct": 100
+   },
+   {
+    "n": "Tewetulua, Village",
+    "pct": 100
+   },
+   {
+    "n": "Haireno, Village",
+    "pct": 100
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Explorer",
+   "HEAD learn this room",
+   "LAUKUWELUA",
+   "WEKI",
+   "TOATAUHE",
+   "Paukilua",
+   "Naukoa",
+   "Nailo",
+   "Loatunui",
+   "Lamahai",
+   "Noloatatani",
+   "Waun",
+   "Rauhelunui",
+   "Kai",
+   "Pong",
+   "Nanawotani",
+   "Poalo",
+   "Pelo",
+   "Won",
+   "Nurunui",
+   "Laihoanui",
+   "Kehenainui",
+   "Pale",
+   "Homaitani",
+   "Wuwatau",
+   "Tewetulua",
+   "Haireno",
+   "The Great Woaku",
+   "MOUNT TAUWAU",
+   "THE CHIEFDOM OF REKEKOA",
+   "THE HAUWAIWA ATOLLS",
+   "THE RATOA ATOLLS",
+   "River Naikana",
+   "The Waters of Nulo",
+   "River Noa",
+   "The Roki Falls",
+   "River Naikai",
+   "River Potaule",
+   "The Roanono Falls",
+   "The Waters of Lalo",
+   "River Ren",
+   "The Mairoa Pool",
+   "The Ferns of Peroa",
+   "N",
+   "The Isle of Rahai",
+   "Being a true & faithful ",
+   "by Taiki the Wayfarer in",
+   "CHART № 42",
+   "KEY",
+   "Capital",
+   "Realm seat",
+   "Town",
+   "Village",
+   "Ruins",
+   "Mountains",
+   "Hills",
+   "Forest",
+   "Marsh",
+   "River",
+   "Road"
+  ],
+  "chartPct": 81.5,
+  "panels": {
+   "page sheet sheet": [
+    81.5,
+    [
+     447.59,
+     314.56
+    ]
+   ],
+   "slip #broadside": [
+    4.7,
+    [
+     33.98,
+     371.53
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "explorer-1024-Help": {
+  "name": "Help",
+  "box": [
+   271.72,
+   109.81,
+   482.91,
+   219
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 3,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1431,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [],
+  "chartPct": 2.8,
+  "panels": {
+   "page sheet sheet": [
+    2.8,
+    [
+     201.47,
+     24.3
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "print-1024-Explorer": {
+  "name": "Explorer",
+  "box": [
+   60.33,
+   109.81,
+   271.52,
+   251
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 7
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 66
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Print Room",
+   "HEAD learn this room",
+   "Kehenainui",
+   "The Roanono Falls"
+  ],
+  "chartPct": 10.5,
+  "panels": {
+   "page sheet sheet": [
+    10.5,
+    [
+     211.19,
+     85.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "print-1024-Rooms": {
+  "name": "Rooms",
+  "box": [
+   139.81,
+   109.81,
+   351,
+   251
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "HEAD The Print Room",
+   "Kai",
+   "Kehenainui",
+   "Pale",
+   "The Roanono Falls"
+  ],
+  "chartPct": 10.5,
+  "panels": {
+   "page sheet sheet": [
+    10.5,
+    [
+     211.19,
+     85.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "print-1024-Atelier": {
+  "name": "Atelier",
+  "box": [
+   25.59,
+   109.75,
+   569.59,
+   509.27
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 13,
+  "minRowH": 19.12,
+  "dead": [],
+  "total": 13600,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 100
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 100
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Print Room",
+   "HEAD learn this room",
+   "LAUKUWELUA",
+   "WEKI",
+   "TOATAUHE",
+   "Paukilua",
+   "Naukoa",
+   "Nailo",
+   "Loatunui",
+   "Lamahai",
+   "Noloatatani",
+   "Waun",
+   "Rauhelunui",
+   "Kai",
+   "Pong",
+   "Nanawotani",
+   "Poalo",
+   "Pelo",
+   "Won",
+   "Nurunui",
+   "Laihoanui",
+   "Kehenainui",
+   "Pale",
+   "Homaitani",
+   "Wuwatau",
+   "Tewetulua",
+   "Haireno",
+   "The Great Woaku",
+   "MOUNT TAUWAU",
+   "THE CHIEFDOM OF REKEKOA",
+   "THE HAUWAIWA ATOLLS",
+   "THE RATOA ATOLLS",
+   "River Naikana",
+   "The Waters of Nulo",
+   "River Noa",
+   "The Roki Falls",
+   "River Naikai",
+   "River Potaule",
+   "The Roanono Falls",
+   "The Waters of Lalo",
+   "River Ren",
+   "The Mairoa Pool",
+   "The Ferns of Peroa",
+   "N",
+   "Leagues",
+   "0",
+   "10",
+   "20",
+   "The Isle of Rahai",
+   "Being a true & faithful ",
+   "by Taiki the Wayfarer in",
+   "CHART № 42",
+   "KEY",
+   "Capital",
+   "Realm seat",
+   "Town",
+   "Village",
+   "Ruins",
+   "Mountains",
+   "Hills",
+   "Forest",
+   "Marsh",
+   "River",
+   "Road",
+   "Track",
+   "Realm & border",
+   "italic = water · SPACED "
+  ],
+  "chartPct": 94.1,
+  "panels": {
+   "page sheet sheet": [
+    94.1,
+    [
+     473.52,
+     344.06
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "print-1024-Help": {
+  "name": "Help",
+  "box": [
+   271.72,
+   109.81,
+   482.91,
+   219
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 3,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1431,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "The Isle of Rahai",
+   "Being a true & faithful ",
+   "by Taiki the Wayfarer in"
+  ],
+  "chartPct": 6.6,
+  "panels": {
+   "page sheet sheet": [
+    6.6,
+    [
+     211.19,
+     53.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "ribbon-1024-Explorer": {
+  "name": "Explorer",
+  "box": [
+   60.33,
+   109.81,
+   312.73,
+   251
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 2205,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 7
+   },
+   {
+    "n": "HEAD The Explorer",
+    "pct": 100
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 66
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Explorer",
+   "HEAD ›",
+   "HEAD The Wayfarer's Ribbon",
+   "HEAD learn this room"
+  ],
+  "chartPct": 7.1,
+  "panels": {
+   "page sheet sheet": [
+    7.1,
+    [
+     252.41,
+     63.25
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "ribbon-1024-Rooms": {
+  "name": "Rooms",
+  "box": [
+   139.81,
+   109.81,
+   351,
+   251
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD The Explorer",
+    "pct": 13
+   }
+  ],
+  "words": [
+   "HEAD The Explorer",
+   "HEAD ›",
+   "HEAD The Wayfarer's Ribbon"
+  ],
+  "chartPct": 5.9,
+  "panels": {
+   "page sheet sheet": [
+    5.9,
+    [
+     211.19,
+     63.25
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "ribbon-1024-Atelier": {
+  "name": "Atelier",
+  "box": [
+   25.59,
+   109.75,
+   569.59,
+   509.27
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 13,
+  "minRowH": 19.12,
+  "dead": [],
+  "total": 13600,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 100
+   },
+   {
+    "n": "HEAD The Explorer",
+    "pct": 100
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 100
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Explorer",
+   "HEAD ›",
+   "HEAD The Wayfarer's Ribbon",
+   "HEAD learn this room"
+  ],
+  "chartPct": 77.4,
+  "panels": {
+   "corner box": [
+    4.3,
+    [
+     51.19,
+     59.2
+    ]
+   ],
+   "page sheet sheet": [
+    77.4,
+    [
+     543,
+     321.52
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "ribbon-1024-Help": {
+  "name": "Help",
+  "box": [
+   271.72,
+   109.81,
+   482.91,
+   219
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 3,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1431,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "HEAD The Wayfarer's Ribbon"
+  ],
+  "chartPct": 2.9,
+  "panels": {
+   "page sheet sheet": [
+    2.9,
+    [
+     211.19,
+     31.25
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "portfolio-1024-Explorer": {
+  "name": "Explorer",
+  "box": [
+   60.33,
+   109.81,
+   271.52,
+   251
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 7
+   },
+   {
+    "n": "HEAD The Explorer",
+    "pct": 100
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 66
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Explorer",
+   "HEAD ›",
+   "HEAD The Portfolio",
+   "HEAD learn this room",
+   "How a Portfolio is Gathe"
+  ],
+  "chartPct": 6.1,
+  "panels": {
+   "page sheet sheet": [
+    6.1,
+    [
+     211.19,
+     77.63
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "portfolio-1024-Rooms": {
+  "name": "Rooms",
+  "box": [
+   139.81,
+   109.81,
+   351,
+   251
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD The Explorer",
+    "pct": 13
+   }
+  ],
+  "words": [
+   "HEAD The Explorer",
+   "HEAD ›",
+   "HEAD The Portfolio",
+   "How a Portfolio is Gathe"
+  ],
+  "chartPct": 6.1,
+  "panels": {
+   "page sheet sheet": [
+    6.1,
+    [
+     211.19,
+     77.63
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "portfolio-1024-Atelier": {
+  "name": "Atelier",
+  "box": [
+   25.59,
+   109.75,
+   569.59,
+   509.27
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 13,
+  "minRowH": 19.12,
+  "dead": [],
+  "total": 13600,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 100
+   },
+   {
+    "n": "HEAD The Explorer",
+    "pct": 100
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 100
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Explorer",
+   "HEAD ›",
+   "HEAD The Portfolio",
+   "HEAD learn this room",
+   "How a Portfolio is Gathe",
+   "i · At the Explorer",
+   "Draw nearer with the Gla",
+   "region is surveyed anew,",
+   "down the survey's corner",
+   "The Drawer",
+   "ii · On the Table",
+   "Each sheet turned down i",
+   "Chart Table, in the draw",
+   "chart's right edge, up t"
+  ],
+  "chartPct": 67.7,
+  "panels": {
+   "page sheet sheet": [
+    67.7,
+    [
+     543,
+     335.89
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "portfolio-1024-Help": {
+  "name": "Help",
+  "box": [
+   271.72,
+   109.81,
+   482.91,
+   219
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 3,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1431,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "How a Portfolio is Gathe"
+  ],
+  "chartPct": 3.6,
+  "panels": {
+   "page sheet sheet": [
+    3.6,
+    [
+     211.19,
+     45.63
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "writing-1024-Explorer": {
+  "name": "Explorer",
+  "box": [
+   60.33,
+   109.81,
+   271.52,
+   251
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 7
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 66
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Writing Room",
+   "HEAD learn this room",
+   "The Hjagstenu Archipelag",
+   "Being a true & faithful ",
+   "by Bregkalu the Wayfarer",
+   "“A",
+   "cold archipelago of blac",
+   "harbors, and a drowned k",
+   "CHART № 1858074817"
+  ],
+  "chartPct": 8.5,
+  "panels": {
+   "page sheet sheet": [
+    8.5,
+    [
+     211.19,
+     85.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "writing-1024-Rooms": {
+  "name": "Rooms",
+  "box": [
+   139.81,
+   109.81,
+   366.45,
+   251
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1960,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "HEAD The Writing Room",
+   "The Hjagstenu Archipelag",
+   "Being a true & faithful ",
+   "by Bregkalu the Wayfarer",
+   "cold archipelago of blac",
+   "harbors, and a drowned k",
+   "CHART № 1858074817"
+  ],
+  "chartPct": 9.1,
+  "panels": {
+   "page sheet sheet": [
+    9.1,
+    [
+     226.64,
+     85.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "writing-1024-Atelier": {
+  "name": "Atelier",
+  "box": [
+   25.59,
+   109.75,
+   569.59,
+   509.27
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 13,
+  "minRowH": 19.12,
+  "dead": [],
+  "total": 13600,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 100
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 100
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Writing Room",
+   "HEAD learn this room",
+   "GAURNFJORD",
+   "KALAUND",
+   "GROKELDFJORD",
+   "KALEGHAUGVIK",
+   "BRORKKO",
+   "Geigard",
+   "Druvend",
+   "Thrurkvik",
+   "Hjurnfell",
+   "Vorkthrustad",
+   "Hjestvaufell",
+   "Keghjastfell",
+   "Skeg",
+   "Gegga",
+   "Hughjund",
+   "Kaleg",
+   "Brergard",
+   "Graufjord",
+   "Hokvik",
+   "Drofjord",
+   "Sko",
+   "THE BRANDGEI CRAGS",
+   "THE KEHJARG MARCH",
+   "THE JARLDOM OF KOST",
+   "THE JARLDOM OF DREDRU",
+   "THE JARLDOM OF GAUKALELD",
+   "GREATER DRURGGOG",
+   "The Kauhjo Torrent",
+   "The Kaloflow",
+   "Drasthjau Wilds",
+   "N",
+   "The Hjagstenu Archipelag",
+   "Being a true & faithful ",
+   "by Bregkalu the Wayfarer",
+   "“A",
+   "cold archipelago of blac",
+   "harbors, and a drowned k",
+   "CHART № 1858074817",
+   "KEY",
+   "Capital",
+   "Realm seat",
+   "Town",
+   "Village",
+   "Ruins",
+   "Mountains",
+   "Hills",
+   "Forest",
+   "Marsh",
+   "River"
+  ],
+  "chartPct": 83.9,
+  "panels": {
+   "page sheet sheet": [
+    83.9,
+    [
+     521.92,
+     344.06
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "writing-1024-Help": {
+  "name": "Help",
+  "box": [
+   271.72,
+   109.81,
+   482.91,
+   219
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 3,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1431,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [],
+  "chartPct": 5.3,
+  "panels": {
+   "page sheet sheet": [
+    5.3,
+    [
+     211.19,
+     53.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "today-1024-Explorer": {
+  "name": "Explorer",
+  "box": [
+   60.33,
+   109.81,
+   271.52,
+   251
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 7
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 66
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Seed of the Day",
+   "HEAD learn this room",
+   "The Sea of Baradzurg"
+  ],
+  "chartPct": 11.7,
+  "panels": {
+   "page sheet sheet": [
+    11.7,
+    [
+     210.33,
+     85.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "today-1024-Rooms": {
+  "name": "Rooms",
+  "box": [
+   139.81,
+   109.81,
+   351,
+   251
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "HEAD The Seed of the Day",
+   "Malugat",
+   "The Sea of Baradzurg"
+  ],
+  "chartPct": 11.8,
+  "panels": {
+   "page sheet sheet": [
+    11.8,
+    [
+     211.19,
+     85.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "today-1024-Atelier": {
+  "name": "Atelier",
+  "box": [
+   25.59,
+   109.75,
+   569.59,
+   509.27
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 13,
+  "minRowH": 19.12,
+  "dead": [],
+  "total": 13600,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 100
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 100
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Seed of the Day",
+   "HEAD learn this room",
+   "DRODGATE",
+   "SKAREGATE",
+   "DRU",
+   "Voryahold",
+   "Drergkeep",
+   "Skaryadkeep",
+   "Dya",
+   "Garg",
+   "Thuzya",
+   "Malugat",
+   "Gargmala",
+   "Voremar",
+   "Grya",
+   "Demarmalekeep",
+   "Malokeep",
+   "Thomarkeep",
+   "Kredgogat",
+   "Thoded",
+   "Kro",
+   "Thurggru",
+   "Vorugegat",
+   "Skaremar",
+   "Zodo",
+   "Dokdaburg",
+   "Dromarburg",
+   "Krukzu",
+   "The Sea of Baradzurg",
+   "THE THRONE OF ZYARGKRA",
+   "IRON DREDZO",
+   "THE EMPIRE OF GAD",
+   "IRON ZODVORARG",
+   "The Black Greth",
+   "River Thurgtho",
+   "River Voru",
+   "The Black Dethdeth",
+   "The Dogat Cut",
+   "The Black Thogat",
+   "The Baramar Cut",
+   "The Black Zathgred",
+   "The Theth Thorns",
+   "N",
+   "Leagues",
+   "0",
+   "10",
+   "20",
+   "The Druthzyak Archipelag",
+   "Being a true & faithful ",
+   "by Krukthu the Wayfarer ",
+   "CHART № 20261005",
+   "KEY",
+   "Capital",
+   "Realm seat",
+   "Town",
+   "Village",
+   "Ruins",
+   "Mountains",
+   "Hills",
+   "Forest",
+   "Marsh",
+   "River",
+   "Road",
+   "Track",
+   "Realm & border",
+   "italic = water · SPACED ",
+   "VELLUM · CHART № 2026100"
+  ],
+  "chartPct": 99.9,
+  "panels": {
+   "page sheet sheet": [
+    99.9,
+    [
+     446.23,
+     344.06
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "today-1024-Help": {
+  "name": "Help",
+  "box": [
+   271.72,
+   109.81,
+   482.91,
+   219
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 3,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1431,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "Malugat",
+   "The Druthzyak Archipelag",
+   "Being a true & faithful ",
+   "by Krukthu the Wayfarer "
+  ],
+  "chartPct": 7.4,
+  "panels": {
+   "page sheet sheet": [
+    7.4,
+    [
+     211.19,
+     53.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "home-1024-Explorer": {
+  "none": true
+ },
+ "home-1024-Rooms": {
+  "name": "Rooms",
+  "box": [
+   139.81,
+   109.81,
+   351,
+   251
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "Nurunui"
+  ],
+  "chartPct": 0,
+  "panels": {
+   "page sheet lf-sheet": [
+    1.6,
+    [
+     211.19,
+     141.19
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "home-1024-Atelier": {
+  "name": "Atelier",
+  "box": [
+   25.59,
+   109.75,
+   569.59,
+   509.27
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 13,
+  "minRowH": 19.12,
+  "dead": [],
+  "total": 13600,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "The Explorer. Make one.",
+    "pct": 100
+   },
+   {
+    "n": "The Atlas of Rahai. Read one.",
+    "pct": 41
+   },
+   {
+    "n": "The Primer. Start here.",
+    "pct": 100
+   }
+  ],
+  "words": [
+   "Nailo",
+   "Pong",
+   "Nanawotani",
+   "Nurunui",
+   "Wuwatau",
+   "Haireno",
+   "The Explorer",
+   "Make one",
+   "The Primer",
+   "Start here",
+   "Notice to Mariners",
+   "No feature on this chart",
+   "Soundings are imaginary."
+  ],
+  "chartPct": 0,
+  "panels": {
+   "page sheet lf-sheet": [
+    11.4,
+    [
+     544,
+     399.52
+    ]
+   ],
+   "notice ": [
+    98.2,
+    [
+     208.15,
+     112.72
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "home-1024-Help": {
+  "name": "Help",
+  "box": [
+   271.72,
+   109.81,
+   482.91,
+   219
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 3,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1431,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "Pong"
+  ],
+  "chartPct": 0,
+  "panels": {
+   "page sheet lf-sheet": [
+    1.2,
+    [
+     211.19,
+     109.19
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "faq-1024-Explorer": {
+  "name": "Explorer",
+  "box": [
+   60.33,
+   109.81,
+   271.52,
+   251
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 7
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD Questions & Answers",
+   "About Vellum"
+  ],
+  "chartPct": 0,
+  "panels": {
+   "page sheet ": [
+    0.5,
+    [
+     211.19,
+     87.19
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "faq-1024-Rooms": {
+  "name": "Rooms",
+  "box": [
+   139.81,
+   109.81,
+   351,
+   251
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "HEAD Questions & Answers",
+   "About Vellum"
+  ],
+  "chartPct": 0,
+  "panels": {
+   "page sheet ": [
+    0.5,
+    [
+     211.19,
+     87.19
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "faq-1024-Atelier": {
+  "name": "Atelier",
+  "box": [
+   25.59,
+   109.75,
+   569.59,
+   509.27
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 13,
+  "minRowH": 19.12,
+  "dead": [],
+  "total": 13600,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 100
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD Questions & Answers",
+   "About Vellum",
+   "What is Vellum?",
+   "Vellum is a procedural c",
+   "Is this AI image generat",
+   "No. There is no machine "
+  ],
+  "chartPct": 0,
+  "panels": {
+   "page sheet ": [
+    5.6,
+    [
+     543.41,
+     345.45
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "faq-1024-Help": {
+  "name": "Help",
+  "box": [
+   271.72,
+   109.81,
+   513.56,
+   219
+  ],
+  "vw": 1024,
+  "vh": 768,
+  "nrows": 3,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1620,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [],
+  "chartPct": 0,
+  "panels": {
+   "page sheet ": [
+    0.4,
+    [
+     241.84,
+     55.19
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "explorer-1280-Explorer": {
+  "name": "Explorer",
+  "box": [
+   60.33,
+   109.81,
+   271.52,
+   251
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 7
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 66
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Explorer",
+   "HEAD learn this room"
+  ],
+  "chartPct": 5.1,
+  "panels": {
+   "page sheet sheet": [
+    5.1,
+    [
+     211.19,
+     85.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "explorer-1280-Rooms": {
+  "name": "Rooms",
+  "box": [
+   139.81,
+   109.81,
+   351,
+   251
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "Kehenainui, Village",
+    "pct": 69
+   }
+  ],
+  "words": [
+   "HEAD The Explorer",
+   "Kehenainui",
+   "The Roanono Falls"
+  ],
+  "chartPct": 5.1,
+  "panels": {
+   "page sheet sheet": [
+    5.1,
+    [
+     211.19,
+     85.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "explorer-1280-Atelier": {
+  "name": "Atelier",
+  "box": [
+   25.59,
+   109.75,
+   569.59,
+   509.27
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 13,
+  "minRowH": 19.12,
+  "dead": [],
+  "total": 13600,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 100
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 100
+   },
+   {
+    "n": "Laukuwelua, Capital",
+    "pct": 100
+   },
+   {
+    "n": "Weki, Realm Seat",
+    "pct": 100
+   },
+   {
+    "n": "Naukoa, Town",
+    "pct": 100
+   },
+   {
+    "n": "Nailo, Town",
+    "pct": 100
+   },
+   {
+    "n": "Loatunui, Town",
+    "pct": 100
+   },
+   {
+    "n": "Noloatatani, Town",
+    "pct": 54
+   },
+   {
+    "n": "Waun, Town",
+    "pct": 100
+   },
+   {
+    "n": "Lokai, Village",
+    "pct": 100
+   },
+   {
+    "n": "Rauhelunui, Village",
+    "pct": 24
+   },
+   {
+    "n": "Kai, Village",
+    "pct": 100
+   },
+   {
+    "n": "Pong, Village",
+    "pct": 100
+   },
+   {
+    "n": "Nanawotani, Village",
+    "pct": 100
+   },
+   {
+    "n": "Poalo, Village",
+    "pct": 100
+   },
+   {
+    "n": "Pelo, Village",
+    "pct": 100
+   },
+   {
+    "n": "Won, Village",
+    "pct": 61
+   },
+   {
+    "n": "Nurunui, Village",
+    "pct": 100
+   },
+   {
+    "n": "Laihoanui, Ruin",
+    "pct": 100
+   },
+   {
+    "n": "Kehenainui, Village",
+    "pct": 100
+   },
+   {
+    "n": "Pale, Village",
+    "pct": 100
+   },
+   {
+    "n": "Homaitani, Ruin",
+    "pct": 100
+   },
+   {
+    "n": "Wuwatau, Village",
+    "pct": 100
+   },
+   {
+    "n": "Tewetulua, Village",
+    "pct": 100
+   },
+   {
+    "n": "Haireno, Village",
+    "pct": 100
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Explorer",
+   "HEAD learn this room",
+   "LAUKUWELUA",
+   "WEKI",
+   "Naukoa",
+   "Nailo",
+   "Loatunui",
+   "Noloatatani",
+   "Waun",
+   "Kai",
+   "Pong",
+   "Nanawotani",
+   "Poalo",
+   "Pelo",
+   "Won",
+   "Nurunui",
+   "Laihoanui",
+   "Kehenainui",
+   "Pale",
+   "Homaitani",
+   "Wuwatau",
+   "Tewetulua",
+   "Haireno",
+   "MOUNT TAUWAU",
+   "THE CHIEFDOM OF REKEKOA",
+   "THE HAUWAIWA ATOLLS",
+   "THE RATOA ATOLLS",
+   "River Naikana",
+   "The Roki Falls",
+   "River Naikai",
+   "River Potaule",
+   "The Roanono Falls",
+   "The Waters of Lalo",
+   "River Ren",
+   "The Mairoa Pool",
+   "The Ferns of Peroa",
+   "The Isle of Rahai",
+   "Being a true & faithful ",
+   "by Taiki the Wayfarer in",
+   "CHART № 42"
+  ],
+  "chartPct": 52.9,
+  "panels": {
+   "page sheet sheet": [
+    52.9,
+    [
+     543.22,
+     344.06
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "explorer-1280-Help": {
+  "name": "Help",
+  "box": [
+   271.72,
+   109.81,
+   482.91,
+   219
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 3,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1431,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [],
+  "chartPct": 3.2,
+  "panels": {
+   "page sheet sheet": [
+    3.2,
+    [
+     211.19,
+     53.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "print-1280-Explorer": {
+  "name": "Explorer",
+  "box": [
+   60.33,
+   109.81,
+   271.52,
+   251
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 7
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 66
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Print Room",
+   "HEAD learn this room"
+  ],
+  "chartPct": 4.9,
+  "panels": {
+   "page sheet sheet": [
+    4.9,
+    [
+     147.72,
+     85.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "print-1280-Rooms": {
+  "name": "Rooms",
+  "box": [
+   139.81,
+   109.81,
+   351,
+   251
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "HEAD The Print Room"
+  ],
+  "chartPct": 7,
+  "panels": {
+   "page sheet sheet": [
+    7,
+    [
+     211.19,
+     85.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "print-1280-Atelier": {
+  "name": "Atelier",
+  "box": [
+   25.59,
+   109.75,
+   569.59,
+   509.27
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 13,
+  "minRowH": 19.12,
+  "dead": [],
+  "total": 13600,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 100
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 100
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Print Room",
+   "HEAD learn this room",
+   "LAUKUWELUA",
+   "WEKI",
+   "TOATAUHE",
+   "Paukilua",
+   "Naukoa",
+   "Nailo",
+   "Loatunui",
+   "Lamahai",
+   "Noloatatani",
+   "Waun",
+   "Rauhelunui",
+   "Kai",
+   "Pong",
+   "Nanawotani",
+   "Poalo",
+   "Pelo",
+   "Won",
+   "Nurunui",
+   "Laihoanui",
+   "Kehenainui",
+   "Pale",
+   "Wuwatau",
+   "Tewetulua",
+   "Haireno",
+   "The Great Woaku",
+   "MOUNT TAUWAU",
+   "THE CHIEFDOM OF REKEKOA",
+   "THE HAUWAIWA ATOLLS",
+   "THE RATOA ATOLLS",
+   "River Naikana",
+   "The Waters of Nulo",
+   "River Noa",
+   "The Roki Falls",
+   "River Naikai",
+   "River Potaule",
+   "The Roanono Falls",
+   "The Waters of Lalo",
+   "River Ren",
+   "The Mairoa Pool",
+   "The Ferns of Peroa",
+   "N",
+   "The Isle of Rahai",
+   "Being a true & faithful ",
+   "by Taiki the Wayfarer in",
+   "CHART № 42"
+  ],
+  "chartPct": 59.7,
+  "panels": {
+   "page sheet sheet": [
+    59.7,
+    [
+     445.8,
+     344.06
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "print-1280-Help": {
+  "name": "Help",
+  "box": [
+   271.72,
+   109.81,
+   482.91,
+   219
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 3,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1431,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [],
+  "chartPct": 4.4,
+  "panels": {
+   "page sheet sheet": [
+    4.4,
+    [
+     211.19,
+     53.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "ribbon-1280-Explorer": {
+  "name": "Explorer",
+  "box": [
+   60.33,
+   109.81,
+   312.73,
+   251
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 2205,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 7
+   },
+   {
+    "n": "HEAD The Explorer",
+    "pct": 100
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 66
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Explorer",
+   "HEAD ›",
+   "HEAD The Wayfarer's Ribbon",
+   "HEAD learn this room"
+  ],
+  "chartPct": 4.7,
+  "panels": {
+   "page sheet sheet": [
+    4.7,
+    [
+     252.41,
+     68.05
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "ribbon-1280-Rooms": {
+  "name": "Rooms",
+  "box": [
+   139.81,
+   109.81,
+   351,
+   251
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD The Explorer",
+    "pct": 13
+   }
+  ],
+  "words": [
+   "HEAD The Explorer",
+   "HEAD ›",
+   "HEAD The Wayfarer's Ribbon"
+  ],
+  "chartPct": 3.9,
+  "panels": {
+   "page sheet sheet": [
+    3.9,
+    [
+     211.19,
+     68.05
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "ribbon-1280-Atelier": {
+  "name": "Atelier",
+  "box": [
+   25.59,
+   109.75,
+   569.59,
+   509.27
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 13,
+  "minRowH": 19.12,
+  "dead": [],
+  "total": 13600,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 100
+   },
+   {
+    "n": "HEAD The Explorer",
+    "pct": 100
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 100
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Explorer",
+   "HEAD ›",
+   "HEAD The Wayfarer's Ribbon",
+   "HEAD learn this room"
+  ],
+  "chartPct": 46.4,
+  "panels": {
+   "page sheet sheet": [
+    46.4,
+    [
+     518.58,
+     326.31
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "ribbon-1280-Help": {
+  "name": "Help",
+  "box": [
+   271.72,
+   109.81,
+   482.91,
+   219
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 3,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1431,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "HEAD The Wayfarer's Ribbon"
+  ],
+  "chartPct": 2.1,
+  "panels": {
+   "page sheet sheet": [
+    2.1,
+    [
+     211.19,
+     36.05
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "portfolio-1280-Explorer": {
+  "name": "Explorer",
+  "box": [
+   60.33,
+   109.81,
+   271.52,
+   251
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 7
+   },
+   {
+    "n": "HEAD The Explorer",
+    "pct": 100
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 66
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Explorer",
+   "HEAD ›",
+   "HEAD The Portfolio",
+   "HEAD learn this room",
+   "How a Portfolio is Gathe"
+  ],
+  "chartPct": 4.5,
+  "panels": {
+   "page sheet sheet": [
+    4.5,
+    [
+     172.53,
+     85.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "portfolio-1280-Rooms": {
+  "name": "Rooms",
+  "box": [
+   139.81,
+   109.81,
+   351,
+   251
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD The Explorer",
+    "pct": 13
+   }
+  ],
+  "words": [
+   "HEAD The Explorer",
+   "HEAD ›",
+   "HEAD The Portfolio",
+   "How a Portfolio is Gathe"
+  ],
+  "chartPct": 5.5,
+  "panels": {
+   "page sheet sheet": [
+    5.5,
+    [
+     211.19,
+     85.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "portfolio-1280-Atelier": {
+  "name": "Atelier",
+  "box": [
+   25.59,
+   109.75,
+   569.59,
+   509.27
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 13,
+  "minRowH": 19.12,
+  "dead": [],
+  "total": 13600,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 100
+   },
+   {
+    "n": "HEAD The Explorer",
+    "pct": 100
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 100
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Explorer",
+   "HEAD ›",
+   "HEAD The Portfolio",
+   "HEAD learn this room",
+   "How a Portfolio is Gathe",
+   "i · At the Explorer",
+   "Draw nearer with the Gla",
+   "region is surveyed anew,",
+   "down the survey's corner",
+   "The Drawer",
+   "ii · On the Table",
+   "Each sheet turned down i",
+   "Chart Table, in the draw",
+   "chart's right edge, up t"
+  ],
+  "chartPct": 49.5,
+  "panels": {
+   "page sheet sheet": [
+    49.5,
+    [
+     470.61,
+     344.06
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "portfolio-1280-Help": {
+  "name": "Help",
+  "box": [
+   271.72,
+   109.81,
+   482.91,
+   219
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 3,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1431,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "How a Portfolio is Gathe"
+  ],
+  "chartPct": 3.5,
+  "panels": {
+   "page sheet sheet": [
+    3.5,
+    [
+     211.19,
+     53.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "writing-1280-Explorer": {
+  "name": "Explorer",
+  "box": [
+   60.33,
+   109.81,
+   271.52,
+   251
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 7
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 66
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Writing Room",
+   "HEAD learn this room",
+   "The Hjagstenu Archipelag",
+   "Being a true & faithful ",
+   "by Bregkalu the Wayfarer",
+   "“A",
+   "cold archipelago of blac"
+  ],
+  "chartPct": 4.8,
+  "panels": {
+   "page sheet sheet": [
+    4.8,
+    [
+     197.44,
+     85.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "writing-1280-Rooms": {
+  "name": "Rooms",
+  "box": [
+   139.81,
+   109.81,
+   366.45,
+   251
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1960,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "HEAD The Writing Room",
+   "The Hjagstenu Archipelag",
+   "Being a true & faithful ",
+   "by Bregkalu the Wayfarer",
+   "“A",
+   "cold archipelago of blac"
+  ],
+  "chartPct": 5.5,
+  "panels": {
+   "page sheet sheet": [
+    5.5,
+    [
+     226.64,
+     85.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "writing-1280-Atelier": {
+  "name": "Atelier",
+  "box": [
+   25.59,
+   109.75,
+   569.59,
+   509.27
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 13,
+  "minRowH": 19.12,
+  "dead": [],
+  "total": 13600,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 100
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 100
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Writing Room",
+   "HEAD learn this room",
+   "GAURNFJORD",
+   "KALAUND",
+   "GROKELDFJORD",
+   "KALEGHAUGVIK",
+   "Geigard",
+   "Druvend",
+   "Thrurkvik",
+   "Hjestvaufell",
+   "Keghjastfell",
+   "Gegga",
+   "Hughjund",
+   "Kaleg",
+   "Brergard",
+   "Graufjord",
+   "Hokvik",
+   "Drofjord",
+   "Sko",
+   "THE KEHJARG MARCH",
+   "THE JARLDOM OF KOST",
+   "THE JARLDOM OF DREDRU",
+   "THE JARLDOM OF GAUKALELD",
+   "The Kauhjo Torrent",
+   "The Kaloflow",
+   "The Hjagstenu Archipelag",
+   "Being a true & faithful ",
+   "by Bregkalu the Wayfarer",
+   "“A",
+   "cold archipelago of blac",
+   "harbors, and a drowned k",
+   "CHART № 1858074817"
+  ],
+  "chartPct": 48.3,
+  "panels": {
+   "page sheet sheet": [
+    48.3,
+    [
+     495.52,
+     344.06
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "writing-1280-Help": {
+  "name": "Help",
+  "box": [
+   271.72,
+   109.81,
+   482.91,
+   219
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 3,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1431,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "The Hjagstenu Archipelag"
+  ],
+  "chartPct": 3.2,
+  "panels": {
+   "page sheet sheet": [
+    3.2,
+    [
+     211.19,
+     53.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "today-1280-Explorer": {
+  "name": "Explorer",
+  "box": [
+   60.33,
+   109.81,
+   271.52,
+   251
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 7
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 66
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Seed of the Day",
+   "HEAD learn this room",
+   "The Sea of Baradzurg"
+  ],
+  "chartPct": 4.9,
+  "panels": {
+   "page sheet sheet": [
+    4.9,
+    [
+     161.52,
+     85.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "today-1280-Rooms": {
+  "name": "Rooms",
+  "box": [
+   139.81,
+   109.81,
+   351,
+   251
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "HEAD The Seed of the Day",
+   "The Sea of Baradzurg"
+  ],
+  "chartPct": 6.4,
+  "panels": {
+   "page sheet sheet": [
+    6.4,
+    [
+     211.19,
+     85.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "today-1280-Atelier": {
+  "name": "Atelier",
+  "box": [
+   25.59,
+   109.75,
+   569.59,
+   509.27
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 13,
+  "minRowH": 19.12,
+  "dead": [],
+  "total": 13600,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 100
+   },
+   {
+    "n": "HEAD learn this room",
+    "pct": 100
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD The Seed of the Day",
+   "HEAD learn this room",
+   "DRODGATE",
+   "SKAREGATE",
+   "DRU",
+   "Voryahold",
+   "Skaryadkeep",
+   "Dya",
+   "Garg",
+   "Thuzya",
+   "Malugat",
+   "Voremar",
+   "Grya",
+   "Malokeep",
+   "Thomarkeep",
+   "Kredgogat",
+   "Thurggru",
+   "Vorugegat",
+   "Skaremar",
+   "Dokdaburg",
+   "Dromarburg",
+   "Krukzu",
+   "The Sea of Baradzurg",
+   "THE THRONE OF ZYARGKRA",
+   "IRON DREDZO",
+   "THE EMPIRE OF GAD",
+   "IRON ZODVORARG",
+   "The Black Greth",
+   "River Thurgtho",
+   "The Black Dethdeth",
+   "The Dogat Cut",
+   "The Black Thogat",
+   "The Baramar Cut",
+   "The Black Zathgred",
+   "The Theth Thorns",
+   "The Druthzyak Archipelag",
+   "Being a true & faithful ",
+   "by Krukthu the Wayfarer ",
+   "CHART № 20261005"
+  ],
+  "chartPct": 56,
+  "panels": {
+   "page sheet sheet": [
+    56,
+    [
+     459.59,
+     344.06
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "today-1280-Help": {
+  "name": "Help",
+  "box": [
+   271.72,
+   109.81,
+   482.91,
+   219
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 3,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1431,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "The Sea of Baradzurg"
+  ],
+  "chartPct": 4,
+  "panels": {
+   "page sheet sheet": [
+    4,
+    [
+     211.19,
+     53.8
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "home-1280-Explorer": {
+  "name": "Explorer",
+  "box": [
+   60.33,
+   109.81,
+   271.52,
+   251
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "The Primer. Start here.",
+    "pct": 3
+   }
+  ],
+  "words": [],
+  "chartPct": 0,
+  "panels": {
+   "page sheet lf-sheet": [
+    1.4,
+    [
+     211.19,
+     141.19
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "home-1280-Rooms": {
+  "name": "Rooms",
+  "box": [
+   139.81,
+   109.81,
+   351,
+   251
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "The Primer. Start here.",
+    "pct": 3
+   }
+  ],
+  "words": [
+   "Nurunui"
+  ],
+  "chartPct": 0,
+  "panels": {
+   "page sheet lf-sheet": [
+    1.4,
+    [
+     211.19,
+     141.19
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "home-1280-Atelier": {
+  "name": "Atelier",
+  "box": [
+   25.59,
+   109.75,
+   569.59,
+   509.27
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 13,
+  "minRowH": 19.12,
+  "dead": [],
+  "total": 13600,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "The Primer. Start here.",
+    "pct": 100
+   }
+  ],
+  "words": [
+   "Nailo",
+   "Pong",
+   "Nanawotani",
+   "Nurunui",
+   "Haireno",
+   "The Primer",
+   "Start here",
+   "Notice to Mariners",
+   "No feature on this chart",
+   "Soundings are imaginary."
+  ],
+  "chartPct": 0,
+  "panels": {
+   "page sheet lf-sheet": [
+    10.5,
+    [
+     544,
+     399.52
+    ]
+   ],
+   "notice ": [
+    98.2,
+    [
+     208.15,
+     112.72
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "home-1280-Help": {
+  "name": "Help",
+  "box": [
+   271.72,
+   109.81,
+   482.91,
+   219
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 3,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1431,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "Nurunui"
+  ],
+  "chartPct": 0,
+  "panels": {
+   "page sheet lf-sheet": [
+    1.1,
+    [
+     211.19,
+     109.19
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "faq-1280-Explorer": {
+  "name": "Explorer",
+  "box": [
+   60.33,
+   109.81,
+   271.52,
+   251
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 7
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD Questions & Answers",
+   "About Vellum"
+  ],
+  "chartPct": 0,
+  "panels": {
+   "page sheet ": [
+    0.6,
+    [
+     211.19,
+     87.19
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "faq-1280-Rooms": {
+  "name": "Rooms",
+  "box": [
+   139.81,
+   109.81,
+   351,
+   251
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 4,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1855,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [
+   "HEAD Questions & Answers",
+   "About Vellum"
+  ],
+  "chartPct": 0,
+  "panels": {
+   "page sheet ": [
+    0.6,
+    [
+     211.19,
+     87.19
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "faq-1280-Atelier": {
+  "name": "Atelier",
+  "box": [
+   25.59,
+   109.75,
+   569.59,
+   509.27
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 13,
+  "minRowH": 19.12,
+  "dead": [],
+  "total": 13600,
+  "bad": 0,
+  "painters": {},
+  "cover": [
+   {
+    "n": "HEAD Vellum",
+    "pct": 100
+   }
+  ],
+  "words": [
+   "HEAD Vellum",
+   "HEAD ›",
+   "HEAD Questions & Answers",
+   "About Vellum",
+   "What is Vellum?",
+   "Vellum is a procedural c",
+   "Is this AI image generat",
+   "No. There is no machine ",
+   "Does Vellum count its vi",
+   "Yes, as a tally and noth",
+   ", which adds up how ofte"
+  ],
+  "chartPct": 0,
+  "panels": {
+   "page sheet ": [
+    5.8,
+    [
+     543.41,
+     345.45
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ },
+ "faq-1280-Help": {
+  "name": "Help",
+  "box": [
+   271.72,
+   109.81,
+   513.56,
+   219
+  ],
+  "vw": 1280,
+  "vh": 800,
+  "nrows": 3,
+  "minRowH": 32,
+  "dead": [],
+  "total": 1620,
+  "bad": 0,
+  "painters": {},
+  "cover": [],
+  "words": [],
+  "chartPct": 0,
+  "panels": {
+   "page sheet ": [
+    0.4,
+    [
+     241.84,
+     55.19
+    ]
+   ]
+  },
+  "onCornerInk": [],
+  "openCount": 1,
+  "over": 0
+ }
+}

@@ -53,6 +53,7 @@ So the top line is, in the words of comment 8164639883:
   - `stills/extra/`: the Explorer's drawer up with a menu open over it; the Prospect as it opens on the day's chart and on chart 42; and Rooms with a stand-in for the coming room.
 - **`measure/`**: what was read in the page each still was taken of. `measure/shut-*.json`, `measure/open-*.json` and `measure/states-*.json` hold a row a still, by direction; `measure/ruled-own.json`, `measure/ruled-coming.json` and `measure/today-arrival.json` are the states drawn after the sitting, and `measure/variants.json` the first round's alternatives. `measure/hands-*.txt` is each direction worked with a real mouse, keyboard and finger, `measure/ruled-hands-ruled.txt` and `measure/ruled-hands-today.txt` what only the ruled pair makes new, beside today. `measure/ink.txt` and `measure/ink-ruled.txt` are contrast, `measure/spacing.txt` and `measure/spacing-ruled.txt` the 24px rule for touch, and `measure/off-check-*.txt` the scripts-off pages held against pages with scripts truly disabled. `measure/arrivals.txt` holds the Primer's note, hand and ring against the corner opposite in all 81 of its arrivals, and `measure/style-box.txt` the Print Room's style names against their box.
 - **`mock/`**: the code as it ran. `mock/menu.css` and `mock/menu.ts` are the menus; `mock/directions.ts` says what each direction holds, and `mock/nav-html.ts` turns a built page into it.
+- **`plate-read/`**: the plate read of the ruled direction, made the same day by `vellum-plate-reader` with probes of its own: `plate-read/notes.md`, its figures and code under `plate-read/measure/`, and four of its pictures. What it found is below.
 - **`notes.md`**: the round's notes. The ruling and what drawing it whole showed come first; from "The notes as they stood at the sitting" on, they are what was put to Alex, unchanged.
 
 The names of the directions, in file names and tables:
@@ -134,9 +135,26 @@ No other chart changes its size at 1024, and none does at 1280. Five things a bu
 
 `notes.md` has the rest of the figures, and the defects in today's site that the menus take away.
 
+## What the plate reader found
+
+It read the ruled direction in eight rooms at 1024 and 1280, and at 640 with the menus shut, beside today. The layout holds: no name meets a corner or a panel, every row can be pressed, nothing paints over an open menu and no ink falls under 4.5 to 1. Its own page is `plate-read/notes.md`. **These are faults of the drawing, and a build puts them right rather than copying them:**
+
+- **The ink ring on an open name is too tight.** It touches the first letter and the sign, and covers the cream margin the press has without it (`plate-read/focus-rings-4x.png`). That the ring is ink stands; where it sits does not.
+- **The lit name's underline runs into its focus ring** when the menu is shut, on the same picture.
+- **"Today" is pressed over 14px of height**, where the four names beside it have 24.
+- **The sign stands 4px from its name and 4px from the next dot**, and that dot 6px from the name after it (`plate-read/stills/marks/names-enlarged-6x.png`).
+- **The Explorer's open menu leaves half words at its left edge**, of the trail and of "learn this room".
+
+One is for the re-review after use: with its menu shut, the name of the menu you are in differs from its neighbours by its underline almost alone, since lit cream against unlit is 1.17 to 1. The trail below it and the corner's title name the room.
+
+It corrects two of the round's figures. The lowest contrast is 5.09 to 1 and not 5.25: a resting name on home while a menu is open. And the check in `mock/hands.ts` that a wheel over an open menu leaves the chart alone was made at a point where the wheel does nothing with the menu shut either, so it could not fail; the plate reader tried it over the chart, and the claim holds.
+
+It did not read scripts off, touch, the Primer and its arrivals, the Prospect, the Reading Room, the Gallery, the Glossary or the Specimen.
+
 ## What is not kept
 
 - **The built sites**, .sites/ in the delivery: the pages of eight directions, today's among them, each with a scripts-off twin. `mock/build-sites.ts` makes them from a build.
+- **The plate read's other stills**, 73 MB of full pages of rooms that `stills/` already shows. `plate-read/notes.md` names them.
 - **The working page**, working-page.html, 5.5 MB: one file with the house faces and a picture of every room inside it. `mock/pocket.ts` makes it, and `measure/pocket-check.txt` is the log of its being tried.
 - **Repeats of one picture.** The ruled direction's own sheet for each room and for every other state, sheets/ruled/, which show the pages in `stills/` side by side. The crops the phone sheets are made of, stills/crops/ and stills/mark/. The ruled menus at 1280 in the ten rooms not named above, where a menu has the same size and place as at 1024. And the full pages of `five`, `four` and `opens`, which the sheets show; every figure measured on them is in `measure/`.
 - **The pictures under measure/**: the pairs, the arrivals, the style box and the hands, which are the pages the tables were read from.

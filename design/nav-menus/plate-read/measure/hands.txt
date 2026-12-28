@@ -1,0 +1,76 @@
+## mouse
+rest 900ms on Explorer: open=shut focus=body
+rest 900ms on Rooms: open=shut focus=body
+rest 900ms on Atelier: open=shut focus=body
+rest 900ms on Help: open=shut focus=body
+button down on Rooms, not released: open=shut focus=head:Rooms
+released: open=Rooms focus=head:Rooms
+press Rooms again: open=shut focus=head:Rooms
+one-at-a-time over all 12 ordered pairs checked
+press Explorer (open=Explorer focus=head:Explorer) Escape: open=shut focus=head:Explorer(ring)
+press Rooms (open=Rooms focus=head:Rooms) Escape: open=shut focus=head:Rooms(ring)
+press Atelier (open=Atelier focus=head:Atelier) Escape: open=shut focus=head:Atelier(ring)
+press Help (open=Help focus=head:Help) Escape: open=shut focus=head:Help(ring)
+press Explorer, then press bare ground at 560,740: open=shut focus=body
+press Rooms, then press bare ground at 560,740: open=shut focus=body
+press Atelier, then press bare ground at 560,740: open=shut focus=body
+press Help, then press bare ground at 560,740: open=shut focus=body
+press Explorer, then press bare ground at 520,30: open=shut focus=body
+press Rooms, then press bare ground at 520,30: open=shut focus=body
+press Atelier, then press bare ground at 520,30: open=shut focus=body
+press Help, then press bare ground at 520,30: open=shut focus=body
+Help open, press the seed box: open=shut focus=page:pr-seed(ring) active=pr-seed
+Rooms open, press its own "you are here"/first row area: open=shut focus=body
+## keyboard
+tab order from the top: head:Vellum(ring) > head:Today(ring) > head:Explorer(ring) > head:Rooms(ring) > head:Atelier(ring) > head:Help(ring) > head:Vellum(ring) > head:learn this room(ring) > page:The Isle of RahaiAntique(ring)
+Explorer: Enter -> open=Explorer focus=head:Explorer(ring)
+Explorer: Enter again -> open=shut focus=head:Explorer(ring)
+Explorer: Space -> open=Explorer focus=head:Explorer(ring)
+Explorer: ArrowDown -> open=Explorer focus=head:Explorer(ring) scrollY 0
+Explorer: Tab through -> 5 steps, last: Explorer focus=row:The Wayfarer's Ribbonthe(ring) | Explorer focus=row:The Portfoliothe sheets (ring) | shut focus=head:Rooms(ring)
+Explorer: Shift+Tab back -> open=shut focus=head:Explorer(ring)
+Explorer: Enter, Tab, Escape -> open=shut focus=head:Explorer(ring)
+Explorer: Enter, Shift+Tab off the name -> open=shut focus=head:Today(ring)
+Rooms: Enter -> open=Rooms focus=head:Rooms(ring)
+Rooms: Enter again -> open=shut focus=head:Rooms(ring)
+Rooms: Space -> open=Rooms focus=head:Rooms(ring)
+Rooms: ArrowDown -> open=Rooms focus=head:Rooms(ring) scrollY 0
+Rooms: Tab through -> 4 steps, last: Rooms focus=row:The Writing Roomevery se(ring) | Rooms focus=row:The Gallerya dozen world(ring) | shut focus=head:Atelier(ring)
+Rooms: Shift+Tab back -> open=shut focus=head:Rooms(ring)
+Rooms: Enter, Tab, Escape -> open=shut focus=head:Rooms(ring)
+Rooms: Enter, Shift+Tab off the name -> open=shut focus=head:Explorer(ring)
+Atelier: Enter -> open=Atelier focus=head:Atelier(ring)
+Atelier: Enter again -> open=shut focus=head:Atelier(ring)
+Atelier: Space -> open=Atelier focus=head:Atelier(ring)
+Atelier: ArrowDown -> open=Atelier focus=head:Atelier(ring) scrollY 0
+Atelier: Tab through -> 14 steps, last: Atelier focus=row:The Atlas(ring) | Atelier focus=row:The Primer(ring) | shut focus=head:Help(ring)
+Atelier: Shift+Tab back -> open=shut focus=head:Atelier(ring)
+Atelier: Enter, Tab, Escape -> open=shut focus=head:Atelier(ring)
+Atelier: Enter, Shift+Tab off the name -> open=shut focus=head:Rooms(ring)
+Help: Enter -> open=Help focus=head:Help(ring)
+Help: Enter again -> open=shut focus=head:Help(ring)
+Help: Space -> open=Help focus=head:Help(ring)
+Help: ArrowDown -> open=Help focus=head:Help(ring) scrollY 0
+Help: Tab through -> 4 steps, last: Help focus=row:Questions & Answershow t(ring) | Help focus=row:The Glossarythe words on(ring) | shut focus=head:Vellum(ring)
+Help: Shift+Tab back -> open=shut focus=head:Help(ring)
+Help: Enter, Tab, Escape -> open=shut focus=head:Help(ring)
+Help: Enter, Shift+Tab off the name -> open=shut focus=head:Atelier(ring)
+## the Explorer, chart 42
+drawer pressed: drawer expanded=true card=false
+then Explorer pressed: open=Explorer focus=head:Explorer drawer expanded=true card=false
+then Escape: open=shut focus=head:Explorer(ring) drawer expanded=true card=false
+second Escape: open=shut focus=head:Explorer(ring) drawer expanded=true card=false
+Explorer open, press the chart at 560,330: open=shut focus=page:The Isle of RahaiAntique drawer expanded=true card=false
+Rooms open, press the chart at 560,330: open=shut focus=page:The Isle of RahaiAntique drawer expanded=true card=false
+Atelier open, press the chart at 560,330: open=Atelier focus=body drawer expanded=true card=false
+Help open, press the chart at 560,330: open=shut focus=page:The Isle of RahaiAntique drawer expanded=true card=false
+Explorer open, wheel on chart at 480,640: open=shut focus=head:Explorer chart transform "" -> ""
+Atelier open, wheel on chart at 480,640: open=shut focus=head:Atelier chart transform "" -> ""
+## leaving and coming back
+Help, press first row -> /primer/ open=shut focus=body
+Back -> /print-room/ open=shut focus=body
+## the room you are in
+press "you are here" row: open=Rooms focus=body at /print-room/
+## today's small map, for the same keys
+today map: Enter, Tab, Escape -> open=shut focus=head:the chart of the atelier(ring)
+{"ruled":["EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled","EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled"],"today":[]}

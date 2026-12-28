@@ -1,0 +1,1755 @@
+{
+ "rings": [
+  {
+   "tag": "print-name-Today",
+   "n": "Today",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    26,
+    86,
+    63,
+    100
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 252,
+   "side": {
+    "top": 98,
+    "bottom": 98,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 10.06,
+    "median": 10.21
+   }
+  },
+  {
+   "tag": "print-name-Explorer",
+   "n": "Explorer",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    76,
+    88,
+    143,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 372,
+   "side": {
+    "top": 158,
+    "bottom": 158,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.75,
+    "median": 10.01
+   }
+  },
+  {
+   "tag": "print-open-name-Explorer",
+   "n": "Explorer",
+   "vis": true,
+   "outline": "solid 2px offset 0 rgb(74, 56, 38)",
+   "shadow": "rgb(255, 247, 228) 0px 0px 0px 4px",
+   "color": "rgb(74, 56, 38)",
+   "bg": "rgb(255, 247, 228)",
+   "box": [
+    76,
+    88,
+    143,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 340,
+   "side": {
+    "top": 142,
+    "bottom": 142,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.48,
+    "median": 10.1
+   }
+  },
+  {
+   "tag": "print-first-row-Explorer",
+   "n": "The Explorerevery seed",
+   "vis": true,
+   "outline": "solid 2px offset -3 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    61,
+    116,
+    271,
+    148
+   ],
+   "textBoxBeyondElement": [
+    -7.5,
+    -7.5
+   ],
+   "ringPx": 936,
+   "side": {
+    "top": 0,
+    "bottom": 0,
+    "left": 30,
+    "right": 0
+   },
+   "ringVsUnder": {
+    "p10": 10.44,
+    "median": 10.44
+   }
+  },
+  {
+   "tag": "print-name-Rooms",
+   "n": "RoomsThe Print Room",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    155,
+    88,
+    204,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 300,
+   "side": {
+    "top": 122,
+    "bottom": 122,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.55,
+    "median": 9.71
+   }
+  },
+  {
+   "tag": "print-open-name-Rooms",
+   "n": "RoomsThe Print Room",
+   "vis": true,
+   "outline": "solid 2px offset 0 rgb(74, 56, 38)",
+   "shadow": "rgb(255, 247, 228) 0px 0px 0px 4px",
+   "color": "rgb(74, 56, 38)",
+   "bg": "rgb(255, 247, 228)",
+   "box": [
+    155,
+    88,
+    204,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 227,
+   "side": {
+    "top": 106,
+    "bottom": 65,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.6,
+    "median": 10.32
+   }
+  },
+  {
+   "tag": "print-first-row-Rooms",
+   "n": "The Reading Roomwatch ",
+   "vis": true,
+   "outline": "solid 2px offset -3 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    141,
+    148,
+    350,
+    180
+   ],
+   "textBoxBeyondElement": [
+    -7.5,
+    -7.5
+   ],
+   "ringPx": 932,
+   "side": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "ringVsUnder": {
+    "p10": 10.44,
+    "median": 10.44
+   }
+  },
+  {
+   "tag": "print-name-Atelier",
+   "n": "Atelier",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    217,
+    88,
+    275,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 336,
+   "side": {
+    "top": 140,
+    "bottom": 140,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.31,
+    "median": 9.55
+   }
+  },
+  {
+   "tag": "print-open-name-Atelier",
+   "n": "Atelier",
+   "vis": true,
+   "outline": "solid 2px offset 0 rgb(74, 56, 38)",
+   "shadow": "rgb(255, 247, 228) 0px 0px 0px 4px",
+   "color": "rgb(74, 56, 38)",
+   "bg": "rgb(255, 247, 228)",
+   "box": [
+    217,
+    88,
+    275,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 304,
+   "side": {
+    "top": 124,
+    "bottom": 124,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.48,
+    "median": 10.1
+   }
+  },
+  {
+   "tag": "print-first-row-Atelier",
+   "n": "Vellum",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    75,
+    348,
+    108,
+    371
+   ],
+   "textBoxBeyondElement": [
+    6.9,
+    0.6
+   ],
+   "ringPx": 135,
+   "side": {
+    "top": 0,
+    "bottom": 135,
+    "left": 0,
+    "right": 0
+   },
+   "ringVsUnder": {
+    "p10": 1.42,
+    "median": 5.45
+   }
+  },
+  {
+   "tag": "print-name-Help",
+   "n": "Help",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    287,
+    88,
+    327,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 264,
+   "side": {
+    "top": 104,
+    "bottom": 104,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.27,
+    "median": 9.45
+   }
+  },
+  {
+   "tag": "print-open-name-Help",
+   "n": "Help",
+   "vis": true,
+   "outline": "solid 2px offset 0 rgb(74, 56, 38)",
+   "shadow": "rgb(255, 247, 228) 0px 0px 0px 4px",
+   "color": "rgb(74, 56, 38)",
+   "bg": "rgb(255, 247, 228)",
+   "box": [
+    287,
+    88,
+    327,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 232,
+   "side": {
+    "top": 88,
+    "bottom": 88,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.63,
+    "median": 10.23
+   }
+  },
+  {
+   "tag": "print-first-row-Help",
+   "n": "The Primerevery room, ",
+   "vis": true,
+   "outline": "solid 2px offset -3 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    273,
+    116,
+    482,
+    148
+   ],
+   "textBoxBeyondElement": [
+    -7.5,
+    -7.5
+   ],
+   "ringPx": 932,
+   "side": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "ringVsUnder": {
+    "p10": 10.44,
+    "median": 10.44
+   }
+  },
+  {
+   "tag": "home-name-Today",
+   "n": "Today",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    26,
+    86,
+    63,
+    100
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 252,
+   "side": {
+    "top": 98,
+    "bottom": 98,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 6.2,
+    "median": 6.39
+   }
+  },
+  {
+   "tag": "home-name-Explorer",
+   "n": "Explorer",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    76,
+    88,
+    143,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 372,
+   "side": {
+    "top": 158,
+    "bottom": 158,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 6.1,
+    "median": 6.46
+   }
+  },
+  {
+   "tag": "home-open-name-Explorer",
+   "n": "Explorer",
+   "vis": true,
+   "outline": "solid 2px offset 0 rgb(74, 56, 38)",
+   "shadow": "rgb(255, 247, 228) 0px 0px 0px 4px",
+   "color": "rgb(74, 56, 38)",
+   "bg": "rgb(255, 247, 228)",
+   "box": [
+    76,
+    88,
+    143,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 340,
+   "side": {
+    "top": 142,
+    "bottom": 142,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.48,
+    "median": 10.1
+   }
+  },
+  {
+   "tag": "home-first-row-Explorer",
+   "n": "The Explorerevery seed",
+   "vis": true,
+   "outline": "solid 2px offset -3 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    61,
+    116,
+    271,
+    148
+   ],
+   "textBoxBeyondElement": [
+    -7.5,
+    -7.5
+   ],
+   "ringPx": 936,
+   "side": {
+    "top": 0,
+    "bottom": 0,
+    "left": 30,
+    "right": 0
+   },
+   "ringVsUnder": {
+    "p10": 10.44,
+    "median": 10.44
+   }
+  },
+  {
+   "tag": "home-name-Rooms",
+   "n": "Rooms",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    155,
+    88,
+    204,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 413,
+   "side": {
+    "top": 141,
+    "bottom": 160,
+    "left": 28,
+    "right": 41
+   },
+   "ringVsUnder": {
+    "p10": 1.1,
+    "median": 6.17
+   }
+  },
+  {
+   "tag": "home-open-name-Rooms",
+   "n": "Rooms",
+   "vis": true,
+   "outline": "solid 2px offset 0 rgb(74, 56, 38)",
+   "shadow": "rgb(255, 247, 228) 0px 0px 0px 4px",
+   "color": "rgb(74, 56, 38)",
+   "bg": "rgb(255, 247, 228)",
+   "box": [
+    155,
+    88,
+    204,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 268,
+   "side": {
+    "top": 106,
+    "bottom": 106,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.48,
+    "median": 10.1
+   }
+  },
+  {
+   "tag": "home-first-row-Rooms",
+   "n": "The Print Roomtake a w",
+   "vis": true,
+   "outline": "solid 2px offset -3 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    141,
+    116,
+    350,
+    148
+   ],
+   "textBoxBeyondElement": [
+    -7.5,
+    -7.5
+   ],
+   "ringPx": 932,
+   "side": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "ringVsUnder": {
+    "p10": 10.44,
+    "median": 10.44
+   }
+  },
+  {
+   "tag": "home-name-Atelier",
+   "n": "Atelier",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    217,
+    88,
+    275,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 645,
+   "side": {
+    "top": 152,
+    "bottom": 235,
+    "left": 59,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 1.09,
+    "median": 6.24
+   }
+  },
+  {
+   "tag": "home-open-name-Atelier",
+   "n": "Atelier",
+   "vis": true,
+   "outline": "solid 2px offset 0 rgb(74, 56, 38)",
+   "shadow": "rgb(255, 247, 228) 0px 0px 0px 4px",
+   "color": "rgb(74, 56, 38)",
+   "bg": "rgb(255, 247, 228)",
+   "box": [
+    217,
+    88,
+    275,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 304,
+   "side": {
+    "top": 124,
+    "bottom": 124,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.48,
+    "median": 10.1
+   }
+  },
+  {
+   "tag": "home-first-row-Atelier",
+   "n": "The Explorer",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    266,
+    270,
+    329,
+    293
+   ],
+   "textBoxBeyondElement": [
+    6.9,
+    0
+   ],
+   "ringPx": 222,
+   "side": {
+    "top": 0,
+    "bottom": 222,
+    "left": 0,
+    "right": 0
+   },
+   "ringVsUnder": {
+    "p10": 1.18,
+    "median": 5.04
+   }
+  },
+  {
+   "tag": "home-name-Help",
+   "n": "Help",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    287,
+    88,
+    327,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 266,
+   "side": {
+    "top": 104,
+    "bottom": 106,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 6.21,
+    "median": 6.43
+   }
+  },
+  {
+   "tag": "home-open-name-Help",
+   "n": "Help",
+   "vis": true,
+   "outline": "solid 2px offset 0 rgb(74, 56, 38)",
+   "shadow": "rgb(255, 247, 228) 0px 0px 0px 4px",
+   "color": "rgb(74, 56, 38)",
+   "bg": "rgb(255, 247, 228)",
+   "box": [
+    287,
+    88,
+    327,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 232,
+   "side": {
+    "top": 88,
+    "bottom": 88,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.55,
+    "median": 10.09
+   }
+  },
+  {
+   "tag": "home-first-row-Help",
+   "n": "The Primerevery room, ",
+   "vis": true,
+   "outline": "solid 2px offset -3 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    273,
+    116,
+    482,
+    148
+   ],
+   "textBoxBeyondElement": [
+    -7.5,
+    -7.5
+   ],
+   "ringPx": 932,
+   "side": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "ringVsUnder": {
+    "p10": 10.44,
+    "median": 10.44
+   }
+  },
+  {
+   "tag": "explorer-name-Today",
+   "n": "Today",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    26,
+    86,
+    63,
+    100
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 252,
+   "side": {
+    "top": 98,
+    "bottom": 98,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 10.01,
+    "median": 10.21
+   }
+  },
+  {
+   "tag": "explorer-name-Explorer",
+   "n": "ExplorerThe Explorer",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    76,
+    88,
+    143,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 372,
+   "side": {
+    "top": 158,
+    "bottom": 158,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.7,
+    "median": 9.9
+   }
+  },
+  {
+   "tag": "explorer-open-name-Explorer",
+   "n": "ExplorerThe Explorer",
+   "vis": true,
+   "outline": "solid 2px offset 0 rgb(74, 56, 38)",
+   "shadow": "rgb(255, 247, 228) 0px 0px 0px 4px",
+   "color": "rgb(74, 56, 38)",
+   "bg": "rgb(255, 247, 228)",
+   "box": [
+    76,
+    88,
+    143,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 282,
+   "side": {
+    "top": 142,
+    "bottom": 84,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.6,
+    "median": 10.32
+   }
+  },
+  {
+   "tag": "explorer-first-row-Explorer",
+   "n": "The Prospectthe second",
+   "vis": true,
+   "outline": "solid 2px offset -3 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    61,
+    148,
+    271,
+    180
+   ],
+   "textBoxBeyondElement": [
+    -7.5,
+    -7.5
+   ],
+   "ringPx": 936,
+   "side": {
+    "top": 0,
+    "bottom": 0,
+    "left": 30,
+    "right": 0
+   },
+   "ringVsUnder": {
+    "p10": 10.44,
+    "median": 10.44
+   }
+  },
+  {
+   "tag": "explorer-name-Rooms",
+   "n": "Rooms",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    155,
+    88,
+    204,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 300,
+   "side": {
+    "top": 122,
+    "bottom": 122,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.41,
+    "median": 9.6
+   }
+  },
+  {
+   "tag": "explorer-open-name-Rooms",
+   "n": "Rooms",
+   "vis": true,
+   "outline": "solid 2px offset 0 rgb(74, 56, 38)",
+   "shadow": "rgb(255, 247, 228) 0px 0px 0px 4px",
+   "color": "rgb(74, 56, 38)",
+   "bg": "rgb(255, 247, 228)",
+   "box": [
+    155,
+    88,
+    204,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 268,
+   "side": {
+    "top": 106,
+    "bottom": 106,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.48,
+    "median": 10.1
+   }
+  },
+  {
+   "tag": "explorer-first-row-Rooms",
+   "n": "The Print Roomtake a w",
+   "vis": true,
+   "outline": "solid 2px offset -3 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    141,
+    116,
+    350,
+    148
+   ],
+   "textBoxBeyondElement": [
+    -7.5,
+    -7.5
+   ],
+   "ringPx": 932,
+   "side": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "ringVsUnder": {
+    "p10": 10.44,
+    "median": 10.44
+   }
+  },
+  {
+   "tag": "explorer-name-Atelier",
+   "n": "Atelier",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    217,
+    88,
+    275,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 336,
+   "side": {
+    "top": 140,
+    "bottom": 140,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.26,
+    "median": 9.45
+   }
+  },
+  {
+   "tag": "explorer-open-name-Atelier",
+   "n": "Atelier",
+   "vis": true,
+   "outline": "solid 2px offset 0 rgb(74, 56, 38)",
+   "shadow": "rgb(255, 247, 228) 0px 0px 0px 4px",
+   "color": "rgb(74, 56, 38)",
+   "bg": "rgb(255, 247, 228)",
+   "box": [
+    217,
+    88,
+    275,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 304,
+   "side": {
+    "top": 124,
+    "bottom": 124,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.47,
+    "median": 10.04
+   }
+  },
+  {
+   "tag": "explorer-first-row-Atelier",
+   "n": "Vellum",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    75,
+    348,
+    108,
+    371
+   ],
+   "textBoxBeyondElement": [
+    6.9,
+    0.6
+   ],
+   "ringPx": 135,
+   "side": {
+    "top": 0,
+    "bottom": 135,
+    "left": 0,
+    "right": 0
+   },
+   "ringVsUnder": {
+    "p10": 1.42,
+    "median": 5.48
+   }
+  },
+  {
+   "tag": "explorer-name-Help",
+   "n": "Help",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    287,
+    88,
+    327,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 264,
+   "side": {
+    "top": 104,
+    "bottom": 104,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.16,
+    "median": 9.41
+   }
+  },
+  {
+   "tag": "explorer-open-name-Help",
+   "n": "Help",
+   "vis": true,
+   "outline": "solid 2px offset 0 rgb(74, 56, 38)",
+   "shadow": "rgb(255, 247, 228) 0px 0px 0px 4px",
+   "color": "rgb(74, 56, 38)",
+   "bg": "rgb(255, 247, 228)",
+   "box": [
+    287,
+    88,
+    327,
+    102
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 232,
+   "side": {
+    "top": 88,
+    "bottom": 88,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.55,
+    "median": 10.09
+   }
+  },
+  {
+   "tag": "explorer-first-row-Help",
+   "n": "The Primerevery room, ",
+   "vis": true,
+   "outline": "solid 2px offset -3 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    273,
+    116,
+    482,
+    148
+   ],
+   "textBoxBeyondElement": [
+    -7.5,
+    -7.5
+   ],
+   "ringPx": 932,
+   "side": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+   },
+   "ringVsUnder": {
+    "p10": 10.44,
+    "median": 10.44
+   }
+  },
+  {
+   "tag": "today-name",
+   "n": "Explorer",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    74,
+    86,
+    133,
+    100
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 340,
+   "side": {
+    "top": 142,
+    "bottom": 142,
+    "left": 28,
+    "right": 28
+   },
+   "ringVsUnder": {
+    "p10": 9.71,
+    "median": 10.01
+   }
+  },
+  {
+   "tag": "today-map-press",
+   "n": "the chart of the ateli",
+   "vis": true,
+   "outline": "solid 2px offset 2 rgb(255, 247, 228)",
+   "shadow": "none",
+   "color": "rgb(255, 247, 228)",
+   "bg": "rgba(0, 0, 0, 0)",
+   "box": [
+    182,
+    113,
+    332,
+    126
+   ],
+   "textBoxBeyondElement": [
+    0,
+    0
+   ],
+   "ringPx": 700,
+   "side": {
+    "top": 324,
+    "bottom": 324,
+    "left": 26,
+    "right": 26
+   },
+   "ringVsUnder": {
+    "p10": 8.85,
+    "median": 9.13
+   }
+  }
+ ],
+ "targets": {
+  "ruled/print-room/#seed=42": [
+   {
+    "n": "Today",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 14,
+    "hitW": 38,
+    "top": 88,
+    "bottom": 101
+   },
+   {
+    "n": "Explorer",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 24,
+    "hitW": 74,
+    "top": 83,
+    "bottom": 106
+   },
+   {
+    "n": "RoomsThe Print Roo",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 24,
+    "hitW": 56,
+    "top": 83,
+    "bottom": 106
+   },
+   {
+    "n": "Atelier",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 24,
+    "hitW": 64,
+    "top": 83,
+    "bottom": 106
+   },
+   {
+    "n": "Help",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 24,
+    "hitW": 46,
+    "top": 83,
+    "bottom": 106
+   },
+   {
+    "n": "Vellum",
+    "boxH": 13,
+    "boxT": 112.9,
+    "hitH": 14,
+    "hitW": 38,
+    "top": 112,
+    "bottom": 125
+   }
+  ],
+  "today/print-room/#seed=42": [
+   {
+    "n": "Today",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 14,
+    "hitW": 38,
+    "top": 88,
+    "bottom": 101
+   },
+   {
+    "n": "Explorer",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 14,
+    "hitW": 60,
+    "top": 88,
+    "bottom": 101
+   },
+   {
+    "n": "Writing Room",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 14,
+    "hitW": 94,
+    "top": 88,
+    "bottom": 101
+   },
+   {
+    "n": "Reading Room",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 14,
+    "hitW": 92,
+    "top": 88,
+    "bottom": 101
+   },
+   {
+    "n": "Print Room",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 1,
+    "hitW": 1,
+    "top": 95,
+    "bottom": 95
+   },
+   {
+    "n": "Gallery",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 14,
+    "hitW": 52,
+    "top": 88,
+    "bottom": 101
+   },
+   {
+    "n": "Primer",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 14,
+    "hitW": 46,
+    "top": 88,
+    "bottom": 101
+   },
+   {
+    "n": "Q & A",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 14,
+    "hitW": 40,
+    "top": 88,
+    "bottom": 101
+   },
+   {
+    "n": "Glossary",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 14,
+    "hitW": 58,
+    "top": 88,
+    "bottom": 101
+   },
+   {
+    "n": "Vellum",
+    "boxH": 13,
+    "boxT": 112.9,
+    "hitH": 14,
+    "hitW": 38,
+    "top": 112,
+    "bottom": 125
+   },
+   {
+    "n": "the chart of the a",
+    "boxH": 13,
+    "boxT": 112.9,
+    "hitH": 14,
+    "hitW": 121,
+    "top": 112,
+    "bottom": 125
+   }
+  ],
+  "ruled/faq/": [
+   {
+    "n": "Today",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 14,
+    "hitW": 38,
+    "top": 88,
+    "bottom": 101
+   },
+   {
+    "n": "Explorer",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 24,
+    "hitW": 74,
+    "top": 83,
+    "bottom": 106
+   },
+   {
+    "n": "Rooms",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 24,
+    "hitW": 56,
+    "top": 83,
+    "bottom": 106
+   },
+   {
+    "n": "Atelier",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 24,
+    "hitW": 64,
+    "top": 83,
+    "bottom": 106
+   },
+   {
+    "n": "HelpQuestions & An",
+    "boxH": 14,
+    "boxT": 87.8,
+    "hitH": 24,
+    "hitW": 46,
+    "top": 83,
+    "bottom": 106
+   },
+   {
+    "n": "Vellum",
+    "boxH": 13,
+    "boxT": 112.9,
+    "hitH": 14,
+    "hitW": 38,
+    "top": 112,
+    "bottom": 125
+   }
+  ]
+ },
+ "marks": {
+  "explorer-1024": {
+   "lit": "Explorer",
+   "litColor": "rgb(255, 247, 228)",
+   "deco": "underline 1px 5.184px",
+   "arrow": [
+    "4.14062px",
+    "4.14062px",
+    "1px"
+   ],
+   "font": "11.52px",
+   "current": [
+    "trail The Explorer"
+   ],
+   "navBottom": 101.8125,
+   "trailTop": 111.40625
+  },
+  "explorer-1280": {
+   "lit": "Explorer",
+   "litColor": "rgb(255, 247, 228)",
+   "deco": "underline 1px 5.184px",
+   "arrow": [
+    "4.14062px",
+    "4.14062px",
+    "1px"
+   ],
+   "font": "11.52px",
+   "current": [
+    "trail The Explorer"
+   ],
+   "navBottom": 101.8125,
+   "trailTop": 111.40625
+  },
+  "print-1024": {
+   "lit": "Rooms",
+   "litColor": "rgb(255, 247, 228)",
+   "deco": "underline 1px 5.184px",
+   "arrow": [
+    "4.14062px",
+    "4.14062px",
+    "1px"
+   ],
+   "font": "11.52px",
+   "current": [
+    "trail The Print Room"
+   ],
+   "navBottom": 101.8125,
+   "trailTop": 111.40625
+  },
+  "print-1280": {
+   "lit": "Rooms",
+   "litColor": "rgb(255, 247, 228)",
+   "deco": "underline 1px 5.184px",
+   "arrow": [
+    "4.14062px",
+    "4.14062px",
+    "1px"
+   ],
+   "font": "11.52px",
+   "current": [
+    "trail The Print Room"
+   ],
+   "navBottom": 101.8125,
+   "trailTop": 111.40625
+  },
+  "ribbon-1024": {
+   "lit": "Explorer",
+   "litColor": "rgb(255, 247, 228)",
+   "deco": "underline 1px 5.184px",
+   "arrow": [
+    "4.14062px",
+    "4.14062px",
+    "1px"
+   ],
+   "font": "11.52px",
+   "current": [
+    "trail The Wayfarer's Ribbon"
+   ],
+   "navBottom": 101.8125,
+   "trailTop": 111.40625
+  },
+  "ribbon-1280": {
+   "lit": "Explorer",
+   "litColor": "rgb(255, 247, 228)",
+   "deco": "underline 1px 5.184px",
+   "arrow": [
+    "4.14062px",
+    "4.14062px",
+    "1px"
+   ],
+   "font": "11.52px",
+   "current": [
+    "trail The Wayfarer's Ribbon"
+   ],
+   "navBottom": 101.8125,
+   "trailTop": 111.40625
+  },
+  "portfolio-1024": {
+   "lit": "Explorer",
+   "litColor": "rgb(255, 247, 228)",
+   "deco": "underline 1px 5.184px",
+   "arrow": [
+    "4.14062px",
+    "4.14062px",
+    "1px"
+   ],
+   "font": "11.52px",
+   "current": [
+    "trail The Portfolio"
+   ],
+   "navBottom": 101.8125,
+   "trailTop": 111.40625
+  },
+  "portfolio-1280": {
+   "lit": "Explorer",
+   "litColor": "rgb(255, 247, 228)",
+   "deco": "underline 1px 5.184px",
+   "arrow": [
+    "4.14062px",
+    "4.14062px",
+    "1px"
+   ],
+   "font": "11.52px",
+   "current": [
+    "trail The Portfolio"
+   ],
+   "navBottom": 101.8125,
+   "trailTop": 111.40625
+  },
+  "writing-1024": {
+   "lit": "Rooms",
+   "litColor": "rgb(255, 247, 228)",
+   "deco": "underline 1px 5.184px",
+   "arrow": [
+    "4.14062px",
+    "4.14062px",
+    "1px"
+   ],
+   "font": "11.52px",
+   "current": [
+    "trail The Writing Room"
+   ],
+   "navBottom": 101.8125,
+   "trailTop": 111.40625
+  },
+  "writing-1280": {
+   "lit": "Rooms",
+   "litColor": "rgb(255, 247, 228)",
+   "deco": "underline 1px 5.184px",
+   "arrow": [
+    "4.14062px",
+    "4.14062px",
+    "1px"
+   ],
+   "font": "11.52px",
+   "current": [
+    "trail The Writing Room"
+   ],
+   "navBottom": 101.8125,
+   "trailTop": 111.40625
+  },
+  "today-1024": {
+   "lit": "Today",
+   "litColor": "rgb(255, 247, 228)",
+   "deco": "underline 1px 5.184px",
+   "arrow": [
+    "4.14062px",
+    "4.14062px",
+    "1px"
+   ],
+   "font": "11.52px",
+   "current": [
+    "names Today"
+   ],
+   "navBottom": 101.8125,
+   "trailTop": 111.40625
+  },
+  "today-1280": {
+   "lit": "Today",
+   "litColor": "rgb(255, 247, 228)",
+   "deco": "underline 1px 5.184px",
+   "arrow": [
+    "4.14062px",
+    "4.14062px",
+    "1px"
+   ],
+   "font": "11.52px",
+   "current": [
+    "names Today"
+   ],
+   "navBottom": 101.8125,
+   "trailTop": 111.40625
+  },
+  "home-1024": {
+   "lit": null,
+   "litColor": null,
+   "deco": null,
+   "arrow": [
+    "4.14062px",
+    "4.14062px",
+    "1px"
+   ],
+   "font": "11.52px",
+   "current": [],
+   "navBottom": 101.8125,
+   "trailTop": null
+  },
+  "home-1280": {
+   "lit": null,
+   "litColor": null,
+   "deco": null,
+   "arrow": [
+    "4.14062px",
+    "4.14062px",
+    "1px"
+   ],
+   "font": "11.52px",
+   "current": [],
+   "navBottom": 101.8125,
+   "trailTop": null
+  },
+  "faq-1024": {
+   "lit": "Help",
+   "litColor": "rgb(255, 247, 228)",
+   "deco": "underline 1px 5.184px",
+   "arrow": [
+    "4.14062px",
+    "4.14062px",
+    "1px"
+   ],
+   "font": "11.52px",
+   "current": [
+    "trail Questions & Answers"
+   ],
+   "navBottom": 101.8125,
+   "trailTop": 111.40625
+  },
+  "faq-1280": {
+   "lit": "Help",
+   "litColor": "rgb(255, 247, 228)",
+   "deco": "underline 1px 5.184px",
+   "arrow": [
+    "4.14062px",
+    "4.14062px",
+    "1px"
+   ],
+   "font": "11.52px",
+   "current": [
+    "trail Questions & Answers"
+   ],
+   "navBottom": 101.8125,
+   "trailTop": 111.40625
+  }
+ },
+ "arrow": [
+  {
+   "n": "Explorer",
+   "px": 19,
+   "w": 7,
+   "h": 5,
+   "best": 8.19,
+   "over3": 10,
+   "over45": 5
+  },
+  {
+   "n": "Rooms",
+   "px": 19,
+   "w": 7,
+   "h": 5,
+   "best": 8.06,
+   "over3": 9,
+   "over45": 5
+  },
+  {
+   "n": "Atelier",
+   "px": 19,
+   "w": 7,
+   "h": 5,
+   "best": 7.82,
+   "over3": 9,
+   "over45": 5
+  },
+  {
+   "n": "Help",
+   "px": 19,
+   "w": 7,
+   "h": 5,
+   "best": 7.82,
+   "over3": 9,
+   "over45": 5
+  }
+ ],
+ "underline": {
+  "px": 203,
+  "y": [
+   92,
+   126
+  ],
+  "x": [
+   78,
+   326
+  ],
+  "best": 9.861307758608952
+ },
+ "litVsUnlit": 1.165,
+ "trailInkTop": 92
+}
