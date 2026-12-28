@@ -3,11 +3,13 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { defaultRecipe, generateWorld } from "../world/generate.ts";
 import { renderMap } from "../render/map-renderer.ts";
-import type { StyleName } from "../render/style.ts";
+import { STYLES, type StyleName } from "../render/style.ts";
 import type { ThemeName } from "../render/layers/field.ts";
 import type { MapType } from "../terrain/heightfield.ts";
 import type { ClimateBand } from "../climate/climate.ts";
 import { findBrowser, rasterizeSvg, NO_BROWSER_HINT } from "./raster.ts";
+
+const STYLE_LIST = Object.keys(STYLES).join(" | ");
 
 const HELP = `vellum: an atelier of imaginary cartography
 
@@ -16,7 +18,7 @@ Usage:
 
 Options:
   --seed <n>        World seed (default: random; always printed)
-  --style <s>       antique | topographic | ink | nautical  (default: antique)
+  --style <s>       ${STYLE_LIST}  (default: antique)
   --type <t>        island | archipelago | continent | citystate  (default: by seed)
   --band <b>        temperate | tropical | polar      (default: by seed)
   --grid <WxH>      Simulation grid (default: 320x240)
@@ -49,11 +51,11 @@ function parseGrid(s: string | undefined): ParsedGrid | undefined {
   return { gridW, gridH };
 }
 
+const isStyle = (s: string): s is StyleName => Object.hasOwn(STYLES, s);
+
 function validateStyle(s: string): StyleName {
-  if (s === "antique" || s === "topographic" || s === "ink" || s === "nautical") {
-    return s;
-  }
-  throw new Error(`unknown style "${s}" (use antique | topographic | ink | nautical)`);
+  if (isStyle(s)) return s;
+  throw new Error(`unknown style "${s}" (use ${STYLE_LIST})`);
 }
 
 function validateType(s: string | undefined): MapType | undefined {

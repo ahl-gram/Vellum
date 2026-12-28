@@ -9,6 +9,7 @@ import { renderMap } from "../render/map-renderer.ts";
 import { armsSvgDocument, paletteForStyle } from "../render/layers/heraldry.ts";
 import { STYLES, type StyleName } from "../render/style.ts";
 import { escapeXml } from "../render/svg.ts";
+import { DRAUGHTINGS } from "./draughtings.ts";
 import { THEMATIC } from "./thematic.ts";
 import { createLoreWriter } from "../society/lore.ts";
 import { createChainCache, type ChainCache } from "../world/detail-chain.ts";
@@ -232,23 +233,11 @@ export function composeAtlas(world: World, opts: { width?: number; bannerStyle?:
     title: "The world chart, drawn in the antique manner",
     svg: renderMap(world, { style: "antique", widthPx: width, legend: true }),
   };
-  const draughtings: AtlasPlate[] = [
-    {
-      key: "topographic",
-      title: "Topographic",
-      svg: renderMap(world, { style: "topographic", widthPx: width, legend: true }),
-    },
-    {
-      key: "ink",
-      title: "Pen & ink",
-      svg: renderMap(world, { style: "ink", widthPx: width, legend: true }),
-    },
-    {
-      key: "nautical",
-      title: "Nautical",
-      svg: renderMap(world, { style: "nautical", widthPx: width, legend: true }),
-    },
-  ];
+  const draughtings: AtlasPlate[] = DRAUGHTINGS.map(({ style, title }) => ({
+    key: style,
+    title,
+    svg: renderMap(world, { style, widthPx: width, legend: true }),
+  }));
   const themes: AtlasPlate[] = THEMATIC.map(({ theme, title, style }) => ({
     key: `theme-${theme}`,
     title,

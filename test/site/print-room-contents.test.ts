@@ -45,6 +45,7 @@ test("unbound, the twelve rows stand in the mockup's words with no plates and no
     /The chart, drawn in the <em>antique<\/em> manner/,
     "the atlas's first plate is the antique chart by construction, never 'as proofed' (the proof may be another style, skeptic round 2)",
   );
+  assert.match(li[1]!, /Other draughtings: <em>topographic, pen &amp; ink, nautical<\/em>/);
   assert.match(li[6]!, /Regional surveys, two close-ins/);
   assert.match(li[7]!, /The prospect of the capital/);
   assert.match(li[8]!, /The road from the capital<\/span>/);

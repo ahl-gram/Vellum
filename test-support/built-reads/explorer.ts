@@ -1,6 +1,7 @@
 import { TURN_FACES } from "../../src/site/explorer/verso.ts";
 import { parseTableValue } from "../../src/site/shared/table-address.ts";
 import { faults, same, text } from "../built-dom.ts";
+import { unofferedStyles } from "./style-picker.ts";
 
 export function br1Faults(doc: Document): string[] {
   const groupOf = (id: string): string | null => {
@@ -228,7 +229,7 @@ const SAMPLES: Record<string, string> = {
 };
 
 export function br11Faults(doc: Document): string[] {
-  const out: string[] = [];
+  const out = unofferedStyles(doc, "style");
   for (const id of ["style", "type", "band", "theme"]) {
     const values = [...(doc.getElementById(id)?.querySelectorAll("option") ?? [])]
       .map((o) => o.getAttribute("value") ?? "")

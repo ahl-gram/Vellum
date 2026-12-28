@@ -1,7 +1,7 @@
 import type { MapStyle } from "../../render/style.ts";
 import type { DressContext } from "../../prospect/dress/context.ts";
 
-const RIBBON_DRESSES = ["antique", "ink"] as const;
+export const RIBBON_DRESSES = ["antique", "ink"] as const;
 export type RibbonDress = (typeof RIBBON_DRESSES)[number];
 
 export type RibbonPaint = {

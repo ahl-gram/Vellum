@@ -76,6 +76,7 @@ const REFUSALS: ReadonlyArray<readonly [flag: string, args: readonly string[], m
   ["grid", ["--grid", "abc"], '--grid expects WxH (e.g. 320x240), got "abc"'],
   ["grid", ["--grid", "10x10"], "--grid must be between 40x30 and 1200x900"],
   ["style", ["--style", "bogus"], 'unknown style "bogus" (use antique | topographic | ink | nautical)'],
+  ["style", ["--style", "toString"], 'unknown style "toString" (use antique | topographic | ink | nautical)'],
   ["type", ["--type", "bogus"], 'unknown map type "bogus"'],
   ["band", ["--band", "bogus"], 'unknown climate band "bogus"'],
   ["theme", ["--theme", "bogus"], 'unknown theme "bogus" (use vegetation | climate | moisture | population)'],
