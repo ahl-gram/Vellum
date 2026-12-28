@@ -29,11 +29,10 @@ const GREYS: Record<Tincture, string> = {
 };
 
 export function paletteForStyle(style: MapStyle): ArmsPalette {
-  const isInk = style.name === "ink";
-  const table = isInk ? GREYS : HERALDIC;
+  const table = style.monochrome ? GREYS : HERALDIC;
   return {
     tincture: (t) => table[t],
     outline: style.ink,
-    hatch: isInk ? inkHatch(style.paper, style.ink) : null,
+    hatch: style.monochrome ? inkHatch(style.paper, style.ink) : null,
   };
 }

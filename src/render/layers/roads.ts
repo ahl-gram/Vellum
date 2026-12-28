@@ -19,7 +19,6 @@ export function roadsLayer(ctx: RenderCtx): SvgNode | null {
   const { world, proj, style } = ctx;
   if (world.roads.length === 0) return null;
   const k = proj.widthPx / 1500;
-  const topo = style.name === "topographic";
   const region = world.region !== undefined;
   const nodes: SvgNode[] = [];
 
@@ -28,7 +27,7 @@ export function roadsLayer(ctx: RenderCtx): SvgNode | null {
     const d = pathFrom(chaikinSmooth(pts, false, 2), false);
     const trunk = road.rank === "trunk";
 
-    if (topo) {
+    if (style.casedRoads) {
       nodes.push(
         el("path", {
           d,

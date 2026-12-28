@@ -5,7 +5,7 @@ import { generateRegionWorld } from "../../src/world/region.ts";
 import { LOD_BANDS, lodWindowFor, quantizeCenter } from "../../src/world/lod.ts";
 import { renderMap } from "../../src/render/map-renderer.ts";
 import { realmTintIndices } from "../../src/render/realm-tints.ts";
-import { STYLES } from "../../src/render/style.ts";
+import { STYLES, type StyleName } from "../../src/render/style.ts";
 import type { World } from "../../src/world/types.ts";
 
 const world42 = generateWorld(defaultRecipe(42));
@@ -146,4 +146,24 @@ test("the tint index is the PARENT's, proven where recomputation would disagree 
       `realm ${realm} must wear the PARENT's tint assignment, not one recomputed on the crop`,
     );
   });
+});
+
+const WASHES: Readonly<Record<StyleName, readonly string[]>> = {
+  antique: ["0.11"],
+  topographic: ["0.16"],
+  ink: [],
+  nautical: [],
+};
+
+test("each dress washes its realms at its own strength, on a world sheet and on a close-up, and ink and nautical wash none (Issue #1617)", () => {
+  const window = borderWindow(world42, 2);
+  const region = generateRegionWorld(world42, { window, gridW: 320, gridH: 240, title: "t" });
+  const washes = (world: World, style: StyleName): string[] => {
+    const layer = /<g id="layer-realm-tints">[\s\S]*?<\/g>/.exec(renderMap(world, { style }))?.[0] ?? "";
+    return [...new Set([...layer.matchAll(/fill-opacity="([^"]*)"/g)].map((m) => m[1]!))];
+  };
+  for (const style of Object.keys(WASHES) as StyleName[]) {
+    assert.deepEqual(washes(world42, style), WASHES[style], `${style}, the world sheet`);
+    assert.deepEqual(washes(region, style), WASHES[style], `${style}, the close-up`);
+  }
 });

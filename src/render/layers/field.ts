@@ -44,13 +44,11 @@ const VEGETATION: ThemeSpec = {
   name: "vegetation",
   cellClass: (world) => (i) => (isOcean(world, i) ? null : (world.biomes[i] as number)),
   color: (cls, style) =>
-    style.name === "ink"
-      ? (VEG_INK_RAMP[BIOME_INK_LEVEL[cls] ?? 3] as string)
-      : (BIOME_COLORS[cls] ?? VEGETATION_DEFAULT),
+    style.monochrome ? (VEG_INK_RAMP[BIOME_INK_LEVEL[cls] ?? 3] as string) : (BIOME_COLORS[cls] ?? VEGETATION_DEFAULT),
   legendRows: (world, style) => {
     const present = new Set<number>(world.biomes);
     return VEGETATION_GROUPS.filter((g) => g.ids.some((id) => present.has(id))).map((g) => ({
-      color: style.name === "ink" ? (VEG_INK_RAMP[g.inkLevel] as string) : g.color,
+      color: style.monochrome ? (VEG_INK_RAMP[g.inkLevel] as string) : g.color,
       label: g.label,
     }));
   },

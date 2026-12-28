@@ -1,4 +1,5 @@
 import { before, faults, kids, same, text } from "../built-dom.ts";
+import { unofferedStyles } from "./style-picker.ts";
 
 const CONTROLS = [
   ["INPUT#pr-seed.control", "number", "0", "4294967295", "1", "seed", ""],
@@ -244,5 +245,11 @@ function stageFaults(doc: Document): string[] {
 }
 
 export function pr36Faults(doc: Document): string[] {
-  return [...cornerFaults(doc), ...slipFaults(doc), ...legendFaults(doc), ...stageFaults(doc)];
+  return [
+    ...unofferedStyles(doc, "pr-style"),
+    ...cornerFaults(doc),
+    ...slipFaults(doc),
+    ...legendFaults(doc),
+    ...stageFaults(doc),
+  ];
 }

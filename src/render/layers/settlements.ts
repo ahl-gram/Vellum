@@ -1,6 +1,7 @@
 import { el, type SvgNode } from "../svg.ts";
 import { boxesOverlap, textBox, WIDTH_FACTOR, type Box } from "../geometry.ts";
 import type { RenderCtx } from "../context.ts";
+import type { SeatMark } from "../seat-marks.ts";
 import type { Projection } from "../transform.ts";
 import { boxMeetsRiver } from "./river-clearance.ts";
 import { insideSheet } from "./sheet-room.ts";
@@ -120,14 +121,20 @@ function settlementOrder(world: World): { ordered: OrderedSettlement[]; seatReal
 export type NameTry = { readonly at: LabelCandidate; readonly box: Box };
 export type NameSetting = { readonly display: string; readonly fs: number; readonly tries: ReadonlyArray<NameTry> };
 
-export function nameSetting(world: World, proj: Projection, s: NamedSettlement, tier: SettlementTier): NameSetting {
+export function nameSetting(
+  world: World,
+  proj: Projection,
+  s: NamedSettlement,
+  tier: SettlementTier,
+  seatMark: SeatMark,
+): NameSetting {
   const k = proj.widthPx / 1500;
   const sized = world.region !== undefined ? REGION_FONT_SIZE : FONT_SIZE;
   const fs = sized[tier] * k;
   const small = tier === "hamlet" || FINER_TIER.has(tier);
   const gap =
     (tier === "capital" ? 11 : tier === "seat" ? 8 : small ? 5 : 7) * (sized[tier] / FONT_SIZE[tier]) * k +
-    (s.ruined ? 0 : markGrowthGap(tier, world)) * k;
+    (s.ruined ? 0 : markGrowthGap(tier, world, seatMark)) * k;
   const upper = tier === "capital" || tier === "seat";
   const text = tier === "mill" ? `${s.name} Mill` : s.name;
   const wf = upper ? WIDTH_FACTOR.caps : WIDTH_FACTOR.mixed;
@@ -153,14 +160,14 @@ export function forcedSpot(
 
 function placeSettlementLabel(ctx: RenderCtx, s: NamedSettlement, tier: SettlementTier): PlacedName | null {
   const { world, proj, labels } = ctx;
-  const { display, fs, tries } = nameSetting(world, proj, s, tier);
+  const { display, fs, tries } = nameSetting(world, proj, s, tier, ctx.style.seatMark);
   const inFrame = (b: Box): boolean => insideSheet(b, proj);
   const rivers = world.region === undefined ? null : { cells: world.riverCells, w: world.elev.w, h: world.elev.h };
   const dry = (b: Box): boolean => rivers === null || !boxMeetsRiver(b, rivers, proj);
   const own =
     world.region === undefined || s.ruined
       ? null
-      : markBox(tier, proj.px(s.x), proj.py(s.y), (proj.widthPx / 1500) * markScale(tier, world), ctx.style.name);
+      : markBox(tier, proj.px(s.x), proj.py(s.y), (proj.widthPx / 1500) * markScale(tier, world), ctx.style.seatMark);
   const off = (b: Box): boolean => own === null || !boxesOverlap(b, own);
   const take = (fits: (b: Box) => boolean): NameTry | undefined =>
     tries.find(({ box }) => off(box) && fits(box) && labels.tryClaim(box));
@@ -221,6 +228,10 @@ export function settlementsLayer(ctx: RenderCtx): SettlementsDraft {
   const early = ordered
     .filter((e) => !FINER_TIER.has(e.tier))
     .map((entry) => settlementGroup(ctx, entry, seatRealm, showHalo));
+  if (style.seatMark.featureNamesKeepOff)
+    for (const { s, tier } of ordered)
+      if (tier === "capital" || tier === "seat")
+        ctx.labels.claim(markBox(tier, proj.px(s.x), proj.py(s.y), k * markScale(tier, world), style.seatMark));
 
   return {
     finish: () => {

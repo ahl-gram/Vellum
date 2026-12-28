@@ -138,8 +138,7 @@ export function assignRealmTints(
 
 export function realmTintIndices(labels: Int16Array, w: number, h: number, count: number, style: MapStyle): number[] {
   if (count <= BASE_TINTS) return Array.from({ length: count }, (_, i) => i);
-  const opacity = style.name === "topographic" ? 0.16 : 0.11;
-  const conflict = washConflictMatrix(style.realmTints, style.paper, opacity);
+  const conflict = washConflictMatrix(style.realmTints, style.paper, style.realmWash);
   const centroids = realmCentroids(labels, w, h, count);
   const adjacency = realmAdjacency(labels, w, h, count);
   const confusionDist = 0.5 * Math.min(w, h);

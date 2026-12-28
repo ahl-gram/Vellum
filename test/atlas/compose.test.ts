@@ -43,7 +43,8 @@ test("composeAtlas yields the hero, the other draughtings, and the surveys", () 
     atlas.draughtings.map((d) => d.key),
     ["topographic", "ink", "nautical"],
   );
-  for (const d of atlas.draughtings) assert.match(d.svg, /^<svg/);
+  for (const d of atlas.draughtings)
+    assert.equal(recipeFromSvg(d.svg)?.style, d.key, `${d.title} is drawn in its own style`);
 
   assert.deepEqual(
     atlas.themes.map((t) => t.key),

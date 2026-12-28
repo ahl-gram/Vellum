@@ -126,17 +126,21 @@ export function sheetsThatLeft(
 }
 
 // The address carries the seat and the dress but not the drawn TITLE, which the worker derives from (world, window), so a recovered sheet is named from what the address does state: the chart number IS the seed (cartouche.ts), which names the world exactly even before its survey is drawn again.
-const DRESS: Record<string, string> = { antique: "antique", ink: "pen & ink" };
-const dressOf = (style: string): string => DRESS[style] ?? style;
+const DRESS: Readonly<Record<StyleName, string>> = {
+  antique: "antique",
+  topographic: "topographic",
+  ink: "pen & ink",
+  nautical: "nautical",
+};
 export const placeholderTitle = (item: TableItem): string => `Chart \u2116 ${item.seed}`;
 const VIEW_NOUN: Readonly<Record<PlateView, string>> = { rise: "a prospect", above: "a bird's-eye", plan: "a plan" };
 export function subOf(item: TableItem): string {
   if (item.kind === "prospect") {
-    const dress = dressOf(plateDressFor(item.style));
+    const dress = DRESS[plateDressFor(item.style)];
     const what = VIEW_NOUN[item.view];
     return item.year === null ? `${what}, ${dress}` : `${what}, ${dress}, ${item.year}`;
   }
-  return `band ${item.rung}, ${dressOf(item.style)}`;
+  return `band ${item.rung}, ${DRESS[item.style]}`;
 }
 
 export function thumbNames(res: RegionResult | ProspectResult): {

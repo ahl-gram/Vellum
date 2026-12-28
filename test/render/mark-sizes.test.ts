@@ -8,10 +8,12 @@ import { minMax } from "../../src/core/grid.ts";
 import { createLabelArena, type RenderCtx } from "../../src/render/context.ts";
 import { boxesOverlap, type Box } from "../../src/render/geometry.ts";
 import { createProjection, marginFor } from "../../src/render/transform.ts";
+import { featureLabelsLayer } from "../../src/render/layers/feature-labels.ts";
 import { nameSetting, settlementsLayer } from "../../src/render/layers/settlements.ts";
-import { glyphPoly, polysOverlap, textNodes } from "../../test-support/label-geometry.ts";
+import { renderMap } from "../../src/render/map-renderer.ts";
+import { glyphPoly, overlapFraction, polysOverlap, textNodes, type Poly } from "../../test-support/label-geometry.ts";
 import { renderSvg } from "../../src/render/svg.ts";
-import { STYLES, type StyleName } from "../../src/render/style.ts";
+import { STYLES, type MapStyle, type StyleName } from "../../src/render/style.ts";
 import { MAX_DETAIL } from "../../src/terrain/heightfield.ts";
 import {
   finerMarkBox,
@@ -22,7 +24,7 @@ import {
   settlementGlyph,
   type SettlementTier,
 } from "../../src/render/layers/settlement-marks.ts";
-import { inkExtent, type Extent } from "../../test-support/dress-svg.ts";
+import { attrsOf, inkExtent, type Extent } from "../../test-support/dress-svg.ts";
 import { sheetOf } from "../../test-support/antique-sheet.ts";
 
 const largerSide = (e: Extent): number => Math.max(e.x1 - e.x0, e.y1 - e.y0);
@@ -146,11 +148,11 @@ test("growth rises with the survey's depth, stops at the Glass's deepest band, a
   }
 });
 
-function layerCtx(region: World): RenderCtx {
+function layerCtx(region: World, style: MapStyle = STYLES.antique): RenderCtx {
   const { max } = minMax(region.elev);
   return {
     world: region,
-    style: STYLES.antique,
+    style,
     proj: createProjection(region.elev.w, region.elev.h, 1500, marginFor(1500)),
     coastRings: [],
     elevSpan: Math.max(1e-9, max - region.seaLevel),
@@ -161,6 +163,13 @@ function layerCtx(region: World): RenderCtx {
 }
 
 const extentBox = (e: Extent): Box => ({ x: e.x0, y: e.y0, w: e.x1 - e.x0, h: e.y1 - e.y0 });
+
+const corners = ({ x0, x1, y0, y1 }: Extent): Poly => [
+  { x: x0, y: y0 },
+  { x: x1, y: y0 },
+  { x: x1, y: y1 },
+  { x: x0, y: y1 },
+];
 
 function seatedDeep(): { readonly world: World; readonly seat: NamedSettlement } {
   const at = DEEP.settlements.findIndex((s) => s.kind === "capital");
@@ -176,7 +185,7 @@ for (const tier of ["capital", "seat"] as const) {
       tier === "seat" ? seatedDeep() : { world: DEEP, seat: DEEP.settlements.find((s) => s.kind === "capital") };
     assert.ok(seat, "the close-up holds the settlement");
     const ctx = layerCtx(world);
-    const { tries } = nameSetting(world, ctx.proj, seat, tier);
+    const { tries } = nameSetting(world, ctx.proj, seat, tier, ctx.style.seatMark);
     ctx.labels.claim(tries[0]!.box);
     ctx.labels.claim(tries[1]!.box);
     const svg = renderSvg(settlementsLayer(ctx).finish().node);
@@ -193,15 +202,93 @@ for (const tier of ["capital", "seat"] as const) {
 
     const names = textNodes(svg.slice(textAt, svg.indexOf("</g>", textAt)));
     assert.equal(names.length, 1, "the name is drawn once");
-    const castlePoly = [
-      { x: castle.x0, y: castle.y0 },
-      { x: castle.x1, y: castle.y0 },
-      { x: castle.x1, y: castle.y1 },
-      { x: castle.x0, y: castle.y1 },
-    ];
-    assert.equal(polysOverlap(glyphPoly(names[0]!), castlePoly), false, "the name stands off its own castle");
+    assert.equal(polysOverlap(glyphPoly(names[0]!), corners(castle)), false, "the name stands off its own castle");
   });
 }
+
+test("on a close-up a capital's or a seat's name begins past the outer edge of its own mark, a star's ring included, in every dress (Issue #1133)", () => {
+  for (const dress of DRESSES) {
+    for (const [tier, world] of [["capital", DEEP] as const, ["seat", seatedDeep().world] as const]) {
+      const svg = renderMap(world, { style: dress });
+      const at = svg.indexOf(`data-tier="${tier}"`);
+      const outline = /<(?:path|circle)\b[^>]*>/.exec(svg.slice(at))![0];
+      const edge = sheetMark(svg, tier).x1 + Number(attrsOf(outline)["stroke-width"]) / 2;
+      const name = textNodes(svg.slice(at))[0]!;
+      assert.equal(name.anchor, "start", `${dress} ${tier}: its name is set east of its mark`);
+      assert.ok(
+        name.x > edge,
+        `${dress} ${tier}: its name begins ${(name.x - edge).toFixed(2)} px past its mark's edge`,
+      );
+    }
+  }
+});
+
+test("the room between a capital's or a seat's mark and the name east of it is the same at every depth, in every dress (Issue #1133)", () => {
+  const { proj } = layerCtx(BARE);
+  const seat = BARE.settlements.find((s) => s.kind === "capital")!;
+  for (const dress of DRESSES) {
+    const { seatMark } = STYLES[dress];
+    for (const tier of ["capital", "seat"] as const) {
+      const room = (level: number): number => {
+        const world = atDepth(level);
+        const east = nameSetting(world, proj, seat, tier, seatMark).tries.find(({ at }) => at.anchor === "start")!;
+        const { x, w } = markBox(tier, proj.px(seat.x), proj.py(seat.y), markScale(tier, world), seatMark);
+        return east.at.x - (x + w);
+      };
+      for (let level = 1; level <= 5; level++)
+        assert.ok(
+          Math.abs(room(level) - room(0)) < 1e-6,
+          `${dress} ${tier}, level ${level}: ${room(level).toFixed(2)} px of room, ${room(0).toFixed(2)} at level 0`,
+        );
+    }
+  }
+});
+
+const castleStyle = (featureNamesKeepOff: boolean): MapStyle => ({
+  ...STYLES.antique,
+  seatMark: { ...STYLES.antique.seatMark, featureNamesKeepOff },
+});
+
+const world24 = generateWorld(defaultRecipe(24));
+
+function castleBoxes({ world, proj, style }: RenderCtx): Map<string, Box> {
+  const boxes = new Map<string, Box>();
+  for (const [i, s] of world.settlements.entries()) {
+    const tier = s.kind === "capital" ? "capital" : world.realms.seats.includes(i) ? "seat" : null;
+    if (tier) boxes.set(s.name, markBox(tier, proj.px(s.x), proj.py(s.y), markScale(tier, world), style.seatMark));
+  }
+  return boxes;
+}
+
+test("a mark that asks feature names to keep off claims the box it is drawn in after the place names set before them, and one that does not claims nothing (Issue #1617)", () => {
+  for (const [where, world] of [["chart 24", world24] as const, ["the close-up", DEEP] as const]) {
+    const [off, on] = [false, true].map((asks) => {
+      const ctx = layerCtx(world, castleStyle(asks));
+      const draft = settlementsLayer(ctx);
+      const boxes = castleBoxes(ctx);
+      assert.ok(boxes.size > 0, `${where} draws a castle`);
+      for (const [name, box] of boxes) {
+        const corner = { x: box.x + 0.05, y: box.y + 0.05, w: 0.1, h: 0.1 };
+        assert.equal(ctx.labels.tryClaim(corner, 0), !asks, `${where}, ${name}: asking ${asks}, its corner is free`);
+      }
+      return renderSvg(draft.finish().node);
+    });
+    assert.ok(off === on, `${where}: asking moves no place name`);
+  }
+});
+
+test("The Rawechou Waters lies on chart 24's castle, and no feature name lies there when the mark asks (Issue #1617)", () => {
+  const onCastle = (asks: boolean): number => {
+    const ctx = layerCtx(world24, castleStyle(asks));
+    settlementsLayer(ctx);
+    const names = textNodes(renderSvg(featureLabelsLayer(ctx, null).node));
+    const { x, y, w, h } = castleBoxes(ctx).get("Doun")!;
+    const castle = corners({ x0: x, x1: x + w, y0: y, y1: y + h });
+    return Math.max(...names.map((n) => overlapFraction(glyphPoly(n), castle)));
+  };
+  assert.ok(onCastle(false) > 0.5, "not asked, it covers the castle");
+  assert.equal(onCastle(true), 0, "asked, it leaves the castle clear");
+});
 
 test("inkExtent reads lines, curves and circles, and refuses an empty fragment (Issue #1104)", () => {
   const e = inkExtent('<path d="M0 0Q5 -9 10 0L10 4Z"/><circle cx="20" cy="2" r="3"/>');
@@ -215,7 +302,7 @@ test("the box a name must clear is the box the mark is drawn in, for every tier 
     for (const tier of TIERS) {
       const scale = markScale(tier, deep);
       const drawn = inkExtent(renderSvg(settlementGlyph(tier, 100, 100, glyphCtx(deep, dress), scale)));
-      const box = markBox(tier, 100, 100, scale, dress);
+      const box = markBox(tier, 100, 100, scale, STYLES[dress].seatMark);
       const where = `${dress} ${tier}`;
       for (const [got, want] of [
         [box.x, drawn.x0],

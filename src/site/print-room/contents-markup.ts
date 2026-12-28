@@ -3,6 +3,7 @@ import { escapeXml } from "../../render/svg.ts";
 import { contentsRowHtml } from "../shared/contents-row.ts";
 import { matterTitle, type MatterKey } from "./matter-markup.ts";
 import { MATTER_ROW, SECTION_ROW, numeralOf, plateRow } from "./plate-numbers.ts";
+import { DRAUGHTINGS } from "../../atlas/draughtings.ts";
 import { THEMATIC } from "../../atlas/thematic.ts";
 import type { PlateSection } from "../../atlas/document.ts";
 
@@ -93,7 +94,11 @@ export function contentsRows(atlas: ContentsData | null): string {
   if (atlas === null) {
     return [
       row(SECTION_ROW.hero, false, "The chart, drawn in the <em>antique</em> manner"),
-      row(SECTION_ROW.draughting, false, "Other draughtings: <em>topographic, pen &amp; ink, nautical</em>"),
+      row(
+        SECTION_ROW.draughting,
+        false,
+        `Other draughtings: <em>${escapeXml(DRAUGHTINGS.map((d) => d.title.toLowerCase()).join(", "))}</em>`,
+      ),
       ...THEMATIC.map((t, i) => row(plateRow("theme", i), false, survey(t.title.toLowerCase()))),
       row(SECTION_ROW.region, false, "Regional surveys, two close-ins"),
       row(SECTION_ROW.prospect, false, "The prospect of the capital"),
