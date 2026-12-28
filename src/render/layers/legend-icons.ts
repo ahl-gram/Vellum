@@ -37,7 +37,7 @@ function roadIcon(
   const x1 = cx - 10 * k;
   const x2 = cx + 10 * k;
   const d = `M${x1.toFixed(1)} ${cy.toFixed(1)}H${x2.toFixed(1)}`;
-  if (style.name === "topographic") {
+  if (style.casedRoads) {
     return el("g", {}, [
       el("path", {
         d,
@@ -106,7 +106,7 @@ function realmIcon(cx: number, cy: number, style: MapStyle, k: number): SvgNode 
     rx: 2 * k,
     fill: style.realmTints[0] as string,
     "fill-opacity": 0.5,
-    stroke: style.name === "topographic" ? style.ink : style.road,
+    stroke: style.realmKeyStroke,
     "stroke-width": 1.1 * k,
     "stroke-dasharray": `${(1.4 * k).toFixed(1)} ${(2.6 * k).toFixed(1)}`,
   });

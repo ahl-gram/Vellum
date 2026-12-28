@@ -83,7 +83,7 @@ function settlementRows(world: World): Row[] {
 function terrainRows(ctx: RenderCtx): Row[] {
   const { style } = ctx;
   const rows: Row[] = [];
-  if (style.name === "nautical") {
+  if (style.soundings) {
     rows.push({ icon: { kind: "sounding" }, label: "Depth, fathoms" });
     rows.push({ icon: { kind: "rock" }, label: "Rock awash" });
     if (style.winds) rows.push({ icon: { kind: "wind" }, label: "Prevailing wind" });
@@ -120,7 +120,7 @@ function legendNote(ctx: RenderCtx): string {
   const { style, theme } = ctx;
   return theme
     ? THEMES[theme].note
-    : style.name === "nautical"
+    : style.soundings
       ? "italic = water · numbers = fathoms"
       : "italic = water · SPACED CAPS = realm";
 }

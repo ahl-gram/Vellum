@@ -22,7 +22,7 @@ function carriedTintPaths(ctx: RenderCtx, carried: CarriedRings): SvgNode[] {
         )
         .join(""),
       fill: style.realmTints[ctx.realmTint[realm] as number] as string,
-      "fill-opacity": style.name === "topographic" ? 0.16 : 0.11,
+      "fill-opacity": style.realmWash,
       "fill-rule": "evenodd",
     }),
   );
@@ -49,7 +49,7 @@ function realmTintPath(ctx: RenderCtx, realm: number): SvgNode | null {
   return el("path", {
     d,
     fill: style.realmTints[ctx.realmTint[realm] as number] as string,
-    "fill-opacity": style.name === "topographic" ? 0.16 : 0.11,
+    "fill-opacity": style.realmWash,
     "fill-rule": "evenodd",
   });
 }

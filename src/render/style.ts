@@ -16,6 +16,7 @@ export type MapStyle = {
   readonly contourStroke: string | null;
   readonly river: string;
   readonly road: string;
+  readonly casedRoads: boolean;
   /** borderWidth and the borderDash values are k-multipliers (k = widthPx/1500), matching the road. */
   readonly borderStroke: string;
   readonly borderWidth: number;
@@ -35,6 +36,9 @@ export type MapStyle = {
   readonly winds: boolean;
   readonly currents: boolean;
   readonly realmTints: ReadonlyArray<string>;
+  readonly realmWash: number;
+  readonly realmKeyStroke: string;
+  readonly monochrome: boolean;
   readonly limner: Limner | null;
   readonly ribbonLimner: RibbonLimner | null;
 };
@@ -76,6 +80,7 @@ const ANTIQUE: MapStyle = {
   contourStroke: null,
   river: "#637f9b",
   road: "#8a6a4a",
+  casedRoads: false,
   borderStroke: "#4a3826",
   borderWidth: 1.5,
   borderDash: [6, 3, 0.6, 3],
@@ -94,6 +99,9 @@ const ANTIQUE: MapStyle = {
   winds: false,
   currents: false,
   realmTints: ["#c46d5e", "#7d9a6a", "#bf9b4f", "#7a8aa6", "#a97ba6", "#5f9e91", "#5f6b2e"],
+  realmWash: 0.11,
+  realmKeyStroke: "#8a6a4a",
+  monochrome: false,
   limner: {
     roof: "#c9553a",
     roofChurch: "#7d93a6",
@@ -140,6 +148,7 @@ const TOPOGRAPHIC: MapStyle = {
   contourStroke: "#8d7d62",
   river: "#3f88c5",
   road: "#c0392b",
+  casedRoads: true,
   borderStroke: "#3a3a3a",
   borderWidth: 1.1,
   borderDash: [1.2, 3.2],
@@ -158,6 +167,9 @@ const TOPOGRAPHIC: MapStyle = {
   winds: false,
   currents: false,
   realmTints: ["#e74c3c", "#27ae60", "#f39c12", "#2980b9", "#8e44ad", "#1abc9c", "#9bc53d", "#e84393"],
+  realmWash: 0.16,
+  realmKeyStroke: "#3a3a3a",
+  monochrome: false,
   limner: null,
   ribbonLimner: null,
 };
@@ -176,6 +188,7 @@ const INK: MapStyle = {
   contourStroke: "#8a8275",
   river: "#241c10",
   road: "#241c10",
+  casedRoads: false,
   borderStroke: "#241c10",
   borderWidth: 1.5,
   borderDash: [6, 3, 0.6, 3],
@@ -194,6 +207,9 @@ const INK: MapStyle = {
   winds: false,
   currents: false,
   realmTints: ["#888", "#aaa", "#777", "#999", "#666"],
+  realmWash: 0.11,
+  realmKeyStroke: "#241c10",
+  monochrome: true,
   limner: null,
   ribbonLimner: null,
 };
@@ -212,6 +228,7 @@ const NAUTICAL: MapStyle = {
   contourStroke: "#a8a695",
   river: "#4a7ba6",
   road: "#8a6a4a",
+  casedRoads: false,
   borderStroke: "#27415e",
   borderWidth: 1.5,
   borderDash: [6, 3, 0.6, 3],
@@ -230,6 +247,9 @@ const NAUTICAL: MapStyle = {
   winds: true,
   currents: true,
   realmTints: ["#c46d5e", "#7d9a6a", "#bf9b4f", "#7a8aa6", "#a97ba6"],
+  realmWash: 0.11,
+  realmKeyStroke: "#8a6a4a",
+  monochrome: false,
   limner: null,
   ribbonLimner: null,
 };
