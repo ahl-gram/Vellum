@@ -221,6 +221,10 @@ export function settlementsLayer(ctx: RenderCtx): SettlementsDraft {
   const early = ordered
     .filter((e) => !FINER_TIER.has(e.tier))
     .map((entry) => settlementGroup(ctx, entry, seatRealm, showHalo));
+  if (style.seatMark.featureNamesKeepOff)
+    for (const { s, tier } of ordered)
+      if (tier === "capital" || tier === "seat")
+        ctx.labels.claim(markBox(tier, proj.px(s.x), proj.py(s.y), k * markScale(tier, world), style.seatMark));
 
   return {
     finish: () => {
