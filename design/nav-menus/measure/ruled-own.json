@@ -1,0 +1,1417 @@
+[
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/zoomed/explorer-1024-ruled-explorer.png",
+  "url": "http://127.0.0.1:62093/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 408.97,
+  "namesGap": 408.97,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 663.59,
+   "w": 434,
+   "h": 525.86
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": -672.04,
+   "t": -323.89,
+   "r": 1145.76,
+   "b": 1079.38,
+   "w": 1817.8,
+   "h": 1403.26
+  },
+  "panel": {
+   "name": "ExplorerThe Explorer",
+   "box": {
+    "l": 60.33,
+    "t": 109.81,
+    "r": 271.52,
+    "b": 251,
+    "w": 211.19,
+    "h": 141.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 211.19,
+     "y": 16,
+     "share": 70.11
+    },
+    "primerPress": {
+     "x": 211.19,
+     "y": 15,
+     "share": 70.11
+    },
+    "chart": {
+     "x": 211.19,
+     "y": 141.19,
+     "share": 1.17
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "learn this room",
+    "Laukuwelua, Capital",
+    "Haireno, Village"
+   ]
+  },
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/zoomed/explorer-1024-ruled-atelier.png",
+  "url": "http://127.0.0.1:62093/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 408.97,
+  "namesGap": 408.97,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 663.59,
+   "w": 434,
+   "h": 525.86
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": -672.04,
+   "t": -323.89,
+   "r": 1145.76,
+   "b": 1079.38,
+   "w": 1817.8,
+   "h": 1403.26
+  },
+  "panel": {
+   "name": "Atelier",
+   "box": {
+    "l": 25.59,
+    "t": 109.75,
+    "r": 569.59,
+    "b": 509.27,
+    "w": 544,
+    "h": 399.52
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 13,
+   "rowHeight": null,
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 301.23,
+     "y": 16,
+     "share": 100
+    },
+    "primerPress": {
+     "x": 301.23,
+     "y": 15,
+     "share": 100
+    },
+    "slip": {
+     "x": 33.98,
+     "y": 371.53,
+     "share": 5.98
+    },
+    "chart": {
+     "x": 544,
+     "y": 399.52,
+     "share": 8.52
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "Vellum",
+    "learn this room",
+    "lay this survey on the table",
+    "Laukuwelua, Capital",
+    "Loatunui, Town",
+    "Lokai, Village",
+    "Nanawotani, Village",
+    "Wuwatau, Village",
+    "Haireno, Village"
+   ]
+  },
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/focus/explorer-1024-ruled-press.png",
+  "url": "http://127.0.0.1:62093/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 408.97,
+  "namesGap": 408.97,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 754.73,
+   "w": 434,
+   "h": 617
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 194.7,
+   "r": 473.19,
+   "b": 559.98,
+   "w": 473.19,
+   "h": 365.28
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": {
+   "on": "ExplorerThe Explorer",
+   "visible": true
+  }
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/focus/explorer-1024-ruled-row.png",
+  "url": "http://127.0.0.1:62093/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 408.97,
+  "namesGap": 408.97,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 754.73,
+   "w": 434,
+   "h": 617
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 194.7,
+   "r": 473.19,
+   "b": 559.98,
+   "w": 473.19,
+   "h": 365.28
+  },
+  "panel": {
+   "name": "ExplorerThe Explorer",
+   "box": {
+    "l": 60.33,
+    "t": 109.81,
+    "r": 271.52,
+    "b": 251,
+    "w": 211.19,
+    "h": 141.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 211.19,
+     "y": 16,
+     "share": 70.11
+    },
+    "primerPress": {
+     "x": 211.19,
+     "y": 15,
+     "share": 70.11
+    },
+    "chart": {
+     "x": 211.19,
+     "y": 56.3,
+     "share": 6.88
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "learn this room"
+   ]
+  },
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": {
+   "on": "The Prospectthe second camera",
+   "visible": true
+  }
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/focus/explorer-1024-ruled-open-press.png",
+  "url": "http://127.0.0.1:62093/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 408.97,
+  "namesGap": 408.97,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 754.73,
+   "w": 434,
+   "h": 617
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 194.7,
+   "r": 473.19,
+   "b": 559.98,
+   "w": 473.19,
+   "h": 365.28
+  },
+  "panel": {
+   "name": "ExplorerThe Explorer",
+   "box": {
+    "l": 60.33,
+    "t": 109.81,
+    "r": 271.52,
+    "b": 251,
+    "w": 211.19,
+    "h": 141.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 211.19,
+     "y": 16,
+     "share": 70.11
+    },
+    "primerPress": {
+     "x": 211.19,
+     "y": 15,
+     "share": 70.11
+    },
+    "chart": {
+     "x": 211.19,
+     "y": 56.3,
+     "share": 6.88
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "learn this room"
+   ]
+  },
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": {
+   "on": "ExplorerThe Explorer",
+   "visible": true
+  }
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/focus/print-1024-ruled-atelier-open-press.png",
+  "url": "http://127.0.0.1:62093/print-room/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 598.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 131.73,
+   "w": 400,
+   "h": 109.34
+  },
+  "cornerRows": 1,
+  "gap": 271.58,
+  "namesGap": 271.58,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 138.73,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 616.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 47.55,
+   "t": 165.2,
+   "r": 521.06,
+   "b": 530.8,
+   "w": 473.52,
+   "h": 365.59
+  },
+  "panel": {
+   "name": "Atelier",
+   "box": {
+    "l": 25.59,
+    "t": 109.75,
+    "r": 569.59,
+    "b": 509.27,
+    "w": 544,
+    "h": 399.52
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 13,
+   "rowHeight": null,
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 301.23,
+     "y": 16,
+     "share": 100
+    },
+    "primerPress": {
+     "x": 301.23,
+     "y": 15,
+     "share": 100
+    },
+    "chart": {
+     "x": 473.52,
+     "y": 344.06,
+     "share": 94.11
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "Vellum",
+    "learn this room"
+   ]
+  },
+  "marks": [
+   "trail: The Print Room"
+  ],
+  "focus": {
+   "on": "Atelier",
+   "visible": true
+  }
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/extra/explorer-1024-ruled-drawer-explorer.png",
+  "url": "http://127.0.0.1:62093/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 408.97,
+  "namesGap": 408.97,
+  "underCorner": [],
+  "frame": null,
+  "pastFrame": [],
+  "chart": {
+   "l": 194.5,
+   "t": 165.2,
+   "r": 829.48,
+   "b": 655.39,
+   "w": 634.98,
+   "h": 490.19
+  },
+  "panel": {
+   "name": "ExplorerThe Explorer",
+   "box": {
+    "l": 60.33,
+    "t": 109.81,
+    "r": 271.52,
+    "b": 251,
+    "w": 211.19,
+    "h": 141.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 211.19,
+     "y": 16,
+     "share": 70.11
+    },
+    "primerPress": {
+     "x": 211.19,
+     "y": 15,
+     "share": 70.11
+    },
+    "chart": {
+     "x": 77.02,
+     "y": 85.8,
+     "share": 2.12
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "learn this room"
+   ]
+  },
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": {
+   "on": "ShutThe Drawer",
+   "visible": true
+  }
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/extra/explorer-1024-ruled-drawer-atelier.png",
+  "url": "http://127.0.0.1:62093/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 408.97,
+  "namesGap": 408.97,
+  "underCorner": [],
+  "frame": null,
+  "pastFrame": [],
+  "chart": {
+   "l": 194.5,
+   "t": 165.2,
+   "r": 829.48,
+   "b": 655.39,
+   "w": 634.98,
+   "h": 490.19
+  },
+  "panel": {
+   "name": "Atelier",
+   "box": {
+    "l": 25.59,
+    "t": 109.75,
+    "r": 569.59,
+    "b": 509.27,
+    "w": 544,
+    "h": 399.52
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 13,
+   "rowHeight": null,
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 301.23,
+     "y": 16,
+     "share": 100
+    },
+    "primerPress": {
+     "x": 301.23,
+     "y": 15,
+     "share": 100
+    },
+    "chart": {
+     "x": 375.09,
+     "y": 344.06,
+     "share": 41.46
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "Vellum",
+    "learn this room",
+    "Laukuwelua, Capital",
+    "Paukilua, Town",
+    "Weki, Realm Seat",
+    "Nailo, Town",
+    "Loatunui, Town",
+    "Lamahai, Town",
+    "Noloatatani, Town",
+    "Lokai, Village",
+    "Rauhelunui, Village",
+    "Kai, Village",
+    "Pong, Village",
+    "Nanawotani, Village",
+    "Poalo, Village",
+    "Nurunui, Village",
+    "Kehenainui, Village",
+    "Pale, Village",
+    "Wuwatau, Village",
+    "Tewetulua, Village",
+    "Haireno, Village"
+   ]
+  },
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": {
+   "on": "ShutThe Drawer",
+   "visible": true
+  }
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/arrival/explorer-1024-ruled.png",
+  "url": "http://127.0.0.1:62093/explorer/?step=explorer-view-prospect#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 520.59,
+   "b": 233.45,
+   "w": 495,
+   "h": 211.06
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 215.2,
+  "namesGap": 408.97,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 754.73,
+   "w": 434,
+   "h": 617
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 15.06,
+   "t": 247.45,
+   "r": 458.13,
+   "b": 589.48,
+   "w": 443.06,
+   "h": 342.03
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/arrival/explorer-1024-ruled-explorer.png",
+  "url": "http://127.0.0.1:62093/explorer/?step=explorer-view-prospect#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 520.59,
+   "b": 233.45,
+   "w": 495,
+   "h": 211.06
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 215.2,
+  "namesGap": 408.97,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 754.73,
+   "w": 434,
+   "h": 617
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 15.06,
+   "t": 247.45,
+   "r": 458.13,
+   "b": 589.48,
+   "w": 443.06,
+   "h": 342.03
+  },
+  "panel": {
+   "name": "ExplorerThe Explorer",
+   "box": {
+    "l": 60.33,
+    "t": 109.81,
+    "r": 271.52,
+    "b": 251,
+    "w": 211.19,
+    "h": 141.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 211.19,
+     "y": 16,
+     "share": 42.66
+    },
+    "primerPress": {
+     "x": 211.19,
+     "y": 15,
+     "share": 42.66
+    },
+    "note": {
+     "x": 211.19,
+     "y": 71.86,
+     "share": 42.67
+    },
+    "chart": {
+     "x": 211.19,
+     "y": 3.55,
+     "share": 0.49
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "learn this room"
+   ]
+  },
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/arrival/explorer-1024-ruled-atelier.png",
+  "url": "http://127.0.0.1:62093/explorer/?step=explorer-view-prospect#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 520.59,
+   "b": 233.45,
+   "w": 495,
+   "h": 211.06
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 215.2,
+  "namesGap": 408.97,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 754.73,
+   "w": 434,
+   "h": 617
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 15.06,
+   "t": 247.45,
+   "r": 458.13,
+   "b": 589.48,
+   "w": 443.06,
+   "h": 342.03
+  },
+  "panel": {
+   "name": "Atelier",
+   "box": {
+    "l": 25.59,
+    "t": 109.75,
+    "r": 569.59,
+    "b": 509.27,
+    "w": 544,
+    "h": 399.52
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 13,
+   "rowHeight": null,
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 495,
+     "y": 16,
+     "share": 100
+    },
+    "primerPress": {
+     "x": 495,
+     "y": 15,
+     "share": 100
+    },
+    "note": {
+     "x": 495,
+     "y": 71.86,
+     "share": 100
+    },
+    "slip": {
+     "x": 33.98,
+     "y": 371.53,
+     "share": 5.07
+    },
+    "chart": {
+     "x": 432.53,
+     "y": 261.81,
+     "share": 74.73
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "Vellum",
+    "learn this room",
+    "Back to The Primer",
+    "‹ Back a step",
+    "Next step",
+    "×",
+    "Laukuwelua, Capital",
+    "Paukilua, Town",
+    "Weki, Realm Seat",
+    "Naukoa, Town",
+    "Nailo, Town",
+    "Loatunui, Town",
+    "Lamahai, Town",
+    "Noloatatani, Town",
+    "Toatauhe, Realm Seat",
+    "Waun, Town",
+    "Lokai, Village",
+    "Rauhelunui, Village",
+    "Kai, Village",
+    "Pong, Village",
+    "Nanawotani, Village",
+    "Poalo, Village",
+    "Pelo, Village",
+    "Won, Village",
+    "Nurunui, Village",
+    "Laihoanui, Ruin",
+    "Kehenainui, Village",
+    "Pale, Village",
+    "Homaitani, Ruin",
+    "Wuwatau, Village",
+    "Tewetulua, Village",
+    "Haireno, Village"
+   ]
+  },
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/primer/primer-1024-ruled-explorer.png",
+  "url": "http://127.0.0.1:62093/primer/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 137.23,
+   "also": 164.55,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 149.2,
+   "w": 301.23,
+   "h": 126.81
+  },
+  "corner": {
+   "l": 813.52,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 94.13,
+   "w": 184.89,
+   "h": 71.73
+  },
+  "cornerRows": 0,
+  "gap": 486.69,
+  "namesGap": 486.69,
+  "underCorner": [],
+  "frame": {
+   "l": 727,
+   "t": 101.13,
+   "r": 1001,
+   "b": 755,
+   "w": 274,
+   "h": 653.88
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": {
+   "name": "Explorer",
+   "box": {
+    "l": 60.33,
+    "t": 109.81,
+    "r": 271.52,
+    "b": 251,
+    "w": 211.19,
+    "h": 141.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 4,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 211.19,
+     "y": 37.8,
+     "share": 70.11
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "Questions & Answers"
+   ]
+  },
+  "marks": [
+   "trail: The Primer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/extra/prospect-1024-ruled-bare.png",
+  "url": "http://127.0.0.1:62093/prospect/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Prospect of Drodgate · Chart № 20261005",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 233.48,
+   "also": 157.83,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 173,
+   "w": 301.23,
+   "h": 150.61
+  },
+  "corner": {
+   "l": 702.28,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 296.13,
+   "h": 108.34
+  },
+  "cornerRows": 3,
+  "gap": 375.45,
+  "namesGap": 375.45,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 137.73,
+   "r": 1001,
+   "b": 742.3,
+   "w": 370,
+   "h": 604.56
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 23.98,
+   "t": 187,
+   "r": 544.63,
+   "b": 571.48,
+   "w": 520.64,
+   "h": 384.48
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Prospect"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/extra/prospect-1024-ruled-carried.png",
+  "url": "http://127.0.0.1:62093/prospect/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Prospect of Laukuwelua · Chart № 42",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 233.48,
+   "also": 157.83,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 173,
+   "w": 301.23,
+   "h": 150.61
+  },
+  "corner": {
+   "l": 702.28,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 296.13,
+   "h": 108.34
+  },
+  "cornerRows": 3,
+  "gap": 375.45,
+  "namesGap": 375.45,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 137.73,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 617.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 11.8,
+   "t": 187,
+   "r": 556.81,
+   "b": 589.48,
+   "w": 545.02,
+   "h": 402.48
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Prospect"
+  ],
+  "focus": null
+ }
+]

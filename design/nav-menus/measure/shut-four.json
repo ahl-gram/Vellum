@@ -1,0 +1,1804 @@
+[
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/home-1024-four.png",
+  "url": "http://127.0.0.1:60760/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "chartPress": 175.55,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 248.27,
+   "b": 126,
+   "w": 222.67,
+   "h": 103.61
+  },
+  "corner": {
+   "l": 725.36,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 180.89,
+   "w": 273.05,
+   "h": 158.5
+  },
+  "cornerRows": 0,
+  "gap": 477.09,
+  "namesGap": 477.09,
+  "underCorner": [],
+  "frame": null,
+  "pastFrame": [],
+  "chart": null,
+  "panel": null,
+  "marks": [],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/explorer-1024-four.png",
+  "url": "http://127.0.0.1:60760/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "chartPress": 318.17,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 318.17,
+   "b": 151.2,
+   "w": 292.58,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 417.63,
+  "namesGap": 487.53,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 754.73,
+   "w": 434,
+   "h": 617
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 194.7,
+   "r": 473.19,
+   "b": 559.98,
+   "w": 473.19,
+   "h": 365.28
+  },
+  "panel": null,
+  "marks": [
+   "names: Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/writing-1024-four.png",
+  "url": "http://127.0.0.1:60760/writing-room/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Hjagstenu Archipelago",
+  "chartNo": "CHART № 1858074817",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 176.13,
+   "chartPress": 345.27,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 345.27,
+   "b": 151.2,
+   "w": 319.67,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 777.25,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 88.72,
+   "w": 221.16,
+   "h": 66.33
+  },
+  "cornerRows": 0,
+  "gap": 431.98,
+  "namesGap": 528.98,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 95.72,
+   "r": 1001,
+   "b": 646.52,
+   "w": 370,
+   "h": 550.8
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 21.09,
+   "t": 165.2,
+   "r": 547.52,
+   "b": 571.58,
+   "w": 526.42,
+   "h": 406.38
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Writing Room"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/today-1024-four.png",
+  "url": "http://127.0.0.1:60760/seed-of-the-day/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Druthzyak Archipelago",
+  "chartNo": "CHART № 20261005",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 183.45,
+   "chartPress": 352.59,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 352.59,
+   "b": 151.2,
+   "w": 327,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 729.31,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 94.13,
+   "w": 269.09,
+   "h": 71.73
+  },
+  "cornerRows": 0,
+  "gap": 376.72,
+  "namesGap": 481.05,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 101.13,
+   "r": 1001,
+   "b": 697.02,
+   "w": 370,
+   "h": 595.89
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 61.19,
+   "t": 165.2,
+   "r": 507.42,
+   "b": 509.69,
+   "w": 446.23,
+   "h": 344.48
+  },
+  "panel": null,
+  "marks": [
+   "names: Today"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/print-1024-four.png",
+  "url": "http://127.0.0.1:60760/print-room/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "chartPress": 331.89,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 331.89,
+   "b": 151.2,
+   "w": 306.3,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 598.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 131.73,
+   "w": 400,
+   "h": 109.34
+  },
+  "cornerRows": 1,
+  "gap": 266.52,
+  "namesGap": 350.14,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 138.73,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 616.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 47.55,
+   "t": 165.2,
+   "r": 521.06,
+   "b": 530.8,
+   "w": 473.52,
+   "h": 365.59
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Print Room"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/ribbon-1024-four.png",
+  "url": "http://127.0.0.1:60760/ribbon/#seed=42&a=0",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "Laukuwelua to Homaitani · Chart № 42",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 282.08,
+   "chartPress": 451.22,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 451.22,
+   "b": 151.2,
+   "w": 425.63,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 518.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 168.95,
+   "w": 480,
+   "h": 146.56
+  },
+  "cornerRows": 1,
+  "gap": 67.19,
+  "namesGap": 270.14,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 175.95,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 579.05
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 187.75,
+   "r": 568.59,
+   "b": 584.69,
+   "w": 568.59,
+   "h": 396.94
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Wayfarer's Ribbon"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/portfolio-1024-four.png",
+  "url": "http://127.0.0.1:60760/explorer/portfolio/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "How a Portfolio is Gathered",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 239.14,
+   "chartPress": 408.28,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 408.28,
+   "b": 151.2,
+   "w": 382.69,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 694.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 103.72,
+   "w": 304,
+   "h": 81.33
+  },
+  "cornerRows": 0,
+  "gap": 286.13,
+  "namesGap": 446.14,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 110.72,
+   "r": 1001,
+   "b": 406.22,
+   "w": 370,
+   "h": 295.5
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 173.38,
+   "r": 568.59,
+   "b": 647.2,
+   "w": 568.59,
+   "h": 473.83
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Portfolio"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/prospect-1024-four.png",
+  "url": "http://127.0.0.1:60760/prospect/#seed=42&i=0",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Prospect of Laukuwelua · Chart № 42",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 233.48,
+   "chartPress": 402.63,
+   "also": 157.83,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 554.05,
+   "b": 173,
+   "w": 528.45,
+   "h": 150.61
+  },
+  "corner": {
+   "l": 702.28,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 296.13,
+   "h": 108.34
+  },
+  "cornerRows": 3,
+  "gap": 148.23,
+  "namesGap": 454.02,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 137.73,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 617.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 11.8,
+   "t": 187,
+   "r": 556.81,
+   "b": 589.48,
+   "w": 545.02,
+   "h": 402.48
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Prospect"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/reading-1024-four.png",
+  "url": "http://127.0.0.1:60760/reading-room/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 175.5,
+   "chartPress": 344.64,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 344.64,
+   "b": 151.2,
+   "w": 319.05,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 737.78,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 260.63,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 393.14,
+  "namesGap": 489.52,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 137.73,
+   "r": 1001,
+   "b": 664.67,
+   "w": 370,
+   "h": 526.94
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 26.91,
+   "t": 165.2,
+   "r": 541.69,
+   "b": 562.59,
+   "w": 514.78,
+   "h": 397.39
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Reading Room"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/gallery-1024-four.png",
+  "url": "http://127.0.0.1:60760/gallery/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 143.05,
+   "chartPress": 312.19,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 312.19,
+   "b": 151.2,
+   "w": 286.59,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 825.55,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 94.13,
+   "w": 172.86,
+   "h": 71.73
+  },
+  "cornerRows": 0,
+  "gap": 513.36,
+  "namesGap": 577.28,
+  "underCorner": [],
+  "frame": null,
+  "pastFrame": [],
+  "chart": null,
+  "panel": null,
+  "marks": [
+   "trail: The Gallery"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/primer-1024-four.png",
+  "url": "http://127.0.0.1:60760/primer/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": -3.19,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 137.23,
+   "chartPress": 306.38,
+   "also": 164.55,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": -82.61,
+   "r": 464.52,
+   "b": 44.2,
+   "w": 438.92,
+   "h": 126.81
+  },
+  "corner": {
+   "l": 813.52,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 94.13,
+   "w": 184.89,
+   "h": 71.73
+  },
+  "cornerRows": 0,
+  "gap": 349,
+  "namesGap": 565.25,
+  "underCorner": [],
+  "frame": {
+   "l": 727,
+   "t": 101.13,
+   "r": 1001,
+   "b": 755,
+   "w": 274,
+   "h": 653.88
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": null,
+  "marks": [
+   "trail: The Primer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/faq-1024-four.png",
+  "url": "http://127.0.0.1:60760/faq/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 187.91,
+   "chartPress": 357.05,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 357.05,
+   "b": 127.41,
+   "w": 331.45,
+   "h": 105.02
+  },
+  "corner": {
+   "l": 749.64,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 94.13,
+   "w": 248.77,
+   "h": 71.73
+  },
+  "cornerRows": 0,
+  "gap": 392.59,
+  "namesGap": 501.38,
+  "underCorner": [],
+  "frame": {
+   "l": 727,
+   "t": 101.13,
+   "r": 1001,
+   "b": 755,
+   "w": 274,
+   "h": 653.88
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": null,
+  "marks": [
+   "trail: Questions & Answers"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/glossary-1024-four.png",
+  "url": "http://127.0.0.1:60760/glossary/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 147.44,
+   "chartPress": 316.58,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 316.58,
+   "b": 127.41,
+   "w": 290.98,
+   "h": 105.02
+  },
+  "corner": {
+   "l": 822.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 176,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 505.83,
+  "namesGap": 574.14,
+  "underCorner": [],
+  "frame": {
+   "l": 727,
+   "t": 137.73,
+   "r": 1001,
+   "b": 755,
+   "w": 274,
+   "h": 617.27
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": null,
+  "marks": [
+   "trail: The Glossary"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/specimen-1024-four.png",
+  "url": "http://127.0.0.1:60760/specimen/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Specimen Book · Chart № 100",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "chartPress": 175.55,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 248.27,
+   "b": 126,
+   "w": 222.67,
+   "h": 103.61
+  },
+  "corner": {
+   "l": 694.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 173.53,
+   "w": 304,
+   "h": 151.14
+  },
+  "cornerRows": 1,
+  "gap": 446.14,
+  "namesGap": 446.14,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 180.53,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 574.47
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": null,
+  "marks": [],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/home-1280-four.png",
+  "url": "http://127.0.0.1:60760/",
+  "w": 1280,
+  "h": 800,
+  "scrollW": 1280,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "chartPress": 175.55,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 248.27,
+   "b": 126,
+   "w": 222.67,
+   "h": 103.61
+  },
+  "corner": {
+   "l": 981.36,
+   "t": 22.39,
+   "r": 1254.41,
+   "b": 180.89,
+   "w": 273.05,
+   "h": 158.5
+  },
+  "cornerRows": 0,
+  "gap": 733.09,
+  "namesGap": 733.09,
+  "underCorner": [],
+  "frame": null,
+  "pastFrame": [],
+  "chart": null,
+  "panel": null,
+  "marks": [],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/explorer-1280-four.png",
+  "url": "http://127.0.0.1:60760/explorer/#seed=42",
+  "w": 1280,
+  "h": 800,
+  "scrollW": 1280,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "chartPress": 318.17,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 318.17,
+   "b": 151.2,
+   "w": 292.58,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 991.8,
+   "t": 22.39,
+   "r": 1254.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 673.63,
+  "namesGap": 743.53,
+  "underCorner": [],
+  "frame": {
+   "l": 791.61,
+   "t": 137.73,
+   "r": 1225.61,
+   "b": 786.8,
+   "w": 434,
+   "h": 649.06
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 26.38,
+   "t": 165.2,
+   "r": 702.81,
+   "b": 687.39,
+   "w": 676.44,
+   "h": 522.19
+  },
+  "panel": null,
+  "marks": [
+   "names: Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/writing-1280-four.png",
+  "url": "http://127.0.0.1:60760/writing-room/",
+  "w": 1280,
+  "h": 800,
+  "scrollW": 1280,
+  "status": "",
+  "title": "The Hjagstenu Archipelago",
+  "chartNo": "CHART № 1858074817",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 176.13,
+   "chartPress": 345.27,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 345.27,
+   "b": 151.2,
+   "w": 319.67,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 1033.25,
+   "t": 22.39,
+   "r": 1254.41,
+   "b": 88.72,
+   "w": 221.16,
+   "h": 66.33
+  },
+  "cornerRows": 0,
+  "gap": 687.98,
+  "namesGap": 784.98,
+  "underCorner": [],
+  "frame": {
+   "l": 887,
+   "t": 95.72,
+   "r": 1257,
+   "b": 646.52,
+   "w": 370,
+   "h": 550.8
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 74.08,
+   "t": 165.2,
+   "r": 750.52,
+   "b": 687.39,
+   "w": 676.44,
+   "h": 522.19
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Writing Room"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/today-1280-four.png",
+  "url": "http://127.0.0.1:60760/seed-of-the-day/",
+  "w": 1280,
+  "h": 800,
+  "scrollW": 1280,
+  "status": "",
+  "title": "The Druthzyak Archipelago",
+  "chartNo": "CHART № 20261005",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 183.45,
+   "chartPress": 352.59,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 352.59,
+   "b": 151.2,
+   "w": 327,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 985.31,
+   "t": 22.39,
+   "r": 1254.41,
+   "b": 94.13,
+   "w": 269.09,
+   "h": 71.73
+  },
+  "cornerRows": 0,
+  "gap": 632.72,
+  "namesGap": 737.05,
+  "underCorner": [],
+  "frame": {
+   "l": 887,
+   "t": 101.13,
+   "r": 1257,
+   "b": 697.02,
+   "w": 370,
+   "h": 595.89
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 110,
+   "t": 165.2,
+   "r": 714.61,
+   "b": 631.94,
+   "w": 604.61,
+   "h": 466.73
+  },
+  "panel": null,
+  "marks": [
+   "names: Today"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/print-1280-four.png",
+  "url": "http://127.0.0.1:60760/print-room/#seed=42",
+  "w": 1280,
+  "h": 800,
+  "scrollW": 1280,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "chartPress": 331.89,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 331.89,
+   "b": 151.2,
+   "w": 306.3,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 854.41,
+   "t": 22.39,
+   "r": 1254.41,
+   "b": 131.73,
+   "w": 400,
+   "h": 109.34
+  },
+  "cornerRows": 1,
+  "gap": 522.52,
+  "namesGap": 606.14,
+  "underCorner": [],
+  "frame": {
+   "l": 887,
+   "t": 138.73,
+   "r": 1257,
+   "b": 787,
+   "w": 370,
+   "h": 648.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 123.8,
+   "t": 165.2,
+   "r": 700.81,
+   "b": 610.7,
+   "w": 577.02,
+   "h": 445.5
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Print Room"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/ribbon-1280-four.png",
+  "url": "http://127.0.0.1:60760/ribbon/#seed=42&a=0",
+  "w": 1280,
+  "h": 800,
+  "scrollW": 1280,
+  "status": "",
+  "title": "Laukuwelua to Homaitani · Chart № 42",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 282.08,
+   "chartPress": 451.22,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 451.22,
+   "b": 151.2,
+   "w": 425.63,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 774.41,
+   "t": 22.39,
+   "r": 1254.41,
+   "b": 168.95,
+   "w": 480,
+   "h": 146.56
+  },
+  "cornerRows": 1,
+  "gap": 323.19,
+  "namesGap": 526.14,
+  "underCorner": [],
+  "frame": {
+   "l": 887,
+   "t": 175.95,
+   "r": 1257,
+   "b": 787,
+   "w": 370,
+   "h": 611.05
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 51.02,
+   "t": 182.95,
+   "r": 773.58,
+   "b": 687.39,
+   "w": 722.56,
+   "h": 504.44
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Wayfarer's Ribbon"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/portfolio-1280-four.png",
+  "url": "http://127.0.0.1:60760/explorer/portfolio/",
+  "w": 1280,
+  "h": 800,
+  "scrollW": 1280,
+  "status": "",
+  "title": "How a Portfolio is Gathered",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 239.14,
+   "chartPress": 408.28,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 408.28,
+   "b": 151.2,
+   "w": 382.69,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 950.41,
+   "t": 22.39,
+   "r": 1254.41,
+   "b": 103.72,
+   "w": 304,
+   "h": 81.33
+  },
+  "cornerRows": 0,
+  "gap": 542.13,
+  "namesGap": 702.14,
+  "underCorner": [],
+  "frame": {
+   "l": 887,
+   "t": 110.72,
+   "r": 1257,
+   "b": 406.22,
+   "w": 370,
+   "h": 295.5
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 98.98,
+   "t": 165.2,
+   "r": 725.61,
+   "b": 687.39,
+   "w": 626.63,
+   "h": 522.19
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Portfolio"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/prospect-1280-four.png",
+  "url": "http://127.0.0.1:60760/prospect/#seed=42&i=0",
+  "w": 1280,
+  "h": 800,
+  "scrollW": 1280,
+  "status": "",
+  "title": "The Prospect of Laukuwelua · Chart № 42",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 233.48,
+   "chartPress": 402.63,
+   "also": 157.83,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 554.05,
+   "b": 173,
+   "w": 528.45,
+   "h": 150.61
+  },
+  "corner": {
+   "l": 958.28,
+   "t": 22.39,
+   "r": 1254.41,
+   "b": 130.73,
+   "w": 296.13,
+   "h": 108.34
+  },
+  "cornerRows": 3,
+  "gap": 404.23,
+  "namesGap": 710.02,
+  "underCorner": [],
+  "frame": {
+   "l": 887,
+   "t": 137.73,
+   "r": 1257,
+   "b": 787,
+   "w": 370,
+   "h": 649.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 73.5,
+   "t": 187,
+   "r": 751.11,
+   "b": 687.39,
+   "w": 677.61,
+   "h": 500.39
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Prospect"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/reading-1280-four.png",
+  "url": "http://127.0.0.1:60760/reading-room/#seed=42",
+  "w": 1280,
+  "h": 800,
+  "scrollW": 1280,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 175.5,
+   "chartPress": 344.64,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 344.64,
+   "b": 151.2,
+   "w": 319.05,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 993.78,
+   "t": 22.39,
+   "r": 1254.41,
+   "b": 130.73,
+   "w": 260.63,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 649.14,
+  "namesGap": 745.52,
+  "underCorner": [],
+  "frame": {
+   "l": 887,
+   "t": 137.73,
+   "r": 1257,
+   "b": 696.67,
+   "w": 370,
+   "h": 558.94
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 134.19,
+   "t": 165.2,
+   "r": 690.42,
+   "b": 594.59,
+   "w": 556.23,
+   "h": 429.39
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Reading Room"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/gallery-1280-four.png",
+  "url": "http://127.0.0.1:60760/gallery/",
+  "w": 1280,
+  "h": 800,
+  "scrollW": 1280,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 143.05,
+   "chartPress": 312.19,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 312.19,
+   "b": 151.2,
+   "w": 286.59,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 1081.55,
+   "t": 22.39,
+   "r": 1254.41,
+   "b": 94.13,
+   "w": 172.86,
+   "h": 71.73
+  },
+  "cornerRows": 0,
+  "gap": 769.36,
+  "namesGap": 833.28,
+  "underCorner": [],
+  "frame": null,
+  "pastFrame": [],
+  "chart": null,
+  "panel": null,
+  "marks": [
+   "trail: The Gallery"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/primer-1280-four.png",
+  "url": "http://127.0.0.1:60760/primer/",
+  "w": 1280,
+  "h": 800,
+  "scrollW": 1280,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": -3.19,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 137.23,
+   "chartPress": 306.38,
+   "also": 164.55,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": -82.61,
+   "r": 464.52,
+   "b": 44.2,
+   "w": 438.92,
+   "h": 126.81
+  },
+  "corner": {
+   "l": 1069.52,
+   "t": 22.39,
+   "r": 1254.41,
+   "b": 94.13,
+   "w": 184.89,
+   "h": 71.73
+  },
+  "cornerRows": 0,
+  "gap": 605,
+  "namesGap": 821.25,
+  "underCorner": [],
+  "frame": {
+   "l": 983,
+   "t": 101.13,
+   "r": 1257,
+   "b": 787,
+   "w": 274,
+   "h": 685.88
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": null,
+  "marks": [
+   "trail: The Primer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/faq-1280-four.png",
+  "url": "http://127.0.0.1:60760/faq/",
+  "w": 1280,
+  "h": 800,
+  "scrollW": 1280,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 187.91,
+   "chartPress": 357.05,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 357.05,
+   "b": 127.41,
+   "w": 331.45,
+   "h": 105.02
+  },
+  "corner": {
+   "l": 1005.64,
+   "t": 22.39,
+   "r": 1254.41,
+   "b": 94.13,
+   "w": 248.77,
+   "h": 71.73
+  },
+  "cornerRows": 0,
+  "gap": 648.59,
+  "namesGap": 757.38,
+  "underCorner": [],
+  "frame": {
+   "l": 983,
+   "t": 101.13,
+   "r": 1257,
+   "b": 787,
+   "w": 274,
+   "h": 685.88
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": null,
+  "marks": [
+   "trail: Questions & Answers"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/glossary-1280-four.png",
+  "url": "http://127.0.0.1:60760/glossary/",
+  "w": 1280,
+  "h": 800,
+  "scrollW": 1280,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 147.44,
+   "chartPress": 316.58,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 316.58,
+   "b": 127.41,
+   "w": 290.98,
+   "h": 105.02
+  },
+  "corner": {
+   "l": 1078.41,
+   "t": 22.39,
+   "r": 1254.41,
+   "b": 130.73,
+   "w": 176,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 761.83,
+  "namesGap": 830.14,
+  "underCorner": [],
+  "frame": {
+   "l": 983,
+   "t": 137.73,
+   "r": 1257,
+   "b": 787,
+   "w": 274,
+   "h": 649.27
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": null,
+  "marks": [
+   "trail: The Glossary"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/shut/specimen-1280-four.png",
+  "url": "http://127.0.0.1:60760/specimen/",
+  "w": 1280,
+  "h": 800,
+  "scrollW": 1280,
+  "status": "",
+  "title": "The Specimen Book · Chart № 100",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "chartPress": 175.55,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 248.27,
+   "b": 126,
+   "w": 222.67,
+   "h": 103.61
+  },
+  "corner": {
+   "l": 950.41,
+   "t": 22.39,
+   "r": 1254.41,
+   "b": 173.53,
+   "w": 304,
+   "h": 151.14
+  },
+  "cornerRows": 1,
+  "gap": 702.14,
+  "namesGap": 702.14,
+  "underCorner": [],
+  "frame": {
+   "l": 887,
+   "t": 180.53,
+   "r": 1257,
+   "b": 787,
+   "w": 370,
+   "h": 606.47
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": null,
+  "marks": [],
+  "focus": null
+ }
+]

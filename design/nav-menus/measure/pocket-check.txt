@@ -1,0 +1,13 @@
+(plain) names: "Today . Explorer . Rooms . Atelier . Help"
+  pressed Rooms, open: "Rooms"
+  shot -> /Users/ahl/CodeProjects/Vellum/out/1351/measure/pocket-check/explorer-rooms.png (860px tall)
+  pressed the Ribbon, the trail reads: "Vellum›The Explorer›The Wayfarer's Ribbon"
+  pressed Atelier, open: "Atelier"
+  shot -> /Users/ahl/CodeProjects/Vellum/out/1351/measure/pocket-check/ribbon-atelier.png (860px tall)
+  resting mouse chosen, mouse on Help, open: "Help"
+  the three off the line, Rooms lists: "The Print Roomtake a world home . The Reading Roomwatch a world live . The Writing Roomevery sentence is a world, write one . The Gallerya dozen worlds, hung for viewing . a room to come"
+  each room's own line chosen: "block"
+?d=four names: "Today . Explorer . Rooms . Help"
+?d=opens names: "Today . Explorer . Rooms . Help"
+?d=today names: "Today . Explorer . Writing Room . Reading Room . Print Room . Gallery . Primer . Q & A . Glossary"
+errors: none

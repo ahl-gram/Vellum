@@ -1,0 +1,801 @@
+[
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/focus/print-1024-opens-press.png",
+  "url": "http://127.0.0.1:61125/print-room/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 256.63,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "chartPress": 331.89,
+   "primerPress": 126.44,
+   "names": 256.63
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 331.89,
+   "b": 151.2,
+   "w": 306.3,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 598.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 131.73,
+   "w": 400,
+   "h": 109.34
+  },
+  "cornerRows": 1,
+  "gap": 266.52,
+  "namesGap": 341.78,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 138.73,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 616.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 47.55,
+   "t": 165.2,
+   "r": 521.06,
+   "b": 530.8,
+   "w": 473.52,
+   "h": 365.59
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Print Room"
+  ],
+  "focus": {
+   "on": "RoomsThe Print Room",
+   "visible": true
+  }
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/focus/print-1024-opens-row.png",
+  "url": "http://127.0.0.1:61125/print-room/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 256.63,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "chartPress": 331.89,
+   "primerPress": 126.44,
+   "names": 256.63
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 331.89,
+   "b": 151.2,
+   "w": 306.3,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 598.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 131.73,
+   "w": 400,
+   "h": 109.34
+  },
+  "cornerRows": 1,
+  "gap": 266.52,
+  "namesGap": 341.78,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 138.73,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 616.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 47.55,
+   "t": 165.2,
+   "r": 521.06,
+   "b": 530.8,
+   "w": 473.52,
+   "h": 365.59
+  },
+  "panel": {
+   "name": "RoomsThe Print Room",
+   "box": {
+    "l": 139.81,
+    "t": 109.81,
+    "r": 351,
+    "b": 283,
+    "w": 211.19,
+    "h": 173.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 192.08,
+     "y": 17.59,
+     "share": 43.1
+    },
+    "primerPress": {
+     "x": 192.08,
+     "y": 15,
+     "share": 62.71
+    },
+    "chart": {
+     "x": 211.19,
+     "y": 117.8,
+     "share": 14.37
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Print Room"
+  ],
+  "focus": {
+   "on": "The Writing Roomevery sentence i",
+   "visible": true
+  }
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/focus/print-1024-opens-open-press.png",
+  "url": "http://127.0.0.1:61125/print-room/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 256.63,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "chartPress": 331.89,
+   "primerPress": 126.44,
+   "names": 256.63
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 331.89,
+   "b": 151.2,
+   "w": 306.3,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 598.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 131.73,
+   "w": 400,
+   "h": 109.34
+  },
+  "cornerRows": 1,
+  "gap": 266.52,
+  "namesGap": 341.78,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 138.73,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 616.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 47.55,
+   "t": 165.2,
+   "r": 521.06,
+   "b": 530.8,
+   "w": 473.52,
+   "h": 365.59
+  },
+  "panel": {
+   "name": "RoomsThe Print Room",
+   "box": {
+    "l": 139.81,
+    "t": 109.81,
+    "r": 351,
+    "b": 283,
+    "w": 211.19,
+    "h": 173.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 192.08,
+     "y": 17.59,
+     "share": 43.1
+    },
+    "primerPress": {
+     "x": 192.08,
+     "y": 15,
+     "share": 62.71
+    },
+    "chart": {
+     "x": 211.19,
+     "y": 117.8,
+     "share": 14.37
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Print Room"
+  ],
+  "focus": {
+   "on": "RoomsThe Print Room",
+   "visible": true
+  }
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/zoomed/explorer-1024-opens.png",
+  "url": "http://127.0.0.1:61125/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 256.63,
+  "navFoot": -3.19,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "chartPress": 318.17,
+   "primerPress": 126.44,
+   "names": 256.63
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": -82.61,
+   "r": 318.17,
+   "b": 46.2,
+   "w": 292.58,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 417.63,
+  "namesGap": 479.17,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 663.59,
+   "w": 434,
+   "h": 525.86
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": -672.04,
+   "t": -323.89,
+   "r": 1145.76,
+   "b": 1079.38,
+   "w": 1817.8,
+   "h": 1403.26
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/zoomed/explorer-1024-opens-rooms.png",
+  "url": "http://127.0.0.1:61125/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 256.63,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "chartPress": 318.17,
+   "primerPress": 126.44,
+   "names": 256.63
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 318.17,
+   "b": 151.2,
+   "w": 292.58,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 417.63,
+  "namesGap": 479.17,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 663.59,
+   "w": 434,
+   "h": 525.86
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": -672.04,
+   "t": -323.89,
+   "r": 1145.76,
+   "b": 1079.38,
+   "w": 1817.8,
+   "h": 1403.26
+  },
+  "panel": {
+   "name": "Rooms",
+   "box": {
+    "l": 139.81,
+    "t": 109.81,
+    "r": 351,
+    "b": 283,
+    "w": 211.19,
+    "h": 173.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 4,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 178.36,
+     "y": 17.59,
+     "share": 41.9
+    },
+    "primerPress": {
+     "x": 178.36,
+     "y": 15,
+     "share": 60.96
+    },
+    "chart": {
+     "x": 211.19,
+     "y": 173.19,
+     "share": 1.43
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "Laukuwelua, Capital",
+    "Wuwatau, Village"
+   ]
+  },
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/primer/primer-1024-opens.png",
+  "url": "http://127.0.0.1:61125/primer/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 256.63,
+  "navFoot": -3.19,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 137.23,
+   "chartPress": 306.38,
+   "also": 164.55,
+   "names": 256.63
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": -82.61,
+   "r": 464.52,
+   "b": 44.2,
+   "w": 438.92,
+   "h": 126.81
+  },
+  "corner": {
+   "l": 813.52,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 94.13,
+   "w": 184.89,
+   "h": 71.73
+  },
+  "cornerRows": 0,
+  "gap": 349,
+  "namesGap": 556.89,
+  "underCorner": [],
+  "frame": {
+   "l": 727,
+   "t": 101.13,
+   "r": 1001,
+   "b": 755,
+   "w": 274,
+   "h": 653.88
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": null,
+  "marks": [
+   "trail: The Primer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/primer/primer-1024-opens-help.png",
+  "url": "http://127.0.0.1:61125/primer/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 256.63,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 137.23,
+   "chartPress": 306.38,
+   "also": 164.55,
+   "names": 256.63
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 464.52,
+   "b": 149.2,
+   "w": 438.92,
+   "h": 126.81
+  },
+  "corner": {
+   "l": 813.52,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 94.13,
+   "w": 184.89,
+   "h": 71.73
+  },
+  "cornerRows": 0,
+  "gap": 349,
+  "namesGap": 556.89,
+  "underCorner": [],
+  "frame": {
+   "l": 727,
+   "t": 101.13,
+   "r": 1001,
+   "b": 755,
+   "w": 274,
+   "h": 653.88
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": {
+   "name": "HelpThe Primer",
+   "box": {
+    "l": 201.52,
+    "t": 109.81,
+    "r": 412.7,
+    "b": 219,
+    "w": 211.19,
+    "h": 109.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 2,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 211.19,
+     "y": 39.39,
+     "share": 39.99
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Primer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/arrival/print-1024-opens.png",
+  "url": "http://127.0.0.1:61125/print-room/?step=print-room-pull",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Druthzyak Archipelago · Chart № 20261005",
+  "chartNo": "CHART № 20261005",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 256.63,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "chartPress": 331.89,
+   "primerPress": 126.44,
+   "names": 256.63
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 615.98,
+   "b": 213.64,
+   "w": 590.39,
+   "h": 191.25
+  },
+  "corner": {
+   "l": 598.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 400,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": -17.58,
+  "namesGap": 341.78,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 137.73,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 617.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 98.98,
+   "t": 227.64,
+   "r": 469.61,
+   "b": 513.8,
+   "w": 370.63,
+   "h": 286.16
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Print Room"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/arrival/print-1024-opens-rooms.png",
+  "url": "http://127.0.0.1:61125/print-room/?step=print-room-pull",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Druthzyak Archipelago · Chart № 20261005",
+  "chartNo": "CHART № 20261005",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 256.63,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "chartPress": 331.89,
+   "primerPress": 126.44,
+   "names": 256.63
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 615.98,
+   "b": 213.64,
+   "w": 590.39,
+   "h": 191.25
+  },
+  "corner": {
+   "l": 598.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 400,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": -17.58,
+  "namesGap": 341.78,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 137.73,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 617.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 98.98,
+   "t": 227.64,
+   "r": 469.61,
+   "b": 513.8,
+   "w": 370.63,
+   "h": 286.16
+  },
+  "panel": {
+   "name": "RoomsThe Print Room",
+   "box": {
+    "l": 139.81,
+    "t": 109.81,
+    "r": 351,
+    "b": 283,
+    "w": 211.19,
+    "h": 173.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 211.19,
+     "y": 17.59,
+     "share": 24.58
+    },
+    "primerPress": {
+     "x": 211.19,
+     "y": 15,
+     "share": 35.77
+    },
+    "note": {
+     "x": 211.19,
+     "y": 52.05,
+     "share": 35.77
+    },
+    "chart": {
+     "x": 211.19,
+     "y": 55.36,
+     "share": 11.02
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Print Room"
+  ],
+  "focus": null
+ }
+]

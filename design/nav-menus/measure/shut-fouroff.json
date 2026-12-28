@@ -1,0 +1,140 @@
+[
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/measure/pairs/print-1024-fouroff.png",
+  "url": "http://127.0.0.1:60944/print-room/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "chartPress": 331.89,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 331.89,
+   "b": 151.2,
+   "w": 306.3,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 598.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 131.73,
+   "w": 400,
+   "h": 109.34
+  },
+  "cornerRows": 1,
+  "gap": 266.52,
+  "namesGap": 350.14,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 138.73,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 616.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 47.55,
+   "t": 165.2,
+   "r": 521.06,
+   "b": 530.8,
+   "w": 473.52,
+   "h": 365.59
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Print Room"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/measure/pairs/ribbon-1024-fouroff.png",
+  "url": "http://127.0.0.1:60944/ribbon/#seed=42&a=0",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "Laukuwelua to Homaitani · Chart № 42",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Help"
+  ],
+  "navRight": 248.27,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 282.08,
+   "chartPress": 451.22,
+   "primerPress": 126.44,
+   "names": 248.27
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 451.22,
+   "b": 151.2,
+   "w": 425.63,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 518.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 168.95,
+   "w": 480,
+   "h": 146.56
+  },
+  "cornerRows": 1,
+  "gap": 67.19,
+  "namesGap": 270.14,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 175.95,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 579.05
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 187.75,
+   "r": 568.59,
+   "b": 584.69,
+   "w": 568.59,
+   "h": 396.94
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Wayfarer's Ribbon"
+  ],
+  "focus": null
+ }
+]

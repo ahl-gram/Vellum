@@ -1,0 +1,112 @@
+[
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/extra/explorer-1024-fiveopens-rooms.png",
+  "url": "http://127.0.0.1:62097/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 408.97,
+  "namesGap": 408.97,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 754.73,
+   "w": 434,
+   "h": 617
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 194.7,
+   "r": 473.19,
+   "b": 559.98,
+   "w": 473.19,
+   "h": 365.28
+  },
+  "panel": {
+   "name": "Rooms",
+   "box": {
+    "l": 139.81,
+    "t": 109.81,
+    "r": 351,
+    "b": 283,
+    "w": 211.19,
+    "h": 173.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 4,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 187.02,
+     "y": 16,
+     "share": 62.08
+    },
+    "primerPress": {
+     "x": 187.02,
+     "y": 15,
+     "share": 62.08
+    },
+    "chart": {
+     "x": 211.19,
+     "y": 88.3,
+     "share": 10.79
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "Kai, Village",
+    "Kehenainui, Village",
+    "Pale, Village"
+   ]
+  },
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": null
+ }
+]
