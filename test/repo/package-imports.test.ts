@@ -1,7 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { assertRuleReach } from "../../test-support/lint-rule-reach.ts";
-import { plantMessages } from "../../test-support/source-shape-reports.ts";
+import { WITNESSES } from "../../test-support/lint-witnesses.ts";
+import { assertRefuses, plantMessages, resolvedRule, type Plant } from "../../test-support/source-shape-reports.ts";
 
 const RULE = "vellum/package-import-declared";
 
@@ -62,4 +63,34 @@ test("a bare import names a package package.json declares, a type-only import ma
 
 test("the rule resolves at error on every TypeScript root the lint reads, at any depth and in a room not yet written, and on no sheet (Issue #826)", async () => {
   await assertRuleReach(RULE);
+});
+
+const INSTALLED_RULE = "vellum/src-package-installed";
+const RUNS_IN_SRC: Plant = [
+  ['import { encode } from "jpeg-js";', true],
+  ['export { decode } from "jpeg-js";', true],
+  ['export const loadJudge = () => import("jpeg-js");', true],
+  ['import { type RawImageData } from "jpeg-js";', true],
+  ['import ts from "typescript";', true],
+  ['import pad from "left-pad";', true],
+  ['import type { RawImageData } from "jpeg-js";', false],
+  ['export type Judge = typeof import("jpeg-js");', false],
+  ['import type { ZoomTransform } from "d3-zoom";', false],
+  ['import { gsap } from "gsap";', false],
+  ['import { zoomIdentity } from "d3-zoom";', false],
+  ['import { readFileSync } from "node:fs";', false],
+  ['import type { Painting } from "./paint.ts";', false],
+];
+const INSTALLED_BLIND_SPOTS =
+  'BLIND SPOTS, declared, erring toward passing: a source computed at run time; require, createRequire and import.meta.resolve("pkg"), which no file under src/ uses as a loader (scan, 2026-12-27), and import x = require(...), which the type checker refuses here (TS1294 under erasableSyntaxOnly); a subpath import (#name), which package.json\'s own imports field would map and it has none; a bare Node built-in name (punycode, events, buffer, util, url) written in a file Vite bundles for the browser under src/site/, which Vite resolves to an installed package of that name where one is hoisted (punycode) while the rule reads it as the built-in, none under src/ (scan, 2026-12-27); a file the lint does not read, the .astro pages and their inline scripts, none of which names a package (scan, 2026-12-27); a path into node_modules written out; and a package reached through a module outside src/, which vellum/src-no-tooling-import refuses';
+
+test("a file under src/ runs only a package package.json lists in dependencies, and takes a type alone from any other (Issue #1615)", async () => {
+  await assertRefuses(RUNS_IN_SRC, "src/render/paint/jpeg.ts", INSTALLED_RULE, INSTALLED_BLIND_SPOTS);
+});
+
+test("the rule on what the product runs resolves at error on every script under src/, in a room not yet written too, and on no test or script (Issue #1615)", async () => {
+  for (const file of [WITNESSES["src/**/*.ts"]!, "src/render/paint/jpeg.ts", "src/site/zz-new-room/part.ts"])
+    assert.deepEqual(await resolvedRule(file, INSTALLED_RULE), [2], file);
+  for (const file of [WITNESSES["test/**/*.ts"]!, WITNESSES["scripts/**/*.ts"]!])
+    assert.equal(await resolvedRule(file, INSTALLED_RULE), undefined, file);
 });

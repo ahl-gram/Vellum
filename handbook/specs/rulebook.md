@@ -351,9 +351,14 @@ comment. This is a convenience index, not their home.
   imports. **`readSheet` in `src/render/paint/reading.ts` is the one door from a world to the paint:**
   every number that can drift between machines is rounded there, to `READING_STEPS`, and nothing else
   in the folder takes a world or a projection. The pins stand in stages, so a red says which it was:
-  stage one is the reading, stage two the planes, the seats and the colours. A change to the painter
-  re-pins stage two on purpose and its pull request says so; a red at stage one in a pull request that
-  meant to change no world is a defect. A pin proves the worlds it pins and no other.
+  stage one is the reading, stage two the planes, the seats and the colours, stage three the JPEG made
+  of those colours. A change to the painter re-pins stages two and three on purpose, a change to the
+  encoder stage three alone, and its pull request says so; a red at stage one in a pull request that
+  meant to change no world is a defect. A pin proves the worlds it pins and no other. **`encodeJpeg`
+  in `src/render/paint/jpeg.ts` is the one door from the paint to a picture:** the rest of the painter
+  knows that function and nothing behind it. jpeg-js judges it in `test/render/paint/jpeg.test.ts`,
+  which holds its size and its closeness to the paint, and is a development dependency for that alone
+  (Alex, 2026-12-26, Issue #1615 comment 8109121953).
 - **Borders (#158):** the border attribute-order invariant is commented at its line; keep it.
 - **The comment citation convention** is `handbook/specs/conventions.md`'s, under how code is cited.
 - **A parameter property is refused by the type check, not by Node.** Node's type stripping accepts
@@ -402,6 +407,13 @@ and every sheet under `src/styles/` to the rule by hand. The rule errs toward re
 root-absolute piece inside an assembled source, as a `/test/` segment in a template that opens
 with `./`, is read as a path from the repo root though the source lands under `src/`, and no file
 under `src/` writes one today.
+
+**A package the product runs is in `dependencies`.** A file under `src/` imports a package's code only
+where `package.json` lists the package in `dependencies`. One in `devDependencies` serves the tests,
+the build and the tooling, and `src/` takes its types alone, by an `import type`.
+`vellum/src-package-installed` (`srcPackageInstalled` in `scripts/lint/package-imports.ts`) refuses
+anything else in every TypeScript file under `src/`, and `test/repo/package-imports.test.ts` names
+what it cannot see. Hold the `.astro` files under `src/pages/` and `src/layouts/` to it by hand.
 
 ## The accepted lint and type-check skips
 

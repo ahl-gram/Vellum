@@ -1,4 +1,5 @@
 import { layOut } from "../src/render/map-renderer.ts";
+import { paint, type Painting } from "../src/render/paint/paint.ts";
 import {
   READING_STEPS,
   readSheet,
@@ -12,6 +13,7 @@ import { defaultRecipe, generateWorld } from "../src/world/generate.ts";
 import { LOD_BANDS, lodWindowFor } from "../src/world/lod.ts";
 import { generateRegionWorld, regionTitle } from "../src/world/region.ts";
 import type { World } from "../src/world/types.ts";
+import { TEST_LOOK } from "./paint-look.ts";
 import { edgeDistance } from "./paint-pins.ts";
 
 export const CLOSE_UP = "close-up-34";
@@ -68,4 +70,12 @@ export const readingOf = (sheet: string): SheetReading => {
   const fresh = read(sheet);
   if ((PAINTED as ReadonlyArray<string>).includes(sheet)) kept.set(sheet, fresh);
   return fresh;
+};
+
+const painted = new Map<string, Painting>();
+
+export const paintingOf = (sheet: string): Painting => {
+  const painting = painted.get(sheet) ?? paint(readingOf(sheet).reading, TEST_LOOK, viewOf(sheet));
+  painted.set(sheet, painting);
+  return painting;
 };
