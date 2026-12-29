@@ -263,7 +263,9 @@ controls. **Ratified at the post-use review (Issue #736):** the trail's size ste
 page and its name alone in the row; Atelier opens the chart of the atelier (`TOP_LINE` in
 `src/layouts/nav.ts`; its dress is `src/styles/shared/top-line.css`). A small sign after a name says it opens,
 and turns over while it is open. A name opens and shuts at a press, by a mouse, a finger or a key alike, one
-at a time, by a fold the browser keeps, so it works with scripts off. A menu hangs under its own name, and
+at a time, by a fold the browser keeps, so it works with scripts off. Nothing shuts an open menu or the chart
+of the atelier there as the keyboard goes on past it, so with scripts off its sheet stands down, and the lines
+under the names come back, while focus is anywhere else on the page. A menu hangs under its own name, and
 while one is open the lines under the names fade and come back as it shuts (Alex, 2026-12-28, Issue #1351
 comment 8169242653 ruling 7), since it would leave half words of them at its edge. The pointing hand's note, a
 card with an edge of its own, stays, and the menu lies over it as it lies over the chart. An open name stands

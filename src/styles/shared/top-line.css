@@ -122,6 +122,18 @@ header.chrome details[open] > .menu-press:focus-visible {
 header.chrome:has(.rooms > details[open]) :is(.where, .primer-press) a {
   pointer-events: none;
 }
+/* With scripts off nothing shuts a fold as the keyboard goes on past it, so its sheet stands down, and the lines it hangs over come back, while focus is anywhere else on the page. */
+@media (scripting: none) {
+  body:has(:focus) header.chrome .rooms:not(:focus-within) > details[open] > :not(summary) {
+    display: none;
+  }
+  body:has(:focus) header.chrome .rooms:not(:focus-within) ~ :is(.where, .primer-press) {
+    opacity: 1;
+  }
+  body:has(:focus) header.chrome .rooms:not(:focus-within) ~ :is(.where, .primer-press) a {
+    pointer-events: auto;
+  }
+}
 .menu-sheet {
   box-sizing: border-box;
   position: absolute;
