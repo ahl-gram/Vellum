@@ -2,7 +2,15 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { parseHTML } from "linkedom";
 import { LINE_ROUTES } from "../../src/layouts/nav.ts";
-import { CHART_KEY, bindChartCarry, chartIn, keysFor } from "../../src/site/shared/shell/chart-carry.ts";
+import { parsePrintRoomAddress } from "../../src/site/print-room/address.ts";
+import { parseProspectAddress } from "../../src/site/prospect/address.ts";
+import { writeFolio as foldProspect, type RoomFurniture as ProspectEls } from "../../src/site/prospect/seats.ts";
+import { parseReadingRoomAddress } from "../../src/site/reading-room/address.ts";
+import { parseRibbonAddress } from "../../src/site/ribbon/address.ts";
+import { writeFolio as foldRibbon, type RoomFurniture as RibbonEls } from "../../src/site/ribbon/seats.ts";
+import { addressCamera } from "../../src/site/shared/camera.ts";
+import { CHART_KEY, PLATE_KEY, bindChartCarry, chartIn, keysFor } from "../../src/site/shared/shell/chart-carry.ts";
+import { readWritten } from "../../src/site/shared/written-address.ts";
 import { refusing, store } from "../../test-support/fake-storage.ts";
 
 const CHART = "seed=42&style=ink&legend=1&cx=0.5000&cy=0.5000&k=1.4000";
@@ -59,7 +67,7 @@ test("CC4 a road to the Prospect opens on the capital once the world is another:
 
 function build(address: string, getStorage: () => Storage) {
   const { document, window, Element } = parseHTML(
-    `<html><body><header class="chrome"><nav class="rooms"><a id="row" href="/prospect/"><b>The Prospect</b></a><nav class="atelier"><svg><a id="place" href="/ribbon/"><text>The Ribbon</text></a></svg></nav></nav><div class="where"><nav class="trail"><a id="crumb" href="/explorer/">The Explorer</a></nav><p class="also"><a id="alias" href="/reading-room/">The Reading Room</a></p></div><p class="primer-press"><a id="primer" href="/primer/#prospect">learn</a></p></header><main><a id="road" href="/ribbon/#seed=7">a room's own road</a><aside><a id="card" class="lf-card-enter" href="explorer/">Enter the room</a><a id="atlas" class="lf-card-enter" href="atlas/">Enter the room</a></aside></main></body></html>`,
+    `<html><body><header class="chrome"><nav class="rooms"><a id="row" href="/prospect/"><b>The Prospect</b></a><nav class="atelier"><svg><a id="place" href="/ribbon/"><text>The Ribbon</text></a></svg></nav></nav><div class="where"><nav class="trail"><a id="crumb" href="/explorer/">The Explorer</a></nav><p class="also"><a id="alias" href="/reading-room/">The Reading Room</a></p></div><p id="folio"></p><p class="primer-press"><a id="primer" href="/primer/#prospect">learn</a></p></header><main><a id="road" href="/ribbon/#seed=7">a room's own road</a><aside><a id="card" class="lf-card-enter" href="explorer/">Enter the room</a><a id="atlas" class="lf-card-enter" href="atlas/">Enter the room</a></aside></main></body></html>`,
   );
   (globalThis as { Element?: unknown }).Element = Element;
   const state = { address };
@@ -75,7 +83,7 @@ function build(address: string, getStorage: () => Storage) {
     at.dispatchEvent(new window.Event(type, { bubbles: true }));
     return at.closest("a")!.getAttribute("href")!;
   };
-  return { state, press, leave: () => leave.forEach((run) => run()) };
+  return { state, press, leave: () => leave.forEach((run) => run()), document };
 }
 
 test("CC5 the menus, the chart of the atelier, the trail, the alias line and home's cards each take the open chart at a press by mouse, finger, key or the browser's own menu, and the Primer's press and a page's own roads keep their addresses (Issue #1351)", () => {
@@ -107,7 +115,7 @@ test("CC6 the chart is read at the press, so one drawn since the page opened is 
   assert.equal(bare.press("#row"), "/prospect/", "a road laid once is bare again once there is no chart");
 });
 
-test("CC7 leaving a page files its chart for the tab, and a page whose address names none leaves the last one standing and lays it on its roads (Issue #1351)", () => {
+test("CC7 leaving a page files its chart for the tab, and a page that names none leaves the last one standing and lays it on its roads (Issue #1351)", () => {
   const tab = store();
   build(`/explorer/#${CHART}&survey`, tab.get).leave();
   assert.equal(tab.items.get(CHART_KEY), CHART);
@@ -173,4 +181,72 @@ test("CC10 the shell's script reads the page's own address at a press, and files
       if (was) Object.defineProperty(globalThis, name, was);
       else Reflect.deleteProperty(globalThis, name);
   }
+});
+
+const DREW = 7;
+const FOLIOS: Readonly<Record<string, (doc: Document) => void>> = {
+  "/prospect/": (doc) =>
+    foldProspect(
+      { folioTitle: doc.querySelector("#folio"), folioSub: {}, pressed: {} } as unknown as ProspectEls,
+      { name: "Drergkeep", view: "plan", title: "The Isle", formerName: null, hamlet: null } as never,
+      DREW,
+      "antique",
+      1,
+    ),
+  "/ribbon/": (doc) =>
+    foldRibbon(
+      { folioTitle: doc.querySelector("#folio"), folioSub: {}, unrolled: {} } as unknown as RibbonEls,
+      { fromName: "Drodgate", toName: "Drergkeep", title: "The Isle", year: 574, leagues: 80 } as never,
+      DREW,
+      "antique",
+      1,
+    ),
+};
+
+test("CC11 a Prospect or a Ribbon whose address names no chart carries the one its folio prints, at a press and on leaving, and the Prospect its town, year and view with it (Issue #1351 rulings 5 and 9)", () => {
+  const back: Record<string, string> = {};
+  for (const [room, fold] of Object.entries(FOLIOS)) {
+    const tab = store({ [CHART_KEY]: "seed=42", [PLATE_KEY]: "#seed=42&i=9" });
+    const t = build(`${room}#${TOWN}&style=ink&a=0&b=3`, tab.get);
+    assert.equal(t.press("#crumb"), "/explorer/#seed=42", `${room} before its folio is written`);
+    fold(t.document);
+    assert.equal(t.press("#crumb"), `/explorer/#seed=${DREW}&style=ink`, `${room} at a press`);
+    t.leave();
+    assert.equal(tab.items.get(CHART_KEY), `seed=${DREW}&style=ink`, `${room} on leaving`);
+    back[room] = build("/glossary/", tab.get).press("#row");
+  }
+  assert.deepEqual(back, {
+    "/prospect/": `/prospect/#seed=${DREW}&style=ink&${TOWN}`,
+    "/ribbon/": `/prospect/#seed=${DREW}&style=ink`,
+  });
+});
+
+test("CC12 a chart the address names outranks the one the folio prints, so a written world rides as its sentence (Issue #1351)", () => {
+  const tab = store();
+  const t = build(`/prospect/#${SENTENCE}&i=2`, tab.get);
+  FOLIOS["/prospect/"]!(t.document);
+  assert.equal(t.press("#crumb"), `/explorer/#${SENTENCE}`);
+  t.leave();
+  assert.equal(tab.items.get(CHART_KEY), SENTENCE);
+});
+
+test("CC13 of the keys the pages read from an address, the chart's own ride with it, the plate's go back to the Prospect alone, and the rest stay behind (Issue #1351)", (t) => {
+  const get = t.mock.method(URLSearchParams.prototype, "get");
+  const has = t.mock.method(URLSearchParams.prototype, "has");
+  for (const hash of ["", "#hx=1&hy=1&found=a&v=1"]) {
+    parseProspectAddress(hash);
+    parseRibbonAddress(hash);
+    parsePrintRoomAddress(hash);
+    parseReadingRoomAddress(hash);
+    readWritten(hash);
+    addressCamera(new URLSearchParams(hash.slice(1)), 9);
+  }
+  const read = [...new Set([...get.mock.calls, ...has.mock.calls].map((call) => call.arguments[0]))].sort();
+  const rides = read.filter((key) => chartIn(`#seed=1&${key}=1`)!.split("&").includes(`${key}=1`));
+  const goesBack = read.filter((key) => keysFor("/prospect/", "seed=1", `#seed=1&${key}=1`) === `seed=1&${key}=1`);
+  assert.equal(
+    rides.join(" "),
+    "arms band beasts coast cx cy found islands isleSize k land legend looseness outline raggedness seed style theme type v",
+  );
+  assert.equal(goesBack.join(" "), "hx hy i river sea view year");
 });
