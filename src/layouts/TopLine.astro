@@ -1,0 +1,29 @@
+---
+import AtelierChart from "./AtelierChart.astro";
+import { ROUTE_NAMES, TOP_LINE } from "./nav.ts";
+interface Props {
+  path: string;
+}
+const { path } = Astro.props;
+---
+
+<nav class="rooms" aria-label="The rooms">
+  {TOP_LINE.map((name, i) => (
+    <Fragment>{i > 0 ? <span class="sep" aria-hidden="true">·</span> : ""}{name.opens === "menu" ? (
+      <details class={name.rows.includes(path) ? "menu holds" : "menu"} name="head">
+        <summary class="menu-press"><span class="menu-name">{name.label}</span></summary>
+        <ul class="menu-sheet">
+          {name.rows.map((href) => (
+            <li>{href === path ? <Fragment><span class="menu-here">{ROUTE_NAMES[href]}</span> <span class="menu-you">you are here</span></Fragment> : <a href={href}>{ROUTE_NAMES[href]}</a>}</li>
+          ))}
+        </ul>
+      </details>
+    ) : name.opens === "chart" ? (
+      <AtelierChart path={path} label={name.label} />
+    ) : name.href === path ? (
+      <span aria-current="page">{name.label}</span>
+    ) : (
+      <a href={name.href}>{name.label}</a>
+    )}</Fragment>
+  ))}
+</nav>

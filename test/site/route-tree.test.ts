@@ -4,22 +4,22 @@ import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import {
   LINE_ROUTES,
-  NAV_ITEMS,
   ROUTE_CHILDREN,
   ROUTE_NAMES,
   TOP_LINE,
+  TOP_ROOMS,
   aliasesOf,
   seatOf,
   trailFor,
 } from "../../src/layouts/nav.ts";
 import { ATLAS_ROUTE, DISCOVERY_ROUTES, HOME_ROUTE, ROUTE_ENTRIES } from "../../scripts/build/generate-discovery.ts";
 
-// The route tree the trail reads (Issue #668, the tree ruled on Issue #667). The trails, the children and the unseated routes are LITERAL, since a roster taken from the data it checks would be circular; only the top line is read from NAV_ITEMS, and TRAILS' literal keys red if the nav grows.
+// The route tree the trail reads (Issue #668, the tree ruled on Issue #667). The trails, the children and the unseated routes are LITERAL, since a roster taken from the data it checks would be circular; only the rooms under home are read from TOP_ROOMS, and TRAILS' literal keys red if they grow.
 
 const root = (p: string) => fileURLToPath(new URL(`../../${p}`, import.meta.url));
 
 const UNDER_THE_EXPLORER = ["/prospect/", "/ribbon/", "/explorer/portfolio/"];
-const SEATED = [...NAV_ITEMS.map((i) => i.href), ...UNDER_THE_EXPLORER];
+const SEATED = [...TOP_ROOMS, ...UNDER_THE_EXPLORER];
 const UNSEATED = ["/", "/specimen/", "/atlas/"];
 
 type Want = { crumbs: [string, string][]; current: boolean; also: [string, string][] };
@@ -37,7 +37,7 @@ const TRAILS: Record<string, Want> = {
       ["Vellum", "/"],
       ["The Explorer", "/explorer/"],
     ],
-    current: false,
+    current: true,
     also: [],
   },
   "/writing-room/": {
@@ -45,7 +45,7 @@ const TRAILS: Record<string, Want> = {
       ["Vellum", "/"],
       ["The Writing Room", "/writing-room/"],
     ],
-    current: false,
+    current: true,
     also: [],
   },
   "/reading-room/": {
@@ -53,7 +53,7 @@ const TRAILS: Record<string, Want> = {
       ["Vellum", "/"],
       ["The Reading Room", "/reading-room/"],
     ],
-    current: false,
+    current: true,
     also: [],
   },
   "/print-room/": {
@@ -61,7 +61,7 @@ const TRAILS: Record<string, Want> = {
       ["Vellum", "/"],
       ["The Print Room", "/print-room/"],
     ],
-    current: false,
+    current: true,
     also: [],
   },
   "/gallery/": {
@@ -69,7 +69,7 @@ const TRAILS: Record<string, Want> = {
       ["Vellum", "/"],
       ["The Gallery", "/gallery/"],
     ],
-    current: false,
+    current: true,
     also: [],
   },
   "/primer/": {
@@ -77,7 +77,7 @@ const TRAILS: Record<string, Want> = {
       ["Vellum", "/"],
       ["The Primer", "/primer/"],
     ],
-    current: false,
+    current: true,
     also: [["Questions & Answers", "/faq/"]],
   },
   "/faq/": {
@@ -85,7 +85,7 @@ const TRAILS: Record<string, Want> = {
       ["Vellum", "/"],
       ["Questions & Answers", "/faq/"],
     ],
-    current: false,
+    current: true,
     also: [],
   },
   "/glossary/": {
@@ -93,7 +93,7 @@ const TRAILS: Record<string, Want> = {
       ["Vellum", "/"],
       ["The Glossary", "/glossary/"],
     ],
-    current: false,
+    current: true,
     also: [],
   },
   "/prospect/": {
@@ -142,8 +142,8 @@ test("the top line reaches every seated route once and no other page, so a room 
   assert.deepEqual([...LINE_ROUTES].sort(), [...SEATED].sort());
 });
 
-test("the tree's top line IS the nav: every nav route is seated at the top, and home, the Specimen and the atlas have no seat", () => {
-  for (const item of NAV_ITEMS) assert.equal(seatOf(item.href), null, `${item.href} is seated at the top`);
+test("every room under home is seated at the top, and home, the Specimen and the atlas have no seat", () => {
+  for (const route of TOP_ROOMS) assert.equal(seatOf(route), null, `${route} is seated at the top`);
   for (const route of UNSEATED) assert.equal(seatOf(route), undefined, `${route} has no seat`);
 });
 
@@ -173,7 +173,7 @@ test("every seated route's trail runs from Vellum down to the page; home, the Sp
       want.crumbs,
       `${route} crumbs`,
     );
-    assert.equal(got.current, want.current, `${route} carries the page mark exactly when the nav cannot`);
+    assert.equal(got.current, want.current, `${route} carries the page mark unless its name on the top line does`);
     assert.deepEqual(
       got.also.map((c) => [c.name, c.href]),
       want.also,
@@ -183,9 +183,10 @@ test("every seated route's trail runs from Vellum down to the page; home, the Sp
   for (const route of UNSEATED) assert.equal(trailFor(route), null, `${route} draws no trail`);
 });
 
-test("one mark per page: the nav carries it when the page is on the nav, the trail when it is not, and an unseated page carries none", () => {
+test("one mark per page: the top line carries it for a page that is a name on it, the trail for every other, and an unseated page carries none", () => {
   for (const route of [...DISCOVERY_ROUTES, "/specimen/"]) {
-    const marks = Number(NAV_ITEMS.some((i) => i.href === route)) + Number(trailFor(route)?.current === true);
+    const marks =
+      Number(TOP_LINE.some((n) => n.opens === "page" && n.href === route)) + Number(trailFor(route)?.current === true);
     assert.equal(marks, SEATED.includes(route) ? 1 : 0, `${route} carries ${marks} marks`);
   }
 });
@@ -208,12 +209,11 @@ test("the tree and discovery agree: every discovery route but home and the atlas
 });
 
 test("every route the tree names is a page", () => {
-  const named = [
-    ...NAV_ITEMS.map((i) => i.href),
-    ...Object.keys(ROUTE_CHILDREN),
-    ...Object.values(ROUTE_CHILDREN).flat(),
-  ];
-  assert.ok(named.length > NAV_ITEMS.length, "precondition: the tree seats children, or this reads the nav alone");
+  const named = [...TOP_ROOMS, ...Object.keys(ROUTE_CHILDREN), ...Object.values(ROUTE_CHILDREN).flat()];
+  assert.ok(
+    named.length > TOP_ROOMS.length,
+    "precondition: the tree seats children, or this reads the top rooms alone",
+  );
   for (const route of named)
     assert.ok(existsSync(root(`src/pages${route}index.astro`)), `src/pages${route}index.astro exists`);
 });

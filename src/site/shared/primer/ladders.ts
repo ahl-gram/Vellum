@@ -1,4 +1,4 @@
-import { NAV_ITEMS, ROUTE_CHILDREN, ROUTE_NAMES, seatOf } from "../../../layouts/nav.ts";
+import { ROUTE_CHILDREN, ROUTE_NAMES, TOP_ROOMS, seatOf } from "../../../layouts/nav.ts";
 import { EXPLORER } from "./explorer.ts";
 import { GALLERY } from "./gallery.ts";
 import { PORTFOLIO } from "./portfolio.ts";
@@ -35,7 +35,7 @@ export interface RouteTree {
 }
 
 export const ROUTE_TREE: RouteTree = {
-  routes: [...new Set([...NAV_ITEMS.map((i) => i.href), ...Object.values(ROUTE_CHILDREN).flat()])],
+  routes: [...new Set([...TOP_ROOMS, ...Object.values(ROUTE_CHILDREN).flat()])],
   seat: seatOf,
   names: ROUTE_NAMES,
 };

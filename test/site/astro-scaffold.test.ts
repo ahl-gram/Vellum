@@ -5,13 +5,13 @@ import { readFile, readdir, rm } from "node:fs/promises";
 import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { join, relative } from "node:path";
-import { NAV_ITEMS, ROUTE_NAMES } from "../../src/layouts/nav.ts";
-import { PLACES } from "../../src/layouts/atelier-chart.ts";
+import { ROUTE_NAMES } from "../../src/layouts/nav.ts";
 import { visitCounter } from "../../src/layouts/visit-counter.ts";
 import { cleanGenerated, GENERATED } from "../../scripts/build/clean-generated.ts";
 import { PORTFOLIO_ROUTE } from "../../scripts/build/generate-discovery.ts";
 import { pictureFile, picturedSteps } from "../../src/site/primer/pictures.ts";
 import { LADDERS } from "../../src/site/shared/primer/ladders.ts";
+import { documentOf } from "../../test-support/built-dom.ts";
 import { decode } from "../../test-support/built-reads/documents.ts";
 
 // The Astro scaffold and shared layout (Issue #203; SPEC: the ratified 2026-07-21 comment on Issue #202). Builds once into out/test-astro-build (gitignored) and asserts on the rendered output plus the committed sources.
@@ -23,11 +23,10 @@ const outDir = root("out/test-astro-build");
 
 const normalize = (s: string) => s.replace(/\s+/g, " ").trim();
 
-// Per-page expectations (Issue #268): room is the layout prop and title is COMPUTED from it; ogTitle feeds the og/twitter twins; current is the aria-current nav label, absent on home (the wordmark carries the home link).
+// Per-page expectations (Issue #268): room is the layout prop and title is COMPUTED from it; ogTitle feeds the og/twitter twins.
 type PageSpec = {
   route: string;
   dir: string;
-  current?: string;
   room?: string;
   title: string;
   ogTitle: string;
@@ -71,7 +70,6 @@ const PAGES: readonly PageSpec[] = [
   {
     route: "faq/index.html",
     dir: "/faq/",
-    current: "Q & A",
     trail: [
       ["Vellum", "/"],
       ["Questions & Answers", "/faq/"],
@@ -87,7 +85,6 @@ const PAGES: readonly PageSpec[] = [
   {
     route: "glossary/index.html",
     dir: "/glossary/",
-    current: "Glossary",
     trail: [
       ["Vellum", "/"],
       ["The Glossary", "/glossary/"],
@@ -103,7 +100,6 @@ const PAGES: readonly PageSpec[] = [
   {
     route: "primer/index.html",
     dir: "/primer/",
-    current: "Primer",
     trail: [
       ["Vellum", "/"],
       ["The Primer", "/primer/"],
@@ -121,7 +117,6 @@ const PAGES: readonly PageSpec[] = [
   {
     route: "explorer/index.html",
     dir: "/explorer/",
-    current: "Explorer",
     trail: [
       ["Vellum", "/"],
       ["The Explorer", "/explorer/"],
@@ -137,7 +132,6 @@ const PAGES: readonly PageSpec[] = [
   {
     route: "writing-room/index.html",
     dir: "/writing-room/",
-    current: "Writing Room",
     trail: [
       ["Vellum", "/"],
       ["The Writing Room", "/writing-room/"],
@@ -154,7 +148,6 @@ const PAGES: readonly PageSpec[] = [
   {
     route: "print-room/index.html",
     dir: "/print-room/",
-    current: "Print Room",
     trail: [
       ["Vellum", "/"],
       ["The Print Room", "/print-room/"],
@@ -188,7 +181,6 @@ const PAGES: readonly PageSpec[] = [
   {
     route: "reading-room/index.html",
     dir: "/reading-room/",
-    current: "Reading Room",
     trail: [
       ["Vellum", "/"],
       ["The Reading Room", "/reading-room/"],
@@ -205,7 +197,6 @@ const PAGES: readonly PageSpec[] = [
   {
     route: "seed-of-the-day/index.html",
     dir: "/seed-of-the-day/",
-    current: "Today",
     trail: [
       ["Vellum", "/"],
       ["The Seed of the Day", "/seed-of-the-day/"],
@@ -259,7 +250,6 @@ const PAGES: readonly PageSpec[] = [
   {
     route: "gallery/index.html",
     dir: "/gallery/",
-    current: "Gallery",
     trail: [
       ["Vellum", "/"],
       ["The Gallery", "/gallery/"],
@@ -514,52 +504,6 @@ test("no head member arrives beyond the canonical set (nothing injected, nothing
   }
 });
 
-test("the canonical nav renders the typed items flat, root-absolute, one aria-current span (#461 ruling 1)", () => {
-  assert.deepEqual(
-    NAV_ITEMS.map((i) => i.label),
-    ["Today", "Explorer", "Writing Room", "Reading Room", "Print Room", "Gallery", "Primer", "Q & A", "Glossary"],
-    "the Running Head six (#268) plus the Reading Room (#221), seated beside the Explorer it watches, the Writing Room (Issue #393), seated after the Explorer, and the Primer (Issue #1155), seated before Q & A",
-  );
-  for (const item of NAV_ITEMS) {
-    assert.match(item.href, /^\/([a-z0-9-]+\/)*$/, `${item.label} href must be root-absolute directory form`);
-  }
-  assert.ok(!NAV_ITEMS.some((i) => i.href === "/"), "there is no Home item: the wordmark carries the home link");
-  // The Fell SC cut sets the small caps, so nav labels stay mixed-case strings.
-  for (const item of NAV_ITEMS) {
-    assert.doesNotMatch(item.label, /[A-Z]{2,}/, `${item.label} must not be hand-uppercased`);
-  }
-  for (const p of PAGES) {
-    const html = page(p.route);
-    const navs = [...html.matchAll(/<nav class="rooms" aria-label="The rooms">([\s\S]*?)<\/nav>/g)];
-    assert.equal(navs.length, 1, `${p.route} should have exactly one rooms nav (semantic <nav>)`);
-    const nav = navs[0]![1]!;
-
-    const parts = [...nav.matchAll(/<a href="([^"]+)">([^<]+)<\/a>|<span aria-current="page">([^<]+)<\/span>/g)];
-    assert.deepEqual(
-      parts.map((m) => decode(m[2] ?? m[3]!)),
-      NAV_ITEMS.map((i) => i.label),
-      `${p.route} nav renders every item in NAV_ITEMS order`,
-    );
-    for (const m of parts) {
-      if (m[2] !== undefined) {
-        const item = NAV_ITEMS.find((i) => i.label === decode(m[2]!));
-        assert.equal(m[1], item?.href, `${p.route} nav link ${m[2]} uses the root-absolute href`);
-      }
-    }
-    const currents = parts.filter((m) => m[3] !== undefined);
-    assert.deepEqual(
-      currents.map((m) => decode(m[3]!)),
-      p.current ? [p.current] : [],
-      p.current
-        ? `${p.route} marks exactly its own page aria-current, as an unlinked span (brightened AND underlined, never color alone)`
-        : `${p.route} is not a nav item, so no aria-current`,
-    );
-    assert.ok(!nav.includes("manicule"), `${p.route}: the manicule retired with the folio band (#461 ruling 1)`);
-    const seps = nav.split('<span class="sep" aria-hidden="true">').length - 1;
-    assert.equal(seps, NAV_ITEMS.length - 1, `${p.route} items are dotted apart by hidden separator spans`);
-  }
-});
-
 const TRAIL = /<div class="where"><nav class="trail" aria-label="Where you are">([\s\S]*?)<\/nav>([\s\S]*?)<\/div>/g;
 const SEGMENT = /<a href="([^"]+)">([^<]+)<\/a>|<span (aria-current="page"|class="here")>([^<]+)<\/span>/g;
 const WAY = /<span class="way" aria-hidden="true">[^<]*<\/span><wbr>/g;
@@ -575,11 +519,9 @@ test("the trail names the path from Vellum to the page on every page in the tree
       continue;
     }
     assert.equal(trails.length, 1, `${p.route} draws exactly one trail`);
-    const [whole, inner = ""] = trails[0]!;
-    const navEnd = html.indexOf("</nav>", html.indexOf('<nav class="rooms"'));
-    assert.notEqual(navEnd, -1, `${p.route} has its rooms nav`);
+    const inner = trails[0]![1]!;
     assert.ok(
-      html.indexOf(whole) > navEnd && html.indexOf(whole) < html.indexOf("</header>"),
+      documentOf(html).querySelector("header.chrome > nav.rooms ~ .where > nav.trail"),
       `${p.route} seats the trail in the cluster after the rooms nav and outside it, so the doors reads never meet it`,
     );
     const segments = [...inner.matchAll(SEGMENT)];
@@ -606,8 +548,8 @@ test("the trail names the path from Vellum to the page on every page in the tree
     assert.equal(last[1], undefined, `${p.route}: the page you stand on is not somewhere to go`);
     assert.equal(
       last[3],
-      p.current ? 'class="here"' : 'aria-current="page"',
-      `${p.route}: the trail carries the page mark exactly when the nav does not`,
+      p.dir === "/seed-of-the-day/" ? 'class="here"' : 'aria-current="page"',
+      `${p.route}: the trail carries the page mark on every page but Today, whose name on the top line carries it (Issue #1351)`,
     );
     assert.equal(decode(last[4]!), p.room, `${p.route}: the trail ends at the page's own room`);
   }
@@ -615,10 +557,7 @@ test("the trail names the path from Vellum to the page on every page in the tree
 
 test("the alias line: the Prospect alone says where else it is reached from, as one link under its trail (Issue #668)", () => {
   for (const p of PAGES.filter((q) => q.trail)) {
-    const tail = [...page(p.route).matchAll(TRAIL)][0]?.[2]?.replace(
-      /^<details class="atelier-fold">[\s\S]*?<\/details>/,
-      "",
-    );
+    const tail = [...page(p.route).matchAll(TRAIL)][0]?.[2];
     assert.notEqual(tail, undefined, `${p.route} draws its trail`);
     if (!p.also) {
       assert.equal(tail, "", `${p.route} is reached from nowhere else`);
@@ -627,57 +566,6 @@ test("the alias line: the Prospect alone says where else it is reached from, as 
     const m = tail!.match(/^<p class="also">[^<]*<a href="([^"]+)">([^<]+)<\/a><\/p>$/);
     assert.ok(m, `${p.route} carries one alias line holding one link: ${tail}`);
     assert.deepEqual([decode(m[2]!), m[1]], p.also, `${p.route}'s alias line names the room it is also reached from`);
-  }
-});
-
-const FOLD = /<details class="atelier-fold">([\s\S]*?)<\/details>/g;
-const PLACE_LINK = /<a href="([^"]+)" class="place [a-z]+">/g;
-
-test("the chart of the atelier rides every page's head cluster: its fold at the trail's end where the page has a trail and under the nav where it has none, its press reading 'the chart of the atelier', every place a link to its route but the page's own, which carries the pin, the Specimen with every place a link and no pin, and no page mark inside it (Issue #671)", () => {
-  for (const p of PAGES) {
-    const html = page(p.route);
-    const folds = [...html.matchAll(FOLD)];
-    assert.equal(folds.length, 1, `${p.route} carries exactly one chart of the atelier`);
-    const [whole, inner = ""] = folds[0]!;
-    const at = html.indexOf(whole);
-    if (p.trail) {
-      const trailEnd = html.indexOf("</nav>", html.indexOf('<nav class="trail"')) + "</nav>".length;
-      assert.equal(at, trailEnd, `${p.route} seats the fold right after the trail, at the end of its line`);
-    } else {
-      const navEnd = html.indexOf("</nav>", html.indexOf('<nav class="rooms"'));
-      assert.ok(
-        at > navEnd && at < html.indexOf("</header>"),
-        `${p.route} has no trail, so the fold takes its own line under the nav, inside the cluster`,
-      );
-    }
-    assert.ok(
-      inner.includes('<summary class="atelier-press">the chart of the atelier</summary>'),
-      `${p.route}: the press reads 'the chart of the atelier'`,
-    );
-    const links = [...inner.matchAll(PLACE_LINK)].map((m) => m[1]).sort();
-    assert.deepEqual(
-      links,
-      Object.keys(PLACES)
-        .filter((r) => r !== p.dir)
-        .sort(),
-      `${p.route}: every place but the page's own is a link to its route`,
-    );
-    const here = [...inner.matchAll(/<g class="place [a-z]+ here">/g)];
-    assert.equal(
-      here.length,
-      p.dir in PLACES ? 1 : 0,
-      `${p.route}: the pin stands on the page's own place, if it has one`,
-    );
-    if (here.length > 0) {
-      const cx = inner.slice(inner.indexOf(here[0]![0])).match(/cx="([^"]*)"/);
-      assert.equal(cx?.[1], String(PLACES[p.dir]!.x), `${p.route}: the pin is drawn on its own place`);
-    }
-    assert.equal(
-      inner.split('<g class="you">').length - 1,
-      here.length,
-      `${p.route}: 'you are here' accompanies the pin`,
-    );
-    assert.ok(!inner.includes("aria-current"), `${p.route}: the chart carries no page mark`);
   }
 });
 

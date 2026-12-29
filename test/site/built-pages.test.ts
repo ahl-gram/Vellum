@@ -4,7 +4,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync } from "node:f
 import { fileURLToPath } from "node:url";
 import { join, relative } from "node:path";
 import { bookPages, routeOf } from "../../scripts/book/pages.ts";
-import { NAV_ITEMS } from "../../src/layouts/nav.ts";
+import { LINE_ROUTES } from "../../src/layouts/nav.ts";
 import { COUNTER_HOST, visitCounter } from "../../src/layouts/visit-counter.ts";
 import { AFTERWARD, roomIdOf } from "../../src/site/primer/page.ts";
 import { chartFrame } from "../../src/site/primer/pictures.ts";
@@ -37,6 +37,7 @@ import {
 } from "../../test-support/built-reads/primer.ts";
 import { pb12Faults, pb16Faults, rb11Faults } from "../../test-support/built-reads/prospect-ribbon.ts";
 import { hg6Faults, r16Faults, rr38Faults } from "../../test-support/built-reads/rooms.ts";
+import { atelierFaults, topLineFaults } from "../../test-support/built-reads/top-line.ts";
 import {
   FLOOR,
   all,
@@ -217,10 +218,23 @@ test("every question on the Q & A and every term in the Glossary carries its own
   }
 });
 
-test("every built page prefetches home and every room in the nav but itself, in the nav's order, so a first click commits at once (Issue #329; from e2e RH16)", () => {
+const everyPage = (read: (doc: Document, route: string) => string[]): string[] => {
+  assert.ok(built.size >= 12, `pages built: ${built.size}`);
+  return [...built].flatMap(([route, html]) => read(documentOf(html), route).map((f) => `${route}: ${f}`));
+};
+
+test("every built page carries the one top line: its names in order, parted by hidden dots, each that opens a shut fold of one set, a menu's rows the pages' own names, the page you stand on named in its row with no link and lighting its menu, and no fold in the head off the line (Alex, 2026-12-28, Issue #1351 comment 8164639883)", () => {
+  assert.deepEqual(everyPage(topLineFaults), []);
+});
+
+test("every built page's top line carries the chart of the atelier: every place a link but the page's own, which carries the pin, the Specimen with every place a link and no pin, and no page mark on it (Issue #671; its seat on the line, Issue #1351 comment 8164639883 ruling 1)", () => {
+  assert.deepEqual(everyPage(atelierFaults), []);
+});
+
+test("every built page prefetches home and every page the top line reaches but itself, in the line's order, so a first click commits at once (Issue #329; from e2e RH16)", () => {
   assert.ok(built.size >= 12, `pages built: ${built.size}`);
   for (const [route, html] of built) {
-    const want = ["/", ...NAV_ITEMS.map((i) => i.href)].filter((h) => h !== route);
+    const want = ["/", ...LINE_ROUTES].filter((h) => h !== route);
     assert.deepEqual(all(html, /<link rel="prefetch" href="([^"]+)"/g), want, `${route}'s prefetches`);
   }
 });

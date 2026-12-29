@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, rmSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { join } from "node:path";
-import { NAV_ITEMS } from "../../src/layouts/nav.ts";
+import { TOP_ROOMS } from "../../src/layouts/nav.ts";
 import {
   ATLAS_ROUTE,
   PROSPECT_ROUTE,
@@ -19,23 +19,23 @@ import {
   sitemapXml,
 } from "../../scripts/build/generate-discovery.ts";
 
-// sitemap.xml, robots.txt and llms.txt are GENERATED from NAV_ITEMS, so every route assertion iterates NAV_ITEMS; the origin is a parameter, exercised with a non-Vellum domain so a hardcoded www.vellumworlds.com in a generator fails here.
+// sitemap.xml, robots.txt and llms.txt are GENERATED from TOP_ROOMS, so every route assertion iterates TOP_ROOMS; the origin is a parameter, exercised with a non-Vellum domain so a hardcoded www.vellumworlds.com in a generator fails here.
 
 const root = (p = "") => fileURLToPath(new URL(`../../${p}`, import.meta.url));
 
 const TEST_SITE = "https://charts.example/";
 const abs = (route: string) => new URL(route, TEST_SITE).href;
 
-test("the route set is NAV_ITEMS plus the five routes the nav omits: home, the atlas, the prospect, the ribbon, and the Portfolio", () => {
+test("the route set is TOP_ROOMS plus the five routes seated elsewhere or nowhere: home, the atlas, the prospect, the ribbon, and the Portfolio", () => {
   assert.deepEqual(
     [...DISCOVERY_ROUTES],
-    [HOME_ROUTE, ...NAV_ITEMS.map((i) => i.href), ATLAS_ROUTE, PROSPECT_ROUTE, RIBBON_ROUTE, PORTFOLIO_ROUTE],
-    "the routes are derived, never restated: home, the nav in its order, then the atlas, the prospect, the ribbon, and the Portfolio",
+    [HOME_ROUTE, ...TOP_ROOMS, ATLAS_ROUTE, PROSPECT_ROUTE, RIBBON_ROUTE, PORTFOLIO_ROUTE],
+    "the routes are derived, never restated: home, the rooms under it in their order, then the atlas, the prospect, the ribbon, and the Portfolio",
   );
   assert.equal(
     DISCOVERY_ROUTES.length,
-    NAV_ITEMS.length + 5,
-    "the nav's items plus home, the atlas, the prospect, the ribbon, and the Portfolio",
+    TOP_ROOMS.length + 5,
+    "the rooms under home plus home, the atlas, the prospect, the ribbon, and the Portfolio",
   );
   assert.equal(new Set(DISCOVERY_ROUTES).size, DISCOVERY_ROUTES.length, "no route may be listed twice");
   for (const route of DISCOVERY_ROUTES) {
@@ -43,10 +43,10 @@ test("the route set is NAV_ITEMS plus the five routes the nav omits: home, the a
   }
 });
 
-test("every route carries a title and a blurb, so a new nav item cannot ship undescribed", () => {
+test("every route carries a title and a blurb, so a new page cannot ship undescribed", () => {
   for (const route of DISCOVERY_ROUTES) {
     const entry = ROUTE_ENTRIES[route];
-    assert.ok(entry, `${route} needs an entry in ROUTE_ENTRIES (add one when you add a nav item)`);
+    assert.ok(entry, `${route} needs an entry in ROUTE_ENTRIES (add one when you add a page)`);
     assert.ok(entry.title.trim().length > 0, `${route} needs a title`);
     assert.ok(entry.blurb.trim().length > 20, `${route} needs a real one-line blurb, not a stub`);
   }
@@ -64,10 +64,8 @@ test("sitemap.xml lists every route, absolute against the site, and nothing else
   );
   assert.ok(xml.trimEnd().endsWith("</urlset>"), "the urlset must close");
 
-  for (const item of NAV_ITEMS) {
-    assert.ok(xml.includes(`<loc>${abs(item.href)}</loc>`), `the sitemap must list the ${item.label} nav route`);
-  }
-  assert.ok(xml.includes(`<loc>${abs(HOME_ROUTE)}</loc>`), "the sitemap must list home, which has no nav item");
+  for (const route of TOP_ROOMS) assert.ok(xml.includes(`<loc>${abs(route)}</loc>`), `the sitemap must list ${route}`);
+  assert.ok(xml.includes(`<loc>${abs(HOME_ROUTE)}</loc>`), "the sitemap must list home, which no room list holds");
   assert.ok(xml.includes(`<loc>${abs(ATLAS_ROUTE)}</loc>`), "the sitemap must list the generated atlas");
 
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url!);
