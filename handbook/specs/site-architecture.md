@@ -62,17 +62,22 @@ symbol and path so the reader goes and looks.
 - **The head cluster's links, and home's cards, carry the chart a reader has open, and are served bare**
   (Alex, 2026-12-28, Issue #1351 comment 8166641456 ruling 5, and comment 8169242653 rulings 8 to 10). At a
   press on a menu's row, a place on the chart of the atelier, the trail, the alias line or a card's way in on
-  home, the shell's script lays the chart the page's address names on the link (`bindChartCarry` in
+  home, the shell's script lays the page's chart on the link (`bindChartCarry` in
   `src/site/shared/shell/chart-carry.ts`, its links by `ROADS`), so the room opens on it, in a tab of its own
-  as well. A page whose address names no chart, as Today's, the Glossary's and home's name none, hands on the
-  last one the tab had, held in the tab's session storage until the tab closes. What rides is the chart, its
-  dress and its zoom, every key of the address but what belongs to the page left: the survey and its year, a
-  town, a view, a journey and the Chart Table's sheets. **The Prospect alone takes its own back**: a link to it
-  opens on the town, the year and the view it was last left on while the chart is still the same world, however
-  it has since been dressed, and on the capital once the world is another. A page that opens on a chart joins
-  `TAKES_A_CHART` there; the Writing Room takes a written sentence alone, since it opens on no other chart. The
-  way back to the day's chart is Today, whose own links name it, and with scripts off every carried link opens
-  it. Any other link in a page is the page's own, and names what it opens.
+  as well. The page's chart is the one its address names. A Prospect or a Ribbon whose address names none draws
+  the day's and leaves the address as it was, so its folio's title names the chart it drew (`data-chart`, set
+  by the room's `writeFolio`), and that chart rides with the rest of the address. A page that names none either
+  way, as Today, the Glossary and home do not, hands on the last one the tab had, held in the tab's session
+  storage until the tab closes. What rides is the chart, its dress and its zoom, every key of the address but
+  what belongs to the page left: the survey and its year, a town, a view, a journey and the Chart Table's
+  sheets. A new key that is not the chart's own joins `ON_THE_PLATE` or `STAYS_BEHIND` there. **The Prospect
+  alone takes its own back**: a link to it opens on the town, the year and the view it was last left on while
+  the chart is still the same world, however it has since been dressed, and on the capital once the world is
+  another. A page that opens on a chart joins `TAKES_A_CHART` there, and one that draws a single chart and can
+  rest on an address naming none names the one it drew as those two rooms do. The Writing Room takes a written
+  sentence alone, since it opens on no other chart. The way back to the day's chart is Today, whose own links
+  name it, and with scripts off every carried link opens it. Any other link in a page is the page's own, and
+  keeps the address the page gave it.
 - **A reading page is cheap and a working page is not.** A reading page is the `.astro` file plus,
   if it is a room, its entry in `TOP_ROOMS` or its seat in `ROUTE_CHILDREN`, its place in `TOP_LINE`, its name in
   `ROUTE_NAMES`, its place on the chart of the atelier (`PLACES` in `src/layouts/atelier-chart.ts`, which `test/site/atelier-chart.test.ts` reds without), its line in the onboarding book's tour of the rooms (`handbook/book/index.md`, which `test/repo/book.test.ts` reds without), and its own sheet. A working page that mounts a bundle owes
