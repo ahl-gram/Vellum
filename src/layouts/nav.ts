@@ -19,6 +19,19 @@ export const NAV_ITEMS: readonly NavItem[] = [
   { label: "Glossary", href: "/glossary/", kind: "reference" },
 ];
 
+/** A name on the top line, by what it opens. Routes here are root-absolute, in trailing-slash directory form. */
+export type TopName =
+  | { readonly opens: "page"; readonly label: string; readonly href: string }
+  | { readonly opens: "menu"; readonly label: string; readonly rows: readonly string[] }
+  | { readonly opens: "chart"; readonly label: string };
+
+export const TOP_LINE: readonly TopName[] = NAV_ITEMS.map(({ label, href }) => ({ opens: "page", label, href }));
+
+/** Every page the top line reaches, in its order. */
+export const LINE_ROUTES: readonly string[] = TOP_LINE.flatMap((name) =>
+  name.opens === "page" ? [name.href] : name.opens === "menu" ? name.rows : [],
+);
+
 export const ROUTE_NAMES: Readonly<Record<string, string>> = {
   "/": "Vellum",
   "/seed-of-the-day/": "The Seed of the Day",

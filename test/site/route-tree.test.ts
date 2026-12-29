@@ -2,7 +2,16 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import { NAV_ITEMS, ROUTE_CHILDREN, ROUTE_NAMES, aliasesOf, seatOf, trailFor } from "../../src/layouts/nav.ts";
+import {
+  LINE_ROUTES,
+  NAV_ITEMS,
+  ROUTE_CHILDREN,
+  ROUTE_NAMES,
+  TOP_LINE,
+  aliasesOf,
+  seatOf,
+  trailFor,
+} from "../../src/layouts/nav.ts";
 import { ATLAS_ROUTE, DISCOVERY_ROUTES, HOME_ROUTE, ROUTE_ENTRIES } from "../../scripts/build/generate-discovery.ts";
 
 // The route tree the trail reads (Issue #668, the tree ruled on Issue #667). The trails, the children and the unseated routes are LITERAL, since a roster taken from the data it checks would be circular; only the top line is read from NAV_ITEMS, and TRAILS' literal keys red if the nav grows.
@@ -115,6 +124,23 @@ const TRAILS: Record<string, Want> = {
     also: [],
   },
 };
+
+test("the top line reads Today, a page; Explorer, Rooms and Help, each a menu; and Atelier, the chart of the atelier, between Rooms and Help (Alex, 2026-12-28, Issue #1351 comment 8164639883)", () => {
+  assert.deepEqual(
+    TOP_LINE.map((n) => [n.label, n.opens === "page" ? n.href : n.opens === "menu" ? n.rows : n.opens]),
+    [
+      ["Today", "/seed-of-the-day/"],
+      ["Explorer", ["/explorer/", "/prospect/", "/ribbon/", "/explorer/portfolio/"]],
+      ["Rooms", ["/print-room/", "/reading-room/", "/writing-room/", "/gallery/"]],
+      ["Atelier", "chart"],
+      ["Help", ["/primer/", "/faq/", "/glossary/"]],
+    ],
+  );
+});
+
+test("the top line reaches every seated route once and no other page, so a room added to the tree joins a menu (Issue #1351)", () => {
+  assert.deepEqual([...LINE_ROUTES].sort(), [...SEATED].sort());
+});
 
 test("the tree's top line IS the nav: every nav route is seated at the top, and home, the Specimen and the atlas have no seat", () => {
   for (const item of NAV_ITEMS) assert.equal(seatOf(item.href), null, `${item.href} is seated at the top`);
