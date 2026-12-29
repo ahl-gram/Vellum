@@ -40,23 +40,27 @@ symbol and path so the reader goes and looks.
   mis-budgeted.** The first is how the page is reached, which decides its place in the nav and the
   discovery files. The second is whether it mounts a bundle, which decides everything in the rule
   below. A page can be any combination of the two.
-- **How a page is reached comes in four kinds.** A nav-listed room has its entry in `NAV_ITEMS` in
-  `src/layouts/nav.ts`. A child is seated under its room in `ROUTE_CHILDREN` beside it: off the
-  nav's top line, inside the discovery routes, named by the trail and listed by the chart of the atelier, which is how `/prospect/`,
-  `/ribbon/` and the Portfolio are reached. A destination is off the tree but inside the discovery
+- **How a page is reached comes in four kinds.** A room under home has its entry in `TOP_ROOMS` in
+  `src/layouts/nav.ts`. A child is seated under its room in `ROUTE_CHILDREN` beside it, and the trail names
+  that room above it, which is how `/prospect/`, `/ribbon/` and the Portfolio are seated. Both kinds take a
+  place on the top line (`TOP_LINE` there), a name of their own or a row in a menu, both are in the discovery
+  routes, and the chart of the atelier lists both. A destination is off the tree but inside the discovery
   routes, which is how `/atlas/` is reached (the chart of the atelier draws it as an isle off home), and a new discovery route is either seated or named
   beside the atlas, which `test/site/route-tree.test.ts` holds. A page may also be deliberately off
   all of them, carrying the layout's `noindex` prop, which is what `/specimen/` is. A page that is
   off a list is a decision with a mechanism behind it, so do not "fix" one by adding it.
-- **The nav's top line lists ROOMS, world-agnostic and shell-wearing, and a room may carry children
-  seated under it that are not strictly rooms.** A route's seat is its first appearance in the tree
+- **The nav's top line lists shell-wearing pages, world-agnostic, and where a page stands on it is not its
+  seat in the tree.** A menu gathers pages by what a reader looks for, so the Prospect has a row under
+  Explorer beside the Explorer's own and the Print Room one under Rooms, while the trail and the chart of the
+  atelier read the tree. The line reaches every seated route once (`test/site/route-tree.test.ts`). A name that
+  opens a menu or the chart is a press and never a page. A route's seat is its first appearance in the tree
   and any later appearance is an alias. The atlas stays out of both, because it is one world's
   generated output rather than a room, with the home card and the chart of the atelier's isle as its ways in. **The home cards are modes
   of encounter**, one to a mode: making, watching, reading and browsing a world, and learning the
   rooms in the Primer (Alex, 2026-11-05, Issue #1155 comment 6664735683, M1). A page deliberately
   without a card is not an oversight, and How It Works is a pip and no mode.
 - **A reading page is cheap and a working page is not.** A reading page is the `.astro` file plus,
-  if it is a room, its `NAV_ITEMS` entry or its seat in `ROUTE_CHILDREN`, its name in
+  if it is a room, its entry in `TOP_ROOMS` or its seat in `ROUTE_CHILDREN`, its place in `TOP_LINE`, its name in
   `ROUTE_NAMES`, its place on the chart of the atelier (`PLACES` in `src/layouts/atelier-chart.ts`, which `test/site/atelier-chart.test.ts` reds without), its line in the onboarding book's tour of the rooms (`handbook/book/index.md`, which `test/repo/book.test.ts` reds without), and its own sheet. A working page that mounts a bundle owes
   all of that plus its entry in `BUNDLE_ENTRIES` (`scripts/build/build-app-bundles.ts`), whose
   twin the press writes into the build-output folder, and its own
@@ -82,7 +86,7 @@ symbol and path so the reader goes and looks.
   name a sheet for what it does rather than for being a sheet: `HOUSE_SHEETS` in
   `scripts/lint/sheet-owners.ts`, the sheets linked on every page, which `vellum/css-kit-not-redressed`
   does not read as a page's own.
-- **The rosters a page or a sheet joins**, by symbol: `NAV_ITEMS`, `ROUTE_NAMES` and
+- **The rosters a page or a sheet joins**, by symbol: `TOP_LINE`, `TOP_ROOMS`, `ROUTE_NAMES` and
   `ROUTE_CHILDREN` in `src/layouts/nav.ts`; `PLACES` in `src/layouts/atelier-chart.ts`; `TOKENS` in `test/site/shell-css.test.ts`;
   `PAGES` in `test/site/astro-scaffold.test.ts`, with `ROADS`, `STAGES`, `LEGENDS` and `NOTICES` beside it for a page carrying a road out, the kit's stage, a legend row or a stage's notices, and RH32's browser copies of `ROADS` and `STAGES` in `e2e/suites/runninghead/room.ts` (`KIT_ROADS`, `CHART_ROOMS`, `FOG_ROOMS`, `STAGED`); `BUNDLE_ENTRIES` in `scripts/build/build-app-bundles.ts`;
   `ROUTE_ENTRIES` and
@@ -124,7 +128,7 @@ symbol and path so the reader goes and looks.
   (both in `scripts/lint/narrow-width.ts`), and `CO1` in `e2e/suites/corners.ts` in any sheet the Print
   Room loads. A script inside an `.astro` page reaches none of them. A length that shrinks with the window, a height, the window's shape and a box's own size
   are outside the rule.
-- **The shell dresses once.** Every shared shell rule lives in `src/styles/shared/shell.css`, save the dress of a component the shell seats on every page, which is its own sheet, linked on every page and named in `HOUSE_SHEETS` (the chart of the atelier's, `src/styles/shared/chart-of-the-atelier.css`); a page's own
+- **The shell dresses once.** Every shared shell rule lives in `src/styles/shared/shell.css`, save the dress of a component the shell seats on every page, which is its own sheet, linked on every page and named in `HOUSE_SHEETS` (the top line's, `src/styles/shared/top-line.css`, and the chart of the atelier's, `src/styles/shared/chart-of-the-atelier.css`); a page's own
   sheet carries page-specific rules only. Home's scripts-off rules are `src/styles/home-noscript.css`,
   linked from inside its `<noscript>`; both moved out of the pages so the stylesheet lint reads them
   (Alex, Issue #779 comment 6067462530).
@@ -168,7 +172,7 @@ symbol and path so the reader goes and looks.
   and each needs its own way in. Every entry is a TypeScript module, since a page's CSS lives in a
   sheet under `src/styles/`.
 - **Link form is scoped, and the flat rule is false.** Root-absolute is the form for the links the
-  SHELL owns: the `NAV_ITEMS` hrefs, which are root-absolute trailing-slash directory form by their
+  SHELL owns: the routes in `src/layouts/nav.ts`, which are root-absolute trailing-slash directory form by their
   own interface contract, the shared sheets, the icons and fonts, and the discovery routes.
   A page's OWN in-body links are RELATIVE and pinned that way: home's chart embeds, its seed form's
   action, its room doors, and every working page's bundle twin. Write a new link in the form its
@@ -283,7 +287,7 @@ other way, which is what earns them a section of their own.
   is build time, which would churn on every deploy and tell a crawler nothing.
 - **The head carries only allowlisted links and, on a page that counts its visits, one script.**
   The links are matched in `test/site/astro-scaffold.test.ts` as icon, apple-touch icon,
-  stylesheet and prefetch. The prefetch list is derived from `NAV_ITEMS` with the current page
+  stylesheet and prefetch. The prefetch list is home and `LINE_ROUTES` (`src/layouts/nav.ts`) with the current page
   excluded, and its own guard reds on a hand-copied route list. The script is the visit counter,
   last in the head (How a page is authored), and `test/site/built-pages.test.ts` reds on a second.
 - **A room's index is derived at build time** from the page's own source, by `roomSections` in

@@ -477,21 +477,13 @@ checks against.
 - **The nav-tax gotcha is retired.** The shared `BaseLayout` owns nav, footer and meta; adding a
   READING page is one `.astro` file plus its entries in `src/layouts/nav.ts`. That prices the
   reading-page kind only; a working page that mounts a bundle owes a good deal more, and
-  `handbook/specs/site-architecture.md` writes both kinds out. **The nav is a flat top line over a
-  tree**, both modeled once as typed data: `NAV_ITEMS` stays flat and is all the nav renders, and a
-  room's children are seated under it in `ROUTE_CHILDREN`, which the trail reads and `test/site/atelier-chart.test.ts` holds the chart of the atelier to. Revisit the top
-  line only on a named trigger: the nav no longer fitting beside the room's corner on its one line at
-  1024, at the browser's default text size (Alex, 2026-10-07, Issue #764), or a ninth surface scheduled
-  for it, which replaced Issue #764's eighth (Alex, 2026-11-01, Issue #393 comment 6558742855 ruling 3). The ninth, the Primer, joined the flat line before Q & A
-  (Alex, 2026-11-05, Issue #1155 comment 6663627921 ruling 2), with the nav's dots set 0.3em from
-  their words in every room so the top row keeps its gap (Alex, 2026-11-09, Issue #1155 comment
-  6754985610 ruling 1) and the Print Room's controls wrapping to two lines at 1024 where one would
-  cut its style list (Alex, 2026-11-09, Issue #1155 comment 6754142680 ruling 4); the next trigger is
-  a tenth surface scheduled for it. The eighth, the Writing Room, joined the flat line after the Explorer (Alex,
-  2026-10-31, Issue #393 comment 6550522707 ruling 2): the nav keeps its one line at 1024, the Print Room's
-  and the Ribbon's corners giving way to it by script, and with scripts off those two corners run under
-  its last item at 1024, a cost accepted and recorded in `handbook/errata/site.md` (Alex, 2026-11-01,
-  Issue #393 comment 6552178327 ruling 13).
+  `handbook/specs/site-architecture.md` writes both kinds out.
+- **The flat top line is retired** (Alex, 2026-12-28, Issue #1351 comment 8164639883), with what it took to
+  hold nine names on one line: the count of names that would reopen it, the nav's dots drawn in to 0.3em,
+  the Print Room's controls on two lines at 1024, and two corners run under with scripts off (the dots and the
+  controls undone by comment 8166641456 ruling 6). The top line is five names over the same tree, `TOP_LINE` in
+  `src/layouts/nav.ts`: Today is a page, Explorer, Rooms and Help each open a menu, and Atelier opens the
+  chart of the atelier. A new page takes a row in one of the three menus; another name on the line is Alex's to rule.
 - **"Site-shell issues park behind the Scriptorium"** was a working agreement for the duration of that
   migration only. #201 closed 2026-07-23 and the agreement is discharged.
 - **The old comment rule** ("a local invariant belongs in a code comment at the line that breaks") was
