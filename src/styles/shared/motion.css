@@ -141,7 +141,7 @@ button:not(.lf-station):not(.place-hit):active {
   transform: translateY(var(--press));
   box-shadow: var(--press-shadow);
 }
-.rooms a {
+:is(.rooms > a, .menu-sheet a) {
   display: inline-block;
   vertical-align: top;
   text-decoration: none;
@@ -149,11 +149,11 @@ button:not(.lf-station):not(.place-hit):active {
     color 0.2s ease,
     transform var(--paper-quick) var(--ease-paper);
 }
-.rooms a:hover,
-.rooms a:focus-visible {
+:is(.rooms > a, .menu-sheet a):hover,
+:is(.rooms > a, .menu-sheet a):focus-visible {
   transform: translateY(var(--raise));
 }
-.rooms a:active {
+:is(.rooms > a, .menu-sheet a):active {
   transform: translateY(0);
 }
 

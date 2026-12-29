@@ -103,34 +103,9 @@ header.chrome :is(a, summary) {
   color: var(--parchment);
   margin: 0;
 }
-.rooms {
-  font-size: 0.72rem;
-  letter-spacing: 0.14em;
-  color: var(--parchment);
-  margin: 0.55rem 0 0;
-}
-.rooms .sep {
-  margin: 0 0.3em;
-}
-.rooms a {
-  color: var(--parchment);
-  text-decoration: none;
-}
-.rooms a:hover,
-.rooms a:focus-visible {
-  color: var(--parchment-bright);
-}
 header.chrome :is(a, summary):focus-visible,
 footer a:focus-visible {
   outline-color: var(--parchment-bright);
-}
-.rooms [aria-current="page"] {
-  display: inline-block;
-  vertical-align: top;
-  color: var(--parchment-bright);
-  text-decoration: underline;
-  text-underline-offset: 0.45em;
-  text-decoration-thickness: 1px;
 }
 .trail {
   font-family: var(--font-display, "Iowan Old Style", "Palatino", Georgia, serif);

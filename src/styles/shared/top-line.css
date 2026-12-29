@@ -1,0 +1,189 @@
+/* The names at the top of every page and the menus they open (Issue #1351). A name that opens is a fold the browser keeps, as the chart of the atelier's is, so both work with scripts off, and one name shared by every fold keeps one open at a time. */
+.rooms {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  color: var(--parchment);
+  margin: 0.55rem 0 0;
+}
+.rooms .sep {
+  margin: 0 0.35em;
+}
+.rooms > a,
+.menu-sheet a {
+  color: var(--parchment);
+  text-decoration: none;
+}
+.rooms > a:hover,
+.rooms > a:focus-visible,
+.menu-sheet a:hover,
+.menu-sheet a:focus-visible {
+  color: var(--parchment-bright);
+}
+.rooms > [aria-current="page"] {
+  display: inline-block;
+  vertical-align: top;
+  color: var(--parchment-bright);
+  text-decoration: underline;
+  text-underline-offset: 0.45em;
+  text-decoration-thickness: 1px;
+}
+/* The room after the sign, kept outside the press so its ring stands clear of the dot. */
+.rooms > details {
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 0.16em;
+}
+/* A closed fold's content still reports its boxes to a script that asks, so it stands down by display as well (Issue #671, measured on the stage and corners suites). */
+.rooms > details:not([open]) > :not(summary) {
+  display: none;
+}
+header.chrome:has(.rooms > details[open]) {
+  z-index: 21;
+}
+.menu {
+  position: relative;
+}
+.menu-press {
+  display: block;
+  position: relative;
+  width: fit-content;
+  cursor: pointer;
+  list-style: none;
+  color: var(--parchment);
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+.menu-press::-webkit-details-marker {
+  display: none;
+}
+/* The thumb's 24px: the word is 14px tall, so each name reaches 5px past it, inside the 9.6px the trail keeps under the nav. */
+.rooms > a {
+  position: relative;
+}
+.rooms > a::before,
+.menu-press::before {
+  content: "";
+  position: absolute;
+  inset: -5px -3px;
+}
+.menu-press::after {
+  content: "";
+  display: inline-block;
+  width: 0.36em;
+  height: 0.36em;
+  margin: 0 0.06em 0 0.16em;
+  border: solid currentColor;
+  border-width: 0 1px 1px 0;
+  rotate: 45deg;
+  translate: 0 -0.22em;
+  transition:
+    rotate var(--paper-quick) var(--ease-paper),
+    translate var(--paper-quick) var(--ease-paper);
+}
+details[open] > .menu-press::after {
+  rotate: 225deg;
+  translate: 0 -0.02em;
+}
+.menu-press:hover,
+.menu-press:focus-visible {
+  color: var(--parchment-bright);
+}
+.menu.holds > .menu-press .menu-name {
+  color: var(--parchment-bright);
+  text-decoration: underline;
+  text-underline-offset: 0.45em;
+  text-decoration-thickness: 1px;
+}
+/* Drawn up under an open name and a ringed one, so the line stands clear of the tab's edge and of the ring. */
+.menu.holds > .menu-press:focus-visible .menu-name,
+.menu.holds[open] > .menu-press .menu-name {
+  text-underline-offset: 0.25em;
+}
+details[open] > .menu-press,
+.menu.holds[open] > .menu-press .menu-name {
+  color: var(--ink-dark);
+}
+details[open] > .menu-press {
+  background: var(--parchment-bright);
+  box-shadow: 0 0 0 0.2em var(--parchment-bright);
+}
+/* The head cluster's ring is the open press's own cream, so an open press under the keyboard takes its ring in ink, inside a wider cream. */
+header.chrome details[open] > .menu-press:focus-visible {
+  outline-color: var(--ink-dark);
+  box-shadow: 0 0 0 5px var(--parchment-bright);
+}
+/* An open menu covers the lines under the names in part, so they stand aside while one is open. Never by visibility: Tab leaves Help's last row for the trail's first link, and an invisible one takes no focus. */
+.rooms ~ :is(.where, .primer-press) {
+  transition: opacity var(--paper-quick) var(--ease-paper);
+}
+.rooms:has(> details[open]) ~ :is(.where, .primer-press):not(:focus-within) {
+  opacity: 0;
+}
+header.chrome:has(.rooms > details[open]) :is(.where, .primer-press) a {
+  pointer-events: none;
+}
+.menu-sheet {
+  box-sizing: border-box;
+  position: absolute;
+  left: -0.95rem;
+  top: calc(100% + 0.5rem);
+  z-index: 44;
+  min-width: 13.2rem;
+  width: max-content;
+  margin: 0;
+  padding: 0.35rem 0;
+  list-style: none;
+  background: rgb(from var(--chart-ink) r g b / 0.985);
+  border: 1px solid rgb(from var(--line-tan) r g b / 0.45);
+  box-shadow: 0 18px 40px rgb(from var(--chart-ink) r g b / 0.55);
+  pointer-events: auto;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+}
+.menu-sheet,
+.atelier {
+  animation: menu-fall var(--paper-quick) var(--ease-paper) backwards;
+}
+@keyframes menu-fall {
+  from {
+    opacity: 0;
+    translate: 0 -6px;
+  }
+}
+.menu-sheet li {
+  display: flex;
+  align-items: center;
+  min-height: 2rem;
+  white-space: nowrap;
+}
+.menu-sheet a {
+  flex: 1;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  min-height: 2rem;
+  padding: 0 1.1rem 0 0.95rem;
+}
+.menu-sheet li:has(a:hover),
+.menu-sheet li:has(a:focus-visible) {
+  background: var(--ink-dark);
+}
+.menu-sheet a:focus-visible {
+  outline-offset: -3px;
+  transform: none;
+}
+.menu-here {
+  padding-left: 0.95rem;
+  color: var(--parchment-bright);
+  text-decoration: underline;
+  text-underline-offset: 0.4em;
+  text-decoration-thickness: 1px;
+}
+.menu-you {
+  margin: 0 1.1rem 0 0.7rem;
+  font-family: var(--font-flourish, "Iowan Old Style", "Palatino", Georgia, serif);
+  font-style: italic;
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  color: var(--parchment-bright);
+}

@@ -160,7 +160,7 @@
   color: var(--ink-brown);
 }
 
-/* The seed box and the style picker start from widths that hold what they show and share what is left, so the controls wrap only where the corner cannot hold one line, as at 1024 beside the nine-item nav (Issue #1155 comment 6754142680 ruling 4). */
+/* The seed box and the style picker start from widths that hold what they show and share what is left, so the controls take a second line only where one cannot hold them, as at 1024 under the browser's very large text size, and stand on one at its default size (Issue #1351 comment 8166641456 ruling 6). */
 .folio-room {
   max-width: 25rem;
 }
