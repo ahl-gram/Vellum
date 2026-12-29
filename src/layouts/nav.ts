@@ -1,5 +1,3 @@
-// The top line and the route tree as typed data. Home has no name on the line (the wordmark carries the home link), and labels stay mixed-case: the Fell SC cut sets the small caps.
-/** A name on the top line, by what it opens. Routes here are root-absolute, in trailing-slash directory form. */
 export type TopName =
   | { readonly opens: "page"; readonly label: string; readonly href: string }
   | { readonly opens: "menu"; readonly label: string; readonly rows: readonly string[] }
@@ -13,12 +11,10 @@ export const TOP_LINE: readonly TopName[] = [
   { opens: "menu", label: "Help", rows: ["/primer/", "/faq/", "/glossary/"] },
 ];
 
-/** Every page the top line reaches, in its order. */
 export const LINE_ROUTES: readonly string[] = TOP_LINE.flatMap((name) =>
   name.opens === "page" ? [name.href] : name.opens === "menu" ? name.rows : [],
 );
 
-/** The routes seated straight under home, in the order the discovery files list them; ROUTE_CHILDREN seats the rest. */
 export const TOP_ROOMS: readonly string[] = [
   "/seed-of-the-day/",
   "/explorer/",

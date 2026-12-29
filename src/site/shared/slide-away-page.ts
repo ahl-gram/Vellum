@@ -52,7 +52,6 @@ const pageEdges = (r: Box): Edges => ({
   bottom: pageY(r.bottom, window.scrollY),
 });
 
-/** The top line's first name, which gives the line its foot: a range over the whole nav takes in the menu or the chart hanging open under it (Issue #1351). */
 export const firstName = (head: HTMLElement): Element | null => head.querySelector("nav.rooms > :first-child");
 
 function lineFoot(el: Element | null, shift: number): number | null {

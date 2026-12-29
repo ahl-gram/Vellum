@@ -10,7 +10,6 @@ export const HOME_ROUTE = "/";
 export const ATLAS_ROUTE = "/atlas/";
 export const PROSPECT_ROUTE = "/prospect/";
 export const RIBBON_ROUTE = "/ribbon/";
-// Seated under the Explorer beside the Prospect and the Ribbon.
 export const PORTFOLIO_ROUTE = "/explorer/portfolio/";
 
 export const DISCOVERY_ROUTES: readonly string[] = [
