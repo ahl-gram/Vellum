@@ -138,3 +138,39 @@ test("CC9 with storage refused a road still takes the chart its own page names, 
   assert.equal(open.press("#row"), "/prospect/#seed=42");
   assert.equal(build("/faq/", refusing).press("#row"), "/prospect/");
 });
+
+test("CC10 the shell's script reads the page's own address at a press, and files the chart as the page is left, in the tab's store and not the device's (Issue #1351 ruling 8)", async () => {
+  const { document, window, Element } = parseHTML(
+    `<html><body><header class="chrome"><nav class="rooms"><a id="row" href="/prospect/">The Prospect</a></nav></header></body></html>`,
+  );
+  const tab = store();
+  const device = store();
+  const leave: (() => void)[] = [];
+  const stands = {
+    document,
+    Element,
+    location: { href: "https://vellum.test/explorer/#seed=42", origin: "https://vellum.test" },
+    addEventListener: (type: string, run: () => void) => void (type === "pagehide" && leave.push(run)),
+    sessionStorage: tab.get(),
+    localStorage: device.get(),
+  };
+  const before = Object.keys(stands).map((name) => [name, Object.getOwnPropertyDescriptor(globalThis, name)] as const);
+  try {
+    for (const [name, value] of Object.entries(stands)) {
+      Object.defineProperty(globalThis, name, { configurable: true, writable: true, value });
+      assert.equal((globalThis as unknown as Record<string, unknown>)[name], value, `${name} kept its own`);
+    }
+    await import("../../src/site/shared/shell/app.ts");
+    const row = document.querySelector("#row")!;
+    row.dispatchEvent(new window.Event("pointerdown", { bubbles: true }));
+    assert.equal(row.getAttribute("href"), "/prospect/#seed=42");
+    assert.deepEqual([...tab.items], []);
+    for (const run of leave) run();
+    assert.deepEqual([...tab.items], [[CHART_KEY, "seed=42"]]);
+    assert.deepEqual([...device.items], []);
+  } finally {
+    for (const [name, was] of before)
+      if (was) Object.defineProperty(globalThis, name, was);
+      else Reflect.deleteProperty(globalThis, name);
+  }
+});
