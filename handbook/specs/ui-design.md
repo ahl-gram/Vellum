@@ -281,8 +281,9 @@ above has a name run over or lain on at a larger text size, every name and every
 thumb's 24px, and the dots stand 0.35em from the names (Alex, 2026-12-28, Issue #1351 comment 8166641456
 ruling 6). **Provisional until the post-use review:** the grouping and the names, two presses to the Explorer,
 the press in place of a hover, the names alone in the rows, the lit name told from its neighbours by its
-underline almost alone, the lines that fade under an open menu, the sign, and the fall a menu and the chart of
-the atelier share.
+underline almost alone, the lines that fade under an open menu, the sign, the fall a menu and the chart of the
+atelier share, and what follows the reader from room to room: the chart, and the Prospect's town
+(`handbook/specs/site-architecture.md`, the head cluster's links).
 
 **The chart of the atelier is the listing, laid over the trail as a layer.** Its name on the top line,
 Atelier (Alex, 2026-12-28, Issue #1351 comment 8164639883 ruling 1), opens a small
