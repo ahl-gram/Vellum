@@ -64,6 +64,7 @@ export function showPlate(
 
 export function writeFolio(roomEls: RoomFurniture, res: Facts, seed: number, dress: PlateDress, ms: number): void {
   roomEls.folioTitle.textContent = `${res.fromName} to ${res.toName} · Chart № ${seed}`;
+  roomEls.folioTitle.dataset.chart = String(seed);
   roomEls.folioSub.textContent = `${res.title} · the road as the wayfarers' chain measured it, An. ${res.year}`;
   roomEls.unrolled.textContent = `unrolled in ${ms}ms · ${Math.round(res.leagues)} leagues · ${dress}`;
 }
