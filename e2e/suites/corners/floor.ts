@@ -16,7 +16,6 @@ type Pieces = {
   over: number;
   cw: number;
   pieces: Record<string, Box>;
-  navLines: number;
   ready: boolean;
 };
 
@@ -31,13 +30,12 @@ const PIECES: Payload<Pieces> = `(() => {
     const b = e && getComputedStyle(e).visibility !== "hidden" ? box(e) : null;
     if (b) pieces[s] = b;
   }
-  const root = document.documentElement, nav = document.querySelector("header.chrome nav.rooms");
-  const navLines = nav ? new Set([...nav.querySelectorAll("a, [aria-current]")].map((d) => Math.round(d.getBoundingClientRect().top))).size : 0;
+  const root = document.documentElement;
   const st = document.querySelector("#lf-stage.cam"), cam = st && st.querySelector("#lf-sheet");
   // On a fresh load home's sheet can report its stage-sized box after the camera is written and the page is complete (main's build too, and on CI longer, measured 2026-10-06), so the camera counts as laid out only once the sheet's box is the one the page wrote.
   const wrote = cam && cam.style.transform ? new DOMMatrixReadOnly(cam.style.transform) : null, cr = cam ? cam.getBoundingClientRect() : null, sr = st ? st.getBoundingClientRect() : null;
   const camera = !document.getElementById("lf-stage") || (!!wrote && Math.abs(cr.width - cam.offsetWidth * wrote.a) < 1 && Math.abs(cr.left - sr.left - wrote.e) < 1 && Math.abs(cr.top - sr.top - wrote.f) < 1);
-  return { innerW: innerWidth, innerH: innerHeight, sx, over: root.scrollWidth - root.clientWidth, cw: root.clientWidth, pieces, navLines, ready: document.readyState === "complete" && (!document.fonts || document.fonts.status === "loaded") && camera && ${LANDED} };
+  return { innerW: innerWidth, innerH: innerHeight, sx, over: root.scrollWidth - root.clientWidth, cw: root.clientWidth, pieces, ready: document.readyState === "complete" && (!document.fonts || document.fonts.status === "loaded") && camera && ${LANDED} };
 })()`;
 
 async function still(ctx: SuiteContext, page: string, w: number, h: number, label: string): Promise<Pieces> {

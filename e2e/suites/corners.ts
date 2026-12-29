@@ -1,4 +1,4 @@
-// The head cluster against the right-hand corner on the Print Room, the page whose corner comes nearest (Issue #638; Issue #762 pull request B; one room since Issue #1273 ruling 2): resized while loaded, at a stride and at every media edge from 1024 up, every pixel between two reads that are not a plain shift, and no box of the cluster's ink (its text line boxes and its controls) may overlap a box of the corner's. Ink, never a layout box, because a corner's layout box is wider than what it draws.
+// The head cluster against the right-hand corner on the Print Room (Issue #638; Issue #762 pull request B; one room since Issue #1273 ruling 2): resized while loaded, at a stride and at every media edge from 1024 up, every pixel between two reads that are not a plain shift, and no box of the cluster's ink (its text line boxes and its controls) may overlap a box of the corner's. Ink, never a layout box, because a corner's layout box is wider than what it draws.
 import { ATLAS_ROUTE } from "../../scripts/build/generate-discovery.ts";
 import { PAGE_FLOOR as FLOOR_WIDTH } from "../../src/site/shared/page-box.ts";
 import { withFonts } from "../support/fonts.ts";
@@ -216,8 +216,8 @@ async function co4PrintRoomAndAtlas(ctx: SuiteContext, printRoom: PageResult): P
   );
 }
 
-// A style outranks the top row's inline writes, and a synthetic resize reruns it: wiring, not a gesture. At the 1024 floor a corner pinned at its cap alone stands 8px clear, so the pin also moves it 6rem in.
-const PIN_CAP = ".corner.tr.folio-room { max-width: 30rem !important; translate: -6rem 0 !important; }";
+// A style outranks the top row's inline writes, and a synthetic resize reruns it: wiring, not a gesture. At the 1024 floor a corner pinned at its cap alone stands clear of the names, so the pin also moves it 22rem in, onto them.
+const PIN_CAP = ".corner.tr.folio-room { max-width: 30rem !important; translate: -22rem 0 !important; }";
 async function co2Control(ctx: SuiteContext): Promise<void> {
   const { evaluate, check } = ctx;
   const at = ROOM_FLOOR;
@@ -233,7 +233,7 @@ async function co2Control(ctx: SuiteContext): Promise<void> {
   const after = await evaluate(restAt(at), true);
   const [hit] = meetings(pinned.left, pinned.right);
   check(
-    "CO2 the same-run control: on the Ribbon at 1024 the instrument reads the corners clear, reports the nav running under the corner by 40px or more once a style pins the corner at its 30rem cap, moved 6rem in, and reads them clear again when the style goes and the top row lays the row out again (Issue #638; Issue #762, at the floor since pull request C)",
+    "CO2 the same-run control: on the Ribbon at 1024 the instrument reads the corners clear, reports the nav running under the corner by 40px or more once a style pins the corner at its 30rem cap, moved 22rem in, and reads them clear again when the style goes and the top row lays the row out again (Issue #638; Issue #762, at the floor since pull request C)",
     meetings(before.left, before.right).length === 0 &&
       !!hit &&
       hit.w >= 40 &&

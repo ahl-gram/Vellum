@@ -15,7 +15,7 @@ export type Pieces = {
   k: number;
   innerW: number;
   innerH: number;
-  head: { ty: number; nav: [number, number]; trail: [number, number]; summary: Box4 };
+  head: { ty: number; nav: [number, number]; trail: [number, number] };
   folio: { ty: number; title: [number, number]; rest: number[] };
   chart: Box4;
   sheet: Box4;
@@ -35,7 +35,7 @@ export const PIECES_READ: Payload<Pieces> = `(() => {
   const sb = sheet.getBoundingClientRect();
   return {
     k: new DOMMatrix(getComputedStyle(q("#map")).transform).a, innerW: innerWidth, innerH: innerHeight,
-    head: { ty: ty(head), nav: span(q("header.chrome nav.rooms")), trail: span(q("header.chrome .trail")), summary: box(q("header.chrome summary")) },
+    head: { ty: ty(head), nav: span(q("header.chrome nav.rooms > :first-child")), trail: span(q("header.chrome .trail")) },
     folio: { ty: ty(folio), title: span(title), rest: [...folio.querySelectorAll("p")].filter((p) => p !== title && p.textContent.trim()).map((p) => p.getBoundingClientRect().top) },
     chart: box(q("#map svg[data-vellum-style]")), sheet: box(sheet),
     slip: { open: !slip.classList.contains("folded"), left: slip.getBoundingClientRect().left },

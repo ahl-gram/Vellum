@@ -55,8 +55,7 @@ export function thinTopFaults(t: ThinLines, alias: boolean, press: boolean): str
   const on = t.lines.filter((l) => l.piece === "cluster" && l.row >= 0 && l.row < innerH);
   const onTrail = on.filter((l) => within(l.row, trail));
   if (spread(onTrail) > ROW_SPREAD) faults.push(`the trail's line stands on more than one row: ${rowsOf(onTrail)}`);
-  if (!onTrail.some((l) => l.t.startsWith("the chart of the atelier")))
-    faults.push("the chart of the atelier press is not on the trail's line");
+  if (!onTrail.some((l) => l.t.startsWith("Vellum"))) faults.push("the trail's words are not on its line");
   if (alias && also === null) faults.push("no alias line stands under the trail");
   if (alias && also !== null) {
     const onAlias = on.filter((l) => within(l.row, also));
