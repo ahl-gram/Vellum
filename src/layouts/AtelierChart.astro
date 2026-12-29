@@ -2,13 +2,14 @@
 import { COAST, PIP_R, PLACES, ROADS, TRACKS, roadPath } from "./atelier-chart.ts";
 interface Props {
   path: string;
+  label: string;
 }
-const { path } = Astro.props;
+const { path, label } = Astro.props;
 const here = PLACES[path];
 ---
 
-<details class="atelier-fold">
-  <summary class="atelier-press">the chart of the atelier</summary>
+<details class="atelier-fold" name="head">
+  <summary class="menu-press"><span class="menu-name">{label}</span></summary>
   <nav class="atelier" aria-label="The chart of the atelier">
     <svg viewBox="0 0 600 420">
       <path class="sea-ring" d={COAST} aria-hidden="true" />

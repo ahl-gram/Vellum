@@ -1,7 +1,7 @@
-// A chart room's slide-away state (Issue #996, lifted in Issue #1034): the head cluster and the chart folio follow the camera's depth to thin lines, eased only where they move while the camera stands still, held home by a resting mouse, keyboard focus or the chart of the atelier opened, and unarmed until the reader's first zoom, pan or key.
+// A chart room's slide-away state (Issue #996, lifted in Issue #1034): the head cluster and the chart folio follow the camera's depth to thin lines, eased only where they move while the camera stands still, held home by a resting mouse, keyboard focus or a fold on the top line opened, and unarmed until the reader's first zoom, pan or key.
 import { slideProgress } from "./slide-away.ts";
 
-export type Hold = "pointer" | "focus" | "atelier";
+export type Hold = "pointer" | "focus" | "fold";
 export const REST_MS = 150;
 export const LINGER_MS = 400;
 export interface Measured {
@@ -18,7 +18,7 @@ export const OFF: Spot = { on: false, near: false };
 export interface SlideAwayDeps {
   readonly head: HTMLElement;
   readonly folio: HTMLElement | null;
-  readonly atelier: HTMLDetailsElement | null;
+  readonly folds: readonly HTMLDetailsElement[];
   readonly reduce: () => boolean;
   readonly focusVisible: (target: EventTarget | null) => boolean;
   readonly easeMs: () => number;
@@ -91,8 +91,13 @@ function holdOnHead(deps: SlideAwayDeps, hold: (why: Hold, on: boolean) => void)
   deps.head.addEventListener("focusout", (e) => {
     if (!deps.head.contains(e.relatedTarget as Node | null)) hold("focus", false);
   });
-  const fold = deps.atelier;
-  if (fold !== null) fold.addEventListener("toggle", () => hold("atelier", fold.open));
+  for (const fold of deps.folds)
+    fold.addEventListener("toggle", () =>
+      hold(
+        "fold",
+        deps.folds.some((f) => f.open),
+      ),
+    );
 }
 
 export function bindSlideAway(deps: SlideAwayDeps): SlideAway {

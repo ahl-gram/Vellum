@@ -169,14 +169,19 @@ content passing under the fixed chrome, which is why it backs every piece of tha
 the cluster alone, and why **it wears no vignettes**: a vignette is a fixed darkening band, and on a
 scrolling page it washes out whatever passes through it. Four corners, each a named piece of the kit:
 
-- **The head cluster**, top left: wordmark, flourish tagline, dot-separated rooms nav and, on every
-  page with a seat in the route tree, the trail under it, the press that opens the chart of the atelier riding the trail's line, or taking its own under the nav where the page has no trail, directly on the deep. On every page whose room the Primer teaches, the press that opens the Primer at that room stands on a line of its own under the trail, and under the alias line where the page has one, its words after a manicule (`trailPressHref` in `src/site/primer/page.ts`), and in the Gallery the first row of plates keeps its gap under it (`--primer-press-h` in `src/styles/shared/shell.css`). Fixed in a room,
+- **The head cluster**, top left: wordmark, flourish tagline, the top line's five names with dots between them and, on every
+  page with a seat in the route tree, the trail under it, directly on the deep. On every page whose room the Primer teaches, the press that opens the Primer at that room stands on a line of its own under the trail, and under the alias line where the page has one, its words after a manicule (`trailPressHref` in `src/site/primer/page.ts`), and in the Gallery the first row of plates keeps its gap under it (`--primer-press-h` in `src/styles/shared/shell.css`). Fixed in a room,
   riding the page on home. The motto keeps its line and the wordmark its size at every width. **The
   cluster and the right-hand corner share one top row** on every page, laid out from their own boxes
   by `src/site/shared/shell/top-row.ts`: a corner wider than the kit's gives way toward the kit's width,
   never below it, so the two boxes stand at least `--chrome-x` apart, less a half pixel, wider than
-  any backing the corner draws toward the nav. The nav keeps one line and never wraps; at a larger
-  browser text size it can run under the corner, a cost recorded in `handbook/errata/site.md`.
+  any backing the corner draws toward the nav. The nav keeps one line and never wraps. With scripts on, at
+  1024, it stands clear of every room's corner up to the browser's very large text size, and at that size the
+  side panel's frame runs over the foot of its last name, Help, in the Writing Room and in Today, and leaves
+  it 23.5px of press in the first, half a pixel under a thumb's 24, a cost taken (Alex, 2026-12-28,
+  Issue #1351 comment 8171550824; `handbook/errata/site.md`, Ruled and left). With scripts off nothing narrows
+  a corner, and past the browser's large text size the Ribbon's lies on the nav's last names at 1024, as the
+  Print Room's does at the very large one (`handbook/errata/site.md`).
 - **The room folio**, top right: the room's name and tagline, with the room's *one* primary control
   under them. One control. The rest of the press is the legend row. A room that widens its folio
   declares its cap as `--folio-cap` over the kit's `--folio-w`, with no width query, and the top row
@@ -189,7 +194,7 @@ scrolling page it washes out whatever passes through it. Four corners, each a na
 press before the press that fills lands they slide toward their nearest edge, the head up and the
 folio down, in step with the camera's depth, finishing exactly as the chart, magnified as the Glass
 magnifies it, covers the screen beside the room's slip, so nothing moves until the press that fills;
-they leave the trail with the chart of the atelier press as a thin top line, on the Prospect with
+they leave the trail as a thin top line, on the Prospect with
 its alias line under it, the Primer's press on its own line under them, and the chart folio's title as a thin bottom line, on the Reading Room
 under its strip. **On the Primer, which has no zoom, the head cluster stands at that thin top line
 at rest** (Alex, 2026-11-25, Issue #1392 comment 7179714830, D3): the band shrinks to the thin
@@ -203,7 +208,7 @@ zoom goes on, also where the wider room then fills only at a later press (Issue 
 4; Alex, 2026-10-23, Issue #1034). A link that opens zoomed, and a zoom a room makes for the reader
 (the Ribbon's itinerary row, the Specimen Book's leaned state), keep them home until the reader's
 own first zoom, pan or key on the chart, or on the Explorer a key anywhere; a mouse brought to rest
-on a thin line brings that piece back, keyboard focus or the chart of the atelier opened brings the
+on a thin line brings that piece back, keyboard focus, or a menu or the chart of the atelier opened, brings the
 head back, and neither ever leaves the tab order or the accessibility tree (`bindSlideAway` in
 `src/site/shared/slide-away-bind.ts`). **Provisional until the post-use review:** where the follow
 starts and its curve, what a fold or the Chart Table does mid-zoom (part way back on a wide window,
@@ -250,31 +255,53 @@ takes tighter presses, which keep it on one line from 1280 up on seed 42 (BR2 in
 **The Broadside is dressed as a posted bill** (Alex, 2026-11-01, Issue #1159 comments 6558722588, 6559571937 and 6560214826): a twelfth wider than its ledger first took (`--slip-w` in `src/styles/explorer/index.css`), a dark printed border and two brass tacks, the proclamation head (the verb on a heavy rule, the title across the sheet, the where line on the closing rule) with a mark on the title, standing outside the heading so the slip is named "The Broadside" alone (its `aria-labelledby` held by `test/site/built-pages.test.ts`, from e2e BR9), whose note says why it is a broadside, three groups, the Land, the Strand and the Hand, whose heads stand on rules of their own in dark ink, the Land's as the others' (Alex, 2026-12-04, Issue #1262 comment 7420328790), and a printer's line at the foot naming the chart on screen, a chart drawn anew in place included (`BR12` and `BR23` in `e2e/suites/broadside/dress.ts`). **The bill grows into the free height under it, down to its floor at every window** (Alex, 2026-11-05, Issue #1260 comments 6666875967 and 6668005484; at every window, Alex, 2026-12-04, Issue #1262 comment 7420328790): every gap opens, a gap between the groups (above the Land, between the groups and above the printer's line) twice what a gap between rows or under a group's gloss opens and the masthead a row's share above and below, while a held box's note stays tucked under its row; it takes all the room `placeSlip` leaves it, and stops opening at twice its own width, past which its border runs on to the floor and the blank paper above the printer's line carries a printer's flower drawn as a shape, shown once the paper holds twice its height; it follows a resize, and a choice that adds or removes rows, at once; at every zoomed rest it stands at its content's height, as it stood before it grew (Alex, 2026-11-06, Issue #1260 comment 6684513791): the Glass's first press closes it in step with the chart, finishing as the press lands, and The whole sheet, or Draw back to it, from any depth opens it the same way, finishing as the chart reaches the whole sheet, while a press from one zoomed rest to another leaves it closed throughout and any other move of the camera (a wheel, a pinch, a double click, a link that opens zoomed) has it closed in the frame the chart first zooms and open in the frame the chart reaches the whole sheet (`spreadOf` and `closingOf` in `src/site/explorer/bill-spread.ts`; `BR25b`, `BR25d`, `BR25f`, `BR25h` and `BR25i` in `e2e/suites/broadside/grow.ts`, the stop and the flower checked by eye since Issue #1273). Its dress is `src/styles/explorer/broadside-bill.css`, which the Explorer alone links, every rule scoped to `#broadside`, and no sheet another room links carries any of it: the Portfolio's slip, which stands for every room's, wears neither its border, its tacks nor any arm of its head (checked by eye since Issue #1273). **The Land and the Strand keep every row and set aside what the world on screen cannot use**: such a row stays in its group inside that group's held box, the cream ground behind a dashed rule, under a note saying what holds it and how to free it, every step in the order the rows allow it, calling the shape box by its label (Alex, 2026-12-04, Issue #1262 comment 7420328790; every step, Alex, 2026-12-04, Issue #1262 comment 7422722365), and it refuses a press rather than being disabled (`seatOf` in `src/site/explorer/land-rows.ts`); a written world holds every row both groups show, the type and the climate among them, under the sentence's own note, whose closing words are the road back to the Writing Room, standing once, under the Strand's box, until a new chart number lets it go (Alex, 2026-11-01, Issue #393 comment 6559676010; its seat, Issue #1159). At 1024 by 768 the panel does not scroll in its tallest seats, a place picked over a held count, as picked and loosened to the end, and a written counted archipelago; the slip body's foot (`#broadside .slip-body`'s bottom padding) and the lines of a held box's note (`.broadside .held-note`'s line height) are tightened to make that room (the note's lines, Alex, 2026-12-04, Issue #1262 comment 7420799349) (`BR16` in `e2e/suites/broadside/shape.ts`).
 
 **The head cluster says where the reader is standing, on every page with a seat in the route tree.**
-Exactly one element on the page carries the current-page mark (`aria-current`): the nav's segment
-when the page is on its top line, the trail's last segment when it is not. The mark is brightened
-AND underlined, never colour alone; on a top-level room the trail's last segment wears the same
-dress without the mark, which the nav carries. Home carries none, its wordmark being its mark, and
+Exactly one element on the page carries the current-page mark (`aria-current`): the page's name on the
+top line where it is one, which Today alone is, and the trail's last segment on every other. The mark is brightened
+AND underlined, never colour alone; on Today the trail's last segment wears the same
+dress without the mark, which its name carries. Home carries none, its wordmark being its mark, and
 so does a page deliberately outside the tree. The trail's links and the Primer's press under them are parchment like the nav's, never
 a dimmer ink, and at every width each clears a thumb's 24px from the cluster's other links and
 controls. **Ratified at the post-use review (Issue #736):** the trail's size step under the nav, its separator glyph, the margins that clear the targets' spacing, the Gallery's first row given back its gap, and the alias link's strengthened underline. They are checked by eye since Issue #1273 deleted the cluster suite's DR13 and DR16, which held the size step, the margins, the trail's line, the underline's strength and the Gallery's clearance; the Gallery's spacing is not pinned (`handbook/errata/site.md`). The Primer's press under the trail is held to the thumb's 24px in every room it stands in by RH33 (`e2e/suites/runninghead/press.ts`; Alex, 2026-11-23, Issue #1254 comment 7111239318, Q1). **Still provisional:** the alias line's wording and whether it earns its place. The trail and the nav sharing one ink stays as `handbook/errata/site.md` records it.
 
-**The chart of the atelier is the listing, laid over the trail as a layer.** Its press opens a small
+**The top line is five names, and a name that opens is a press and never a page** (Alex, 2026-12-28, Issue
+#1351 comment 8164639883): Today is a page; Explorer, Rooms and Help each open a menu of pages, a row to a
+page and its name alone in the row; Atelier opens the chart of the atelier (`TOP_LINE` in
+`src/layouts/nav.ts`; its dress is `src/styles/shared/top-line.css`). A small sign after a name says it opens,
+and turns over while it is open. A name opens and shuts at a press, by a mouse, a finger or a key alike, one
+at a time, by a fold the browser keeps, so it works with scripts off. Nothing shuts an open menu or the chart
+of the atelier there as the keyboard goes on past it, so with scripts off its sheet stands down, and the lines
+under the names come back, while focus is anywhere else on the page. A menu hangs under its own name, and
+while one is open the lines under the names fade and come back as it shuts (Alex, 2026-12-28, Issue #1351
+comment 8169242653 ruling 7), since it would leave half words of them at its edge. The pointing hand's note, a
+card with an edge of its own, stays, and the menu lies over it as it lies over the chart. An open name stands
+in dark ink on a cream ground, which its hover never wears, and its ring under the keyboard is ink inside a
+wider cream. The name whose menu holds the page the reader is on is bright and underlined while it is shut,
+and in the open menu that page's row says "you are here" and is not a link. Save where the head cluster's entry
+above has a name run over or lain on at a larger text size, every name and every row clears a
+thumb's 24px, and the dots stand 0.35em from the names (Alex, 2026-12-28, Issue #1351 comment 8166641456
+ruling 6). **Provisional until the post-use review:** the grouping and the names, two presses to the Explorer,
+the press in place of a hover, the names alone in the rows, the lit name told from its neighbours by its
+underline almost alone, the lines that fade under an open menu, the sign, and the fall a menu and the chart of
+the atelier share.
+
+**The chart of the atelier is the listing, laid over the trail as a layer.** Its name on the top line,
+Atelier (Alex, 2026-12-28, Issue #1351 comment 8164639883 ruling 1), opens a small
 chart of the site's own shape: every route in the tree is a place and the atlas an isle off home
 (`PLACES` in `src/layouts/atelier-chart.ts`, held to the tree by `test/site/atelier-chart.test.ts`),
 the roads are drawn, an alias is a dashed track, home sits at sea as a ring, and a pin stands on the
 page's own place, which is the one place that is not a link and carries no page mark. Pull it and
-the nav and the trail are whole. It opens and shuts as a fold the browser keeps, so it works with
-scripts off, and the shell's script adds Escape, a click elsewhere, focus leaving it and leaving the
-page. Its press is lit while it is open, dark ink on a cream ground, which its hover never wears.
+the menus and the trail still reach every page. The shell's script adds to it and to every menu what a fold
+lacks: Escape, a click elsewhere, focus leaving it and leaving the page shut it (`bindHeadFolds` in
+`src/site/shared/shell/head-folds.ts`).
 Its panel stands inside the head cluster, so it rides with the cluster on every page and keeps its
 place on the 1024 page; the cluster rises above the room's furniture while it is open, so none of
 the room's furniture paints over it, the carried sheet, the desk notice and the veil alone standing above; a closed fold's content stands down by display, since a script reading
 it otherwise finds its boxes. On a window too short for it the panel is cut at the window's foot, a
 cost recorded in `handbook/errata/site.md`. Every word on it wears a wide outline in the panel's own
 ink, so the roads and the coast stop short of the names. **Provisional until the post-use review:**
-the drawing (the coast, the places, their ranks and labels, the roads, the atlas isle), the press's
-words, its seat at the trail's end and its lit ground, the panel's size, opacity and seat, the key
-line, the outline, the cut on a short window, and the press's gap under the nav.
+the drawing (the coast, the places, their ranks and labels, the roads, the atlas isle), its seat under
+Atelier, the panel's size, opacity and seat, the key
+line, the outline, and the cut on a short window.
 
 **The Primer's pointing hand** (Issue #1155 rulings 1, N2, N3, M4; Issue #1248 item 5; Issue #1253): a reader who arrives from a Try it finds each control the step names ringed in gold over a walnut line with a breathing halo, the house's manicule left of the first, and a slim note under the head cluster's trail and the Primer's press with the step in hand, the road back to its step on the Primer, "‹ Back a step" to the step before it in the same room of the Primer, which a room's first step has none of, and the press onward, those two each opening their step at that step's own address (`buildNote` in `src/site/shared/primer/hand-note.ts`), save that where the step onward stands on this step's own address and opens with acts its address cannot carry, as the Print Room's thumbnail and keep steps open on a bound atlas, the press onward moves the hand onto it in the page, with no load, so what the reader made stays, and the address keeps the room's own photograph with that step's key in place of this one's (`movesInPlace` in `src/site/shared/primer/hand-steps.ts`; `mountStep` in `src/site/shared/primer-hand.ts`); a step the room sees done is sealed, and the note says what it did: its own "what you will see" sentence stands beside the seal in place of the instruction (`markDone` in `src/site/shared/primer/hand-note.ts`); a step that cannot apply on this device carries its mark. Where no control the step names stands, the ring holds the first of the step's opening acts whose control stands, a wait counting only where it is the first of them: so on the Chart Table's first step and the Portfolio lesson's second, which open by waiting for the survey's turned-up corner, the corner is ringed once it shows; and an opening press counts as done while its control and a wait after it both stand, so once every opening press is done the ring holds the first of the step's own acts whose control stands, as the first thumbnail of the Contents on the Print Room's thumbnail step once the atlas is bound (`ringTargets` in `src/site/shared/primer/hand-geometry.ts`). **Provisional until used (Issue #1258 comment 7248831022, ruling 6):** the ring on the turned-up corner. A step whose road leaves for another room is sealed at a press of that road, never on arrival, and the press carries the step to the room the road opens, where its note stands done, saying what it did, with the road back to its step on the Primer, "‹ Back a step" and the press onward, those two each opening their step at that step's own address, and with no ring and no manicule, since what the step names stands in the room it left; a press the room holds back, as the Journal's road holds its first to ask "Leave the voyage?", carries nothing, and nor does a press on a road that is a link made with a modifier key or another button, which the browser opens apart (`leaves` in `src/site/shared/primer/shape.ts`; `watchRoad` in `src/site/shared/primer/hand-watch.ts`; `roadStep` in `src/site/shared/primer/hand-steps.ts`; `PW1` in `e2e/suites/primer-reading-room.ts`). **Provisional until used (Issue #1258 comment 7248831022, ruling 1; comment 7259162831):** a road carrying its step into the room it opens, the Gallery's plates among the roads, the step sealed at the road's press. Where a step names more than one control, each has a ring of its own and what lies between them stays clear, the manicule at the first the sentence names: a word set in a press rings the whole press, the words on one row of the Explorer's ledger ring as one control, and two rings that would stand under ten pixels apart, where their lines would meet, are drawn as one (`ringsOf` in `src/site/shared/primer/hand-geometry.ts`; the press and the row are found in `controlBoxes` in `src/site/shared/primer-hand.ts`), so on the Print Room's impression step, and on its road step once a road is chosen, the list and the poster press each take a ring. The note's done row stands beside the step's sentence where the two fit on one line, and on a line of its own under it, to the right, where they do not, so the sentence is never squeezed beside the row; its presses wrap onto a further line where the row is still wider than the note, and the onward press keeps its words on one line, and a step's words are kept short enough that the whole press is at most `ONWARD_MAX` characters (`test/site/primer-hand-steps.test.ts`), so that line stays inside the narrowest note (Issue #1385; Issue #1458; `PH9` in `e2e/suites/primer-explorer/hand.ts`). The note is part of the head cluster, so the chart is fitted under it and it rides the cluster's slide; in the Gallery, which hangs its plates with no stage, the first row of plates keeps its gap under it (`--primer-slip-h` in `src/styles/shared/primer-hand.css`). Under reduced motion nothing breathes; on paper none of it prints. **Provisional until used (Issue #1258 comment 7249018551, ruling 11; comment 7248831022, rulings 2, 3 and 5; comment 7258073941):** how many rings a step draws, what each encloses, how close each sits and which ring the manicule points at (ruling 11), the sentence a done step says beside its seal (ruling 2), the note's row with its press back a step, waiting and done (rulings 2 and 3), and the press onward that moves the hand in place, with the ring on work already done (ruling 5, as comment 7258073941 ruled it).
 
@@ -519,7 +546,7 @@ the floor (the paragraph opening "A press whose only face is a glyph").
 
 **A control a reader types into, a field or a select, does not go below a 16px font in the corner chrome, in the legend row's head or on the Broadside's slip** (Alex,
 2026-11-01, Issue #1140 comment 6551936310; the legend row's head, 2026-11-03, Issue #433 comments 6620144566 and 6623587000), because a smaller input font makes iOS Safari zoom the page on focus; the Broadside's
-dropdowns and shape box are held to it by `BR21` in `e2e/suites/broadside/dress.ts`; the Print Room's two dropdowns are checked by eye since Issue #1273 moved PR36 to a unit test, which reads no resolved size. A press takes no typing and keeps the size of the line it rides, as the chart of the atelier's does.
+dropdowns and shape box are held to it by `BR21` in `e2e/suites/broadside/dress.ts`; the Print Room's two dropdowns are checked by eye since Issue #1273 moved PR36 to a unit test, which reads no resolved size. A press takes no typing and keeps the size of the line it rides, as a name on the top line does.
 
 **On screen every page is laid out for 1024 wide and up, and nothing is designed for a narrower
 window**, a desktop window zoomed until it is narrower than 1024 included: what a narrower window
@@ -527,8 +554,9 @@ and a phone get is `handbook/specs/site-architecture.md`'s, and a room's half is
 furniture" above.
 **The head cluster and the room's right-hand corner never overlap, at any width from 1024 up:** a
 room folio line, a control or a widened corner is written to fit beside the cluster rather than
-accepted as a squeeze, the top row holds it by script, and `CO1` in `e2e/suites/corners.ts`
-holds the Print Room, whose corner comes nearest, to it. A deviation that is knowingly shipped is recorded with its measurement, not
+accepted as a squeeze, the top row holds it by script, with scripts off nothing does
+(`handbook/errata/site.md`), and `CO1` in `e2e/suites/corners.ts`
+holds the Print Room to it. A deviation that is knowingly shipped is recorded with its measurement, not
 left silent, because an unrecorded one reads to the next session as a defect and gets "fixed" back.
 **A panel that quotes generated prose is sized for no copy in particular, because generated prose
 has no length and a panel sized for the copy you measured overflows on the next seed**: give it a

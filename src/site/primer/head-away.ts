@@ -1,6 +1,6 @@
 // The Primer's head in its slid-away state (Issue #1392 D3): the wordmark, the motto and the nav stand above the window at rest, leaving the trail and its line as a thin top line on a band shrunk to fit it, and the shared holds bring the head and the band's ground back.
 import { OFF, type Measured, type SlideAway } from "../shared/slide-away-bind.ts";
-import { bindOnPage, watchPointer } from "../shared/slide-away-page.ts";
+import { bindOnPage, firstName, watchPointer } from "../shared/slide-away-page.ts";
 import { headTravel } from "../shared/slide-away.ts";
 import { translateOf } from "../shared/room-seats.ts";
 
@@ -13,8 +13,8 @@ export const bandAway = (bandRem: number, up: number, remPx: number): number => 
 
 export function bindHeadAway(doc: Document = document): SlideAway | null {
   const head = doc.querySelector<HTMLElement>("header.chrome");
-  const nav = head?.querySelector("nav.rooms") ?? null;
-  if (head === null || nav === null) return null;
+  const name = head === null ? null : firstName(head);
+  if (head === null || name === null) return null;
   const root = doc.documentElement;
   const slide = bindOnPage(head, null);
   let full = 0;
@@ -27,7 +27,7 @@ export function bindHeadAway(doc: Document = document): SlideAway | null {
     const rem = parseFloat(getComputedStyle(root).fontSize);
     full = parseFloat(getComputedStyle(root).getPropertyValue("--band-h"));
     const range = doc.createRange();
-    range.selectNodeContents(nav);
+    range.selectNodeContents(name);
     const m = awayAt(range.getBoundingClientRect().bottom - translateOf(getComputedStyle(head).translate).y);
     root.style.setProperty("--band-h", `${bandAway(full, m.up, rem)}rem`);
     paint();

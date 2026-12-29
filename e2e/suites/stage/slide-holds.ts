@@ -1,4 +1,4 @@
-// The Explorer's slide-away, the holds and the arming (Issue #996): a mouse brought to rest on a thin line brings that piece home and keeps it, one standing still over the chart under the head does not, the Chart Table over the folio's thin line does not, keyboard focus and the chart of the atelier hold the head, and a link that opens zoomed keeps both home until the reader's first zoom, pan or key.
+// The Explorer's slide-away, the holds and the arming (Issue #996): a mouse brought to rest on a thin line brings that piece home and keeps it, one standing still over the chart under the head does not, the Chart Table over the folio's thin line does not, keyboard focus, an open menu and the chart of the atelier hold the head, and a link that opens zoomed keeps both home until the reader's first zoom, pan or key.
 import { makeSettle } from "../../support/settle.ts";
 import type { Payload, SuiteContext } from "../../types.ts";
 import { lensRest } from "../print-room/print.ts";
@@ -253,39 +253,52 @@ export async function es4Keys(ctx: SuiteContext): Promise<void> {
   );
 }
 
-const FOLD_RECT: Payload<number[]> =
+const MENU = "header.chrome .menu > summary";
+const MAP_RECT: Payload<number[]> =
   `(() => { const r = document.querySelector("header.chrome nav.atelier").getBoundingClientRect(); return [r.left, r.top, r.right, r.bottom, innerWidth, innerHeight]; })()`;
+const mapOpen = (open: boolean): Payload<boolean> =>
+  `(() => { document.activeElement instanceof HTMLElement && document.activeElement.blur(); document.querySelector("header.chrome details.atelier-fold").open = ${open}; return true; })()`;
 
-export async function es5Atelier(ctx: SuiteContext): Promise<void> {
-  const faults: string[] = [];
+async function mouseAway(ctx: SuiteContext): Promise<void> {
+  const [cx, cy] = await chartCentre(ctx);
+  await mouseTo(ctx, cx, cy);
+}
+
+async function menuHolds(ctx: SuiteContext, up: number): Promise<string[]> {
+  await toLine(ctx, "header.chrome .trail");
+  await settleTy(ctx, "head", 0, "ES5 head home under the mouse");
+  await pressSelector(ctx, MENU);
+  await mouseAway(ctx);
+  const reads = await readsFor(ctx, LINGER_MS + EASE_WAIT + 300);
+  if (reads.some((p) => Math.abs(p.head.ty) > 0.5))
+    return [`the head left under its open menu: ${JSON.stringify(reads.map((p) => p.head.ty.toFixed(1)))}`];
+  await pressSelector(ctx, MENU);
+  const { active } = await ctx.evaluate(PIECES_READ);
+  if (!active.startsWith("head summary")) throw new Error(`the mouse's press left focus outside the head: ${active}`);
+  await mouseAway(ctx);
+  await settleTy(ctx, "head", up, "ES5 head sent back with the mouse's focus left on its press");
+  return [];
+}
+
+export async function es5Folds(ctx: SuiteContext): Promise<void> {
   await openAt(ctx, SEED_42, 1280, 800, "ES5", true);
   const home = await ctx.evaluate(PIECES_READ);
   const { up } = travelsOf(home);
   await press(ctx, fillPressOf(fillOf(home)));
   await settleTy(ctx, "head", up, "ES5 head away");
-  await pressSelector(ctx, "header.chrome summary");
-  await settleTy(ctx, "head", 0, "ES5 head home under the opened fold");
-  await pressSelector(ctx, "header.chrome summary");
-  const focused = await ctx.evaluate(PIECES_READ);
-  if (!focused.active.startsWith("head summary"))
-    throw new Error(`the mouse's press left focus outside the head: ${focused.active}`);
-  const [cx, cy] = await chartCentre(ctx);
-  await mouseTo(ctx, cx, cy);
-  await settleTy(ctx, "head", up, "ES5 head sent back with the mouse's focus left on its press");
-  const fold = (open: boolean): Payload<boolean> =>
-    `(() => { document.activeElement instanceof HTMLElement && document.activeElement.blur(); document.querySelector("header.chrome details.atelier-fold").open = ${open}; return true; })()`;
-  await ctx.evaluate(fold(true));
-  await settleTy(ctx, "head", 0, "ES5 head home under the opened fold without focus");
-  const r = await makeSettle(ctx)(FOLD_RECT, (d) => d[1]! >= 0, "ES5 fold panel on screen");
+  const faults = await menuHolds(ctx, up);
+  await ctx.evaluate(mapOpen(true));
+  await settleTy(ctx, "head", 0, "ES5 head home under the opened chart of the atelier without focus");
+  const r = await makeSettle(ctx)(MAP_RECT, (d) => d[1]! >= 0, "ES5 chart of the atelier on screen");
   if (!(r[0]! >= 0 && r[2]! <= r[4]! && r[3]! <= r[5]!)) faults.push(`the panel is off screen: ${JSON.stringify(r)}`);
-  await ctx.evaluate(fold(false));
-  await settleTy(ctx, "head", up, "ES5 head sent back by the fold's closing");
+  await ctx.evaluate(mapOpen(false));
+  await settleTy(ctx, "head", up, "ES5 head sent back by the chart of the atelier's closing");
   ctx.check(
-    "ES5 the chart of the atelier opened from the slid head cluster's thin line holds the head home with its panel on screen, by mouse and without focus alike, and shutting it lets the head go even with the mouse's focus left on its press (Issue #989; Issue #996)",
+    "ES5 a menu opened on the slid head cluster, brought home by a mouse, holds it home after the mouse has left, and shutting it lets the head go even with the mouse's focus left on its press; the chart of the atelier opened without focus brings the head home and holds it with its panel on screen, and its closing lets the head go (Issue #989; Issue #996; Issue #1351)",
     faults.length === 0,
     faults.length
       ? faults.join("; ")
-      : "the open fold held the head home by mouse and by script, and its closing let it go",
+      : "the open menu and the open chart of the atelier each held the head home, and each let it go shut",
   );
 }
 

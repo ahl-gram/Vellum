@@ -35,7 +35,7 @@ interface Timer {
 function build(flags: { reduce?: boolean; focusVisible?: boolean; folio?: boolean } = {}) {
   const head = new Piece("header");
   const folio = new El("div");
-  const atelier = new Fold("details");
+  const folds = [new Fold("details"), new Fold("details")] as const;
   const inside = new El("a");
   head.inside = inside;
   const timers: Timer[] = [];
@@ -43,7 +43,7 @@ function build(flags: { reduce?: boolean; focusVisible?: boolean; folio?: boolea
   const slide: SlideAway = bindSlideAway({
     head: head as unknown as HTMLElement,
     folio: flags.folio === false ? null : (folio as unknown as HTMLElement),
-    atelier: atelier as unknown as HTMLDetailsElement,
+    folds: folds as unknown as readonly HTMLDetailsElement[],
     reduce: () => state.reduce,
     focusVisible: () => state.focusVisible,
     easeMs: () => EASE_MS,
@@ -68,7 +68,7 @@ function build(flags: { reduce?: boolean; focusVisible?: boolean; folio?: boolea
     slide.follow(k);
     runLive(EASE_MS);
   };
-  return { head, folio, atelier, inside, slide, state, runLive, liveAt, read, easing, armedAt };
+  return { head, folio, folds, inside, slide, state, runLive, liveAt, read, easing, armedAt };
 }
 
 test("SB1 unarmed, the pieces stay home at any depth; armed, they stand at their travel, eased", () => {
@@ -148,14 +148,20 @@ test("SB4 keyboard focus inside the head holds it home until focus leaves the he
   assert.equal(t.read(t.head), "0px -105.00px", "a focus that is not :focus-visible holds nothing");
 });
 
-test("SB5 the chart of the atelier open holds the head home", () => {
+test("SB5 any fold open on the top line holds the head home, one shutting as another opens lets nothing go, and the last one shut lets it go (Issue #1351)", () => {
   const t = build();
+  const [menu, chart] = t.folds;
   t.armedAt(2);
-  t.atelier.open = true;
-  t.atelier.fire("toggle");
-  assert.equal(t.read(t.head), "");
-  t.atelier.open = false;
-  t.atelier.fire("toggle");
+  menu.open = true;
+  menu.fire("toggle");
+  assert.equal(t.read(t.head), "", "the first fold holds it");
+  menu.open = false;
+  chart.open = true;
+  chart.fire("toggle");
+  menu.fire("toggle");
+  assert.equal(t.read(t.head), "", "the second holds it as the first shuts");
+  chart.open = false;
+  chart.fire("toggle");
   assert.equal(t.read(t.head), "0px -105.00px");
 });
 

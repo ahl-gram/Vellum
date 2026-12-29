@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { NAV_ITEMS, ROUTE_CHILDREN } from "../../src/layouts/nav.ts";
+import { ROUTE_CHILDREN, TOP_ROOMS } from "../../src/layouts/nav.ts";
 import { EXPLORER } from "../../src/site/shared/primer/explorer.ts";
 import {
   LADDERS,
@@ -48,7 +48,7 @@ const seats = (list: readonly Seated[]): unknown =>
   list.map((s) => [s.ladder.route, s.name, s.under.map((u) => [u.ladder.route, u.name])]);
 
 test("every route in the route tree has a ladder, is leaned on, or is left untaught by name", () => {
-  for (const item of NAV_ITEMS) assert.ok(ROUTE_TREE.routes.includes(item.href), `${item.href} is in the tree`);
+  for (const route of TOP_ROOMS) assert.ok(ROUTE_TREE.routes.includes(route), `${route} is in the tree`);
   for (const child of Object.values(ROUTE_CHILDREN).flat()) {
     assert.ok(ROUTE_TREE.routes.includes(child), `${child} is in the tree`);
   }

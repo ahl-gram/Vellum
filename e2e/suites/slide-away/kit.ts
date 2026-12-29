@@ -32,7 +32,7 @@ export type Pieces = {
   k: number;
   innerW: number;
   innerH: number;
-  head: { ty: number; nav: [number, number]; summary: [number, number]; also: [number, number] | null };
+  head: { ty: number; nav: [number, number]; also: [number, number] | null };
   folio: { ty: number; title: [number, number]; rest: number[] };
   sheet: Box4;
   gesture: Box4;
@@ -49,7 +49,7 @@ export const PIECES: Payload<Pieces> = `(() => {
   const head = q("header.chrome"), folio = q(".corner.bl"), title = q("#folio-title"), slip = q(".slip"), strip = q(".strip"), cam = q("#map-viewport > .rf-chart") || q("#map");
   return {
     k: new DOMMatrix(getComputedStyle(cam).transform).a, innerW: innerWidth, innerH: innerHeight,
-    head: { ty: ty(head), nav: span(q("header.chrome nav.rooms")), summary: span(q("header.chrome summary")), also: span(q("header.chrome p.also")) },
+    head: { ty: ty(head), nav: span(q("header.chrome nav.rooms > :first-child")), also: span(q("header.chrome p.also")) },
     folio: { ty: ty(folio), title: span(title), rest: [...folio.querySelectorAll("p")].filter((p) => p !== title && p.textContent.trim()).map((p) => p.getBoundingClientRect().top) },
     sheet: box(q("#sheet")), gesture: box(q("#map-viewport")), face: box(q("#sheet svg")),
     slip: slip ? { open: !slip.classList.contains("folded"), left: slip.getBoundingClientRect().left } : null,

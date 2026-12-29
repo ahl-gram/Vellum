@@ -1,13 +1,13 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { NAV_ITEMS } from "../../src/layouts/nav.ts";
+import { LINE_ROUTES } from "../../src/layouts/nav.ts";
 import { DISCOVERY_ROUTES } from "../../scripts/build/generate-discovery.ts";
 import { BUNDLE_ENTRIES } from "../../scripts/build/build-app-bundles.ts";
 
 // The Specimen Book (Issue #487 item 4, cut at Issue #465 ruling 6): the kit's oracle and the live sitting's bench.
 
 test("SB1 the route stays off the nav and off the sitemap", () => {
-  assert.ok(!NAV_ITEMS.some((i) => i.href === "/specimen/"), "not a room in the nav");
+  assert.ok(!LINE_ROUTES.includes("/specimen/"), "not a page the top line reaches");
   assert.ok(!DISCOVERY_ROUTES.includes("/specimen/"), "not in the sitemap, robots.txt or llms.txt");
 });
 

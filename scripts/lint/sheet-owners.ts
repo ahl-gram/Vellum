@@ -113,7 +113,7 @@ const kitClasses = (): Set<string> => {
   );
 };
 
-const HOUSE_SHEETS = /^shared\/(atelier[^/]*|house|motion|fonts|shell|chart-of-the-atelier)\.css$/;
+const HOUSE_SHEETS = /^shared\/(atelier[^/]*|house|motion|fonts|shell|chart-of-the-atelier|top-line)\.css$/;
 const KIT_IDS: ReadonlySet<string> = new Set([
   "sheet",
   "map-viewport",

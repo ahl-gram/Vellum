@@ -1,22 +1,20 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
 import { GENERATED } from "./clean-generated.ts";
-import { NAV_ITEMS } from "../../src/layouts/nav.ts";
+import { TOP_ROOMS } from "../../src/layouts/nav.ts";
 import { escapeXml } from "../../src/render/svg.ts";
 
-/** Issue #286: the three discovery files (sitemap.xml, robots.txt, llms.txt), GENERATED from NAV_ITEMS in the astro:generate step so they cannot drift from the nav; robots.txt is generated rather than committed because its Sitemap: line carries the origin, which the 2026-07-24 domain move would have stranded. */
+/** Issue #286: the three discovery files (sitemap.xml, robots.txt, llms.txt), GENERATED from TOP_ROOMS in the astro:generate step so they cannot drift from the route tree; robots.txt is generated rather than committed because its Sitemap: line carries the origin, which the 2026-07-24 domain move would have stranded. */
 
 export const HOME_ROUTE = "/";
 export const ATLAS_ROUTE = "/atlas/";
 export const PROSPECT_ROUTE = "/prospect/";
 export const RIBBON_ROUTE = "/ribbon/";
-// Omitted from the nav like its three siblings: the Portfolio is reached from a gathered table or from the Print Room's Bound Atlas slip, never as a standing room (Issue #521).
 export const PORTFOLIO_ROUTE = "/explorer/portfolio/";
 
-// Deliberately NOT grouped by NavItem.kind: nav.ts declares kind a placeholder nothing may depend on, so these files stay flat.
 export const DISCOVERY_ROUTES: readonly string[] = [
   HOME_ROUTE,
-  ...NAV_ITEMS.map((item) => item.href),
+  ...TOP_ROOMS,
   ATLAS_ROUTE,
   PROSPECT_ROUTE,
   RIBBON_ROUTE,

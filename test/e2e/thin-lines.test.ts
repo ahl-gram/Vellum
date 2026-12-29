@@ -22,30 +22,19 @@ const reads = (over: Partial<ThinLines>): ThinLines => ({
 
 const EXPLORER: ThinLines = reads({
   trail: [6.40625, 22.40625],
-  lines: [
-    line("Vellum", 14),
-    line("The Explorer", 14),
-    line("the chart of the atelier", 14),
-    line("The rooms", -10),
-    line("seed 42", 790, "chart folio"),
-  ],
+  lines: [line("Vellum", 14), line("The Explorer", 14), line("Today", -10), line("seed 42", 790, "chart folio")],
 });
 
-test("thinTopFaults keeps the Explorer's trail line and faults a row the head grows above or under it, or a missing atelier press", () => {
+test("thinTopFaults keeps the Explorer's trail line and faults a row the head grows above or under it, or a trail whose words are gone", () => {
   assert.deepEqual(thinTopFaults(EXPLORER, false, false), []);
   const above = reads({
     trail: [59.40625, 75.40625],
-    lines: [
-      line("a row the probe mounts a", 23),
-      line("Vellum", 67),
-      line("The Explorer", 67),
-      line("the chart of the atelier", 67),
-    ],
+    lines: [line("a row the probe mounts a", 23), line("Vellum", 67), line("The Explorer", 67)],
   });
   assert.equal(thinTopFaults(above, false, false).length, 3);
   const under = reads({ ...EXPLORER, lines: [...EXPLORER.lines, line("a row the probe mounts u", 49)] });
   assert.equal(thinTopFaults(under, false, false).length, 1);
-  const bare = reads({ ...EXPLORER, lines: EXPLORER.lines.filter((l) => !l.t.startsWith("the chart of the atelier")) });
+  const bare = reads({ ...EXPLORER, lines: EXPLORER.lines.filter((l) => l.row !== 14) });
   assert.equal(thinTopFaults(bare, false, false).length, 1);
 });
 
@@ -56,7 +45,6 @@ const PROSPECT: ThinLines = reads({
     line("Vellum", 14),
     line("The Explorer", 14),
     line("The Prospect", 14),
-    line("the chart of the atelier", 14),
     line("also reached from", 38),
     line("The Reading Room", 38),
   ],
@@ -122,7 +110,6 @@ const ON_TRAIL: readonly ThinLine[] = [
   line("Vellum", 14),
   line("The Explorer", 14),
   line("The Prospect", 14),
-  line("the chart of the atelier", 14),
 ];
 const aliasAt = (row: number): ThinLine[] => [line("also reached from", row), line("The Reading Room", row)];
 const prospect = (also: Span | null, lines: readonly ThinLine[]): ThinLines =>
@@ -134,18 +121,11 @@ test("thinTopFaults faults the Prospect's alias line gone, hidden, or standing 2
   assert.equal(thinTopFaults(prospect([222.40625, 235.40625], [...ON_TRAIL, ...aliasAt(229)]), true, false).length, 2);
 });
 
-test("thinTopFaults faults a thin top line that wraps: the trail, the alias line, or the chart of the atelier press onto a row of its own", () => {
+test("thinTopFaults faults a thin top line that wraps: the trail or the alias line", () => {
   const trailWraps = reads({
     trail: [6.40625, 51.40625],
     also: [60.203125, 73.203125],
-    lines: [
-      line("Today", -10),
-      line("Vellum", 14),
-      line("The Explorer", 30),
-      line("The Prospect", 45),
-      line("the chart of the atelier", 14),
-      ...aliasAt(67),
-    ],
+    lines: [line("Today", -10), line("Vellum", 14), line("The Explorer", 30), line("The Prospect", 45), ...aliasAt(67)],
   });
   assert.equal(thinTopFaults(trailWraps, true, false).length, 2);
   const aliasWraps = prospect(
@@ -153,25 +133,11 @@ test("thinTopFaults faults a thin top line that wraps: the trail, the alias line
     [...ON_TRAIL, line("also reached from", 38), line("The Reading Room", 51)],
   );
   assert.equal(thinTopFaults(aliasWraps, true, false).length, 2);
-  const atelierRow = prospect(
-    [44.203125, 57.203125],
-    [
-      ...ON_TRAIL.filter((l) => !l.t.startsWith("the chart of the atelier")),
-      line("the chart of the atelier", 29),
-      ...aliasAt(51),
-    ],
-  );
-  assert.equal(thinTopFaults(atelierRow, true, false).length, 4);
   const explorerTrail = reads({
     trail: [6.40625, 35.40625],
-    lines: [line("Vellum", 14), line("The Explorer", 29), line("the chart of the atelier", 14)],
+    lines: [line("Vellum", 14), line("The Explorer", 29)],
   });
   assert.equal(thinTopFaults(explorerTrail, false, false).length, 1);
-  const explorerAtelier = reads({
-    trail: [6.40625, 22.40625],
-    lines: [line("Vellum", 14), line("The Explorer", 14), line("the chart of the atelier", 29)],
-  });
-  assert.equal(thinTopFaults(explorerAtelier, false, false).length, 2);
 });
 
 test("thinTopFaults reads an alias line only in the room that has one", () => {
@@ -199,14 +165,7 @@ test("thinTopFaults keeps the thin top line's foot within main's 48 px ceiling, 
   const lower = reads({
     trail: [12.40625, 28.40625],
     also: [37.203125, 50.203125],
-    lines: [
-      line("Today", -10),
-      line("Vellum", 20),
-      line("The Explorer", 20),
-      line("The Prospect", 20),
-      line("the chart of the atelier", 20),
-      ...aliasAt(44),
-    ],
+    lines: [line("Today", -10), line("Vellum", 20), line("The Explorer", 20), line("The Prospect", 20), ...aliasAt(44)],
   });
   assert.equal(thinTopFaults(lower, true, false).length, 1);
 });

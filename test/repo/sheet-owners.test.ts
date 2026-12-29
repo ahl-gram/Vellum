@@ -114,6 +114,7 @@ test("no page sheet re-dresses the kit: a colour, border, shadow, face or tracki
     "src/styles/shared/shell.css",
     "src/styles/shared/fonts.css",
     "src/styles/shared/chart-of-the-atelier.css",
+    "src/styles/shared/top-line.css",
     "src/styles/shared/atelier-split.css",
   ]);
   assert.deepEqual(
