@@ -1,0 +1,209 @@
+/* Issue #1351 round: the sub-menu's dress, linked after the shell so it keeps the last word in the mock. A name that opens a menu is a native fold, the form the chart of the atelier already takes. */
+/* The dots go back to the spacing they had before nine names squeezed them (0.35em until PR #1355). */
+.rooms:has(.menu) .sep {
+  margin: 0 0.35em;
+}
+.rooms .menu,
+.rooms .atelier-fold.on-line {
+  display: inline-block;
+  vertical-align: top;
+  margin: 0;
+}
+.rooms .menu {
+  position: relative;
+}
+.menu-press {
+  display: block;
+  position: relative;
+  width: fit-content;
+  cursor: pointer;
+  list-style: none;
+  color: var(--parchment);
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+.menu-press::-webkit-details-marker {
+  display: none;
+}
+/* The thumb's 24px: the word is 14px tall, so the press reaches 5px past it, inside the 9.6px the trail keeps under the nav. */
+.menu-press::before {
+  content: "";
+  position: absolute;
+  inset: -5px -3px;
+}
+/* The sign that a name opens: drawn, since no house face carries the glyph. */
+.menu-press::after {
+  content: "";
+  display: inline-block;
+  width: 0.36em;
+  height: 0.36em;
+  margin: 0 0.06em 0 0.22em;
+  border: solid currentColor;
+  border-width: 0 1px 1px 0;
+  rotate: 45deg;
+  translate: 0 -0.22em;
+  transition:
+    rotate var(--paper-quick) var(--ease-paper),
+    translate var(--paper-quick) var(--ease-paper);
+}
+details[open] > .menu-press::after {
+  rotate: 225deg;
+  translate: 0 -0.02em;
+}
+.menu-press:hover,
+.menu-press:focus-visible {
+  color: var(--parchment-bright);
+}
+.menu-room {
+  display: none;
+}
+.menu.holds > .menu-press :is(.menu-name, .menu-room) {
+  color: var(--parchment-bright);
+  text-decoration: underline;
+  text-underline-offset: 0.45em;
+  text-decoration-thickness: 1px;
+}
+html[data-mark="room"] .menu.holds > .menu-press .menu-name {
+  display: none;
+}
+html[data-mark="room"] .menu.holds > .menu-press .menu-room {
+  display: inline;
+}
+details[open] > .menu-press,
+.menu.holds[open] > .menu-press :is(.menu-name, .menu-room) {
+  color: var(--ink-dark);
+}
+details[open] > .menu-press {
+  background: var(--parchment-bright);
+  box-shadow: 0 0 0 0.2em var(--parchment-bright);
+}
+/* The head cluster's ring is the open press's own cream, so an open press under the keyboard takes its ring in ink, inside a wider cream. */
+header.chrome details[open] > .menu-press:focus-visible {
+  outline: 2px solid var(--ink-dark);
+  outline-offset: 0;
+  box-shadow: 0 0 0 4px var(--parchment-bright);
+}
+/* As the chart of the atelier's fold does, a shut menu stands down by display and an open one lifts its cluster over the room's furniture. */
+.menu:not([open]) > .menu-sheet {
+  display: none;
+}
+header.chrome:has(.menu[open]) {
+  z-index: 21;
+}
+.menu-sheet {
+  box-sizing: border-box;
+  position: absolute;
+  left: -0.95rem;
+  top: calc(100% + 0.5rem);
+  z-index: 44;
+  min-width: 13.2rem;
+  width: max-content;
+  margin: 0;
+  padding: 0.35rem 0;
+  list-style: none;
+  background: rgb(from var(--chart-ink) r g b / 0.985);
+  border: 1px solid rgb(from var(--line-tan) r g b / 0.45);
+  box-shadow: 0 18px 40px rgb(from var(--chart-ink) r g b / 0.55);
+  pointer-events: auto;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  animation: menu-fall var(--paper-quick) var(--ease-paper) backwards;
+}
+@keyframes menu-fall {
+  from {
+    opacity: 0;
+    translate: 0 -6px;
+  }
+}
+.menu-sheet li {
+  display: flex;
+  align-items: center;
+  min-height: 2rem;
+  white-space: nowrap;
+}
+.menu-sheet li > :is(.menu-here, .menu-standin) {
+  padding-left: 0.95rem;
+}
+.rooms .menu-sheet a {
+  flex: 1;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  min-height: 2rem;
+  padding: 0 1.1rem 0 0.95rem;
+}
+.menu-sheet li:has(a:hover),
+.menu-sheet li:has(a:focus-visible) {
+  background: var(--ink-dark);
+}
+.rooms .menu-sheet a:focus-visible {
+  outline-offset: -3px;
+  transform: none;
+}
+.menu-here {
+  color: var(--parchment-bright);
+  text-decoration: underline;
+  text-underline-offset: 0.4em;
+  text-decoration-thickness: 1px;
+}
+.menu-you,
+.menu-standin,
+.menu-by {
+  font-family: var(--font-flourish, "Iowan Old Style", "Palatino", Georgia, serif);
+  font-style: italic;
+  letter-spacing: 0.02em;
+  color: var(--parchment);
+}
+.menu-you {
+  margin: 0 1.1rem 0 0.7rem;
+  font-size: 0.78rem;
+  color: var(--parchment-bright);
+}
+.menu-standin {
+  font-size: 0.86rem;
+}
+.menu-sheet li.menu-by {
+  margin: 0.35rem 0 0;
+  padding: 0.35rem 0.95rem 0;
+  min-height: 1.5rem;
+  border-top: 1px solid rgb(from var(--line-tan) r g b / 0.45);
+  font-size: 0.78rem;
+}
+/* The optional extra: each row carries its room's own line, as the room's corner says it, set as a contents page sets its second column. */
+.menu-motto {
+  display: none;
+  margin-left: auto;
+  padding-left: 1.6rem;
+  font-family: var(--font-flourish, "Iowan Old Style", "Palatino", Georgia, serif);
+  font-style: italic;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+}
+html[data-rows="mottoes"] .menu-motto {
+  display: inline;
+}
+html[data-rows="mottoes"] .menu-you {
+  margin-left: auto;
+  padding-left: 1.6rem;
+}
+/* The chart hung from its name on the line: the panel starts where the other menus do and keeps the ratified chart's own width and ground. */
+.atelier-fold.on-line .atelier {
+  top: 5.46rem;
+  font-size: 1rem;
+  letter-spacing: normal;
+}
+html[data-alias="gone"] :is(.also-primer, .track-primer) {
+  display: none;
+}
+/* Mock only: the site's own script holds the head home for the chart of the atelier's fold and knows nothing of a menu, so here an open one holds it by rule. The build owes a hold in `src/site/shared/slide-away-bind.ts`. */
+header.chrome:has(.menu[open]) {
+  translate: none !important;
+}
+:root.head-away:has(header.chrome .menu[open]) .band {
+  --band-paint: 10.6rem;
+}
+@media print {
+  .menu-sheet {
+    display: none;
+  }
+}

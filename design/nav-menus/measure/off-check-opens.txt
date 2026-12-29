@@ -1,0 +1,15 @@
+same   home       gap 468.73  under the corner []
+same   explorer   gap 479.17  under the corner []
+same   writing    gap 520.63  under the corner []
+same   today      gap 502.47  under the corner []
+same   print      gap 341.78  under the corner []
+DIFFER ribbon     gap 261.78  under the corner []  corner: real {"l":518.41,"t":22.39,"r":998.41,"b":167.95,"w":480,"h":145.56}, twin {"l":518.41,"t":22.39,"r":998.41,"b":168.95,"w":480,"h":146.56}
+same   portfolio  gap 437.78  under the corner []
+same   prospect   gap 445.66  under the corner []
+same   reading    gap 481.16  under the corner []
+same   gallery    gap 568.92  under the corner []
+same   primer     gap 556.89  under the corner []
+same   faq        gap 493.02  under the corner []
+same   glossary   gap 565.78  under the corner []
+same   specimen   gap 437.78  under the corner []
+1 of 14 rooms differ

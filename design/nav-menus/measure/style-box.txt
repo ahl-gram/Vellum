@@ -1,0 +1,4 @@
+today 1024: the controls on 2 row(s); the box 136.8 wide of the 136.89 it would take; 99.8 inside its padding (none, 16px "EB Garamond", "Iowan Old Style", P); names antique 46.8, topographic 74.59, ink 19.87, nautical 48.7; cut: none
+today 1280: the controls on 1 row(s); the box 116.34 wide of the 116.44 it would take; 78.8 inside its padding (none, 16px "EB Garamond", "Iowan Old Style", P); names antique 46.8, topographic 74.59, ink 19.87, nautical 48.7; cut: none
+ruled 1024: the controls on 1 row(s); the box 116.34 wide of the 116.44 it would take; 78.8 inside its padding (none, 16px "EB Garamond", "Iowan Old Style", P); names antique 46.8, topographic 74.59, ink 19.87, nautical 48.7; cut: none
+ruled 1280: the controls on 1 row(s); the box 116.34 wide of the 116.44 it would take; 78.8 inside its padding (none, 16px "EB Garamond", "Iowan Old Style", P); names antique 46.8, topographic 74.59, ink 19.87, nautical 48.7; cut: none

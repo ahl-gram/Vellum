@@ -1,0 +1,6846 @@
+{
+ "explorer-1024-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 35.92,
+    "s": "name Primer / slip #broadside"
+   },
+   {
+    "d": 35.92,
+    "s": "name Q & A / slip #broadside"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 735.8,
+  "clear": 73.98,
+  "namesClear": 73.98,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    181,
+    112.92,
+    318.17,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    735.8,
+    22.39,
+    998.41,
+    130.73
+   ],
+   [
+    "page sheet sheet",
+    0,
+    194.7,
+    473.19,
+    559.98
+   ],
+   [
+    "slip #broadside",
+    535.61,
+    137.73,
+    969.61,
+    754.73
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "print-1024-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 25.61,
+    "s": "name Glossary / corner box"
+   },
+   {
+    "d": 25.61,
+    "s": "name Glossary / corner control pr-seed"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 687.42,
+  "clear": 25.61,
+  "namesClear": 25.61,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Print Room",
+    78.59,
+    112.92,
+    162.75,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    194.72,
+    112.92,
+    331.89,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    687.42,
+    22.39,
+    998.41,
+    168.95
+   ],
+   [
+    "page sheet sheet",
+    59.03,
+    182.95,
+    509.56,
+    530.8
+   ],
+   [
+    "slip #atlas",
+    631,
+    175.95,
+    1001,
+    755
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "ribbon-1024-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 25.61,
+    "s": "name Glossary / corner box"
+   },
+   {
+    "d": 51.75,
+    "s": "press learn this room / page sheet sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 687.42,
+  "clear": 25.61,
+  "namesClear": 25.61,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "trail The Wayfarer's Ribbon",
+    164.58,
+    112.92,
+    282.08,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    314.05,
+    112.92,
+    451.22,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    687.42,
+    22.39,
+    998.41,
+    188.95
+   ],
+   [
+    "page sheet sheet",
+    7.47,
+    202.95,
+    561.14,
+    589.48
+   ],
+   [
+    "slip #itinerary",
+    631,
+    195.95,
+    1001,
+    755
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "portfolio-1024-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 8.91,
+    "s": "name Glossary / slip #portfolio"
+   },
+   {
+    "d": 22.17,
+    "s": "press learn this room / page sheet sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 694.41,
+  "clear": 32.59,
+  "namesClear": 32.59,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "trail The Portfolio",
+    164.58,
+    112.92,
+    239.14,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    271.11,
+    112.92,
+    408.28,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    694.41,
+    22.39,
+    998.41,
+    103.72
+   ],
+   [
+    "corner word the sheets you laid ",
+    777.22,
+    49.33,
+    998.41,
+    67.33
+   ],
+   [
+    "corner word each sheet downloads",
+    707.97,
+    73.72,
+    998.41,
+    88.72
+   ],
+   [
+    "corner word each sheet downloads",
+    788.27,
+    88.72,
+    998.41,
+    103.72
+   ],
+   [
+    "page sheet sheet",
+    0,
+    173.38,
+    568.59,
+    647.2
+   ],
+   [
+    "slip #portfolio",
+    631,
+    110.72,
+    1001,
+    406.22
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "writing-1024-today": {
+  "hits": [
+   "name Glossary over slip #founding 30.81x6.09"
+  ],
+  "near": [
+   {
+    "d": 0,
+    "s": "name Glossary / slip #founding"
+   },
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 777.25,
+  "clear": 115.44,
+  "namesClear": 115.44,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Writing Room",
+    78.59,
+    112.92,
+    176.13,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    208.09,
+    112.92,
+    345.27,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    777.25,
+    22.39,
+    998.41,
+    88.72
+   ],
+   [
+    "page sheet sheet",
+    21.09,
+    165.2,
+    547.52,
+    571.58
+   ],
+   [
+    "slip #founding",
+    631,
+    95.72,
+    1001,
+    646.52
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "today-1024-today": {
+  "hits": [
+   "name Glossary over slip #hunt 30.81x0.69"
+  ],
+  "near": [
+   {
+    "d": 0,
+    "s": "name Glossary / slip #hunt"
+   },
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 729.31,
+  "clear": 67.5,
+  "namesClear": 67.5,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Seed of the Day",
+    78.59,
+    112.92,
+    183.45,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    215.42,
+    112.92,
+    352.59,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    729.31,
+    22.39,
+    998.41,
+    94.13
+   ],
+   [
+    "page sheet sheet",
+    61.19,
+    165.2,
+    507.42,
+    509.69
+   ],
+   [
+    "slip #hunt",
+    631,
+    101.13,
+    1001,
+    697.02
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "home-1024-today": {
+  "hits": [
+   "press the chart of the atelier over page sheet lf-sheet 20.51x13"
+  ],
+  "near": [
+   {
+    "d": 0,
+    "s": "press the chart of the atelier / page sheet lf-sheet"
+   },
+   {
+    "d": 6.63,
+    "s": "name Writing Room / page sheet lf-sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": null,
+  "clear": null,
+  "namesClear": null,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "press the chart of the atelier",
+    38.38,
+    113,
+    175.55,
+    126
+   ]
+  ],
+  "furn": [
+   [
+    "page sheet lf-sheet",
+    155.04,
+    108.44,
+    868.96,
+    659.55
+   ],
+   [
+    "notice ",
+    21.78,
+    338.08,
+    233.74,
+    450.8
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "faq-1024-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 37.89,
+    "s": "trail Vellum / page sheet "
+   },
+   {
+    "d": 37.89,
+    "s": "trail Questions & Answers / page sheet "
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 749.64,
+  "clear": 87.83,
+  "namesClear": 87.83,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail Questions & Answers",
+    78.59,
+    112.92,
+    187.91,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    219.88,
+    112.92,
+    357.05,
+    125.92
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    749.64,
+    22.39,
+    998.41,
+    94.13
+   ],
+   [
+    "slip #index",
+    727,
+    101.13,
+    1001,
+    755
+   ],
+   [
+    "page sheet ",
+    26.19,
+    163.81,
+    703.42,
+    5125.33
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "explorer-1024-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 43.5,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 68.78,
+    "s": "trail Vellum / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 735.8,
+  "clear": 408.97,
+  "namesClear": 408.97,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    735.8,
+    22.39,
+    998.41,
+    130.73
+   ],
+   [
+    "page sheet sheet",
+    0,
+    194.7,
+    473.19,
+    559.98
+   ],
+   [
+    "slip #broadside",
+    535.61,
+    137.73,
+    969.61,
+    754.73
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "print-1024-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 39.28,
+    "s": "trail Vellum / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 598.41,
+  "clear": 271.58,
+  "namesClear": 271.58,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Print Room",
+    78.59,
+    112.92,
+    162.75,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    598.41,
+    22.39,
+    998.41,
+    131.73
+   ],
+   [
+    "page sheet sheet",
+    47.55,
+    165.2,
+    521.06,
+    530.8
+   ],
+   [
+    "slip #atlas",
+    631,
+    138.73,
+    1001,
+    755
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "ribbon-1024-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 36.55,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 61.83,
+    "s": "trail Vellum / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 518.41,
+  "clear": 191.58,
+  "namesClear": 191.58,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "trail The Wayfarer's Ribbon",
+    164.58,
+    112.92,
+    282.08,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    518.41,
+    22.39,
+    998.41,
+    168.95
+   ],
+   [
+    "page sheet sheet",
+    0,
+    187.75,
+    568.59,
+    584.69
+   ],
+   [
+    "slip #itinerary",
+    631,
+    175.95,
+    1001,
+    755
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "portfolio-1024-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 22.17,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 47.45,
+    "s": "trail Vellum / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 694.41,
+  "clear": 367.58,
+  "namesClear": 367.58,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "trail The Portfolio",
+    164.58,
+    112.92,
+    239.14,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    694.41,
+    22.39,
+    998.41,
+    103.72
+   ],
+   [
+    "corner word the sheets you laid ",
+    777.22,
+    49.33,
+    998.41,
+    67.33
+   ],
+   [
+    "corner word each sheet downloads",
+    707.97,
+    73.72,
+    998.41,
+    88.72
+   ],
+   [
+    "corner word each sheet downloads",
+    788.27,
+    88.72,
+    998.41,
+    103.72
+   ],
+   [
+    "page sheet sheet",
+    0,
+    173.38,
+    568.59,
+    647.2
+   ],
+   [
+    "slip #portfolio",
+    631,
+    110.72,
+    1001,
+    406.22
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "writing-1024-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 39.28,
+    "s": "trail Vellum / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 777.25,
+  "clear": 450.42,
+  "namesClear": 450.42,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Writing Room",
+    78.59,
+    112.92,
+    176.13,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    777.25,
+    22.39,
+    998.41,
+    88.72
+   ],
+   [
+    "page sheet sheet",
+    21.09,
+    165.2,
+    547.52,
+    571.58
+   ],
+   [
+    "slip #founding",
+    631,
+    95.72,
+    1001,
+    646.52
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "today-1024-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 39.28,
+    "s": "trail Vellum / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 729.31,
+  "clear": 402.48,
+  "namesClear": 402.48,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Seed of the Day",
+    78.59,
+    112.92,
+    183.45,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    729.31,
+    22.39,
+    998.41,
+    94.13
+   ],
+   [
+    "page sheet sheet",
+    61.19,
+    165.2,
+    507.42,
+    509.69
+   ],
+   [
+    "slip #hunt",
+    631,
+    101.13,
+    1001,
+    697.02
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "home-1024-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 6.63,
+    "s": "name Rooms / page sheet lf-sheet"
+   },
+   {
+    "d": 6.63,
+    "s": "name Atelier / page sheet lf-sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": null,
+  "clear": null,
+  "namesClear": null,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ]
+  ],
+  "furn": [
+   [
+    "page sheet lf-sheet",
+    155.04,
+    108.44,
+    868.96,
+    659.55
+   ],
+   [
+    "notice ",
+    21.78,
+    338.08,
+    233.74,
+    450.8
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "faq-1024-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 37.89,
+    "s": "trail Vellum / page sheet "
+   },
+   {
+    "d": 37.89,
+    "s": "trail Questions & Answers / page sheet "
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 749.64,
+  "clear": 422.81,
+  "namesClear": 422.81,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail Questions & Answers",
+    78.59,
+    112.92,
+    187.91,
+    125.92
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    749.64,
+    22.39,
+    998.41,
+    94.13
+   ],
+   [
+    "slip #index",
+    727,
+    101.13,
+    1001,
+    755
+   ],
+   [
+    "page sheet ",
+    26.19,
+    163.81,
+    703.42,
+    5125.33
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "explorer-1280-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 39.28,
+    "s": "trail Vellum / page sheet sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 991.8,
+  "clear": 329.98,
+  "namesClear": 329.98,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    181,
+    112.92,
+    318.17,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    991.8,
+    22.39,
+    1254.41,
+    130.73
+   ],
+   [
+    "page sheet sheet",
+    26.38,
+    165.2,
+    702.81,
+    687.39
+   ],
+   [
+    "slip #broadside",
+    791.61,
+    137.73,
+    1225.61,
+    786.8
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "print-1280-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 39.28,
+    "s": "trail The Print Room / page sheet sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 854.41,
+  "clear": 192.59,
+  "namesClear": 192.59,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Print Room",
+    78.59,
+    112.92,
+    162.75,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    194.72,
+    112.92,
+    331.89,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    854.41,
+    22.39,
+    1254.41,
+    131.73
+   ],
+   [
+    "page sheet sheet",
+    123.8,
+    165.2,
+    700.81,
+    610.7
+   ],
+   [
+    "slip #atlas",
+    887,
+    138.73,
+    1257,
+    787
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "ribbon-1280-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 31.75,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 57.03,
+    "s": "trail Vellum / page sheet sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 774.41,
+  "clear": 112.59,
+  "namesClear": 112.59,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "trail The Wayfarer's Ribbon",
+    164.58,
+    112.92,
+    282.08,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    314.05,
+    112.92,
+    451.22,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    774.41,
+    22.39,
+    1254.41,
+    168.95
+   ],
+   [
+    "page sheet sheet",
+    51.02,
+    182.95,
+    773.58,
+    687.39
+   ],
+   [
+    "slip #itinerary",
+    887,
+    175.95,
+    1257,
+    787
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "portfolio-1280-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 39.28,
+    "s": "trail The Explorer / page sheet sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 950.41,
+  "clear": 288.59,
+  "namesClear": 288.59,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "trail The Portfolio",
+    164.58,
+    112.92,
+    239.14,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    271.11,
+    112.92,
+    408.28,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    950.41,
+    22.39,
+    1254.41,
+    103.72
+   ],
+   [
+    "corner word the sheets you laid ",
+    1033.22,
+    49.33,
+    1254.41,
+    67.33
+   ],
+   [
+    "corner word each sheet downloads",
+    963.97,
+    73.72,
+    1254.41,
+    88.72
+   ],
+   [
+    "corner word each sheet downloads",
+    1044.27,
+    88.72,
+    1254.41,
+    103.72
+   ],
+   [
+    "page sheet sheet",
+    98.98,
+    165.2,
+    725.61,
+    687.39
+   ],
+   [
+    "slip #portfolio",
+    887,
+    110.72,
+    1257,
+    406.22
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "writing-1280-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 39.28,
+    "s": "trail The Writing Room / page sheet sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 1033.25,
+  "clear": 371.44,
+  "namesClear": 371.44,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Writing Room",
+    78.59,
+    112.92,
+    176.13,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    208.09,
+    112.92,
+    345.27,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    1033.25,
+    22.39,
+    1254.41,
+    88.72
+   ],
+   [
+    "page sheet sheet",
+    74.08,
+    165.2,
+    750.52,
+    687.39
+   ],
+   [
+    "slip #founding",
+    887,
+    95.72,
+    1257,
+    646.52
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "today-1280-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 39.28,
+    "s": "trail The Seed of the Day / page sheet sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 985.31,
+  "clear": 323.5,
+  "namesClear": 323.5,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Seed of the Day",
+    78.59,
+    112.92,
+    183.45,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    215.42,
+    112.92,
+    352.59,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    985.31,
+    22.39,
+    1254.41,
+    94.13
+   ],
+   [
+    "page sheet sheet",
+    110,
+    165.2,
+    714.61,
+    631.94
+   ],
+   [
+    "slip #hunt",
+    887,
+    101.13,
+    1257,
+    697.02
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "home-1280-today": {
+  "hits": [
+   "name Today over page sheet lf-sheet 37.63x14",
+   "name Explorer over page sheet lf-sheet 58.83x14",
+   "name Writing Room over page sheet lf-sheet 92.13x14",
+   "name Reading Room over page sheet lf-sheet 91.41x14",
+   "name Print Room over page sheet lf-sheet 75.67x14",
+   "name Gallery over page sheet lf-sheet 51.42x14",
+   "name Primer over page sheet lf-sheet 44.19x14",
+   "name Q & A over page sheet lf-sheet 38.86x14",
+   "name Glossary over page sheet lf-sheet 56.97x14",
+   "mast Vellum over page sheet lf-sheet 130.83x42",
+   "mast an atelier of imaginary cartog over page sheet lf-sheet 184.59x18",
+   "press the chart of the atelier over page sheet lf-sheet 137.17x13"
+  ],
+  "near": [
+   {
+    "d": 0,
+    "s": "name Today / page sheet lf-sheet"
+   },
+   {
+    "d": 0,
+    "s": "name Explorer / page sheet lf-sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": null,
+  "clear": null,
+  "namesClear": null,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "press the chart of the atelier",
+    38.38,
+    113,
+    175.55,
+    126
+   ]
+  ],
+  "furn": [
+   [
+    "page sheet lf-sheet",
+    -196.34,
+    -213.97,
+    1443.55,
+    1051.94
+   ],
+   [
+    "notice ",
+    21.78,
+    352.81,
+    233.74,
+    465.53
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "faq-1280-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 37.89,
+    "s": "trail Vellum / page sheet "
+   },
+   {
+    "d": 37.89,
+    "s": "trail Questions & Answers / page sheet "
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 1005.64,
+  "clear": 343.83,
+  "namesClear": 343.83,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail Questions & Answers",
+    78.59,
+    112.92,
+    187.91,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    219.88,
+    112.92,
+    357.05,
+    125.92
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    1005.64,
+    22.39,
+    1254.41,
+    94.13
+   ],
+   [
+    "slip #index",
+    983,
+    101.13,
+    1257,
+    787
+   ],
+   [
+    "page sheet ",
+    26.19,
+    163.81,
+    959.42,
+    3610.23
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "explorer-1280-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 39.28,
+    "s": "trail Vellum / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 991.8,
+  "clear": 664.97,
+  "namesClear": 664.97,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    991.8,
+    22.39,
+    1254.41,
+    130.73
+   ],
+   [
+    "page sheet sheet",
+    26.38,
+    165.2,
+    702.81,
+    687.39
+   ],
+   [
+    "slip #broadside",
+    791.61,
+    137.73,
+    1225.61,
+    786.8
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "print-1280-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 39.28,
+    "s": "trail The Print Room / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 854.41,
+  "clear": 527.58,
+  "namesClear": 527.58,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Print Room",
+    78.59,
+    112.92,
+    162.75,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    854.41,
+    22.39,
+    1254.41,
+    131.73
+   ],
+   [
+    "page sheet sheet",
+    123.8,
+    165.2,
+    700.81,
+    610.7
+   ],
+   [
+    "slip #atlas",
+    887,
+    138.73,
+    1257,
+    787
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "ribbon-1280-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 31.75,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 57.03,
+    "s": "trail Vellum / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 774.41,
+  "clear": 447.58,
+  "namesClear": 447.58,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "trail The Wayfarer's Ribbon",
+    164.58,
+    112.92,
+    282.08,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    774.41,
+    22.39,
+    1254.41,
+    168.95
+   ],
+   [
+    "page sheet sheet",
+    51.02,
+    182.95,
+    773.58,
+    687.39
+   ],
+   [
+    "slip #itinerary",
+    887,
+    175.95,
+    1257,
+    787
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "portfolio-1280-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 39.28,
+    "s": "trail The Explorer / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 950.41,
+  "clear": 623.58,
+  "namesClear": 623.58,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "trail The Portfolio",
+    164.58,
+    112.92,
+    239.14,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    950.41,
+    22.39,
+    1254.41,
+    103.72
+   ],
+   [
+    "corner word the sheets you laid ",
+    1033.22,
+    49.33,
+    1254.41,
+    67.33
+   ],
+   [
+    "corner word each sheet downloads",
+    963.97,
+    73.72,
+    1254.41,
+    88.72
+   ],
+   [
+    "corner word each sheet downloads",
+    1044.27,
+    88.72,
+    1254.41,
+    103.72
+   ],
+   [
+    "page sheet sheet",
+    98.98,
+    165.2,
+    725.61,
+    687.39
+   ],
+   [
+    "slip #portfolio",
+    887,
+    110.72,
+    1257,
+    406.22
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "writing-1280-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 39.28,
+    "s": "trail The Writing Room / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 1033.25,
+  "clear": 706.42,
+  "namesClear": 706.42,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Writing Room",
+    78.59,
+    112.92,
+    176.13,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    1033.25,
+    22.39,
+    1254.41,
+    88.72
+   ],
+   [
+    "page sheet sheet",
+    74.08,
+    165.2,
+    750.52,
+    687.39
+   ],
+   [
+    "slip #founding",
+    887,
+    95.72,
+    1257,
+    646.52
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "today-1280-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 39.28,
+    "s": "trail The Seed of the Day / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 985.31,
+  "clear": 658.48,
+  "namesClear": 658.48,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Seed of the Day",
+    78.59,
+    112.92,
+    183.45,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    985.31,
+    22.39,
+    1254.41,
+    94.13
+   ],
+   [
+    "page sheet sheet",
+    110,
+    165.2,
+    714.61,
+    631.94
+   ],
+   [
+    "slip #hunt",
+    887,
+    101.13,
+    1257,
+    697.02
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "home-1280-ruled": {
+  "hits": [
+   "name Today over page sheet lf-sheet 37.63x14",
+   "name Explorer over page sheet lf-sheet 67.19x14",
+   "name Rooms over page sheet lf-sheet 49.41x14",
+   "name Atelier over page sheet lf-sheet 57.91x14",
+   "name Help over page sheet lf-sheet 39.92x14",
+   "mast Vellum over page sheet lf-sheet 130.83x42",
+   "mast an atelier of imaginary cartog over page sheet lf-sheet 184.59x18"
+  ],
+  "near": [
+   {
+    "d": 0,
+    "s": "name Today / page sheet lf-sheet"
+   },
+   {
+    "d": 0,
+    "s": "name Explorer / page sheet lf-sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": null,
+  "clear": null,
+  "namesClear": null,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ]
+  ],
+  "furn": [
+   [
+    "page sheet lf-sheet",
+    -196.34,
+    -213.97,
+    1443.55,
+    1051.94
+   ],
+   [
+    "notice ",
+    21.78,
+    352.81,
+    233.74,
+    465.53
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "faq-1280-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 37.89,
+    "s": "trail Vellum / page sheet "
+   },
+   {
+    "d": 37.89,
+    "s": "trail Questions & Answers / page sheet "
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 1005.64,
+  "clear": 678.81,
+  "namesClear": 678.81,
+  "lines": 1,
+  "over": 0,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail Questions & Answers",
+    78.59,
+    112.92,
+    187.91,
+    125.92
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    1005.64,
+    22.39,
+    1254.41,
+    94.13
+   ],
+   [
+    "slip #index",
+    983,
+    101.13,
+    1257,
+    787
+   ],
+   [
+    "page sheet ",
+    26.19,
+    163.81,
+    959.42,
+    3610.23
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "explorer-640-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 35.92,
+    "s": "name Primer / slip #broadside"
+   },
+   {
+    "d": 35.92,
+    "s": "name Q & A / slip #broadside"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 735.8,
+  "clear": 73.98,
+  "namesClear": 73.98,
+  "lines": 1,
+  "over": 384,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    181,
+    112.92,
+    318.17,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    735.8,
+    22.39,
+    998.41,
+    130.73
+   ],
+   [
+    "page sheet sheet",
+    0,
+    194.7,
+    473.19,
+    559.98
+   ],
+   [
+    "slip #broadside",
+    535.61,
+    137.73,
+    969.61,
+    754.73
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "print-640-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 25.61,
+    "s": "name Glossary / corner box"
+   },
+   {
+    "d": 25.61,
+    "s": "name Glossary / corner control pr-seed"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 687.42,
+  "clear": 25.61,
+  "namesClear": 25.61,
+  "lines": 1,
+  "over": 384,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Print Room",
+    78.59,
+    112.92,
+    162.75,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    194.72,
+    112.92,
+    331.89,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    687.42,
+    22.39,
+    998.41,
+    168.95
+   ],
+   [
+    "page sheet sheet",
+    59.03,
+    182.95,
+    509.56,
+    530.8
+   ],
+   [
+    "slip #atlas",
+    631,
+    175.95,
+    1001,
+    755
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "ribbon-640-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 25.61,
+    "s": "name Glossary / corner box"
+   },
+   {
+    "d": 51.75,
+    "s": "press learn this room / page sheet sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 687.42,
+  "clear": 25.61,
+  "namesClear": 25.61,
+  "lines": 1,
+  "over": 384,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "trail The Wayfarer's Ribbon",
+    164.58,
+    112.92,
+    282.08,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    314.05,
+    112.92,
+    451.22,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    687.42,
+    22.39,
+    998.41,
+    188.95
+   ],
+   [
+    "page sheet sheet",
+    7.47,
+    202.95,
+    561.14,
+    589.48
+   ],
+   [
+    "slip #itinerary",
+    631,
+    195.95,
+    1001,
+    755
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "portfolio-640-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 8.91,
+    "s": "name Glossary / slip #portfolio"
+   },
+   {
+    "d": 22.17,
+    "s": "press learn this room / page sheet sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 694.41,
+  "clear": 32.59,
+  "namesClear": 32.59,
+  "lines": 1,
+  "over": 384,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "trail The Portfolio",
+    164.58,
+    112.92,
+    239.14,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    271.11,
+    112.92,
+    408.28,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    694.41,
+    22.39,
+    998.41,
+    103.72
+   ],
+   [
+    "corner word the sheets you laid ",
+    777.22,
+    49.33,
+    998.41,
+    67.33
+   ],
+   [
+    "corner word each sheet downloads",
+    707.97,
+    73.72,
+    998.41,
+    88.72
+   ],
+   [
+    "corner word each sheet downloads",
+    788.27,
+    88.72,
+    998.41,
+    103.72
+   ],
+   [
+    "page sheet sheet",
+    0,
+    173.38,
+    568.59,
+    647.2
+   ],
+   [
+    "slip #portfolio",
+    631,
+    110.72,
+    1001,
+    406.22
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "writing-640-today": {
+  "hits": [
+   "name Glossary over slip #founding 30.81x6.09"
+  ],
+  "near": [
+   {
+    "d": 0,
+    "s": "name Glossary / slip #founding"
+   },
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 777.25,
+  "clear": 115.44,
+  "namesClear": 115.44,
+  "lines": 1,
+  "over": 384,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Writing Room",
+    78.59,
+    112.92,
+    176.13,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    208.09,
+    112.92,
+    345.27,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    777.25,
+    22.39,
+    998.41,
+    88.72
+   ],
+   [
+    "page sheet sheet",
+    21.09,
+    165.2,
+    547.52,
+    571.58
+   ],
+   [
+    "slip #founding",
+    631,
+    95.72,
+    1001,
+    646.52
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "today-640-today": {
+  "hits": [
+   "name Glossary over slip #hunt 30.81x0.69"
+  ],
+  "near": [
+   {
+    "d": 0,
+    "s": "name Glossary / slip #hunt"
+   },
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 729.31,
+  "clear": 67.5,
+  "namesClear": 67.5,
+  "lines": 1,
+  "over": 384,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Seed of the Day",
+    78.59,
+    112.92,
+    183.45,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    215.42,
+    112.92,
+    352.59,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    729.31,
+    22.39,
+    998.41,
+    94.13
+   ],
+   [
+    "page sheet sheet",
+    61.19,
+    165.2,
+    507.42,
+    509.69
+   ],
+   [
+    "slip #hunt",
+    631,
+    101.13,
+    1001,
+    697.02
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "home-640-today": {
+  "hits": [
+   "name Today over page sheet lf-sheet 37.63x14",
+   "name Explorer over page sheet lf-sheet 58.83x14",
+   "name Writing Room over page sheet lf-sheet 92.13x14",
+   "name Reading Room over page sheet lf-sheet 91.41x14",
+   "name Print Room over page sheet lf-sheet 75.67x14",
+   "name Gallery over page sheet lf-sheet 51.42x14",
+   "name Primer over page sheet lf-sheet 44.19x14",
+   "name Q & A over page sheet lf-sheet 38.86x14",
+   "name Glossary over page sheet lf-sheet 56.97x14",
+   "mast Vellum over page sheet lf-sheet 130.83x42",
+   "mast an atelier of imaginary cartog over page sheet lf-sheet 184.59x18",
+   "press the chart of the atelier over page sheet lf-sheet 137.17x13"
+  ],
+  "near": [
+   {
+    "d": 0,
+    "s": "name Today / page sheet lf-sheet"
+   },
+   {
+    "d": 0,
+    "s": "name Explorer / page sheet lf-sheet"
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": null,
+  "clear": null,
+  "namesClear": null,
+  "lines": 1,
+  "over": 384,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "press the chart of the atelier",
+    38.38,
+    113,
+    175.55,
+    126
+   ]
+  ],
+  "furn": [
+   [
+    "page sheet lf-sheet",
+    -290.89,
+    -205.41,
+    1283.4,
+    1009.86
+   ],
+   [
+    "notice ",
+    21.78,
+    338.08,
+    233.74,
+    450.8
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "faq-640-today": {
+  "hits": [],
+  "near": [
+   {
+    "d": 37.89,
+    "s": "trail Vellum / page sheet "
+   },
+   {
+    "d": 37.89,
+    "s": "trail Questions & Answers / page sheet "
+   }
+  ],
+  "navRight": 661.81,
+  "headRight": 661.81,
+  "cornerLeft": 749.64,
+  "clear": 87.83,
+  "namesClear": 87.83,
+  "lines": 1,
+  "over": 384,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    74.36,
+    87.81,
+    133.19,
+    101.81
+   ],
+   [
+    "name Writing Room",
+    144.33,
+    87.81,
+    236.45,
+    101.81
+   ],
+   [
+    "name Reading Room",
+    247.59,
+    87.81,
+    339,
+    101.81
+   ],
+   [
+    "name Print Room",
+    350.14,
+    87.81,
+    425.81,
+    101.81
+   ],
+   [
+    "name Gallery",
+    436.95,
+    87.81,
+    488.38,
+    101.81
+   ],
+   [
+    "name Primer",
+    499.52,
+    87.81,
+    543.7,
+    101.81
+   ],
+   [
+    "name Q & A",
+    554.84,
+    87.81,
+    593.7,
+    101.81
+   ],
+   [
+    "name Glossary",
+    604.84,
+    87.81,
+    661.81,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail Questions & Answers",
+    78.59,
+    112.92,
+    187.91,
+    125.92
+   ],
+   [
+    "press the chart of the atelier",
+    219.88,
+    112.92,
+    357.05,
+    125.92
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    749.64,
+    22.39,
+    998.41,
+    94.13
+   ],
+   [
+    "slip #index",
+    727,
+    101.13,
+    1001,
+    755
+   ],
+   [
+    "page sheet ",
+    26.19,
+    163.81,
+    703.42,
+    5125.33
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ]
+ },
+ "explorer-640-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 43.5,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 68.78,
+    "s": "trail Vellum / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 735.8,
+  "clear": 408.97,
+  "namesClear": 408.97,
+  "lines": 1,
+  "over": 384,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    735.8,
+    22.39,
+    998.41,
+    130.73
+   ],
+   [
+    "page sheet sheet",
+    0,
+    194.7,
+    473.19,
+    559.98
+   ],
+   [
+    "slip #broadside",
+    535.61,
+    137.73,
+    969.61,
+    754.73
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "print-640-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 39.28,
+    "s": "trail Vellum / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 598.41,
+  "clear": 271.58,
+  "namesClear": 271.58,
+  "lines": 1,
+  "over": 384,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Print Room",
+    78.59,
+    112.92,
+    162.75,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    598.41,
+    22.39,
+    998.41,
+    131.73
+   ],
+   [
+    "page sheet sheet",
+    47.55,
+    165.2,
+    521.06,
+    530.8
+   ],
+   [
+    "slip #atlas",
+    631,
+    138.73,
+    1001,
+    755
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "ribbon-640-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 36.55,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 61.83,
+    "s": "trail Vellum / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 518.41,
+  "clear": 191.58,
+  "namesClear": 191.58,
+  "lines": 1,
+  "over": 384,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "trail The Wayfarer's Ribbon",
+    164.58,
+    112.92,
+    282.08,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    518.41,
+    22.39,
+    998.41,
+    168.95
+   ],
+   [
+    "page sheet sheet",
+    0,
+    187.75,
+    568.59,
+    584.69
+   ],
+   [
+    "slip #itinerary",
+    631,
+    175.95,
+    1001,
+    755
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "portfolio-640-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 22.17,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 47.45,
+    "s": "trail Vellum / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 694.41,
+  "clear": 367.58,
+  "namesClear": 367.58,
+  "lines": 1,
+  "over": 384,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Explorer",
+    78.59,
+    112.92,
+    149.03,
+    125.92
+   ],
+   [
+    "trail The Portfolio",
+    164.58,
+    112.92,
+    239.14,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    694.41,
+    22.39,
+    998.41,
+    103.72
+   ],
+   [
+    "corner word the sheets you laid ",
+    777.22,
+    49.33,
+    998.41,
+    67.33
+   ],
+   [
+    "corner word each sheet downloads",
+    707.97,
+    73.72,
+    998.41,
+    88.72
+   ],
+   [
+    "corner word each sheet downloads",
+    788.27,
+    88.72,
+    998.41,
+    103.72
+   ],
+   [
+    "page sheet sheet",
+    0,
+    173.38,
+    568.59,
+    647.2
+   ],
+   [
+    "slip #portfolio",
+    631,
+    110.72,
+    1001,
+    406.22
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "writing-640-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 39.28,
+    "s": "trail Vellum / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 777.25,
+  "clear": 450.42,
+  "namesClear": 450.42,
+  "lines": 1,
+  "over": 384,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Writing Room",
+    78.59,
+    112.92,
+    176.13,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    777.25,
+    22.39,
+    998.41,
+    88.72
+   ],
+   [
+    "page sheet sheet",
+    21.09,
+    165.2,
+    547.52,
+    571.58
+   ],
+   [
+    "slip #founding",
+    631,
+    95.72,
+    1001,
+    646.52
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "today-640-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 14,
+    "s": "press learn this room / page sheet sheet"
+   },
+   {
+    "d": 39.28,
+    "s": "trail Vellum / page sheet sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 729.31,
+  "clear": 402.48,
+  "namesClear": 402.48,
+  "lines": 1,
+  "over": 384,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail The Seed of the Day",
+    78.59,
+    112.92,
+    183.45,
+    125.92
+   ],
+   [
+    "press learn this room",
+    38.28,
+    138.2,
+    126.44,
+    151.2
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    729.31,
+    22.39,
+    998.41,
+    94.13
+   ],
+   [
+    "page sheet sheet",
+    61.19,
+    165.2,
+    507.42,
+    509.69
+   ],
+   [
+    "slip #hunt",
+    631,
+    101.13,
+    1001,
+    697.02
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "home-640-ruled": {
+  "hits": [
+   "name Today over page sheet lf-sheet 37.63x14",
+   "name Explorer over page sheet lf-sheet 67.19x14",
+   "name Rooms over page sheet lf-sheet 49.41x14",
+   "name Atelier over page sheet lf-sheet 57.91x14",
+   "name Help over page sheet lf-sheet 39.92x14",
+   "mast Vellum over page sheet lf-sheet 130.83x42",
+   "mast an atelier of imaginary cartog over page sheet lf-sheet 184.59x18"
+  ],
+  "near": [
+   {
+    "d": 0,
+    "s": "name Today / page sheet lf-sheet"
+   },
+   {
+    "d": 0,
+    "s": "name Explorer / page sheet lf-sheet"
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": null,
+  "clear": null,
+  "namesClear": null,
+  "lines": 1,
+  "over": 384,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ]
+  ],
+  "furn": [
+   [
+    "page sheet lf-sheet",
+    -290.89,
+    -205.41,
+    1283.4,
+    1009.86
+   ],
+   [
+    "notice ",
+    21.78,
+    338.08,
+    233.74,
+    450.8
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ },
+ "faq-640-ruled": {
+  "hits": [],
+  "near": [
+   {
+    "d": 37.89,
+    "s": "trail Vellum / page sheet "
+   },
+   {
+    "d": 37.89,
+    "s": "trail Questions & Answers / page sheet "
+   }
+  ],
+  "navRight": 326.83,
+  "headRight": 326.83,
+  "cornerLeft": 749.64,
+  "clear": 422.81,
+  "namesClear": 422.81,
+  "lines": 1,
+  "over": 384,
+  "pieces": [
+   [
+    "name Today",
+    25.59,
+    87.81,
+    63.22,
+    101.81
+   ],
+   [
+    "name Explorer",
+    75.52,
+    87.81,
+    142.7,
+    101.81
+   ],
+   [
+    "name Rooms",
+    155,
+    87.81,
+    204.41,
+    101.81
+   ],
+   [
+    "name Atelier",
+    216.7,
+    87.81,
+    274.61,
+    101.81
+   ],
+   [
+    "name Help",
+    286.91,
+    87.81,
+    326.83,
+    101.81
+   ],
+   [
+    "mast Vellum",
+    25.59,
+    20.39,
+    156.42,
+    62.39
+   ],
+   [
+    "mast an atelier of imaginary cartog",
+    25.59,
+    61.02,
+    210.19,
+    79.02
+   ],
+   [
+    "trail Vellum",
+    25.59,
+    112.92,
+    63.05,
+    125.92
+   ],
+   [
+    "trail Questions & Answers",
+    78.59,
+    112.92,
+    187.91,
+    125.92
+   ]
+  ],
+  "furn": [
+   [
+    "corner box",
+    749.64,
+    22.39,
+    998.41,
+    94.13
+   ],
+   [
+    "slip #index",
+    727,
+    101.13,
+    1001,
+    755
+   ],
+   [
+    "page sheet ",
+    26.19,
+    163.81,
+    703.42,
+    5125.33
+   ]
+  ],
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ]
+ }
+}

@@ -1,0 +1,1179 @@
+[
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/scripts-off/explorer-1024-ruled-explorer.png",
+  "url": "http://127.0.0.1:61602/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 408.97,
+  "namesGap": 408.97,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 135,
+   "r": 969.61,
+   "b": 637.25,
+   "w": 434,
+   "h": 502.25
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": {
+   "name": "ExplorerThe Explorer",
+   "box": {
+    "l": 60.33,
+    "t": 109.81,
+    "r": 271.52,
+    "b": 251,
+    "w": 211.19,
+    "h": 141.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 211.19,
+     "y": 16,
+     "share": 70.11
+    },
+    "primerPress": {
+     "x": 211.19,
+     "y": 15,
+     "share": 70.11
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "learn this room"
+   ]
+  },
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/scripts-off/explorer-1024-ruled-rooms.png",
+  "url": "http://127.0.0.1:61602/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 408.97,
+  "namesGap": 408.97,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 135,
+   "r": 969.61,
+   "b": 637.25,
+   "w": 434,
+   "h": 502.25
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": {
+   "name": "Rooms",
+   "box": {
+    "l": 139.81,
+    "t": 109.81,
+    "r": 351,
+    "b": 251,
+    "w": 211.19,
+    "h": 141.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 4,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 187.02,
+     "y": 16,
+     "share": 62.08
+    },
+    "primerPress": {
+     "x": 187.02,
+     "y": 15,
+     "share": 62.08
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/scripts-off/explorer-1024-ruled-atelier.png",
+  "url": "http://127.0.0.1:61602/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 408.97,
+  "namesGap": 408.97,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 135,
+   "r": 969.61,
+   "b": 637.25,
+   "w": 434,
+   "h": 502.25
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": {
+   "name": "Atelier",
+   "box": {
+    "l": 25.59,
+    "t": 109.75,
+    "r": 569.59,
+    "b": 509.27,
+    "w": 544,
+    "h": 399.52
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 13,
+   "rowHeight": null,
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 301.23,
+     "y": 16,
+     "share": 100
+    },
+    "primerPress": {
+     "x": 301.23,
+     "y": 15,
+     "share": 100
+    },
+    "slip": {
+     "x": 33.98,
+     "y": 374.27,
+     "share": 6.31
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "Vellum",
+    "learn this room",
+    "gallery"
+   ]
+  },
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/scripts-off/explorer-1024-ruled-help.png",
+  "url": "http://127.0.0.1:61602/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 408.97,
+  "namesGap": 408.97,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 135,
+   "r": 969.61,
+   "b": 637.25,
+   "w": 434,
+   "h": 502.25
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": {
+   "name": "Help",
+   "box": {
+    "l": 271.72,
+    "t": 109.81,
+    "r": 482.91,
+    "b": 219,
+    "w": 211.19,
+    "h": 109.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 55.11,
+     "y": 16,
+     "share": 18.29
+    },
+    "primerPress": {
+     "x": 55.11,
+     "y": 15,
+     "share": 18.29
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/scripts-off/print-1024-ruled-explorer.png",
+  "url": "http://127.0.0.1:61602/print-room/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 598.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 400,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 271.58,
+  "namesGap": 271.58,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 135,
+   "r": 1001,
+   "b": 745,
+   "w": 370,
+   "h": 610
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": {
+   "name": "Explorer",
+   "box": {
+    "l": 60.33,
+    "t": 109.81,
+    "r": 271.52,
+    "b": 251,
+    "w": 211.19,
+    "h": 141.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 4,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 211.19,
+     "y": 16,
+     "share": 70.11
+    },
+    "primerPress": {
+     "x": 211.19,
+     "y": 15,
+     "share": 70.11
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "learn this room"
+   ]
+  },
+  "marks": [
+   "trail: The Print Room"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/scripts-off/print-1024-ruled-rooms.png",
+  "url": "http://127.0.0.1:61602/print-room/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 598.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 400,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 271.58,
+  "namesGap": 271.58,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 135,
+   "r": 1001,
+   "b": 745,
+   "w": 370,
+   "h": 610
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": {
+   "name": "RoomsThe Print Room",
+   "box": {
+    "l": 139.81,
+    "t": 109.81,
+    "r": 351,
+    "b": 251,
+    "w": 211.19,
+    "h": 141.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 187.02,
+     "y": 16,
+     "share": 62.08
+    },
+    "primerPress": {
+     "x": 187.02,
+     "y": 15,
+     "share": 62.08
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Print Room"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/scripts-off/print-1024-ruled-atelier.png",
+  "url": "http://127.0.0.1:61602/print-room/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 598.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 131.73,
+   "w": 400,
+   "h": 109.34
+  },
+  "cornerRows": 1,
+  "gap": 271.58,
+  "namesGap": 271.58,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 135,
+   "r": 1001,
+   "b": 745,
+   "w": 370,
+   "h": 610
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": {
+   "name": "Atelier",
+   "box": {
+    "l": 25.59,
+    "t": 109.75,
+    "r": 569.59,
+    "b": 509.27,
+    "w": 544,
+    "h": 399.52
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 13,
+   "rowHeight": null,
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 301.23,
+     "y": 16,
+     "share": 100
+    },
+    "primerPress": {
+     "x": 301.23,
+     "y": 15,
+     "share": 100
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "Vellum",
+    "learn this room",
+    "gallery"
+   ]
+  },
+  "marks": [
+   "trail: The Print Room"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/scripts-off/print-1024-ruled-help.png",
+  "url": "http://127.0.0.1:61602/print-room/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 598.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 131.73,
+   "w": 400,
+   "h": 109.34
+  },
+  "cornerRows": 1,
+  "gap": 271.58,
+  "namesGap": 271.58,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 135,
+   "r": 1001,
+   "b": 745,
+   "w": 370,
+   "h": 610
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": {
+   "name": "Help",
+   "box": {
+    "l": 271.72,
+    "t": 109.81,
+    "r": 482.91,
+    "b": 219,
+    "w": 211.19,
+    "h": 109.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 55.11,
+     "y": 16,
+     "share": 18.29
+    },
+    "primerPress": {
+     "x": 55.11,
+     "y": 15,
+     "share": 18.29
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Print Room"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/scripts-off/ribbon-1024-ruled-explorer.png",
+  "url": "http://127.0.0.1:61602/ribbon/#seed=42&a=0",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 282.08,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 518.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 168.95,
+   "w": 480,
+   "h": 146.56
+  },
+  "cornerRows": 1,
+  "gap": 191.58,
+  "namesGap": 191.58,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 135,
+   "r": 1001,
+   "b": 448.69,
+   "w": 370,
+   "h": 313.69
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 0,
+   "r": 0,
+   "b": 0,
+   "w": 0,
+   "h": 0
+  },
+  "panel": {
+   "name": "ExplorerThe Wayfarer's Ribbon",
+   "box": {
+    "l": 60.33,
+    "t": 109.81,
+    "r": 312.73,
+    "b": 251,
+    "w": 252.41,
+    "h": 141.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 252.41,
+     "y": 16,
+     "share": 83.79
+    },
+    "primerPress": {
+     "x": 252.41,
+     "y": 15,
+     "share": 83.79
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "The Explorer",
+    "learn this room"
+   ]
+  },
+  "marks": [
+   "trail: The Wayfarer's Ribbon"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/scripts-off/ribbon-1024-ruled-rooms.png",
+  "url": "http://127.0.0.1:61602/ribbon/#seed=42&a=0",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 282.08,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 518.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 168.95,
+   "w": 480,
+   "h": 146.56
+  },
+  "cornerRows": 1,
+  "gap": 191.58,
+  "namesGap": 191.58,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 135,
+   "r": 1001,
+   "b": 448.69,
+   "w": 370,
+   "h": 313.69
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 0,
+   "r": 0,
+   "b": 0,
+   "w": 0,
+   "h": 0
+  },
+  "panel": {
+   "name": "Rooms",
+   "box": {
+    "l": 139.81,
+    "t": 109.81,
+    "r": 351,
+    "b": 251,
+    "w": 211.19,
+    "h": 141.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 4,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 187.02,
+     "y": 16,
+     "share": 62.08
+    },
+    "primerPress": {
+     "x": 187.02,
+     "y": 15,
+     "share": 62.08
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Wayfarer's Ribbon"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/scripts-off/ribbon-1024-ruled-atelier.png",
+  "url": "http://127.0.0.1:61602/ribbon/#seed=42&a=0",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 282.08,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 518.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 168.95,
+   "w": 480,
+   "h": 146.56
+  },
+  "cornerRows": 1,
+  "gap": 191.58,
+  "namesGap": 191.58,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 135,
+   "r": 1001,
+   "b": 448.69,
+   "w": 370,
+   "h": 313.69
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 0,
+   "r": 0,
+   "b": 0,
+   "w": 0,
+   "h": 0
+  },
+  "panel": {
+   "name": "Atelier",
+   "box": {
+    "l": 25.59,
+    "t": 109.75,
+    "r": 569.59,
+    "b": 509.27,
+    "w": 544,
+    "h": 399.52
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 13,
+   "rowHeight": null,
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 301.23,
+     "y": 16,
+     "share": 100
+    },
+    "primerPress": {
+     "x": 301.23,
+     "y": 15,
+     "share": 100
+    },
+    "corner": {
+     "x": 51.19,
+     "y": 59.2,
+     "share": 4.31
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "Vellum",
+    "The Explorer",
+    "learn this room",
+    "gallery"
+   ]
+  },
+  "marks": [
+   "trail: The Wayfarer's Ribbon"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/scripts-off/ribbon-1024-ruled-help.png",
+  "url": "http://127.0.0.1:61602/ribbon/#seed=42&a=0",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 326.83,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 282.08,
+   "primerPress": 126.44,
+   "names": 326.83
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 326.83,
+   "b": 151.2,
+   "w": 301.23,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 518.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 168.95,
+   "w": 480,
+   "h": 146.56
+  },
+  "cornerRows": 1,
+  "gap": 191.58,
+  "namesGap": 191.58,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 135,
+   "r": 1001,
+   "b": 448.69,
+   "w": 370,
+   "h": 313.69
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 0,
+   "r": 0,
+   "b": 0,
+   "w": 0,
+   "h": 0
+  },
+  "panel": {
+   "name": "Help",
+   "box": {
+    "l": 271.72,
+    "t": 109.81,
+    "r": 482.91,
+    "b": 219,
+    "w": 211.19,
+    "h": 109.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 55.11,
+     "y": 16,
+     "share": 18.29
+    },
+    "primerPress": {
+     "x": 55.11,
+     "y": 15,
+     "share": 18.29
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Wayfarer's Ribbon"
+  ],
+  "focus": null
+ }
+]

@@ -1,0 +1,25 @@
+yes  a mouse resting on a name brightens it and opens nothing  [rgb(239, 230, 207) to rgb(255, 247, 228)]
+yes  the resting name does not rise
+yes  a press opens Rooms  [rgb(122, 107, 88)]
+yes  a mouse on a row lights the row
+yes  pressing Help shuts Rooms
+yes  pressing the chart's press leaves only the chart open  [Atelier]
+yes  a press elsewhere shuts it
+yes  a second press shuts it
+yes  Tab reaches Rooms, ringed  [Rooms (ringed)]
+yes  Enter opens it
+yes  Tab goes to the first row that is a link  [The Reading Room (ringed)]
+yes  Escape shuts it and gives the focus back to the name  [Rooms (ringed)]
+yes  the space bar opens it
+yes  tabbing past the last row shuts it and goes to the next name  [Atelier (ringed)]
+yes  a finger's tap opens Rooms
+yes  a tap 11px low still finds the name  [it shut]
+      (heard since the last line: EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled)
+yes  a tap on The Gallery goes there  [/gallery/]
+yes  the back press returns to a shut menu  [/explorer/]
+yes  on a zoomed chart the head stays while a menu is open  [slid away at -83, home at 22, now 22]
+NO   no console error and no missing file, scripts on  [EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled]
+yes  scripts off, /print-room/#seed=42: a press opens, the next press swaps, a press elsewhere leaves it  [Rooms, Help, Help]
+yes  scripts off, /ribbon/#seed=42&a=0: a press opens, the next press swaps, a press elsewhere leaves it  [Rooms, Help, Help]
+yes  scripts off, /explorer/#seed=42: a press opens, the next press swaps, a press elsewhere leaves it  [Rooms, Help, Help]
+yes  no new console error with scripts off

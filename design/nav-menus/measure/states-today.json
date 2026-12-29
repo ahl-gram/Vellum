@@ -1,0 +1,426 @@
+[
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/zoomed/explorer-1024-today.png",
+  "url": "http://127.0.0.1:61159/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ],
+  "navRight": 661.81,
+  "navFoot": -3.19,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "chartPress": 318.17,
+   "primerPress": 126.44,
+   "names": 661.81
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": -82.61,
+   "r": 661.81,
+   "b": 46.2,
+   "w": 636.22,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 73.98,
+  "namesGap": 73.98,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 663.59,
+   "w": 434,
+   "h": 525.86
+  },
+  "pastFrame": [
+   {
+    "name": "Primer",
+    "past": 8.09,
+    "onto": -140.92
+   },
+   {
+    "name": "Q & A",
+    "past": 58.09,
+    "onto": -140.92
+   },
+   {
+    "name": "Glossary",
+    "past": 126.2,
+    "onto": -140.92
+   }
+  ],
+  "chart": {
+   "l": -672.04,
+   "t": -323.89,
+   "r": 1145.76,
+   "b": 1079.38,
+   "w": 1817.8,
+   "h": 1403.26
+  },
+  "panel": null,
+  "marks": [
+   "names: Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/primer/primer-1024-today.png",
+  "url": "http://127.0.0.1:61159/primer/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ],
+  "navRight": 661.81,
+  "navFoot": -3.19,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 137.23,
+   "chartPress": 306.38,
+   "also": 164.55,
+   "names": 661.81
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": -82.61,
+   "r": 661.81,
+   "b": 44.2,
+   "w": 636.22,
+   "h": 126.81
+  },
+  "corner": {
+   "l": 813.52,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 94.13,
+   "w": 184.89,
+   "h": 71.73
+  },
+  "cornerRows": 0,
+  "gap": 151.7,
+  "namesGap": 151.7,
+  "underCorner": [],
+  "frame": {
+   "l": 727,
+   "t": 101.13,
+   "r": 1001,
+   "b": 755,
+   "w": 274,
+   "h": 653.88
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": null,
+  "marks": [
+   "names: Primer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/open/explorer-1024-today-chart.png",
+  "url": "http://127.0.0.1:61159/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ],
+  "navRight": 661.81,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "chartPress": 318.17,
+   "primerPress": 126.44,
+   "names": 661.81
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 661.81,
+   "b": 151.2,
+   "w": 636.22,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 73.98,
+  "namesGap": 73.98,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 754.73,
+   "w": 434,
+   "h": 617
+  },
+  "pastFrame": [
+   {
+    "name": "Primer",
+    "past": 8.09,
+    "onto": -35.92
+   },
+   {
+    "name": "Q & A",
+    "past": 58.09,
+    "onto": -35.92
+   },
+   {
+    "name": "Glossary",
+    "past": 126.2,
+    "onto": -35.92
+   }
+  ],
+  "chart": {
+   "l": 0,
+   "t": 194.7,
+   "r": 473.19,
+   "b": 559.98,
+   "w": 473.19,
+   "h": 365.28
+  },
+  "panel": {
+   "name": "the chart of the atelier",
+   "box": {
+    "l": 25.59,
+    "t": 185.58,
+    "r": 569.59,
+    "b": 585.09,
+    "w": 544,
+    "h": 399.52
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 13,
+   "rowHeight": null,
+   "deadRows": [],
+   "over": {
+    "slip": {
+     "x": 33.98,
+     "y": 399.52,
+     "share": 5.45
+    },
+    "glass": {
+     "x": 35.19,
+     "y": 40.98,
+     "share": 20.34
+    },
+    "chart": {
+     "x": 447.59,
+     "y": 365.28,
+     "share": 94.59
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "Laukuwelua, Capital",
+    "Paukilua, Town",
+    "Weki, Realm Seat",
+    "Naukoa, Town",
+    "Nailo, Town",
+    "Loatunui, Town",
+    "Lamahai, Town",
+    "Noloatatani, Town",
+    "Toatauhe, Realm Seat",
+    "Waun, Town",
+    "Lokai, Village",
+    "Rauhelunui, Village",
+    "Kai, Village",
+    "Pong, Village",
+    "Nanawotani, Village",
+    "Poalo, Village",
+    "Pelo, Village",
+    "Won, Village",
+    "Nurunui, Village",
+    "Laihoanui, Ruin",
+    "Kehenainui, Village",
+    "Pale, Village",
+    "Homaitani, Ruin",
+    "Wuwatau, Village",
+    "Tewetulua, Village",
+    "Haireno, Village",
+    "⚓︎"
+   ]
+  },
+  "marks": [
+   "names: Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/focus/print-1024-today-open-press.png",
+  "url": "http://127.0.0.1:61159/print-room/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ],
+  "navRight": 661.81,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "chartPress": 331.89,
+   "primerPress": 126.44,
+   "names": 661.81
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 661.81,
+   "b": 151.2,
+   "w": 636.22,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 687.42,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 168.95,
+   "w": 310.98,
+   "h": 146.56
+  },
+  "cornerRows": 2,
+  "gap": 25.61,
+  "namesGap": 25.61,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 175.95,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 579.05
+  },
+  "pastFrame": [
+   {
+    "name": "Glossary",
+    "past": 30.81,
+    "onto": -74.14
+   }
+  ],
+  "chart": {
+   "l": 59.03,
+   "t": 182.95,
+   "r": 509.56,
+   "b": 530.8,
+   "w": 450.53,
+   "h": 347.84
+  },
+  "panel": {
+   "name": "the chart of the atelier",
+   "box": {
+    "l": 25.59,
+    "t": 185.58,
+    "r": 569.59,
+    "b": 585.09,
+    "w": 544,
+    "h": 399.52
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 13,
+   "rowHeight": null,
+   "deadRows": [],
+   "over": {
+    "legend": {
+     "x": 541,
+     "y": 40.3,
+     "share": 26.36
+    },
+    "chart": {
+     "x": 450.53,
+     "y": 345.22,
+     "share": 99.25
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "A poster plate The road from the",
+    "The engraving itself (SVG) An im"
+   ]
+  },
+  "marks": [
+   "names: Print Room"
+  ],
+  "focus": {
+   "on": "the chart of the atelier",
+   "visible": true
+  }
+ }
+]

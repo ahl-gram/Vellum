@@ -1,0 +1,1412 @@
+[
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/extra/explorer-1024-five-mottoes.png",
+  "url": "http://127.0.0.1:61190/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 318.47,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 318.47
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 318.47,
+   "b": 151.2,
+   "w": 292.88,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 417.33,
+  "namesGap": 417.33,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 754.73,
+   "w": 434,
+   "h": 617
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 194.7,
+   "r": 473.19,
+   "b": 559.98,
+   "w": 473.19,
+   "h": 365.28
+  },
+  "panel": {
+   "name": "Rooms",
+   "box": {
+    "l": 131.45,
+    "t": 109.81,
+    "r": 496.72,
+    "b": 415.19,
+    "w": 365.27,
+    "h": 305.38
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 7,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 187.02,
+     "y": 16,
+     "share": 63.86
+    },
+    "primerPress": {
+     "x": 187.02,
+     "y": 15,
+     "share": 63.86
+    },
+    "chart": {
+     "x": 341.73,
+     "y": 220.48,
+     "share": 43.59
+    }
+   },
+   "onCornerInk": [],
+   "covers": [
+    "Laukuwelua, Capital",
+    "Weki, Realm Seat",
+    "Naukoa, Town",
+    "Nailo, Town",
+    "Loatunui, Town",
+    "Waun, Town",
+    "Lokai, Village",
+    "Kai, Village",
+    "Pong, Village",
+    "Nanawotani, Village",
+    "Pelo, Village",
+    "Nurunui, Village",
+    "Laihoanui, Ruin",
+    "Kehenainui, Village",
+    "Pale, Village",
+    "Homaitani, Ruin",
+    "Wuwatau, Village",
+    "Haireno, Village"
+   ]
+  },
+  "marks": [
+   "names: Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/extra/ribbon-1024-five-mottoes-rooms.png",
+  "url": "http://127.0.0.1:61190/ribbon/#seed=42&a=0",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "Laukuwelua to Homaitani · Chart № 42",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 318.47,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 282.08,
+   "primerPress": 126.44,
+   "names": 318.47
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 318.47,
+   "b": 151.2,
+   "w": 292.88,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 518.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 168.95,
+   "w": 480,
+   "h": 146.56
+  },
+  "cornerRows": 1,
+  "gap": 199.94,
+  "namesGap": 199.94,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 175.95,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 579.05
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 187.75,
+   "r": 568.59,
+   "b": 584.69,
+   "w": 568.59,
+   "h": 396.94
+  },
+  "panel": {
+   "name": "RoomsThe Wayfarer's Ribbon",
+   "box": {
+    "l": 131.45,
+    "t": 109.81,
+    "r": 496.72,
+    "b": 415.19,
+    "w": 365.27,
+    "h": 305.38
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 6,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 187.02,
+     "y": 16,
+     "share": 63.86
+    },
+    "primerPress": {
+     "x": 187.02,
+     "y": 15,
+     "share": 63.86
+    },
+    "chart": {
+     "x": 365.27,
+     "y": 227.44,
+     "share": 36.81
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Wayfarer's Ribbon"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/extra/ribbon-1024-five-mottoes-help.png",
+  "url": "http://127.0.0.1:61190/ribbon/#seed=42&a=0",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "Laukuwelua to Homaitani · Chart № 42",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 318.47,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 282.08,
+   "primerPress": 126.44,
+   "names": 318.47
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 318.47,
+   "b": 151.2,
+   "w": 292.88,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 518.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 168.95,
+   "w": 480,
+   "h": 146.56
+  },
+  "cornerRows": 1,
+  "gap": 199.94,
+  "namesGap": 199.94,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 175.95,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 579.05
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 187.75,
+   "r": 568.59,
+   "b": 584.69,
+   "w": 568.59,
+   "h": 396.94
+  },
+  "panel": {
+   "name": "Help",
+   "box": {
+    "l": 263.36,
+    "t": 109.81,
+    "r": 586.03,
+    "b": 219,
+    "w": 322.67,
+    "h": 109.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 55.11,
+     "y": 16,
+     "share": 18.82
+    },
+    "primerPress": {
+     "x": 55.11,
+     "y": 15,
+     "share": 18.82
+    },
+    "corner": {
+     "x": 67.63,
+     "y": 59.14,
+     "share": 5.69
+    },
+    "chart": {
+     "x": 305.23,
+     "y": 31.25,
+     "share": 4.23
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Wayfarer's Ribbon"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/extra/prospect-1024-five-mottoes-rooms.png",
+  "url": "http://127.0.0.1:61190/prospect/#seed=42&i=0",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Prospect of Laukuwelua · Chart № 42",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 318.47,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 233.48,
+   "also": 157.83,
+   "primerPress": 126.44,
+   "names": 318.47
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 318.47,
+   "b": 173,
+   "w": 292.88,
+   "h": 150.61
+  },
+  "corner": {
+   "l": 702.28,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 296.13,
+   "h": 108.34
+  },
+  "cornerRows": 3,
+  "gap": 383.81,
+  "namesGap": 383.81,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 137.73,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 617.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 11.8,
+   "t": 187,
+   "r": 556.81,
+   "b": 589.48,
+   "w": 545.02,
+   "h": 402.48
+  },
+  "panel": {
+   "name": "RoomsThe Prospect",
+   "box": {
+    "l": 131.45,
+    "t": 109.81,
+    "r": 496.72,
+    "b": 415.19,
+    "w": 365.27,
+    "h": 305.38
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 6,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 187.02,
+     "y": 37.8,
+     "share": 63.86
+    },
+    "primerPress": {
+     "x": 187.02,
+     "y": 15,
+     "share": 63.86
+    },
+    "chart": {
+     "x": 365.27,
+     "y": 228.19,
+     "share": 38
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Prospect"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/extra/prospect-1024-five-mottoes-help.png",
+  "url": "http://127.0.0.1:61190/prospect/#seed=42&i=0",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Prospect of Laukuwelua · Chart № 42",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 318.47,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 233.48,
+   "also": 157.83,
+   "primerPress": 126.44,
+   "names": 318.47
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 318.47,
+   "b": 173,
+   "w": 292.88,
+   "h": 150.61
+  },
+  "corner": {
+   "l": 702.28,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 296.13,
+   "h": 108.34
+  },
+  "cornerRows": 3,
+  "gap": 383.81,
+  "namesGap": 383.81,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 137.73,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 617.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 11.8,
+   "t": 187,
+   "r": 556.81,
+   "b": 589.48,
+   "w": 545.02,
+   "h": 402.48
+  },
+  "panel": {
+   "name": "Help",
+   "box": {
+    "l": 263.36,
+    "t": 109.81,
+    "r": 586.03,
+    "b": 219,
+    "w": 322.67,
+    "h": 109.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 55.11,
+     "y": 37.8,
+     "share": 18.82
+    },
+    "primerPress": {
+     "x": 55.11,
+     "y": 15,
+     "share": 18.82
+    },
+    "chart": {
+     "x": 293.45,
+     "y": 32,
+     "share": 4.28
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Prospect"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/extra/portfolio-1024-five-mottoes-rooms.png",
+  "url": "http://127.0.0.1:61190/explorer/portfolio/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "How a Portfolio is Gathered",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 318.47,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 239.14,
+   "primerPress": 126.44,
+   "names": 318.47
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 318.47,
+   "b": 151.2,
+   "w": 292.88,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 694.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 103.72,
+   "w": 304,
+   "h": 81.33
+  },
+  "cornerRows": 0,
+  "gap": 375.94,
+  "namesGap": 375.94,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 110.72,
+   "r": 1001,
+   "b": 406.22,
+   "w": 370,
+   "h": 295.5
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 173.38,
+   "r": 568.59,
+   "b": 647.2,
+   "w": 568.59,
+   "h": 473.83
+  },
+  "panel": {
+   "name": "RoomsThe Portfolio",
+   "box": {
+    "l": 131.45,
+    "t": 109.81,
+    "r": 490.38,
+    "b": 415.19,
+    "w": 358.92,
+    "h": 305.38
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 6,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 187.02,
+     "y": 16,
+     "share": 63.86
+    },
+    "primerPress": {
+     "x": 187.02,
+     "y": 15,
+     "share": 63.86
+    },
+    "chart": {
+     "x": 358.92,
+     "y": 241.81,
+     "share": 32.21
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Portfolio"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/extra/portfolio-1024-five-mottoes-help.png",
+  "url": "http://127.0.0.1:61190/explorer/portfolio/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "How a Portfolio is Gathered",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 318.47,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 239.14,
+   "primerPress": 126.44,
+   "names": 318.47
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 318.47,
+   "b": 151.2,
+   "w": 292.88,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 694.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 103.72,
+   "w": 304,
+   "h": 81.33
+  },
+  "cornerRows": 0,
+  "gap": 375.94,
+  "namesGap": 375.94,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 110.72,
+   "r": 1001,
+   "b": 406.22,
+   "w": 370,
+   "h": 295.5
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 173.38,
+   "r": 568.59,
+   "b": 647.2,
+   "w": 568.59,
+   "h": 473.83
+  },
+  "panel": {
+   "name": "Help",
+   "box": {
+    "l": 263.36,
+    "t": 109.81,
+    "r": 586.03,
+    "b": 219,
+    "w": 322.67,
+    "h": 109.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 55.11,
+     "y": 16,
+     "share": 18.82
+    },
+    "primerPress": {
+     "x": 55.11,
+     "y": 15,
+     "share": 18.82
+    },
+    "chart": {
+     "x": 305.23,
+     "y": 45.63,
+     "share": 5.17
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Portfolio"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/extra/print-1024-five-mottoes.png",
+  "url": "http://127.0.0.1:61190/print-room/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 318.47,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "primerPress": 126.44,
+   "names": 318.47
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 318.47,
+   "b": 151.2,
+   "w": 292.88,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 598.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 131.73,
+   "w": 400,
+   "h": 109.34
+  },
+  "cornerRows": 1,
+  "gap": 279.94,
+  "namesGap": 279.94,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 138.73,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 616.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 47.55,
+   "t": 165.2,
+   "r": 521.06,
+   "b": 530.8,
+   "w": 473.52,
+   "h": 365.59
+  },
+  "panel": {
+   "name": "RoomsThe Print Room",
+   "box": {
+    "l": 131.45,
+    "t": 109.81,
+    "r": 496.72,
+    "b": 415.19,
+    "w": 365.27,
+    "h": 305.38
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 6,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 187.02,
+     "y": 16,
+     "share": 63.86
+    },
+    "primerPress": {
+     "x": 187.02,
+     "y": 15,
+     "share": 63.86
+    },
+    "chart": {
+     "x": 365.27,
+     "y": 249.98,
+     "share": 52.75
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Print Room"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/extra/explorer-1024-five-mottoes-help.png",
+  "url": "http://127.0.0.1:61190/explorer/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 318.47,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "primerPress": 126.44,
+   "names": 318.47
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 318.47,
+   "b": 151.2,
+   "w": 292.88,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 417.33,
+  "namesGap": 417.33,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 754.73,
+   "w": 434,
+   "h": 617
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 194.7,
+   "r": 473.19,
+   "b": 559.98,
+   "w": 473.19,
+   "h": 365.28
+  },
+  "panel": {
+   "name": "Help",
+   "box": {
+    "l": 263.36,
+    "t": 109.81,
+    "r": 586.03,
+    "b": 219,
+    "w": 322.67,
+    "h": 109.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 3,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 55.11,
+     "y": 16,
+     "share": 18.82
+    },
+    "primerPress": {
+     "x": 55.11,
+     "y": 15,
+     "share": 18.82
+    },
+    "slip": {
+     "x": 50.42,
+     "y": 81.27,
+     "share": 1.64
+    },
+    "chart": {
+     "x": 209.83,
+     "y": 24.3,
+     "share": 2.95
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "names: Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/mark/print-1024-five-name.png",
+  "url": "http://127.0.0.1:61190/print-room/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 318.47,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "primerPress": 126.44,
+   "names": 318.47
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 318.47,
+   "b": 151.2,
+   "w": 292.88,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 598.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 131.73,
+   "w": 400,
+   "h": 109.34
+  },
+  "cornerRows": 1,
+  "gap": 279.94,
+  "namesGap": 279.94,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 138.73,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 616.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 47.55,
+   "t": 165.2,
+   "r": 521.06,
+   "b": 530.8,
+   "w": 473.52,
+   "h": 365.59
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Print Room"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/mark/ribbon-1024-five-name.png",
+  "url": "http://127.0.0.1:61190/ribbon/#seed=42&a=0",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "Laukuwelua to Homaitani · Chart № 42",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 318.47,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 282.08,
+   "primerPress": 126.44,
+   "names": 318.47
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 318.47,
+   "b": 151.2,
+   "w": 292.88,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 518.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 168.95,
+   "w": 480,
+   "h": 146.56
+  },
+  "cornerRows": 1,
+  "gap": 199.94,
+  "namesGap": 199.94,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 175.95,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 579.05
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 187.75,
+   "r": 568.59,
+   "b": 584.69,
+   "w": 568.59,
+   "h": 396.94
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Wayfarer's Ribbon"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/mark/print-1024-five-room.png",
+  "url": "http://127.0.0.1:61190/print-room/#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "The Print Room",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 381.61,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "primerPress": 126.44,
+   "names": 381.61
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 381.61,
+   "b": 151.2,
+   "w": 356.02,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 598.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 131.73,
+   "w": 400,
+   "h": 109.34
+  },
+  "cornerRows": 1,
+  "gap": 216.8,
+  "namesGap": 216.8,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 138.73,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 616.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 47.55,
+   "t": 165.2,
+   "r": 521.06,
+   "b": 530.8,
+   "w": 473.52,
+   "h": 365.59
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Print Room"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/mark/ribbon-1024-five-room.png",
+  "url": "http://127.0.0.1:61190/ribbon/#seed=42&a=0",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "Laukuwelua to Homaitani · Chart № 42",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "The Wayfarer's Ribbon",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 423.55,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 282.08,
+   "primerPress": 126.44,
+   "names": 423.55
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 423.55,
+   "b": 151.2,
+   "w": 397.95,
+   "h": 128.81
+  },
+  "corner": {
+   "l": 518.41,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 168.95,
+   "w": 480,
+   "h": 146.56
+  },
+  "cornerRows": 1,
+  "gap": 94.86,
+  "namesGap": 94.86,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 175.95,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 579.05
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 0,
+   "t": 187.75,
+   "r": 568.59,
+   "b": 584.69,
+   "w": 568.59,
+   "h": 396.94
+  },
+  "panel": null,
+  "marks": [
+   "trail: The Wayfarer's Ribbon"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/primer/primer-1024-five-help-no-alias.png",
+  "url": "http://127.0.0.1:61190/primer/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 318.47,
+  "navFoot": 131,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 137.23,
+   "names": 318.47
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 51.58,
+   "r": 318.47,
+   "b": 156.59,
+   "w": 292.88,
+   "h": 105.02
+  },
+  "corner": {
+   "l": 813.52,
+   "t": 51.58,
+   "r": 998.41,
+   "b": 123.31,
+   "w": 184.89,
+   "h": 71.73
+  },
+  "cornerRows": 0,
+  "gap": 495.05,
+  "namesGap": 495.05,
+  "underCorner": [],
+  "frame": {
+   "l": 727,
+   "t": 130.31,
+   "r": 1001,
+   "b": 784.19,
+   "w": 274,
+   "h": 653.88
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": {
+   "name": "HelpThe Primer",
+   "box": {
+    "l": 263.36,
+    "t": 139,
+    "r": 474.55,
+    "b": 248.19,
+    "w": 211.19,
+    "h": 109.19
+   },
+   "cutRight": 0,
+   "cutFoot": 0,
+   "rows": 2,
+   "rowHeight": [
+    32,
+    32
+   ],
+   "deadRows": [],
+   "over": {
+    "trail": {
+     "x": 55.11,
+     "y": 16,
+     "share": 18.82
+    }
+   },
+   "onCornerInk": [],
+   "covers": []
+  },
+  "marks": [
+   "trail: The Primer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/primer/primer-1024-five-no-alias.png",
+  "url": "http://127.0.0.1:61190/primer/",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "",
+  "chartNo": "",
+  "names": [
+   "Today",
+   "Explorer",
+   "Rooms",
+   "Atelier",
+   "Help"
+  ],
+  "navRight": 318.47,
+  "navFoot": -3.19,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 137.23,
+   "names": 318.47
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": -82.61,
+   "r": 318.47,
+   "b": 22.41,
+   "w": 292.88,
+   "h": 105.02
+  },
+  "corner": {
+   "l": 813.52,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 94.13,
+   "w": 184.89,
+   "h": 71.73
+  },
+  "cornerRows": 0,
+  "gap": 495.05,
+  "namesGap": 495.05,
+  "underCorner": [],
+  "frame": {
+   "l": 727,
+   "t": 101.13,
+   "r": 1001,
+   "b": 755,
+   "w": 274,
+   "h": 653.88
+  },
+  "pastFrame": [],
+  "chart": null,
+  "panel": null,
+  "marks": [
+   "trail: The Primer"
+  ],
+  "focus": null
+ }
+]

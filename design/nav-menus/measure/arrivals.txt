@@ -1,0 +1,14 @@
+
+today: 81 arrivals, 81 with a note
+  the note over a word or a control of the corner: none
+  the least room beside the note, to a word or control level with it: 77px in /ribbon/, to "choose where you set out"
+  the note over the panel: none
+  the hand over a word or a control of the corner: explorer-dice (seed 33.6x33.2); explorer-draw (random 30x33.2); ribbon-turn-about (rb-to 33.6x33.2); reading-room-read ( 33.6x33.2); print-room-style (pr-random 30x33.2)
+
+ruled: 81 arrivals, 81 with a note
+  the note over a word or a control of the corner: none
+  the least room beside the note, to a word or control level with it: 3.5px in /ribbon/, to "choose where you set out"
+  the note over the panel: none
+  the hand over a word or a control of the corner: explorer-dice (seed 33.6x33.2); explorer-draw (random 30x33.2); ribbon-bound-for (rb-from 33.6x33.2); reading-room-read ( 33.6x33.2); print-room-pull (pr-style 33.6x33.2); print-room-style (pr-random 30x33.2)
+
+what the ring meets differs in: ribbon-bound-for (today setting out from, rb-from, bound for, rb-to, rb-swap; ruled bound for, rb-to)

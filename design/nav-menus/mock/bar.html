@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1024">
+<title>Issue #1351: the working page</title>
+<link rel="stylesheet" href="/_round/fonts.css">
+<style>
+html,body{margin:0;height:100%;background:#efe6cf;color:#2b2118;font-family:"EB Garamond",Georgia,serif}
+body{display:flex;flex-direction:column}
+form{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;padding:6px 12px 7px;border-bottom:3px double #6b5a40;font-size:15px}
+fieldset{border:0;margin:0;padding:0;display:flex;align-items:center;gap:3px}
+legend{float:left;font-weight:600;margin-right:5px;padding:0}
+label{display:inline-flex;align-items:center;min-height:28px}
+input{position:absolute;opacity:0}
+label span{padding:3px 8px;border:1px solid #6b5a40;border-radius:4px;cursor:pointer}
+input:checked+span{background:#2b2118;color:#fff7e4}
+input:focus-visible+span{outline:2px solid #2b2118;outline-offset:2px}
+fieldset[disabled]{opacity:.45}
+iframe{flex:1;border:0;width:100%}
+em{font-size:14px}
+</style>
+</head>
+<body>
+<form>
+  <fieldset><legend>Show</legend><label><input type="radio" name="now" value="new" checked><span>the new line</span></label><label><input type="radio" name="now" value="today"><span>today's nine</span></label></fieldset>
+  <fieldset id="q1"><legend>1. Atelier</legend><label><input type="radio" name="chart" value="A" checked><span>A on the line</span></label><label><input type="radio" name="chart" value="B"><span>B stays below</span></label></fieldset>
+  <fieldset id="q2"><legend>2. Prospect, Ribbon, Portfolio</legend><label><input type="radio" name="three" value="A" checked><span>A in Rooms</span></label><label><input type="radio" name="three" value="B"><span>B under the Explorer</span></label><label><input type="radio" name="three" value="C"><span>C off the line</span></label></fieldset>
+  <fieldset id="q3"><legend>3. Opens by</legend><label><input type="radio" name="open" value="press" checked><span>A a press</span></label><label><input type="radio" name="open" value="rest"><span>B a resting mouse</span></label></fieldset>
+  <fieldset id="q4"><legend>Extra</legend><label><input type="checkbox" name="rows" value="mottoes"><span>each room's own line</span></label></fieldset>
+</form>
+<iframe id="site" title="The site, wearing the answers above" src="about:blank"></iframe>
+<script>
+const PAIR = { AA: "five", AB: "fiveopens", AC: "fiveoff", BA: "four", BB: "opens", BC: "fouroff" };
+const form = document.querySelector("form");
+const site = document.getElementById("site");
+const WHOLE = { five: ["A", "A"], four: ["B", "A"], opens: ["B", "B"] };
+const asked = new URLSearchParams(location.search);
+const whole = WHOLE[asked.get("d")];
+if (whole) [form.chart.value, form.three.value] = whole;
+if (asked.get("d") === "today") form.now.value = "today";
+if (asked.get("open") === "rest") form.open.value = "rest";
+function wear(path) {
+  const today = form.now.value === "today";
+  for (const id of ["q1", "q2", "q3", "q4"]) document.getElementById(id).disabled = today;
+  document.cookie = "r1351=" + (today ? "today" : PAIR[form.chart.value + form.three.value]) + ";path=/;samesite=lax";
+  localStorage.setItem("r1351-open", form.open.value);
+  localStorage.setItem("r1351-rows", form.rows.checked ? "mottoes" : "plain");
+  if (path) site.src = path;
+  else site.contentWindow.location.reload();
+}
+form.addEventListener("change", () => wear());
+wear(asked.get("at") || "/explorer/#seed=42");
+</script>
+</body>
+</html>

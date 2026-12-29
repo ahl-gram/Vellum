@@ -1,0 +1,10 @@
+spacing-ruled: 4 shots
+spacing-today: 4 shots
+today  print   least room left 0.6 (Today 37.6x14 to Vellum); 0.6 (Vellum 37.5x13 to Today); 4.8 (learn this room 100.8x15 to Vellum)
+today  ribbon  least room left 0.6 (Today 37.6x14 to Vellum); 0.6 (Vellum 37.5x13 to Today); 2.6 (Explorer 58.8x14 to The Explorer)
+today  home    least room left 0.9 (Explorer 58.8x14 to the chart of the atelier); 0.9 (the chart of the atelier 150x13 to Explorer); 6.2 (Today 37.6x14 to the chart of the atelier)
+today  faq     least room left 0.6 (Today 37.6x14 to Vellum); 0.6 (Vellum 37.5x13 to Today); 3 (Reading Room 91.4x14 to the chart of the atelier)
+ruled  print   least room left 0.6 (Today 37.6x14 to Vellum); 0.6 (Vellum 37.5x13 to Today); 4.8 (learn this room 100.8x15 to Vellum)
+ruled  ribbon  least room left 0.6 (Today 37.6x14 to Vellum); 0.6 (Vellum 37.5x13 to Today); 1.1 (Explorer 67.2x14 to The Explorer)
+ruled  home    least room left 19.1 (Today 37.6x14 to Explorer); 19.1 (Explorer 67.2x14 to Today); 20.3 (Atelier 57.9x14 to Help)
+ruled  faq     least room left 0.6 (Today 37.6x14 to Vellum); 0.6 (Vellum 37.5x13 to Today); 19.1 (Explorer 67.2x14 to Today)

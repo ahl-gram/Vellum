@@ -1,0 +1,246 @@
+[
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/arrival/print-1024-today.png",
+  "url": "http://127.0.0.1:62091/print-room/?step=print-room-pull",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Druthzyak Archipelago · Chart № 20261005",
+  "chartNo": "CHART № 20261005",
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ],
+  "navRight": 661.81,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "chartPress": 331.89,
+   "primerPress": 126.44,
+   "names": 661.81
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 661.81,
+   "b": 213.64,
+   "w": 636.22,
+   "h": 191.25
+  },
+  "corner": {
+   "l": 687.42,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 167.95,
+   "w": 310.98,
+   "h": 145.56
+  },
+  "cornerRows": 2,
+  "gap": 25.61,
+  "namesGap": 25.61,
+  "underCorner": [],
+  "frame": {
+   "l": 631,
+   "t": 174.95,
+   "r": 1001,
+   "b": 755,
+   "w": 370,
+   "h": 580.05
+  },
+  "pastFrame": [
+   {
+    "name": "Glossary",
+    "past": 30.81,
+    "onto": -73.14
+   }
+  ],
+  "chart": {
+   "l": 98.98,
+   "t": 227.64,
+   "r": 469.61,
+   "b": 513.8,
+   "w": 370.63,
+   "h": 286.16
+  },
+  "panel": null,
+  "marks": [
+   "names: Print Room"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/arrival/explorer-1024-today.png",
+  "url": "http://127.0.0.1:62091/explorer/?step=explorer-view-prospect#seed=42",
+  "w": 1024,
+  "h": 768,
+  "scrollW": 1024,
+  "status": "",
+  "title": "The Isle of Rahai · Chart № 42",
+  "chartNo": "CHART № 42",
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ],
+  "navRight": 661.81,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 149.03,
+   "chartPress": 318.17,
+   "primerPress": 126.44,
+   "names": 661.81
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 661.81,
+   "b": 233.45,
+   "w": 636.22,
+   "h": 211.06
+  },
+  "corner": {
+   "l": 735.8,
+   "t": 22.39,
+   "r": 998.41,
+   "b": 130.73,
+   "w": 262.61,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 73.98,
+  "namesGap": 73.98,
+  "underCorner": [],
+  "frame": {
+   "l": 535.61,
+   "t": 137.73,
+   "r": 969.61,
+   "b": 754.73,
+   "w": 434,
+   "h": 617
+  },
+  "pastFrame": [
+   {
+    "name": "Primer",
+    "past": 8.09,
+    "onto": -35.92
+   },
+   {
+    "name": "Q & A",
+    "past": 58.09,
+    "onto": -35.92
+   },
+   {
+    "name": "Glossary",
+    "past": 126.2,
+    "onto": -35.92
+   }
+  ],
+  "chart": {
+   "l": 15.06,
+   "t": 247.45,
+   "r": 458.13,
+   "b": 589.48,
+   "w": 443.06,
+   "h": 342.03
+  },
+  "panel": null,
+  "marks": [
+   "names: Explorer"
+  ],
+  "focus": null
+ },
+ {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1351/stills/arrival/print-1280-today.png",
+  "url": "http://127.0.0.1:62091/print-room/?step=print-room-pull",
+  "w": 1280,
+  "h": 800,
+  "scrollW": 1280,
+  "status": "",
+  "title": "The Druthzyak Archipelago · Chart № 20261005",
+  "chartNo": "CHART № 20261005",
+  "names": [
+   "Today",
+   "Explorer",
+   "Writing Room",
+   "Reading Room",
+   "Print Room",
+   "Gallery",
+   "Primer",
+   "Q & A",
+   "Glossary"
+  ],
+  "navRight": 661.81,
+  "navFoot": 101.81,
+  "navLines": 1,
+  "right": {
+   "wordmark": 156.42,
+   "motto": 210.19,
+   "trail": 162.75,
+   "chartPress": 331.89,
+   "primerPress": 126.44,
+   "names": 661.81
+  },
+  "headBox": {
+   "l": 25.59,
+   "t": 22.39,
+   "r": 661.81,
+   "b": 213.64,
+   "w": 636.22,
+   "h": 191.25
+  },
+  "corner": {
+   "l": 854.41,
+   "t": 22.39,
+   "r": 1254.41,
+   "b": 130.73,
+   "w": 400,
+   "h": 108.34
+  },
+  "cornerRows": 1,
+  "gap": 192.59,
+  "namesGap": 192.59,
+  "underCorner": [],
+  "frame": {
+   "l": 887,
+   "t": 137.73,
+   "r": 1257,
+   "b": 787,
+   "w": 370,
+   "h": 649.27
+  },
+  "pastFrame": [],
+  "chart": {
+   "l": 203.48,
+   "t": 227.64,
+   "r": 621.11,
+   "b": 550.08,
+   "w": 417.63,
+   "h": 322.44
+  },
+  "panel": null,
+  "marks": [
+   "names: Print Room"
+  ],
+  "focus": null
+ }
+]

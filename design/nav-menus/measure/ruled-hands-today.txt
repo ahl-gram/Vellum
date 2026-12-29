@@ -1,0 +1,35 @@
+## the chart of the atelier opened over the Explorer's own chart, chart 42
+yes  a press opens the chart of the atelier
+yes  the chart's own keys do not reach it while the name has the focus  [home then home]
+yes  a wheel turned over the open menu does not zoom the chart under it  [home]
+yes  a press elsewhere shuts it
+yes  with a place card open, pressing the chart of the atelier opens it  [card "PaukiluaTownFounded in t" before, gone after]
+      then Escape leaves the menu shut and the card shut
+## the chart of the atelier opened over the zoomed chart
+yes  the drag starts on the chart itself
+      a mouse dragging the chart moves it (moved) and leaves nothing open
+      a finger dragging the chart moves it (moved) and leaves the chart of the atelier open
+      two fingers parting zoom it (zoomed) and leave the chart of the atelier open, the head at 22
+## Where the rooms land when pressed over chart 42, by a tap
+      from the Explorer, the small map then The Prospect: /prospect/  folio: The Prospect of Drodgate · Chart № 20261005  sheet: none  notes of a stopped transition: 1
+      from the Explorer, the small map then The Ribbon: /ribbon/#a=0&b=3  folio: Drodgate to Drergkeep · Chart № 20261005  sheet: none  notes of a stopped transition: 1
+      from the Explorer, the small map then The Portfolio: /explorer/portfolio/  folio: How a Portfolio is Gathered  sheet: none  notes of a stopped transition: 1
+      from the Explorer, the small map then The Print Room: /print-room/#seed=20261005&style=antique&legend=1&arms=0&beasts=0  folio: The Druthzyak Archipelago · Chart № 20261005  sheet: CHART № 20261005  notes of a stopped transition: 1
+      from the Explorer, the small map then The Reading Room: /reading-room/#seed=20261005&style=antique&legend=1&arms=0&beasts=0&year=574  folio: The Druthzyak Archipelago · Chart № 20261005  sheet: CHART № 20261005  notes of a stopped transition: 1
+      from the Prospect, the small map then The Explorer: /explorer/#seed=20261005&style=antique&legend=1&arms=0&beasts=0  folio: The Druthzyak Archipelago · Chart № 20261005  sheet: CHART № 20261005  notes of a stopped transition: 1
+      from the Ribbon, the small map then The Explorer: /explorer/#seed=20261005&style=antique&legend=1&arms=0&beasts=0  folio: The Druthzyak Archipelago · Chart № 20261005  sheet: CHART № 20261005  notes of a stopped transition: 1
+      from the Ribbon, the small map then The Prospect: /prospect/  folio: The Prospect of Drodgate · Chart № 20261005  sheet: none  notes of a stopped transition: 1
+      from the Explorer, the name Print Room on the line: /print-room/#seed=20261005&style=antique&legend=1&arms=0&beasts=0  folio: The Druthzyak Archipelago · Chart № 20261005  sheet: CHART № 20261005  notes of a stopped transition: 1
+      from the Explorer, the name Reading Room on the line: /reading-room/#seed=20261005&style=antique&legend=1&arms=0&beasts=0&year=574  folio: The Druthzyak Archipelago · Chart № 20261005  sheet: CHART № 20261005  notes of a stopped transition: 1
+      from the Prospect, the name Explorer on the line: /explorer/#seed=20261005&style=antique&legend=1&arms=0&beasts=0  folio: The Druthzyak Archipelago · Chart № 20261005  sheet: CHART № 20261005  notes of a stopped transition: 1
+      from the Prospect, The Explorer in the trail: /explorer/#seed=20261005&style=antique&legend=1&arms=0&beasts=0  folio: The Druthzyak Archipelago · Chart № 20261005  sheet: CHART № 20261005  notes of a stopped transition: 1
+      from the Ribbon, The Explorer in the trail: /explorer/#seed=20261005&style=antique&legend=1&arms=0&beasts=0  folio: The Druthzyak Archipelago · Chart № 20261005  sheet: CHART № 20261005  notes of a stopped transition: 1
+      typed with the chart's number, /prospect/#seed=42: /prospect/#seed=42  folio: The Prospect of Laukuwelua · Chart № 42  sheet: none  notes of a stopped transition: 0
+      typed with the chart's number, /ribbon/#seed=42: /ribbon/#seed=42&a=0&b=22  folio: Laukuwelua to Homaitani · Chart № 42  sheet: none  notes of a stopped transition: 0
+      typed with the chart's number, /print-room/#seed=42: /print-room/#seed=42&style=antique&legend=1&arms=0&beasts=0  folio: The Isle of Rahai · Chart № 42  sheet: CHART № 42  notes of a stopped transition: 0
+      typed with the chart's number, /reading-room/#seed=42: /reading-room/#seed=42&style=antique&legend=1&arms=0&beasts=0&year=1059  folio: The Isle of Rahai · Chart № 42  sheet: CHART № 42  notes of a stopped transition: 0
+      notes of a stopped transition as an address was typed, every one above: 0
+## The Primer's ring and hand, against the Explorer's menu and the small map
+      41 arrivals in the Explorer, 38 with a ring
+      it would meet the chart of the atelier, open, in 19: explorer-archipelago, explorer-islands, explorer-sizes, explorer-climate, explorer-shape, explorer-held, explorer-sea-level, explorer-coast, explorer-looseness, explorer-hold, explorer-loupe, explorer-card, explorer-view-prospect, explorer-take-road, explorer-lay-prospect, explorer-dog-ear, prospect-enter, ribbon-enter, explorer-portfolio-turn-down
+console errors: EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled EXCEPTION: InvalidStateError: Transition was aborted because of invalid state. ViewTransition opt-in disabled
