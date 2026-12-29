@@ -790,6 +790,11 @@ test("the shell's own script rides every page, inlined by Astro rather than emit
       /details\[name="head"\]/,
       `${p.route}'s shell script binds the folds on the top line (Issue #1351)`,
     );
+    assert.match(
+      shell[0],
+      /vellum\.chart\.v1/,
+      `${p.route}'s shell script lays the open chart on the head cluster's links (Issue #1351)`,
+    );
     assert.ok(
       html.indexOf(shell[0]) > html.indexOf(p.chartRoom ? "</main>" : "</footer>"),
       `${p.route} runs it last, after everything it binds`,
