@@ -172,8 +172,8 @@ symbol and path so the reader goes and looks.
   and each needs its own way in. Every entry is a TypeScript module, since a page's CSS lives in a
   sheet under `src/styles/`.
 - **Link form is scoped, and the flat rule is false.** Root-absolute is the form for the links the
-  SHELL owns: the routes in `src/layouts/nav.ts`, which are root-absolute trailing-slash directory form by their
-  own interface contract, the shared sheets, the icons and fonts, and the discovery routes.
+  SHELL owns: the routes in `src/layouts/nav.ts`, which `test/site/discovery.test.ts` holds to the trailing-slash
+  directory form, the shared sheets, the icons and fonts, and the discovery routes.
   A page's OWN in-body links are RELATIVE and pinned that way: home's chart embeds, its seed form's
   action, its room doors, and every working page's bundle twin. Write a new link in the form its
   neighbours use, and expect a test to hold you to it.
@@ -276,8 +276,8 @@ other way, which is what earns them a section of their own.
 ## Discovery and indexes
 
 - **The discovery files are DERIVED, and that is the anti-drift mechanism.**
-  `scripts/build/generate-discovery.ts` writes them from `DISCOVERY_ROUTES`, which is the nav plus the
-  routes that are not nav items, and every origin resolves against the `site` value in
+  `scripts/build/generate-discovery.ts` writes them from `DISCOVERY_ROUTES`, which is home, `TOP_ROOMS`
+  and the routes named after them there, and every origin resolves against the `site` value in
   `astro.config.ts`. A domain move therefore updates all of them at once, which is exactly why
   `generated/robots.txt` is generated rather than hand-written: a hand-written sitemap line survives such a
   move still pointing at the retired domain, which is what a domain move here would have stranded.

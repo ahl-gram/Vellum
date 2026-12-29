@@ -175,11 +175,13 @@ scrolling page it washes out whatever passes through it. Four corners, each a na
   cluster and the right-hand corner share one top row** on every page, laid out from their own boxes
   by `src/site/shared/shell/top-row.ts`: a corner wider than the kit's gives way toward the kit's width,
   never below it, so the two boxes stand at least `--chrome-x` apart, less a half pixel, wider than
-  any backing the corner draws toward the nav. The nav keeps one line and never wraps, and at 1024 it
-  stands clear of every room's corner up to the browser's very large text size. At that size there the
+  any backing the corner draws toward the nav. The nav keeps one line and never wraps. With scripts on, at
+  1024, it stands clear of every room's corner up to the browser's very large text size, and at that size the
   side panel's frame runs over the foot of its last name, Help, in the Writing Room and in Today, and leaves
-  it 23.5px of press in the first where every other name keeps a thumb's 24, a cost taken (Alex, 2026-12-28,
-  Issue #1351 comment 8171550824; `handbook/errata/site.md`, Ruled and left).
+  it 23.5px of press in the first, half a pixel under a thumb's 24, a cost taken (Alex, 2026-12-28,
+  Issue #1351 comment 8171550824; `handbook/errata/site.md`, Ruled and left). With scripts off nothing narrows
+  a corner, and past the browser's large text size the Ribbon's lies on the nav's last names at 1024, as the
+  Print Room's does at the very large one (`handbook/errata/site.md`).
 - **The room folio**, top right: the room's name and tagline, with the room's *one* primary control
   under them. One control. The rest of the press is the legend row. A room that widens its folio
   declares its cap as `--folio-cap` over the kit's `--folio-w`, with no width query, and the top row
@@ -274,7 +276,8 @@ comment 8169242653 ruling 7), since it would leave half words of them at its edg
 card with an edge of its own, stays, and the menu lies over it as it lies over the chart. An open name stands
 in dark ink on a cream ground, which its hover never wears, and its ring under the keyboard is ink inside a
 wider cream. The name whose menu holds the page the reader is on is bright and underlined while it is shut,
-and in the open menu that page's row says "you are here" and is not a link. Every name and every row clears a
+and in the open menu that page's row says "you are here" and is not a link. Save where the head cluster's entry
+above has a name run over or lain on at a larger text size, every name and every row clears a
 thumb's 24px, and the dots stand 0.35em from the names (Alex, 2026-12-28, Issue #1351 comment 8166641456
 ruling 6). **Provisional until the post-use review:** the grouping and the names, two presses to the Explorer,
 the press in place of a hover, the names alone in the rows, the lit name told from its neighbours by its
@@ -551,7 +554,8 @@ and a phone get is `handbook/specs/site-architecture.md`'s, and a room's half is
 furniture" above.
 **The head cluster and the room's right-hand corner never overlap, at any width from 1024 up:** a
 room folio line, a control or a widened corner is written to fit beside the cluster rather than
-accepted as a squeeze, the top row holds it by script, and `CO1` in `e2e/suites/corners.ts`
+accepted as a squeeze, the top row holds it by script, with scripts off nothing does
+(`handbook/errata/site.md`), and `CO1` in `e2e/suites/corners.ts`
 holds the Print Room to it. A deviation that is knowingly shipped is recorded with its measurement, not
 left silent, because an unrecorded one reads to the next session as a defect and gets "fixed" back.
 **A panel that quotes generated prose is sized for no copy in particular, because generated prose

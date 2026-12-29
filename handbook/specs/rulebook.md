@@ -480,7 +480,8 @@ checks against.
   `handbook/specs/site-architecture.md` writes both kinds out.
 - **The flat top line is retired** (Alex, 2026-12-28, Issue #1351 comment 8164639883), with what it took to
   hold nine names on one line: the count of names that would reopen it, the nav's dots drawn in to 0.3em,
-  the Print Room's controls on two lines at 1024, and two corners run under with scripts off (the dots and the
+  the Print Room's controls on two lines at 1024, and two corners run under with scripts off, as past the
+  browser's large text size they still are (`handbook/errata/site.md`; the dots and the
   controls undone by comment 8166641456 ruling 6). The top line is five names over the same tree, `TOP_LINE` in
   `src/layouts/nav.ts`: Today is a page, Explorer, Rooms and Help each open a menu, and Atelier opens the
   chart of the atelier. A new page takes a row in one of the three menus; another name on the line is Alex's to rule.
