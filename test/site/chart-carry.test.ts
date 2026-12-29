@@ -14,6 +14,8 @@ test("CC1 an address names its chart by its seed or its sentence, every key of t
   assert.equal(chartIn("#seed=42&survey&year=120&land=300&type=archipelago"), "seed=42&land=300&type=archipelago");
   assert.equal(chartIn("#seed=42&i=3&view=plan&a=0&b=22&hx=1&hy=2&sea=4&river=5&table=x"), "seed=42");
   assert.equal(chartIn("#seed=42&arms=0&beasts=0"), "seed=42&arms=0&beasts=0", "arms and beasts are not a and b");
+  const isles = "seed=42&islands=4&isleSize=varied";
+  assert.equal(chartIn(`#${isles}`), isles, "a count of islands and their size are not a town");
   for (const bare of ["", "#", "#coast", "#style=ink", "#table=x", "#seeded=1"])
     assert.equal(chartIn(bare), null, bare);
 });
@@ -27,6 +29,7 @@ test("CC2 a road to each of the six pages that open on a chart takes it, one to 
   assert.deepEqual(taking(SENTENCE), [...ON_A_CHART, "/writing-room/"]);
   assert.deepEqual(taking(null), []);
   assert.equal(keysFor("/ribbon/", CHART, null), CHART);
+  assert.equal(keysFor("/writing-room/", SENTENCE, null), SENTENCE);
 });
 
 const TOWN = "i=5&year=120&view=plan";
@@ -94,6 +97,14 @@ test("CC6 the chart is read at the press, so one drawn since the page opened is 
   assert.equal(t.press("#row"), "/prospect/#seed=42");
   t.state.address = "/explorer/#seed=7";
   assert.equal(t.press("#row"), "/prospect/#seed=7");
+  const tab = store();
+  build("/explorer/#seed=1", tab.get).leave();
+  const over = build("/explorer/#seed=2", tab.get).press("#row");
+  assert.equal(over, "/prospect/#seed=2", "the address outranks what the tab filed");
+  const bare = build("/explorer/#seed=42", refusing);
+  bare.press("#row");
+  bare.state.address = "/faq/";
+  assert.equal(bare.press("#row"), "/prospect/", "a road laid once is bare again once there is no chart");
 });
 
 test("CC7 leaving a page files its chart for the tab, and a page whose address names none leaves the last one standing and lays it on its roads (Issue #1351)", () => {
