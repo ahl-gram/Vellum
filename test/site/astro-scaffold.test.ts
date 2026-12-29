@@ -11,7 +11,7 @@ import { cleanGenerated, GENERATED } from "../../scripts/build/clean-generated.t
 import { PORTFOLIO_ROUTE } from "../../scripts/build/generate-discovery.ts";
 import { pictureFile, picturedSteps } from "../../src/site/primer/pictures.ts";
 import { LADDERS } from "../../src/site/shared/primer/ladders.ts";
-import { ROADS as CARRY_ROADS } from "../../src/site/shared/shell/chart-carry.ts";
+import { ROADS as CARRY_ROADS, keysFor } from "../../src/site/shared/shell/chart-carry.ts";
 import { documentOf } from "../../test-support/built-dom.ts";
 import { decode } from "../../test-support/built-reads/documents.ts";
 
@@ -774,6 +774,20 @@ test("home's cards stand among the links that carry the chart a reader has open 
     laid.filter((href) => !href.startsWith("/")),
     ["explorer/", "reading-room/", "atlas/", "gallery/", "primer/"],
   );
+});
+
+test("every link a built page's head cluster serves to a page that opens on a chart stands among the links that carry it (Issue #1351 ruling 5)", () => {
+  for (const p of PAGES) {
+    const roads = [...documentOf(page(p.route)).querySelectorAll("header.chrome a[href]")].filter(
+      (a) => keysFor(a.getAttribute("href")!, "found=x", null) !== null,
+    );
+    assert.notEqual(roads.length, 0, `${p.route}'s head serves no link to a page that opens on a chart`);
+    assert.deepEqual(
+      roads.filter((a) => !a.matches(CARRY_ROADS)).map((a) => a.getAttribute("href")),
+      [],
+      `${p.route}'s head serves a link the chart is not laid on`,
+    );
+  }
 });
 
 test("the shell's own script rides every page, inlined by Astro rather than emitted as a file (#483 ruling, option 1)", () => {
