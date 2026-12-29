@@ -11,7 +11,7 @@ function slid(reduce: boolean): El {
   const slide = bindSlideAway({
     head: head as unknown as HTMLElement,
     folio: null,
-    atelier: null,
+    folds: [],
     reduce: () => reduce,
     focusVisible: () => true,
     easeMs: () => 340,

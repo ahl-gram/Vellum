@@ -52,6 +52,9 @@ const pageEdges = (r: Box): Edges => ({
   bottom: pageY(r.bottom, window.scrollY),
 });
 
+/** The top line's first name, which gives the line its foot: a range over the whole nav takes in the menu or the chart hanging open under it (Issue #1351). */
+export const firstName = (head: HTMLElement): Element | null => head.querySelector("nav.rooms > :first-child");
+
 function lineFoot(el: Element | null, shift: number): number | null {
   if (el === null) return null;
   const range = document.createRange();
@@ -86,7 +89,7 @@ function measure(
   const sheet = (parts.resting ?? ((b: Edges) => b))(pageEdges(box), gesture);
   const room = { left: 0, top: 0, right: roomRight(parts.frame, slip), bottom: pageBox().h };
   const fill = (parts.fill ?? fillDepth)(sheet, room, gesture);
-  const nav = lineFoot(head.querySelector("nav.rooms"), shiftOf(head));
+  const nav = lineFoot(firstName(head), shiftOf(head));
   const title = lineFoot(folio.querySelector("#folio-title"), shiftOf(folio));
   return {
     fill,
@@ -182,7 +185,7 @@ export const bindOnPage = (head: HTMLElement, folio: HTMLElement | null): SlideA
   bindSlideAway({
     head,
     folio,
-    atelier: head.querySelector<HTMLDetailsElement>("details.atelier-fold"),
+    folds: [...head.querySelectorAll<HTMLDetailsElement>('details[name="head"]')],
     reduce: prefersReduce,
     focusVisible: (t) => t instanceof Element && t.matches(":focus-visible"),
     easeMs: settleMs,

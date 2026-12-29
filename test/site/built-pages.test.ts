@@ -9,6 +9,7 @@ import { COUNTER_HOST, visitCounter } from "../../src/layouts/visit-counter.ts";
 import { AFTERWARD, roomIdOf } from "../../src/site/primer/page.ts";
 import { chartFrame } from "../../src/site/primer/pictures.ts";
 import { datelineOf } from "../../src/site/primer/words.ts";
+import { firstName } from "../../src/site/shared/slide-away-page.ts";
 import { LADDERS, seated } from "../../src/site/shared/primer/ladders.ts";
 import { CULTURES } from "../../src/society/names.ts";
 import { documentOf, pageText } from "../../test-support/built-dom.ts";
@@ -229,6 +230,14 @@ test("every built page carries the one top line: its names in order, parted by h
 
 test("every built page's top line carries the chart of the atelier: every place a link but the page's own, which carries the pin, the Specimen with every place a link and no pin, and no page mark on it (Issue #671; its seat on the line, Issue #1351 comment 8164639883 ruling 1)", () => {
   assert.deepEqual(everyPage(atelierFaults), []);
+});
+
+test("the slide-away takes the top line's foot from its first name, which hangs nothing under itself, on every built page (Issue #1351)", () => {
+  const read = (doc: Document): string[] => {
+    const name = firstName(doc.querySelector<HTMLElement>("header.chrome")!);
+    return name?.textContent === "Today" ? [] : [`the first name reads ${JSON.stringify(name?.textContent)}`];
+  };
+  assert.deepEqual(everyPage(read), []);
 });
 
 test("every built page prefetches home and every page the top line reaches but itself, in the line's order, so a first click commits at once (Issue #329; from e2e RH16)", () => {
