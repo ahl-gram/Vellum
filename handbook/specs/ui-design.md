@@ -176,7 +176,10 @@ scrolling page it washes out whatever passes through it. Four corners, each a na
   by `src/site/shared/shell/top-row.ts`: a corner wider than the kit's gives way toward the kit's width,
   never below it, so the two boxes stand at least `--chrome-x` apart, less a half pixel, wider than
   any backing the corner draws toward the nav. The nav keeps one line and never wraps, and at 1024 it
-  stands clear of every room's corner up to the browser's very large text size.
+  stands clear of every room's corner up to the browser's very large text size. At that size there the
+  side panel's frame runs over the foot of its last name, Help, in the Writing Room and in Today, and leaves
+  it 23.5px of press in the first where every other name keeps a thumb's 24, a cost taken (Alex, 2026-12-28,
+  Issue #1351 comment 8171550824; `handbook/errata/site.md`, Ruled and left).
 - **The room folio**, top right: the room's name and tagline, with the room's *one* primary control
   under them. One control. The rest of the press is the legend row. A room that widens its folio
   declares its cap as `--folio-cap` over the kit's `--folio-w`, with no width query, and the top row
