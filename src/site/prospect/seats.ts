@@ -50,6 +50,7 @@ export function showPlate(roomEls: RoomFurniture, res: Pick<Facts, "name" | "vie
 
 export function writeFolio(roomEls: RoomFurniture, res: Facts, seed: number, dress: PlateDress, ms: number): void {
   roomEls.folioTitle.textContent = `${prospectTitle(res.name, res.view)} · Chart № ${seed}`;
+  roomEls.folioTitle.dataset.chart = String(seed);
   roomEls.folioSub.textContent = subLine(res);
   roomEls.pressed.textContent = `pressed in ${ms}ms · ${dress}`;
 }

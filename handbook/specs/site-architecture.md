@@ -49,7 +49,7 @@ symbol and path so the reader goes and looks.
   beside the atlas, which `test/site/route-tree.test.ts` holds. A page may also be deliberately off
   all of them, carrying the layout's `noindex` prop, which is what `/specimen/` is. A page that is
   off a list is a decision with a mechanism behind it, so do not "fix" one by adding it.
-- **The nav's top line lists shell-wearing pages, world-agnostic, and where a page stands on it is not its
+- **The nav's top line lists shell-wearing pages, and where a page stands on it is not its
   seat in the tree.** A menu gathers pages by what a reader looks for, so the Prospect has a row under
   Explorer beside the Explorer's own and the Print Room one under Rooms, while the trail and the chart of the
   atelier read the tree. The line reaches every seated route once (`test/site/route-tree.test.ts`). A name that
@@ -59,6 +59,25 @@ symbol and path so the reader goes and looks.
   of encounter**, one to a mode: making, watching, reading and browsing a world, and learning the
   rooms in the Primer (Alex, 2026-11-05, Issue #1155 comment 6664735683, M1). A page deliberately
   without a card is not an oversight, and How It Works is a pip and no mode.
+- **The head cluster's links, and home's cards, carry the chart a reader has open, and are served bare**
+  (Alex, 2026-12-28, Issue #1351 comment 8166641456 ruling 5, and comment 8169242653 rulings 8 to 10). At a
+  press on a menu's row, a place on the chart of the atelier, the trail, the alias line or a card's way in on
+  home, the shell's script lays the page's chart on the link (`bindChartCarry` in
+  `src/site/shared/shell/chart-carry.ts`, its links by `ROADS`), so the room opens on it, in a tab of its own
+  as well. The page's chart is the one its address names. A Prospect or a Ribbon whose address names none draws
+  the day's and leaves the address as it was, so its folio's title names the chart it drew (`data-chart`, set
+  by the room's `writeFolio`), and that chart rides with the rest of the address. A page that names none either
+  way, as Today, the Glossary and home do not, hands on the last one the tab had, held in the tab's session
+  storage until the tab closes. What rides is the chart, its dress and its zoom, every key of the address but
+  what belongs to the page left: the survey and its year, a town, a view, a journey and the Chart Table's
+  sheets. A new key that is not the chart's own joins `ON_THE_PLATE` or `STAYS_BEHIND` there. **The Prospect
+  alone takes its own back**: a link to it opens on the town, the year and the view it was last left on while
+  the chart is still the same world, however it has since been dressed, and on the capital once the world is
+  another. A page that opens on a chart joins `TAKES_A_CHART` there, and one that draws a single chart and can
+  rest on an address naming none names the one it drew as those two rooms do. The Writing Room takes a written
+  sentence alone, since it opens on no other chart. The way back to the day's chart is Today, whose own links
+  name it, and with scripts off every carried link opens it. Any other link in a page is the page's own, and
+  keeps the address the page gave it.
 - **A reading page is cheap and a working page is not.** A reading page is the `.astro` file plus,
   if it is a room, its entry in `TOP_ROOMS` or its seat in `ROUTE_CHILDREN`, its place in `TOP_LINE`, its name in
   `ROUTE_NAMES`, its place on the chart of the atelier (`PLACES` in `src/layouts/atelier-chart.ts`, which `test/site/atelier-chart.test.ts` reds without), its line in the onboarding book's tour of the rooms (`handbook/book/index.md`, which `test/repo/book.test.ts` reds without), and its own sheet. A working page that mounts a bundle owes
@@ -87,7 +106,7 @@ symbol and path so the reader goes and looks.
   `scripts/lint/sheet-owners.ts`, the sheets linked on every page, which `vellum/css-kit-not-redressed`
   does not read as a page's own.
 - **The rosters a page or a sheet joins**, by symbol: `TOP_LINE`, `TOP_ROOMS`, `ROUTE_NAMES` and
-  `ROUTE_CHILDREN` in `src/layouts/nav.ts`; `PLACES` in `src/layouts/atelier-chart.ts`; `TOKENS` in `test/site/shell-css.test.ts`;
+  `ROUTE_CHILDREN` in `src/layouts/nav.ts`; `TAKES_A_CHART` in `src/site/shared/shell/chart-carry.ts` for a page that opens on a chart; `PLACES` in `src/layouts/atelier-chart.ts`; `TOKENS` in `test/site/shell-css.test.ts`;
   `PAGES` in `test/site/astro-scaffold.test.ts`, with `ROADS`, `STAGES`, `LEGENDS` and `NOTICES` beside it for a page carrying a road out, the kit's stage, a legend row or a stage's notices, and RH32's browser copies of `ROADS` and `STAGES` in `e2e/suites/runninghead/room.ts` (`KIT_ROADS`, `CHART_ROOMS`, `FOG_ROOMS`, `STAGED`); `BUNDLE_ENTRIES` in `scripts/build/build-app-bundles.ts`;
   `ROUTE_ENTRIES` and
   `DISCOVERY_ROUTES` in `scripts/build/generate-discovery.ts`. A new suite additionally joins `E2E_SUITE_ORDER`

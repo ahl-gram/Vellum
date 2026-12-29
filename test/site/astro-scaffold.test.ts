@@ -11,6 +11,7 @@ import { cleanGenerated, GENERATED } from "../../scripts/build/clean-generated.t
 import { PORTFOLIO_ROUTE } from "../../scripts/build/generate-discovery.ts";
 import { pictureFile, picturedSteps } from "../../src/site/primer/pictures.ts";
 import { LADDERS } from "../../src/site/shared/primer/ladders.ts";
+import { ROADS as CARRY_ROADS, keysFor } from "../../src/site/shared/shell/chart-carry.ts";
 import { documentOf } from "../../test-support/built-dom.ts";
 import { decode } from "../../test-support/built-reads/documents.ts";
 
@@ -767,6 +768,28 @@ test("the body skeleton pins the shell order: band, cluster, main, footer on the
   }
 });
 
+test("home's cards stand among the links that carry the chart a reader has open (Issue #1351 ruling 10)", () => {
+  const laid = [...documentOf(page("index.html")).querySelectorAll(CARRY_ROADS)].map((a) => a.getAttribute("href")!);
+  assert.deepEqual(
+    laid.filter((href) => !href.startsWith("/")),
+    ["explorer/", "reading-room/", "atlas/", "gallery/", "primer/"],
+  );
+});
+
+test("every link a built page's head cluster serves to a page that opens on a chart stands among the links that carry it (Issue #1351 ruling 5)", () => {
+  for (const p of PAGES) {
+    const roads = [...documentOf(page(p.route)).querySelectorAll("header.chrome a[href]")].filter(
+      (a) => keysFor(a.getAttribute("href")!, "found=x", null) !== null,
+    );
+    assert.notEqual(roads.length, 0, `${p.route}'s head serves no link to a page that opens on a chart`);
+    assert.deepEqual(
+      roads.filter((a) => !a.matches(CARRY_ROADS)).map((a) => a.getAttribute("href")),
+      [],
+      `${p.route}'s head serves a link the chart is not laid on`,
+    );
+  }
+});
+
 test("the shell's own script rides every page, inlined by Astro rather than emitted as a file (#483 ruling, option 1)", () => {
   // The chunk is under the inline limit astro.config.ts sets, so Astro inlines it; "the deploy artifact serves no raw app source" below reds if it ever crosses.
   for (const p of PAGES) {
@@ -780,6 +803,11 @@ test("the shell's own script rides every page, inlined by Astro rather than emit
       shell[0],
       /details\[name="head"\]/,
       `${p.route}'s shell script binds the folds on the top line (Issue #1351)`,
+    );
+    assert.match(
+      shell[0],
+      /vellum\.chart\.v1/,
+      `${p.route}'s shell script lays the open chart on the head cluster's links (Issue #1351)`,
     );
     assert.ok(
       html.indexOf(shell[0]) > html.indexOf(p.chartRoom ? "</main>" : "</footer>"),
