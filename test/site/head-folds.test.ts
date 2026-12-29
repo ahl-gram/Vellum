@@ -8,7 +8,7 @@ const FOLD = (id: string): string =>
 
 function build() {
   const { document, window, Node } = parseHTML(
-    `<html><body><header class="chrome"><nav>${FOLD("menu")}${FOLD("chart")}</nav></header><details id="other"><summary>o</summary></details><main><a href="/x/">x</a></main></body></html>`,
+    `<html><body><header class="chrome"><nav>${FOLD("menu")}${FOLD("chart")}</nav><details id="unnamed"><summary>u</summary></details></header>${FOLD("outside")}<main><a href="/x/">x</a></main></body></html>`,
   );
   (globalThis as { Node?: unknown }).Node = Node;
   const at = (selector: string): HTMLElement => document.querySelector<HTMLElement>(selector)!;
@@ -58,13 +58,15 @@ for (const id of ["menu", "chart"]) {
     assert.equal(t.fold(id).open, false);
   });
 
-  test(`HF4 leaving the page shuts the open ${id}, so the back button finds it shut, and a fold outside the head is left alone (Issue #1351)`, () => {
+  test(`HF4 leaving the page shuts the open ${id}, so the back button finds it shut, and a fold outside the head or outside its one set is left alone (Issue #1351)`, () => {
     const t = build();
     t.fold(id).open = true;
-    t.fold("other").open = true;
+    t.fold("outside").open = true;
+    t.fold("unnamed").open = true;
     t.fire(t.window, "pagehide");
     assert.equal(t.fold(id).open, false);
     t.fire(t.document, "keydown", { key: "Escape" });
-    assert.equal(t.fold("other").open, true);
+    assert.equal(t.fold("outside").open, true, "a fold of the set's name outside the head is left alone");
+    assert.equal(t.fold("unnamed").open, true, "a fold in the head outside the set is left alone");
   });
 }
