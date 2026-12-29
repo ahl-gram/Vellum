@@ -11,6 +11,7 @@ import { cleanGenerated, GENERATED } from "../../scripts/build/clean-generated.t
 import { PORTFOLIO_ROUTE } from "../../scripts/build/generate-discovery.ts";
 import { pictureFile, picturedSteps } from "../../src/site/primer/pictures.ts";
 import { LADDERS } from "../../src/site/shared/primer/ladders.ts";
+import { ROADS as CARRY_ROADS } from "../../src/site/shared/shell/chart-carry.ts";
 import { documentOf } from "../../test-support/built-dom.ts";
 import { decode } from "../../test-support/built-reads/documents.ts";
 
@@ -765,6 +766,14 @@ test("the body skeleton pins the shell order: band, cluster, main, footer on the
       `${p.route} must close main, then the footer on the deep, then the desk notice, then the shell's own script, then body and html with nothing after`,
     );
   }
+});
+
+test("home's cards stand among the links that carry the chart a reader has open (Issue #1351 ruling 10)", () => {
+  const laid = [...documentOf(page("index.html")).querySelectorAll(CARRY_ROADS)].map((a) => a.getAttribute("href")!);
+  assert.deepEqual(
+    laid.filter((href) => !href.startsWith("/")),
+    ["explorer/", "reading-room/", "atlas/", "gallery/", "primer/"],
+  );
 });
 
 test("the shell's own script rides every page, inlined by Astro rather than emitted as a file (#483 ruling, option 1)", () => {
