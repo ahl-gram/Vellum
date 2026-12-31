@@ -9,9 +9,9 @@ chart is `handbook/specs/ui-design.md`'s, and its preamble's rule that the guard
 right if the two disagree holds here too. Read it before any change to a chart's dress: a style, a
 layer's ink, a label's treatment, or how the site mounts a sheet.
 
-**A style is a palette over identical geometry.** Antique, topographic, ink and nautical draw the
-same world; only the colours, the paper, the lettering and the marks change. Antique is the default
-and is what a bare request draws.
+**A style is a palette over identical geometry.** Antique, topographic, ink, nautical and painted
+draw the same world; only the colours, the paper, the lettering, the marks and whether the land and
+the sea are painted change. Antique is the default and is what a bare request draws.
 
 **A style also names its marks.** A capital and a realm seat wear the style's `seatMark`, one row of
 `SEAT_MARKS` in `src/render/seat-marks.ts`: the castle in antique and ink, the star in topographic
@@ -21,8 +21,38 @@ feature names keep out of that box (`featureNamesKeepOff`); no row asks for that
 **Ask of a new dress which one it replaces; the answer may be none.** On the Ribbon the limner's
 colour took the place of the antique dress rather than becoming a third option, because an Ogilby
 plate was sold plain or hand-coloured, which is ink and antique already (Alex, 2026-09-03,
-Issue #426). The painted chart is ruled a fifth style beside antique, topographic, ink and nautical,
-replacing none of them (Alex, 2026-12-26, Issue #1611).
+Issue #426). The painted chart replaces none of the four it stands beside (Alex, 2026-12-26,
+Issue #1611).
+
+**Painted is one chart style's name and no other dress's.** A plate the limner's washes colour, the
+town in antique or the Ribbon in antique, is hand-coloured.
+
+**A painted sheet is one picture with lines over it.** A style that carries the `paint` group
+(`PaintDress` in `src/render/painted-style.ts`) has its land, relief, woods, rivers and sea made by
+the painter in `src/render/paint/`, as one picture under everything else and out to the sheet's edge;
+every other style carries `paint: null`. **No layer may hide the picture.** `mapLayersFor` in
+`src/render/map-renderer.ts` gives every layer its answer on a painted sheet, with a theme and with
+none, and `test/render/painted-sheet.test.ts` holds the list, so a new layer turns it red until it has
+one. Under a theme the land's own path is filled with plain ground, which takes the paint off the land
+and leaves it on the sea, and the rivers are drawn as lines. The coast stays one path in `layer-land`.
+
+**A painted sheet is drawn in two parts, its lines and then its picture**, since the lines are ready at
+once and the paint takes seconds (`drawInTwoParts` in `src/render/map-renderer.ts`). The names are
+settled once, before both, and the painter is handed their boxes, so its trees keep off them. The two
+parts joined are the whole sheet to the byte, which is what `renderMap` returns. The picture is one and
+a half dots to a unit of a 1500 sheet, and a wider sheet wears the same picture enlarged
+(`pictureView` in `src/render/picture.ts`).
+
+**A part of a painted sheet that lies off the land wears inks of its own**: the open water, the panels,
+the compass, the margin and a theme's rivers, each a row of `inks` in the `paint` group.
+
+**A painted sheet's roads and borders lie on a casing each**, wider than the line, whose colour, width
+and strength are that group's too. A road's is pale on the painted land, where it is easiest to find,
+and dark under a theme, where a pale one is lost on the theme's pale ground (Alex, 2026-12-31,
+Issue #1641). A border's is pale on both, and a theme's rivers have none.
+
+**A close-up is refused in a painted style** (`layOut` in `src/render/map-renderer.ts`), with a
+sentence that says to draw it in another.
 
 **A derived plate falls back through the dresses in order**: an ink chart yields an ink plate,
 anything else yields antique. That two-dress rule is why a mixed collection reads honestly, and each
@@ -35,8 +65,8 @@ pennants and the cartouche, each a token in the `limner` group on `MapStyle` in
 `src/render/style.ts`, and every other dress carries `limner: null` and draws the plate in line. The
 people's clothes are the realm's tinctures, through the same heraldic palette the arms use.
 
-**The ribbon plate's antique is painted, its ink is plain.** The Wayfarer's Ribbon draws its antique
-dress as the painted ribbon of `design/ribbon-limner/c-painted-42.png`: cloth-edged strips in a land
+**The ribbon plate's antique is hand-coloured, its ink is plain.** The Wayfarer's Ribbon draws its
+antique dress as the ribbon of `design/ribbon-limner/c-painted-42.png`: cloth-edged strips in a land
 wash between gamboge bands, every league numbered in the road, vermilion roses and roofs, verdigris
 woods, azurite water and a swallow-tailed title banner. Its pigments are tokens in the
 `ribbonLimner` group on `MapStyle` in `src/render/style.ts`, beside the `limner` group's vermilion,
@@ -63,7 +93,7 @@ would cross and running under lettering, which stands on its backing where the l
 chart's named forest is captioned the same way ("the road enters", "the way runs into" or "into the
 shade of", then the forest's name), the forest being the wood the chart's own gate names, its largest
 stand of the five forest biomes, 25 cells or more (`namedForestBlob` in `src/render/named-forest.ts`),
-whether or not the chart found room to letter it. On the painted dress the realm names ride the left
+whether or not the chart found room to letter it. On the hand-coloured dress the realm names ride the left
 gamboge band at each border, the old realm's ending just below the line and the new realm's starting
 just above it, a name with no room on its own strip standing on the neighbouring strip where the road
 meets the line, and a name with no room there and no neighbouring strip is not drawn, which leaves the
@@ -120,9 +150,10 @@ hatching existed.
 
 **The realm tint is ONE dress decision, not several.** Where a dress wears it, the wash, the seat halo
 and the legend swatch are all drawn; where it does not, they go together. A dress that shows one
-without the others is the defect. Whether the layer draws at all is the style's own flag
-(`politicalTints` in `src/render/style.ts`); what that means for the world underneath is
-`handbook/specs/engine-invariants.md`'s.
+without the others is the defect. On a painted sheet the wash is a band of the realm's colour along its
+own side of each border (`realmBandsLayer` in `src/render/layers/realm-bands.ts`). Whether the layer
+draws at all is the style's own flag (`politicalTints` in `src/render/style.ts`); what that means for
+the world underneath is `handbook/specs/engine-invariants.md`'s.
 
 **Close realms differ before colour-vision separation does.** Up to `BASE_TINTS` realms each take
 their own tint. Past that, a realm's tint neighbours are the realms it borders OR whose centroid lies
