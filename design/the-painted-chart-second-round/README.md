@@ -24,6 +24,8 @@ The notes and the code name the round's delivery folders in the main checkout, w
 
 Each picture is in its sitting's `stills/`, as a `.png` of the name given.
 
+**Most of these rulings are provisional.** A ruling about a look is held until Alex has used the build (`handbook/specs/conventions.md`), and nearly all of these are about a look. The ones that are not, and so are settled, are about what is built and when: 5, 11, 15, 16, 24 and 26.
+
 ### The first sitting, `first-sitting/`
 
 | picture | ruling | the ruled arm |
@@ -100,7 +102,7 @@ They still carry the stand-ins and the faults listed further down. **No close-up
 | `depth-3-castle.svg` | painted, the third depth | `node out/1616-second/mock/charts.ts 'depth-3-castle$'` |
 | `depth-5-castle.svg` | painted, the deepest | `node out/1616-second/mock/charts.ts 'depth-5-castle$'` |
 
-The paint running out from the coast (ruling 18) and the map standing before its paint (ruling 17) are moments and not sheets. `node out/1616-second/mock/frames.ts` draws all of them, into `out/1616-second/frames/`: `ink-*` and `spread-*` are the ruled arrival, and `wait-lines` then `wait-painted` the ruled wait, with `close-lines` then `close-painted` for a close-up.
+The paint running out from the coast (ruling 18) and the map standing before its paint (ruling 17) are moments and not sheets. `node out/1616-second/mock/frames.ts` draws all of them, into `out/1616-second/frames/`, once `node out/1616-second/mock/charts.ts` has drawn every chart, which the twelve commands above do not: `ink-*` and `spread-*` are the ruled arrival, and `wait-lines` then `wait-painted` the ruled wait, with `close-lines` then `close-painted` for a close-up.
 
 ## What is left out, and why
 
@@ -142,6 +144,7 @@ This is so of the pictures here and of the sheets the code draws. A name in this
 
 - **A realm's name can be printed over a name that today's map shows clear.** On whole maps eight names lose a letter or two to another name. On one close-up, chart 20 at the first depth, Chuanpec cannot be read under The Empire of Pilel: `second-reading/reread/stills/overprint-chuanpec-today-standing-moved.png`. The names to test on are in `second-sitting/notes.md` under C.
 - **The pale sea's margin line is too faint**: 4.2 to 1 on a plain screen, where the house's floor is 4.5.
+- **The scale's figures and the key's heading are fainter still** on a plain screen, on the painted sheets in all three seas: the figures read 3.1 to 3.3 to 1 and the word KEY 3.8 to 4.3, in `second-sitting/data/letters-worlds.txt`, the rows "at 806". The chart's number in the title reads 3.5 to 3.7 on two sheets there.
 - **A moved scale bar can stand too near the compass**: on chart 21 at the fifth depth and chart 24 at the third.
 - **The painterly marks need small pictures with a clear ground**, which the house's encoder cannot write. The round used Node's own packer.
 - **Some of the mock's arithmetic would be stopped by the house's exact-arithmetic rules.** The calls are listed in `second-sitting/notes.md` and `second-sitting/data/byte-rules.txt`.
@@ -156,6 +159,7 @@ Nothing in this list may be built from these pictures as if it were settled.
 - **The values picked to make a picture**, listed under "What is NOT ruled" in each sitting's notes. In the first sitting's list, what it holds for the second is now ruled, and the sizes of its eight marks are replaced.
 - **The designer's own additions**, listed under "Mine, not asked for" in each sitting's notes. Those put to him are in the two tables above. The flags a castle flies, and the key's pictures of land made by the painter itself, stand on the ruled pictures and were never a question.
 - **Midwinter on the painted land.** The round drew it to test the lettering. No sub holds the season and snow colours yet.
+- **The compass N on a close-up**, which reads under the floor. No sub holds it yet either (comment 8252656200).
 - **A painted road strip**: Issue #1633.
 - **Panels on today's maps**: ruling 26 leaves the question to Issue #1130.
 - **How long a phone takes.** Every time in the notes is one Mac's. A phone's is UNVERIFIABLE from here.
@@ -182,6 +186,6 @@ Each sitting's folder holds:
 
 Each reading's folder holds its `notes.md`, `data/`, `probe/` and `still-judge/`, and the pictures named above. The second read of the second batch is `second-reading/reread/`.
 
-The four `probe/inline.html` are not pages to read. Each shows one chart, named after the `#` in its address, for a script to shoot, and there is no chart here for it to show. They are kept because `second-sitting/mock/cuts.ts` and `first-sitting/mock/stills.ts` need them and do not write them.
+The four `probe/inline.html` are not pages to read. Each shows one chart, named after the `#` in its address, for a script to shoot, and there is no chart here for it to show. The two sittings' copies are kept because `second-sitting/mock/cuts.ts` and `first-sitting/mock/stills.ts` need them and do not write them, and the two readings' copies because the readings' probes shot through them.
 
 **The readings' probes** ran from folders of their own beside the round's code, and import it from there. They are kept to show how a figure was taken, not to be run as they stand.
