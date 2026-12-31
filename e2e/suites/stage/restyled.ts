@@ -12,7 +12,7 @@ export async function restyled<T extends object>(
   const counted: Payload<Restyled<T>> =
     `(() => { const read = (${read}); return { read, transitions: document.getAnimations().filter((a) => a instanceof CSSTransition).length }; })()`;
   const rest = await makeStable(makeSettle(ctx))(counted, label, {
-    departed: (d) => arrived(d.read),
+    departed: (d) => d.transitions === 0 && arrived(d.read),
   });
   return rest.read;
 }
