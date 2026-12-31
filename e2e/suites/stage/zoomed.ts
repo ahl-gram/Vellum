@@ -137,9 +137,15 @@ async function readRoom(ctx: SuiteContext, page: string, w: number, h: number, a
   return { page, at, s, zoomed, presses, ...zoomedRead };
 }
 
+const linesUnder = async (ctx: SuiteContext, style: string, label: string): Promise<Glyph[]> => {
+  const read: Payload<{ lines: Glyph[]; styled: boolean }> =
+    `({ lines: ${GLYPH_LINES}, styled: document.getElementById(${JSON.stringify(style)}) !== null })`;
+  return (await restyled(ctx, read, label, () => true)).lines;
+};
+
 export async function readZoomed(ctx: SuiteContext, page: string, h: number, ask: Ask): Promise<Zoomed> {
   const panels = await ctx.evaluate(PANELS);
-  const seen = ask.held ? await restyled(ctx, GLYPH_LINES, `EZ ${page} held home`) : await ctx.evaluate(GLYPH_LINES);
+  const seen = ask.held ? await linesUnder(ctx, "ez-held", `EZ ${page} held home`) : await ctx.evaluate(GLYPH_LINES);
   const lines = seen.filter(
     (g) =>
       (ask.pieces.includes(g.piece as Piece) || (ask.mark && g.t.startsWith("the section mark"))) &&
@@ -149,7 +155,9 @@ export async function readZoomed(ctx: SuiteContext, page: string, h: number, ask
   const tanInk: Record<Sub, Glyph[]> = { sub: [], coords: [] };
   for (const k of ask.lineTan)
     tanInk[k] = await withStyle(ctx, `ez-line-tan-${k}`, LINE_TAN[k], async () =>
-      (await restyled(ctx, GLYPH_LINES, `EZ ${page} ${k} in line-tan`)).filter((g) => g.piece === "chart folio"),
+      (await linesUnder(ctx, `ez-line-tan-${k}`, `EZ ${page} ${k} in line-tan`)).filter(
+        (g) => g.piece === "chart folio",
+      ),
     );
   const read = await grounds(ctx, lines);
   const lineTan: Record<Sub, Reads | null> = { sub: null, coords: null };

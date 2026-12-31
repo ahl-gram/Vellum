@@ -27,7 +27,7 @@ test("a read taken after a style change waits out the transition standing at its
     }) as unknown;
   });
   const read: Payload<{ ink: string }> = `({ ink })`;
-  assert.equal((await restyled(ctx, read, "a held ink")).ink, "end");
+  assert.equal((await restyled(ctx, read, "a held ink", () => true)).ink, "end");
 });
 
 test("a read still changing after the last transition has left the page's list is handed over only once two reads in a row agree (Issue #1637)", async () => {
@@ -39,7 +39,7 @@ test("a read still changing after the last transition has left the page's list i
       }) as unknown,
   );
   const read: Payload<{ row: number }> = `({ row })`;
-  assert.equal((await restyled(ctx, read, "a moving row")).row, STALL_READS);
+  assert.equal((await restyled(ctx, read, "a moving row", () => true)).row, STALL_READS);
 });
 
 test("EZ1's focus ring is read once the mark shows its focus and the ring's own transition has ended (Issue #1637)", async () => {
@@ -64,10 +64,14 @@ test("EZ1's lines are read home, and in line-tan, only once the style that puts 
   const TAN = line(700, [255, 255, 255]);
   const { ctx } = recording((expression, so) => {
     const tan = so.findIndex((s) => s.what.includes(`s.id = "ez-line-tan-coords"`));
-    const [start, end] = tan === -1 ? [AWAY, HOME] : [HOME, TAN];
+    const [style, start, end] = tan === -1 ? ["ez-held", AWAY, HOME] : ["ez-line-tan-coords", HOME, TAN];
     if (!expression.includes("CSSTransition")) return expression === GLYPH_LINES ? start : true;
-    const held = counted(so.slice(Math.max(tan, 0))) <= STALL_READS;
-    return held ? { read: start, transitions: 1 } : { read: end, transitions: 0 };
+    const n = counted(so.slice(Math.max(tan, 0)));
+    const styled = expression.includes(`getElementById("${style}")`) ? n > STALL_READS : tan !== -1;
+    if (n <= STALL_READS) return { read: { lines: start, styled }, transitions: 0 };
+    return n <= 2 * STALL_READS
+      ? { read: { lines: start, styled }, transitions: 1 }
+      : { read: { lines: end, styled }, transitions: 0 };
   });
   const shots = {
     ...ctx,
