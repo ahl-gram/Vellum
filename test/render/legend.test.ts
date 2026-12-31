@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
-import { renderMap } from "../../src/render/map-renderer.ts";
+import { drawInTwoParts, renderMap } from "../../src/render/map-renderer.ts";
 import { createProjection } from "../../src/render/transform.ts";
 import { STYLES, type StyleName } from "../../src/render/style.ts";
 import { createRng } from "../../src/core/rng.ts";
@@ -47,8 +47,8 @@ test("the legend adapts to the style", () => {
 });
 
 test("legend output is free of NaN/undefined across styles", () => {
-  for (const style of ["antique", "topographic", "ink", "nautical"] as const) {
-    const svg = renderMap(world, { style, legend: true });
+  for (const style of Object.keys(STYLES) as StyleName[]) {
+    const svg = drawInTwoParts(world, { style, legend: true }).lines;
     assert.ok(!svg.includes("NaN"), `NaN in ${style} legend`);
     assert.ok(!svg.includes("undefined"), `undefined in ${style} legend`);
   }

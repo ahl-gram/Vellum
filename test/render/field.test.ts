@@ -1,13 +1,13 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { renderMap } from "../../src/render/map-renderer.ts";
+import { drawInTwoParts, renderMap } from "../../src/render/map-renderer.ts";
 import { THEMES, type ThemeName } from "../../src/render/layers/field.ts";
 import { STYLES, type StyleName } from "../../src/render/style.ts";
 import { BIOMES } from "../../src/climate/biomes.ts";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
 
 const THEME_NAMES: ThemeName[] = ["vegetation", "climate", "moisture", "population"];
-const STYLE_NAMES: StyleName[] = ["antique", "topographic", "ink", "nautical"];
+const STYLE_NAMES = Object.keys(STYLES) as StyleName[];
 
 test("each theme paints a land-clipped field layer", () => {
   const world = generateWorld(defaultRecipe(42));
@@ -196,7 +196,7 @@ test("every style renders every theme plate without error (Explorer crosses styl
   const world = generateWorld(defaultRecipe(42));
   for (const style of STYLE_NAMES) {
     for (const theme of THEME_NAMES) {
-      const svg = renderMap(world, { style, theme, legend: true });
+      const svg = drawInTwoParts(world, { style, theme, legend: true }).lines;
       assert.match(svg, /id="layer-field"/, `${style}/${theme}: field present`);
       assert.ok(svg.includes("<rect"), `${style}/${theme}: paints cells`);
       assert.ok(!svg.includes("NaN"), `${style}/${theme}: no NaN`);

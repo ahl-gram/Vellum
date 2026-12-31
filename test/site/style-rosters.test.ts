@@ -25,19 +25,31 @@ test("every style the engine draws is one an address may name, one the command l
 type Place = Readonly<Record<StyleName, "in" | "out">>;
 
 const CHOSEN: ReadonlyArray<readonly [list: string, styles: readonly StyleName[], place: Place]> = [
-  ["the committed charts", HERO_STYLES, { antique: "in", topographic: "in", ink: "in", nautical: "in" }],
+  [
+    "the committed charts",
+    HERO_STYLES,
+    { antique: "in", topographic: "in", ink: "in", nautical: "in", painted: "out" },
+  ],
   [
     "the bound atlas's draughtings, which follow its antique first plate",
     DRAUGHTINGS.map((d) => d.style),
-    { antique: "out", topographic: "in", ink: "in", nautical: "in" },
+    { antique: "out", topographic: "in", ink: "in", nautical: "in", painted: "out" },
   ],
   [
     "the bound atlas's thematic surveys",
     THEMATIC.map((t) => t.style),
-    { antique: "in", topographic: "in", ink: "in", nautical: "in" },
+    { antique: "in", topographic: "in", ink: "in", nautical: "in", painted: "out" },
   ],
-  ["the town plates", PROSPECT_DRESSES, { antique: "in", topographic: "out", ink: "in", nautical: "out" }],
-  ["the road strips", RIBBON_DRESSES, { antique: "in", topographic: "out", ink: "in", nautical: "out" }],
+  [
+    "the town plates",
+    PROSPECT_DRESSES,
+    { antique: "in", topographic: "out", ink: "in", nautical: "out", painted: "out" },
+  ],
+  [
+    "the road strips",
+    RIBBON_DRESSES,
+    { antique: "in", topographic: "out", ink: "in", nautical: "out", painted: "out" },
+  ],
 ];
 
 test("a list that chooses its styles holds each one written in for it here, and none written out (Issue #1617)", () => {

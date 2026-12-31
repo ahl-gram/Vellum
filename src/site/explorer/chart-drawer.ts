@@ -131,6 +131,7 @@ const DRESS: Readonly<Record<StyleName, string>> = {
   topographic: "topographic",
   ink: "pen & ink",
   nautical: "nautical",
+  painted: "painted",
 };
 export const placeholderTitle = (item: TableItem): string => `Chart \u2116 ${item.seed}`;
 const VIEW_NOUN: Readonly<Record<PlateView, string>> = { rise: "a prospect", above: "a bird's-eye", plan: "a plan" };

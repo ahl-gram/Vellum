@@ -20,7 +20,7 @@ const FIVE = `${FOUR} No stranger is welcome there.`;
 const SIX = `${FOUR} No stranger is welcome there, and none who comes ever leaves.`;
 const COUNT_20: Partial<WorldRecipe> = { mapType: "archipelago", islands: 20 };
 const COUNT_100: Partial<WorldRecipe> = { mapType: "archipelago", islands: 100 };
-const STYLE_NAMES: ReadonlyArray<StyleName> = ["antique", "topographic", "ink", "nautical"];
+const STYLE_NAMES = Object.keys(STYLES) as StyleName[];
 
 function ctxOf(world: World, style: StyleName = "antique"): RenderCtx {
   const proj = createProjection(world.elev.w, world.elev.h, 1500, marginFor(1500));

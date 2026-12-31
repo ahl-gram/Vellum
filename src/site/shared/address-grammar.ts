@@ -5,7 +5,13 @@ import type { ThemeName } from "../../render/layers/field.ts";
 import { seedFromHash } from "../explorer/address.ts";
 import { coastDraws, landDraws, readShapeKeys, shapePairs, type ShapeOverrides } from "./shape-address.ts";
 
-const STYLE_KEYS: Readonly<Record<StyleName, true>> = { antique: true, topographic: true, ink: true, nautical: true };
+const STYLE_KEYS: Readonly<Record<StyleName, true>> = {
+  antique: true,
+  topographic: true,
+  ink: true,
+  nautical: true,
+  painted: true,
+};
 const TYPE_KEYS: Readonly<Record<MapType, true>> = {
   island: true,
   archipelago: true,

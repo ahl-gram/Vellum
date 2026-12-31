@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
 import { generateRegionWorld, windowAround } from "../../src/world/region.ts";
-import { renderMap } from "../../src/render/map-renderer.ts";
+import { drawInTwoParts, renderMap } from "../../src/render/map-renderer.ts";
 import { FONT_SIZE } from "../../src/render/layers/settlements.ts";
 import { buildPlaceManifest } from "../../src/render/place-manifest.ts";
 import { STYLES, type StyleName } from "../../src/render/style.ts";
@@ -11,7 +11,7 @@ const multi = generateWorld(defaultRecipe(42, { gridW: 160, gridH: 120 }));
 const single = generateWorld(defaultRecipe(3, { gridW: 160, gridH: 120 }));
 
 const count = (svg: string, needle: string): number => svg.split(needle).length - 1;
-const ALL_STYLES: StyleName[] = ["antique", "topographic", "ink", "nautical"];
+const ALL_STYLES = Object.keys(STYLES) as StyleName[];
 
 test("fixtures have the expected realm shape", () => {
   assert.ok(multi.realms.seats.length > 1, "seed 42 should be multi-realm");
@@ -28,9 +28,9 @@ test("a multi-realm chart marks one grand capital and one seat per other realm",
   );
 });
 
-test("all four styles tier the seat glyph (decision B)", () => {
+test("every style tiers the seat glyph (decision B)", () => {
   for (const style of ALL_STYLES) {
-    const svg = renderMap(multi, { style });
+    const svg = drawInTwoParts(multi, { style }).lines;
     assert.equal(count(svg, 'class="settlement-capital"'), 1, `${style}: one grand capital`);
     assert.equal(count(svg, 'class="settlement-seat"'), multi.realms.seats.length - 1, `${style}: seats tiered`);
   }
@@ -129,7 +129,7 @@ test("region sheets stamp data-tier/data-name; world sheets stay golden-clean (#
 test("g.settlement data-idx aligns with the manifest place idx space, in every style (#93)", () => {
   const manifestIdx = [...buildPlaceManifest(multi, 1500).places.map((p) => p.idx)].sort((a, b) => a - b);
   for (const style of ALL_STYLES) {
-    const svg = renderMap(multi, { style });
+    const svg = drawInTwoParts(multi, { style }).lines;
     const ids = [...svg.matchAll(/<g class="settlement" data-idx="(\d+)">/g)]
       .map((m) => Number(m[1]))
       .sort((a, b) => a - b);

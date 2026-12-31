@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { el, renderSvg } from "../../src/render/svg.ts";
-import { STYLES } from "../../src/render/style.ts";
+import { STYLES, type StyleName } from "../../src/render/style.ts";
 import { armsNode, armsPlacements, armsSvgDocument, paletteForStyle } from "../../src/render/layers/heraldry.ts";
 import { CULTURE_CHARGES, type Arms, type Tincture } from "../../src/society/heraldry.ts";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
@@ -20,7 +20,7 @@ const SAMPLES: Arms[] = [
 ];
 
 const SIZE = 90;
-const STYLE_NAMES = ["antique", "topographic", "ink", "nautical"] as const;
+const STYLE_NAMES = Object.keys(STYLES) as StyleName[];
 
 function viewBoxMax(svg: string): number {
   const m = svg.match(/viewBox="0 0 ([\d.]+) ([\d.]+)"/);
@@ -266,7 +266,7 @@ test("#25 every ink hatch tile has an opaque paper base (no bleed-through)", () 
 });
 
 test("#25 colour styles keep solid field fills, never patterns", () => {
-  for (const name of ["antique", "topographic", "nautical"] as const) {
+  for (const name of STYLE_NAMES.filter((s) => !STYLES[s].monochrome)) {
     const pal = paletteForStyle(STYLES[name]);
     const doc = armsSvgDocument({ division: "plain", field: ["azure"], charge: null }, SIZE, pal, name);
     assert.ok(!doc.includes("<pattern"), `${name} field is a solid fill, no hatch`);

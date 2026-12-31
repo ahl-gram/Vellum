@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createField, type Field } from "../../src/core/grid.ts";
 import { isoLayer, isolines } from "../../src/render/layers/iso.ts";
-import { renderMap } from "../../src/render/map-renderer.ts";
+import { drawInTwoParts, renderMap } from "../../src/render/map-renderer.ts";
 import { renderSvg } from "../../src/render/svg.ts";
 import type { RenderCtx } from "../../src/render/context.ts";
 import type { ThemeName } from "../../src/render/layers/field.ts";
@@ -10,7 +10,7 @@ import { STYLES, type StyleName } from "../../src/render/style.ts";
 import { marchingSquares } from "../../src/terrain/contours.ts";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
 
-const STYLE_NAMES: StyleName[] = ["antique", "topographic", "ink", "nautical"];
+const STYLE_NAMES = Object.keys(STYLES) as StyleName[];
 
 test("isolines: a monotonic field yields evenly spaced levels, ordered by value", () => {
   // Vertical gradient 0..1; 13 rows and 10 level-slots are coprime, so no iso value ever lands exactly on a lattice value.
@@ -113,7 +113,7 @@ test("the rainfall isohyets lead the plate; the temperature isotherms stay faint
 test("the temperature plate carries coastline-clipped isotherms in every style", () => {
   const world = generateWorld(defaultRecipe(42));
   for (const style of STYLE_NAMES) {
-    const svg = renderMap(world, { style, theme: "climate" });
+    const svg = drawInTwoParts(world, { style, theme: "climate" }).lines;
     const layer = svg.match(/<g id="layer-iso">[\s\S]*?<\/g><\/g>/)?.[0];
     assert.ok(layer, `${style}: isotherm layer present`);
     assert.match(
@@ -133,7 +133,7 @@ test("the temperature plate carries coastline-clipped isotherms in every style",
 test("the rainfall plate carries coastline-clipped isohyets in every style", () => {
   const world = generateWorld(defaultRecipe(42));
   for (const style of STYLE_NAMES) {
-    const svg = renderMap(world, { style, theme: "moisture" });
+    const svg = drawInTwoParts(world, { style, theme: "moisture" }).lines;
     const layer = svg.match(/<g id="layer-iso">[\s\S]*?<\/g><\/g>/)?.[0];
     assert.ok(layer, `${style}: isohyet layer present`);
     assert.match(

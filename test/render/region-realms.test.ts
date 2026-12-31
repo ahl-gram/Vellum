@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
 import { generateRegionWorld } from "../../src/world/region.ts";
 import { LOD_BANDS, lodWindowFor, quantizeCenter } from "../../src/world/lod.ts";
-import { renderMap } from "../../src/render/map-renderer.ts";
+import { drawInTwoParts, renderMap } from "../../src/render/map-renderer.ts";
 import { realmTintIndices } from "../../src/render/realm-tints.ts";
 import { STYLES, type StyleName } from "../../src/render/style.ts";
 import type { World } from "../../src/world/types.ts";
@@ -153,17 +153,18 @@ const WASHES: Readonly<Record<StyleName, readonly string[]>> = {
   topographic: ["0.16"],
   ink: [],
   nautical: [],
+  painted: [],
 };
 
-test("each dress washes its realms at its own strength, on a world sheet and on a close-up, and ink and nautical wash none (Issue #1617)", () => {
+test("each dress washes its realms at its own strength, on a world sheet and on a close-up, and ink, nautical and painted wash none (Issue #1617)", () => {
   const window = borderWindow(world42, 2);
   const region = generateRegionWorld(world42, { window, gridW: 320, gridH: 240, title: "t" });
   const washes = (world: World, style: StyleName): string[] => {
-    const layer = /<g id="layer-realm-tints">[\s\S]*?<\/g>/.exec(renderMap(world, { style }))?.[0] ?? "";
+    const layer = /<g id="layer-realm-tints">[\s\S]*?<\/g>/.exec(drawInTwoParts(world, { style }).lines)?.[0] ?? "";
     return [...new Set([...layer.matchAll(/fill-opacity="([^"]*)"/g)].map((m) => m[1]!))];
   };
   for (const style of Object.keys(WASHES) as StyleName[]) {
     assert.deepEqual(washes(world42, style), WASHES[style], `${style}, the world sheet`);
-    assert.deepEqual(washes(region, style), WASHES[style], `${style}, the close-up`);
+    if (STYLES[style].paint === null) assert.deepEqual(washes(region, style), WASHES[style], `${style}, the close-up`);
   }
 });

@@ -60,6 +60,7 @@ const STYLE_ADJECTIVES: Record<StyleName, string> = {
   topographic: "Topographic",
   ink: "Pen-and-ink",
   nautical: "Nautical",
+  painted: "Painted",
 };
 
 const THEME_LEADS: Record<ThemeName, string> = {
@@ -302,7 +303,10 @@ export function layOut(world: World, opts: RenderOptions = {}): SheetLayout {
   return { ctx, plans, labelled: labelledLayers(ctx, plans, opts) };
 }
 
-export function renderMap(world: World, opts: RenderOptions = {}): string {
+/** The lines come first, with an empty frame where the picture goes, because the paint takes about two seconds (Issue #1616, ruling 17). A style with no paint has no picture. */
+type TwoParts = { readonly lines: string; readonly picture: (() => string) | null };
+
+export function drawInTwoParts(world: World, opts: RenderOptions = {}): TwoParts {
   const { ctx, plans, labelled } = layOut(world, opts);
   const description = describeChart(world, ctx.style.name, opts.theme);
   const coastD = ctx.coastRings.map((r) => pathFrom(r, true)).join("");
@@ -311,5 +315,7 @@ export function renderMap(world: World, opts: RenderOptions = {}): string {
   const furniture = furnitureFor(ctx, plans);
   const defs = chartDefs(ctx, coastD, landClip);
 
-  return renderSvg(chartRoot(ctx, opts, { description, defs, mapLayers, furniture }));
+  return { lines: renderSvg(chartRoot(ctx, opts, { description, defs, mapLayers, furniture })), picture: null };
 }
+
+export const renderMap = (world: World, opts: RenderOptions = {}): string => drawInTwoParts(world, opts).lines;

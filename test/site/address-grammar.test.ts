@@ -68,7 +68,7 @@ test("readWorldKeys reads style, type and band only from the house's lists", () 
   assert.equal(readWorldKeys(new URLSearchParams("style=gothic")).style, null);
   assert.equal(readWorldKeys(new URLSearchParams("type=moon")).type, null);
   assert.equal(readWorldKeys(new URLSearchParams("band=arid")).band, null);
-  for (const style of ["antique", "topographic", "ink", "nautical"])
+  for (const style of ["antique", "topographic", "ink", "nautical", "painted"])
     assert.equal(readWorldKeys(new URLSearchParams(`style=${style}`)).style, style);
   for (const type of ["island", "archipelago", "continent", "citystate"])
     assert.equal(readWorldKeys(new URLSearchParams(`type=${type}`)).type, type);
