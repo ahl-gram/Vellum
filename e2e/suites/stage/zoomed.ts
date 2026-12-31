@@ -7,6 +7,7 @@ import { LENS, lensRest, ZOOM_IN } from "../print-room/print.ts";
 import { fillPressOf } from "../slide-away/kit.ts";
 import { RR_LENS } from "../reading-room/kit.ts";
 import { GLYPH_LINES } from "./glyphs.ts";
+import { restyled } from "./restyled.ts";
 import { fillOf, PIECES_READ } from "./slide-kit.ts";
 import { THIN_LINES, thinFootFaults, thinTopFaults, thinTopFoot } from "./thin-lines.ts";
 import type { ThinLines } from "./thin-lines.ts";
@@ -64,19 +65,14 @@ type Ring = {
   font: number;
 } | null;
 
-const RING = (selector: string): Payload<Ring> =>
+const RING = (selector: string): Payload<NonNullable<Ring>> =>
   `(() => { const a = document.querySelector(${JSON.stringify(selector)}); const cs = getComputedStyle(a), b = a.getBoundingClientRect(), rg = new Range(); rg.selectNodeContents(a); const t = rg.getBoundingClientRect(), prev = a.previousElementSibling; return { visible: a.matches(":focus-visible"), colour: (${PAGE_RGBA})(cs.outlineColor), box: [b.left, b.top, b.right, b.bottom], text: [t.left, t.top, t.right, t.bottom], prevRight: prev ? prev.getBoundingClientRect().right : null, reach: parseFloat(cs.outlineWidth) + parseFloat(cs.outlineOffset), font: parseFloat(cs.fontSize) }; })()`;
 
-// The colour is read on a later task than the focus: in the focus's own task the ring still reads the colour it started from (measured 2026-10-22, 1024x768 zoomed Explorer, [1,0,1,0] for the mark), so the read polls until two reads agree.
-async function ringOf(ctx: SuiteContext, selector: string): Promise<Ring> {
+export async function ringOf(ctx: SuiteContext, selector: string): Promise<Ring> {
   const focus: Payload<boolean> = `(() => { const a = document.querySelector(${JSON.stringify(selector)}); if (!a) return false; a.focus(); return true; })()`;
   if (!(await ctx.evaluate(focus))) return null;
   try {
-    return await makeSettle(ctx)(
-      RING(selector),
-      (d, last) => d.visible && !!last && JSON.stringify(d.colour) === JSON.stringify(last.colour),
-      `EZ ring ${selector}`,
-    );
+    return await restyled(ctx, RING(selector), `EZ ring ${selector}`, (d) => d.visible);
   } finally {
     await ctx.evaluate("document.activeElement instanceof HTMLElement && document.activeElement.blur()");
   }
@@ -141,27 +137,19 @@ async function readRoom(ctx: SuiteContext, page: string, w: number, h: number, a
   return { page, at, s, zoomed, presses, ...zoomedRead };
 }
 
-async function readZoomed(ctx: SuiteContext, page: string, h: number, ask: Ask): Promise<Zoomed> {
+export async function readZoomed(ctx: SuiteContext, page: string, h: number, ask: Ask): Promise<Zoomed> {
   const panels = await ctx.evaluate(PANELS);
-  const seen = ask.held
-    ? await makeSettle(ctx)(GLYPH_LINES, sameJson, `EZ ${page} held home`)
-    : await ctx.evaluate(GLYPH_LINES);
+  const seen = ask.held ? await restyled(ctx, GLYPH_LINES, `EZ ${page} held home`) : await ctx.evaluate(GLYPH_LINES);
   const lines = seen.filter(
     (g) =>
       (ask.pieces.includes(g.piece as Piece) || (ask.mark && g.t.startsWith("the section mark"))) &&
       (!ask.onScreen || (g.row >= 0 && g.row < h)),
   );
-  // Every ink is read before the first ground read: under the suite's reduced motion a hide style's removal leaves the next ink read at transparent for a frame (measured 2026-10-22, every chart folio line read 1.8 to 2.3 behind the panel), so an ink read inside a style polls until two reads agree.
+  // Every ink is read before the first ground read: under the suite's reduced motion a hide style's removal leaves the next ink read at transparent for a frame (measured 2026-10-22, every chart folio line read 1.8 to 2.3 behind the panel).
   const tanInk: Record<Sub, Glyph[]> = { sub: [], coords: [] };
   for (const k of ask.lineTan)
     tanInk[k] = await withStyle(ctx, `ez-line-tan-${k}`, LINE_TAN[k], async () =>
-      (
-        await makeSettle(ctx)(
-          GLYPH_LINES,
-          (d, last) => !!last && JSON.stringify(d) === JSON.stringify(last),
-          `EZ ${page} ${k} in line-tan`,
-        )
-      ).filter((g) => g.piece === "chart folio"),
+      (await restyled(ctx, GLYPH_LINES, `EZ ${page} ${k} in line-tan`)).filter((g) => g.piece === "chart folio"),
     );
   const read = await grounds(ctx, lines);
   const lineTan: Record<Sub, Reads | null> = { sub: null, coords: null };
