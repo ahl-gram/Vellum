@@ -37,6 +37,15 @@ test("chart honors --style and --seed (acceptance: chart --seed 7 --style ink)",
   assert.equal(parsed.style, "ink");
 });
 
+test("chart draws the painted style, its paint inside the file, and writes the same file again from the seed it stamps (Issue #1641)", async (t) => {
+  t.after(() => rm(TMP, { recursive: true, force: true }));
+  const args = ["--seed", "11", "--grid", "80x60", "--width", "400", "--style", "painted"];
+  const svg = await draw(args, "painted");
+  assert.equal(recipeFromSvg(svg)?.style, "painted");
+  assert.match(svg, /<image id="layer-paint" href="data:image\/jpeg;base64,/);
+  assert.ok((await draw(args, "painted-again")) === svg, "the same seed draws the same file");
+});
+
 test("an unknown verb is rejected once chart is the only command", async () => {
   await assert.rejects(
     () => main(["poster", "--seed", "42"]),
@@ -75,8 +84,8 @@ const REFUSALS: ReadonlyArray<readonly [flag: string, args: readonly string[], m
   ["width", ["--width", "7000"], WIDTH_RANGE],
   ["grid", ["--grid", "abc"], '--grid expects WxH (e.g. 320x240), got "abc"'],
   ["grid", ["--grid", "10x10"], "--grid must be between 40x30 and 1200x900"],
-  ["style", ["--style", "bogus"], 'unknown style "bogus" (use antique | topographic | ink | nautical)'],
-  ["style", ["--style", "toString"], 'unknown style "toString" (use antique | topographic | ink | nautical)'],
+  ["style", ["--style", "bogus"], 'unknown style "bogus" (use antique | topographic | ink | nautical | painted)'],
+  ["style", ["--style", "toString"], 'unknown style "toString" (use antique | topographic | ink | nautical | painted)'],
   ["type", ["--type", "bogus"], 'unknown map type "bogus"'],
   ["band", ["--band", "bogus"], 'unknown climate band "bogus"'],
   ["theme", ["--theme", "bogus"], 'unknown theme "bogus" (use vegetation | climate | moisture | population)'],
