@@ -1,0 +1,70 @@
+chart 34
+  today's antique: places named 25 of 26; waters and woods named 11 of 14
+  fall  places named 25 of 26; waters and woods named 11 of 14; names on another place's mark 4, the worst by 70% of the smaller shape
+        not named: The Waters of Chish, The Muusheil Gol, The Waters of Soongchun, Loollo
+        on a mark: Sheigan 70%, Yeikhot 13%, Tatgan 9%, River Nen 11%
+  keep  places named 26 of 26; waters and woods named 10 of 14; names on another place's mark 1, the worst by 11% of the smaller shape
+        not named: River Kunchash, The Waters of Chish, The Muusheil Gol, The Waters of Soongchun
+        on a mark: River Nen 11%
+  seek  places named 26 of 26; waters and woods named 11 of 14; names on another place's mark 0
+        not named: River Kunchash, The Waters of Chish, The Muusheil Gol
+        on a mark: none
+chart 42
+  today's antique: places named 25 of 26; waters and woods named 11 of 15
+  fall  places named 25 of 26; waters and woods named 11 of 15; names on another place's mark 6, the worst by 83% of the smaller shape
+        not named: River Naipaupai, The Roruke Falls, The Waters of Muku, The Eye of Mung, Lokai
+        on a mark: Laukuwelua 83%, River Noa 63%, The Roki Falls 20%, The Roanono Falls 57%, The Waters of Lalo 48%, River Ren 34%
+  keep  places named 26 of 26; waters and woods named 6 of 15; names on another place's mark 0
+        not named: River Naipaupai, River Noa, The Roruke Falls, The Waters of Lalo, River Ren, The Waters of Muku, The Roki Falls, The Roanono Falls, The Eye of Mung
+        on a mark: none
+  seek  places named 26 of 26; waters and woods named 11 of 15; names on another place's mark 0
+        not named: River Naipaupai, The Waters of Lalo, The Waters of Muku, The Eye of Mung
+        on a mark: none
+chart 47
+  today's antique: places named 26 of 26; waters and woods named 7 of 8
+  fall  places named 25 of 26; waters and woods named 7 of 8; names on another place's mark 4, the worst by 80% of the smaller shape
+        not named: The Lorzva Reka, Byndad
+        on a mark: Rusve 80%, The Krisan Reka 4%, The Mer Reka 54%, The Gasteva 10%
+  keep  places named 26 of 26; waters and woods named 6 of 8; names on another place's mark 2, the worst by 10% of the smaller shape
+        not named: The Lorzva Reka, The Mer Reka
+        on a mark: The Krisan Reka 4%, The Gasteva 10%
+  seek  places named 26 of 26; waters and woods named 8 of 8; names on another place's mark 0
+        not named: none
+        on a mark: none
+chart 61
+  today's antique: places named 26 of 26; waters and woods named 9 of 11
+  fall  places named 26 of 26; waters and woods named 9 of 11; names on another place's mark 3, the worst by 87% of the smaller shape
+        not named: Wadi Fararaza, The Waters of Saidinsa
+        on a mark: Mirsahesh 58%, The Waters of Ishu 61%, The Waters of Azainai 87%
+  keep  places named 26 of 26; waters and woods named 7 of 11; names on another place's mark 0
+        not named: The Waters of Azainai, The Waters of Ishu, Wadi Fararaza, The Waters of Saidinsa
+        on a mark: none
+  seek  places named 26 of 26; waters and woods named 10 of 11; names on another place's mark 0
+        not named: The Waters of Saidinsa
+        on a mark: none
+close-up 34-close, The Environs of Seishgan
+  fall  places named 3 of 3; waters and woods named 0 of 0; names on another place's mark 0
+        not named: none
+        on a mark: none
+  keep  places named 3 of 3; waters and woods named 0 of 0; names on another place's mark 0
+        not named: none
+        on a mark: none
+  seek  places named 3 of 3; waters and woods named 0 of 0; names on another place's mark 0
+        not named: none
+        on a mark: none
+close-up 61-close, The Environs of Mam
+  fall  places named 1 of 1; waters and woods named 0 of 0; names on another place's mark 0
+        not named: none
+        on a mark: none
+  keep  places named 1 of 1; waters and woods named 0 of 0; names on another place's mark 0
+        not named: none
+        on a mark: none
+  seek  places named 1 of 1; waters and woods named 0 of 0; names on another place's mark 0
+        not named: none
+        on a mark: none
+charts 1 to 120 together
+  today's antique: places named 3058 of 3075; waters and woods named 1102 of 1398
+  fall  places named 3043 of 3075; waters and woods named 1114 of 1398; names on another place's mark 494, the worst by 100% of the smaller shape; charts with one on a mark 119; charts naming fewer than "fall" 0
+  keep  places named 3071 of 3075; waters and woods named 914 of 1398; names on another place's mark 85, the worst by 15% of the smaller shape; charts with one on a mark 62; charts naming fewer than "fall" 102
+  seek  places named 3074 of 3075; waters and woods named 1185 of 1398; names on another place's mark 3, the worst by 26% of the smaller shape; charts with one on a mark 3; charts naming fewer than "fall" 19
+  the names "seek" still leaves on a mark: chart 35: Bawitsaiyama 26%; chart 64: Maluskara 19%; chart 70: Nikhaa 15%

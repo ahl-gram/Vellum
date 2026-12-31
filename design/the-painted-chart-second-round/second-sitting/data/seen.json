@@ -1,0 +1,1421 @@
+{
+ "map": {
+  "painterly": [
+   {
+    "name": "Laukuwelua",
+    "kind": "capital",
+    "at15": 53,
+    "most": 4.46
+   },
+   {
+    "name": "Weki",
+    "kind": "seat",
+    "at15": 47,
+    "most": 4.17
+   },
+   {
+    "name": "Toatauhe",
+    "kind": "seat",
+    "at15": 40,
+    "most": 4.96
+   },
+   {
+    "name": "Paukilua",
+    "kind": "town",
+    "at15": 32,
+    "most": 7.19
+   },
+   {
+    "name": "Naukoa",
+    "kind": "town",
+    "at15": 31,
+    "most": 3.14
+   },
+   {
+    "name": "Nailo",
+    "kind": "town",
+    "at15": 24,
+    "most": 3.68
+   },
+   {
+    "name": "Loatunui",
+    "kind": "town",
+    "at15": 36,
+    "most": 9.03
+   },
+   {
+    "name": "Lamahai",
+    "kind": "town",
+    "at15": 22,
+    "most": 4.33
+   },
+   {
+    "name": "Noloatatani",
+    "kind": "town",
+    "at15": 31,
+    "most": 3.46
+   },
+   {
+    "name": "Waun",
+    "kind": "town",
+    "at15": 30,
+    "most": 3.48
+   },
+   {
+    "name": "Lokai",
+    "kind": "village",
+    "at15": 13,
+    "most": 2.47
+   },
+   {
+    "name": "Rauhelunui",
+    "kind": "village",
+    "at15": 11,
+    "most": 2.5
+   },
+   {
+    "name": "Kai",
+    "kind": "village",
+    "at15": 11,
+    "most": 2.86
+   },
+   {
+    "name": "Pong",
+    "kind": "village",
+    "at15": 9,
+    "most": 2.37
+   },
+   {
+    "name": "Nanawotani",
+    "kind": "village",
+    "at15": 13,
+    "most": 2.52
+   },
+   {
+    "name": "Poalo",
+    "kind": "village",
+    "at15": 14,
+    "most": 2.24
+   },
+   {
+    "name": "Pelo",
+    "kind": "village",
+    "at15": 18,
+    "most": 3.95
+   },
+   {
+    "name": "Won",
+    "kind": "village",
+    "at15": 11,
+    "most": 2.4
+   },
+   {
+    "name": "Nurunui",
+    "kind": "village",
+    "at15": 11,
+    "most": 2.48
+   },
+   {
+    "name": "Laihoanui",
+    "kind": "ruin",
+    "at15": 12,
+    "most": 5.26
+   },
+   {
+    "name": "Kehenainui",
+    "kind": "village",
+    "at15": 12,
+    "most": 2.27
+   },
+   {
+    "name": "Pale",
+    "kind": "village",
+    "at15": 16,
+    "most": 2.48
+   },
+   {
+    "name": "Homaitani",
+    "kind": "ruin",
+    "at15": 16,
+    "most": 3.59
+   },
+   {
+    "name": "Wuwatau",
+    "kind": "village",
+    "at15": 17,
+    "most": 2.52
+   },
+   {
+    "name": "Tewetulua",
+    "kind": "village",
+    "at15": 11,
+    "most": 2.58
+   },
+   {
+    "name": "Haireno",
+    "kind": "village",
+    "at15": 20,
+    "most": 3.8
+   }
+  ],
+  "inked": [
+   {
+    "name": "Laukuwelua",
+    "kind": "capital",
+    "at15": 43,
+    "most": 6.82
+   },
+   {
+    "name": "Weki",
+    "kind": "seat",
+    "at15": 35,
+    "most": 4.21
+   },
+   {
+    "name": "Toatauhe",
+    "kind": "seat",
+    "at15": 23,
+    "most": 5.31
+   },
+   {
+    "name": "Paukilua",
+    "kind": "town",
+    "at15": 28,
+    "most": 5.87
+   },
+   {
+    "name": "Naukoa",
+    "kind": "town",
+    "at15": 22,
+    "most": 2.68
+   },
+   {
+    "name": "Nailo",
+    "kind": "town",
+    "at15": 21,
+    "most": 3.03
+   },
+   {
+    "name": "Loatunui",
+    "kind": "town",
+    "at15": 25,
+    "most": 4.61
+   },
+   {
+    "name": "Lamahai",
+    "kind": "town",
+    "at15": 15,
+    "most": 3.72
+   },
+   {
+    "name": "Noloatatani",
+    "kind": "town",
+    "at15": 22,
+    "most": 3.55
+   },
+   {
+    "name": "Waun",
+    "kind": "town",
+    "at15": 25,
+    "most": 2.82
+   },
+   {
+    "name": "Lokai",
+    "kind": "village",
+    "at15": 13,
+    "most": 2.67
+   },
+   {
+    "name": "Rauhelunui",
+    "kind": "village",
+    "at15": 15,
+    "most": 3.34
+   },
+   {
+    "name": "Kai",
+    "kind": "village",
+    "at15": 9,
+    "most": 2.44
+   },
+   {
+    "name": "Pong",
+    "kind": "village",
+    "at15": 13,
+    "most": 3.69
+   },
+   {
+    "name": "Nanawotani",
+    "kind": "village",
+    "at15": 9,
+    "most": 2.55
+   },
+   {
+    "name": "Poalo",
+    "kind": "village",
+    "at15": 13,
+    "most": 3.37
+   },
+   {
+    "name": "Pelo",
+    "kind": "village",
+    "at15": 13,
+    "most": 3.63
+   },
+   {
+    "name": "Won",
+    "kind": "village",
+    "at15": 10,
+    "most": 2.44
+   },
+   {
+    "name": "Nurunui",
+    "kind": "village",
+    "at15": 14,
+    "most": 5.01
+   },
+   {
+    "name": "Laihoanui",
+    "kind": "ruin",
+    "at15": 4,
+    "most": 3.89
+   },
+   {
+    "name": "Kehenainui",
+    "kind": "village",
+    "at15": 16,
+    "most": 3
+   },
+   {
+    "name": "Pale",
+    "kind": "village",
+    "at15": 11,
+    "most": 3.21
+   },
+   {
+    "name": "Homaitani",
+    "kind": "ruin",
+    "at15": 7,
+    "most": 2.63
+   },
+   {
+    "name": "Wuwatau",
+    "kind": "village",
+    "at15": 16,
+    "most": 2.91
+   },
+   {
+    "name": "Tewetulua",
+    "kind": "village",
+    "at15": 16,
+    "most": 3.36
+   },
+   {
+    "name": "Haireno",
+    "kind": "village",
+    "at15": 16,
+    "most": 3.14
+   }
+  ],
+  "first sitting's": [
+   {
+    "name": "Laukuwelua",
+    "kind": "capital",
+    "at15": 87,
+    "most": 9.24
+   },
+   {
+    "name": "Weki",
+    "kind": "seat",
+    "at15": 59,
+    "most": 4.81
+   },
+   {
+    "name": "Toatauhe",
+    "kind": "seat",
+    "at15": 41,
+    "most": 7.21
+   },
+   {
+    "name": "Paukilua",
+    "kind": "town",
+    "at15": 31,
+    "most": 13.77
+   },
+   {
+    "name": "Naukoa",
+    "kind": "town",
+    "at15": 35,
+    "most": 5.45
+   },
+   {
+    "name": "Nailo",
+    "kind": "town",
+    "at15": 32,
+    "most": 6.38
+   },
+   {
+    "name": "Loatunui",
+    "kind": "town",
+    "at15": 44,
+    "most": 8.05
+   },
+   {
+    "name": "Lamahai",
+    "kind": "town",
+    "at15": 19,
+    "most": 4.06
+   },
+   {
+    "name": "Noloatatani",
+    "kind": "town",
+    "at15": 28,
+    "most": 5.73
+   },
+   {
+    "name": "Waun",
+    "kind": "town",
+    "at15": 35,
+    "most": 4.41
+   },
+   {
+    "name": "Lokai",
+    "kind": "village",
+    "at15": 20,
+    "most": 3.56
+   },
+   {
+    "name": "Rauhelunui",
+    "kind": "village",
+    "at15": 12,
+    "most": 3.61
+   },
+   {
+    "name": "Kai",
+    "kind": "village",
+    "at15": 14,
+    "most": 4.15
+   },
+   {
+    "name": "Pong",
+    "kind": "village",
+    "at15": 13,
+    "most": 3.35
+   },
+   {
+    "name": "Nanawotani",
+    "kind": "village",
+    "at15": 17,
+    "most": 3.24
+   },
+   {
+    "name": "Poalo",
+    "kind": "village",
+    "at15": 22,
+    "most": 4.7
+   },
+   {
+    "name": "Pelo",
+    "kind": "village",
+    "at15": 18,
+    "most": 4.95
+   },
+   {
+    "name": "Won",
+    "kind": "village",
+    "at15": 14,
+    "most": 2.74
+   },
+   {
+    "name": "Nurunui",
+    "kind": "village",
+    "at15": 14,
+    "most": 4.01
+   },
+   {
+    "name": "Laihoanui",
+    "kind": "ruin",
+    "at15": 10,
+    "most": 2.34
+   },
+   {
+    "name": "Kehenainui",
+    "kind": "village",
+    "at15": 21,
+    "most": 3.86
+   },
+   {
+    "name": "Pale",
+    "kind": "village",
+    "at15": 14,
+    "most": 5.09
+   },
+   {
+    "name": "Homaitani",
+    "kind": "ruin",
+    "at15": 12,
+    "most": 2.06
+   },
+   {
+    "name": "Wuwatau",
+    "kind": "village",
+    "at15": 22,
+    "most": 3.92
+   },
+   {
+    "name": "Tewetulua",
+    "kind": "village",
+    "at15": 16,
+    "most": 3.56
+   },
+   {
+    "name": "Haireno",
+    "kind": "village",
+    "at15": 24,
+    "most": 4.45
+   }
+  ]
+ },
+ "deepest": {
+  "painterly": [
+   {
+    "name": "Noloatatani",
+    "kind": "town",
+    "at15": 276,
+    "most": 5.12
+   },
+   {
+    "name": "Nelo",
+    "kind": "hamlet",
+    "at15": 40,
+    "most": 8.51
+   },
+   {
+    "name": "Pehoakoa",
+    "kind": "farmstead",
+    "at15": 5,
+    "most": 2.83
+   },
+   {
+    "name": "Wulo",
+    "kind": "mill",
+    "at15": 69,
+    "most": 7.31
+   },
+   {
+    "name": "Tomau",
+    "kind": "farmstead",
+    "at15": 52,
+    "most": 8.05
+   },
+   {
+    "name": "Hama",
+    "kind": "farmstead",
+    "at15": 18,
+    "most": 3.71
+   },
+   {
+    "name": "Herehunui",
+    "kind": "farmstead",
+    "at15": 29,
+    "most": 3.03
+   },
+   {
+    "name": "Pentani",
+    "kind": "farmstead",
+    "at15": 9,
+    "most": 3.22
+   },
+   {
+    "name": "Haung",
+    "kind": "farmstead",
+    "at15": 27,
+    "most": 5.5
+   },
+   {
+    "name": "Naupuru",
+    "kind": "farmstead",
+    "at15": 49,
+    "most": 7.26
+   },
+   {
+    "name": "Lau",
+    "kind": "farmstead",
+    "at15": 52,
+    "most": 8.61
+   },
+   {
+    "name": "Kuponupua",
+    "kind": "farmstead",
+    "at15": 37,
+    "most": 3.35
+   },
+   {
+    "name": "Poapoa",
+    "kind": "farmstead",
+    "at15": 6,
+    "most": 3.73
+   },
+   {
+    "name": "Tong",
+    "kind": "farmstead",
+    "at15": 12,
+    "most": 2.99
+   },
+   {
+    "name": "Nauha",
+    "kind": "farmstead",
+    "at15": 25,
+    "most": 3
+   },
+   {
+    "name": "Wai",
+    "kind": "farmstead",
+    "at15": 46,
+    "most": 3.3
+   },
+   {
+    "name": "Toatarautani",
+    "kind": "farmstead",
+    "at15": 25,
+    "most": 2.9
+   }
+  ],
+  "inked": [
+   {
+    "name": "Noloatatani",
+    "kind": "town",
+    "at15": 253,
+    "most": 6.98
+   },
+   {
+    "name": "Nelo",
+    "kind": "hamlet",
+    "at15": 42,
+    "most": 10.91
+   },
+   {
+    "name": "Pehoakoa",
+    "kind": "farmstead",
+    "at15": 18,
+    "most": 2.36
+   },
+   {
+    "name": "Wulo",
+    "kind": "mill",
+    "at15": 72,
+    "most": 4.63
+   },
+   {
+    "name": "Tomau",
+    "kind": "farmstead",
+    "at15": 58,
+    "most": 7.72
+   },
+   {
+    "name": "Hama",
+    "kind": "farmstead",
+    "at15": 28,
+    "most": 2.3
+   },
+   {
+    "name": "Herehunui",
+    "kind": "farmstead",
+    "at15": 32,
+    "most": 3.14
+   },
+   {
+    "name": "Pentani",
+    "kind": "farmstead",
+    "at15": 25,
+    "most": 2.76
+   },
+   {
+    "name": "Haung",
+    "kind": "farmstead",
+    "at15": 30,
+    "most": 3.73
+   },
+   {
+    "name": "Naupuru",
+    "kind": "farmstead",
+    "at15": 54,
+    "most": 7.27
+   },
+   {
+    "name": "Lau",
+    "kind": "farmstead",
+    "at15": 54,
+    "most": 7.17
+   },
+   {
+    "name": "Kuponupua",
+    "kind": "farmstead",
+    "at15": 33,
+    "most": 3.55
+   },
+   {
+    "name": "Poapoa",
+    "kind": "farmstead",
+    "at15": 16,
+    "most": 2.57
+   },
+   {
+    "name": "Tong",
+    "kind": "farmstead",
+    "at15": 21,
+    "most": 2.39
+   },
+   {
+    "name": "Nauha",
+    "kind": "farmstead",
+    "at15": 31,
+    "most": 2.82
+   },
+   {
+    "name": "Wai",
+    "kind": "farmstead",
+    "at15": 35,
+    "most": 4.51
+   },
+   {
+    "name": "Toatarautani",
+    "kind": "farmstead",
+    "at15": 21,
+    "most": 3.21
+   }
+  ],
+  "first sitting's": [
+   {
+    "name": "Noloatatani",
+    "kind": "town",
+    "at15": 406,
+    "most": 11.84
+   },
+   {
+    "name": "Nelo",
+    "kind": "hamlet",
+    "at15": 85,
+    "most": 12.95
+   },
+   {
+    "name": "Pehoakoa",
+    "kind": "farmstead",
+    "at15": 38,
+    "most": 3.81
+   },
+   {
+    "name": "Wulo",
+    "kind": "mill",
+    "at15": 62,
+    "most": 6.86
+   },
+   {
+    "name": "Tomau",
+    "kind": "farmstead",
+    "at15": 35,
+    "most": 12.6
+   },
+   {
+    "name": "Hama",
+    "kind": "farmstead",
+    "at15": 38,
+    "most": 3.93
+   },
+   {
+    "name": "Herehunui",
+    "kind": "farmstead",
+    "at15": 35,
+    "most": 3.43
+   },
+   {
+    "name": "Pentani",
+    "kind": "farmstead",
+    "at15": 46,
+    "most": 5.81
+   },
+   {
+    "name": "Haung",
+    "kind": "farmstead",
+    "at15": 35,
+    "most": 4.27
+   },
+   {
+    "name": "Naupuru",
+    "kind": "farmstead",
+    "at15": 32,
+    "most": 11.52
+   },
+   {
+    "name": "Lau",
+    "kind": "farmstead",
+    "at15": 33,
+    "most": 11.69
+   },
+   {
+    "name": "Kuponupua",
+    "kind": "farmstead",
+    "at15": 50,
+    "most": 4.27
+   },
+   {
+    "name": "Poapoa",
+    "kind": "farmstead",
+    "at15": 43,
+    "most": 3.8
+   },
+   {
+    "name": "Tong",
+    "kind": "farmstead",
+    "at15": 36,
+    "most": 5.65
+   },
+   {
+    "name": "Nauha",
+    "kind": "farmstead",
+    "at15": 51,
+    "most": 5.18
+   },
+   {
+    "name": "Wai",
+    "kind": "farmstead",
+    "at15": 32,
+    "most": 7.06
+   },
+   {
+    "name": "Toatarautani",
+    "kind": "farmstead",
+    "at15": 34,
+    "most": 5.06
+   }
+  ]
+ },
+ "villages": {
+  "painterly": {
+   "34": [
+    {
+     "name": "Guutoor",
+     "kind": "village",
+     "at15": 4,
+     "most": 1.87
+    },
+    {
+     "name": "Geg",
+     "kind": "village",
+     "at15": 12,
+     "most": 3.62
+    },
+    {
+     "name": "Shuu",
+     "kind": "village",
+     "at15": 10,
+     "most": 2.36
+    },
+    {
+     "name": "Boongkhoo",
+     "kind": "village",
+     "at15": 14,
+     "most": 3.47
+    },
+    {
+     "name": "Mendeikhot",
+     "kind": "village",
+     "at15": 13,
+     "most": 4.42
+    },
+    {
+     "name": "Duugbalik",
+     "kind": "village",
+     "at15": 14,
+     "most": 3.41
+    },
+    {
+     "name": "Tengkebalik",
+     "kind": "village",
+     "at15": 9,
+     "most": 3.24
+    },
+    {
+     "name": "Yeikhot",
+     "kind": "village",
+     "at15": 7,
+     "most": 2.74
+    },
+    {
+     "name": "Tatgan",
+     "kind": "village",
+     "at15": 11,
+     "most": 2.2
+    },
+    {
+     "name": "Loollo",
+     "kind": "village",
+     "at15": 14,
+     "most": 3
+    },
+    {
+     "name": "Rel",
+     "kind": "village",
+     "at15": 10,
+     "most": 4.26
+    },
+    {
+     "name": "Geintoolbalik",
+     "kind": "village",
+     "at15": 10,
+     "most": 3.56
+    },
+    {
+     "name": "Gangaibalik",
+     "kind": "village",
+     "at15": 12,
+     "most": 2.78
+    },
+    {
+     "name": "Ditlaikhot",
+     "kind": "village",
+     "at15": 19,
+     "most": 3.32
+    }
+   ],
+   "47": [
+    {
+     "name": "Nyr",
+     "kind": "village",
+     "at15": 18,
+     "most": 5.12
+    },
+    {
+     "name": "Rusve",
+     "kind": "village",
+     "at15": 14,
+     "most": 3.83
+    },
+    {
+     "name": "Zonmud",
+     "kind": "village",
+     "at15": 13,
+     "most": 3.81
+    },
+    {
+     "name": "Byndad",
+     "kind": "village",
+     "at15": 15,
+     "most": 3.14
+    },
+    {
+     "name": "Pyknu",
+     "kind": "village",
+     "at15": 17,
+     "most": 2.62
+    },
+    {
+     "name": "Grylbrysk",
+     "kind": "village",
+     "at15": 18,
+     "most": 3.08
+    },
+    {
+     "name": "Leksik",
+     "kind": "village",
+     "at15": 10,
+     "most": 2.15
+    },
+    {
+     "name": "Gela",
+     "kind": "village",
+     "at15": 7,
+     "most": 2.36
+    },
+    {
+     "name": "Padmisk",
+     "kind": "village",
+     "at15": 16,
+     "most": 2.59
+    },
+    {
+     "name": "Nidu",
+     "kind": "village",
+     "at15": 15,
+     "most": 3.53
+    },
+    {
+     "name": "Lengak",
+     "kind": "village",
+     "at15": 14,
+     "most": 2.29
+    },
+    {
+     "name": "Skipul",
+     "kind": "village",
+     "at15": 10,
+     "most": 2.76
+    },
+    {
+     "name": "Drektru",
+     "kind": "village",
+     "at15": 13,
+     "most": 3.56
+    },
+    {
+     "name": "Bral",
+     "kind": "village",
+     "at15": 16,
+     "most": 4.38
+    }
+   ],
+   "61": [
+    {
+     "name": "Azizu",
+     "kind": "village",
+     "at15": 17,
+     "most": 2.9
+    },
+    {
+     "name": "Maalsu",
+     "kind": "village",
+     "at15": 5,
+     "most": 3.28
+    },
+    {
+     "name": "Maramara",
+     "kind": "village",
+     "at15": 7,
+     "most": 2.75
+    },
+    {
+     "name": "Ishaafara",
+     "kind": "village",
+     "at15": 9,
+     "most": 2.68
+    },
+    {
+     "name": "Nadinsaa",
+     "kind": "village",
+     "at15": 16,
+     "most": 2.78
+    },
+    {
+     "name": "Shar",
+     "kind": "village",
+     "at15": 15,
+     "most": 3
+    },
+    {
+     "name": "Nairza",
+     "kind": "village",
+     "at15": 18,
+     "most": 3.96
+    },
+    {
+     "name": "Muzarnaa",
+     "kind": "village",
+     "at15": 12,
+     "most": 3.38
+    },
+    {
+     "name": "Shaisharaqash",
+     "kind": "village",
+     "at15": 14,
+     "most": 2.39
+    },
+    {
+     "name": "Mirsahesh",
+     "kind": "village",
+     "at15": 12,
+     "most": 4.87
+    },
+    {
+     "name": "Mush",
+     "kind": "village",
+     "at15": 14,
+     "most": 2.96
+    },
+    {
+     "name": "Azarasaresh",
+     "kind": "village",
+     "at15": 14,
+     "most": 2.98
+    },
+    {
+     "name": "Qadin",
+     "kind": "village",
+     "at15": 13,
+     "most": 3.78
+    },
+    {
+     "name": "Azilazu",
+     "kind": "village",
+     "at15": 9,
+     "most": 2.01
+    }
+   ]
+  },
+  "inked": {
+   "34": [
+    {
+     "name": "Guutoor",
+     "kind": "village",
+     "at15": 9,
+     "most": 3.22
+    },
+    {
+     "name": "Geg",
+     "kind": "village",
+     "at15": 14,
+     "most": 2.52
+    },
+    {
+     "name": "Shuu",
+     "kind": "village",
+     "at15": 12,
+     "most": 2
+    },
+    {
+     "name": "Boongkhoo",
+     "kind": "village",
+     "at15": 14,
+     "most": 5.09
+    },
+    {
+     "name": "Mendeikhot",
+     "kind": "village",
+     "at15": 10,
+     "most": 2.19
+    },
+    {
+     "name": "Duugbalik",
+     "kind": "village",
+     "at15": 15,
+     "most": 2.91
+    },
+    {
+     "name": "Tengkebalik",
+     "kind": "village",
+     "at15": 9,
+     "most": 3.58
+    },
+    {
+     "name": "Yeikhot",
+     "kind": "village",
+     "at15": 13,
+     "most": 3.12
+    },
+    {
+     "name": "Tatgan",
+     "kind": "village",
+     "at15": 8,
+     "most": 3.03
+    },
+    {
+     "name": "Loollo",
+     "kind": "village",
+     "at15": 16,
+     "most": 3.54
+    },
+    {
+     "name": "Rel",
+     "kind": "village",
+     "at15": 12,
+     "most": 3.57
+    },
+    {
+     "name": "Geintoolbalik",
+     "kind": "village",
+     "at15": 9,
+     "most": 3.23
+    },
+    {
+     "name": "Gangaibalik",
+     "kind": "village",
+     "at15": 14,
+     "most": 2.36
+    },
+    {
+     "name": "Ditlaikhot",
+     "kind": "village",
+     "at15": 16,
+     "most": 3.94
+    }
+   ],
+   "47": [
+    {
+     "name": "Nyr",
+     "kind": "village",
+     "at15": 16,
+     "most": 3.6
+    },
+    {
+     "name": "Rusve",
+     "kind": "village",
+     "at15": 13,
+     "most": 4.09
+    },
+    {
+     "name": "Zonmud",
+     "kind": "village",
+     "at15": 12,
+     "most": 5.38
+    },
+    {
+     "name": "Byndad",
+     "kind": "village",
+     "at15": 12,
+     "most": 3.74
+    },
+    {
+     "name": "Pyknu",
+     "kind": "village",
+     "at15": 13,
+     "most": 2.63
+    },
+    {
+     "name": "Grylbrysk",
+     "kind": "village",
+     "at15": 15,
+     "most": 2.68
+    },
+    {
+     "name": "Leksik",
+     "kind": "village",
+     "at15": 6,
+     "most": 2.8
+    },
+    {
+     "name": "Gela",
+     "kind": "village",
+     "at15": 10,
+     "most": 2.41
+    },
+    {
+     "name": "Padmisk",
+     "kind": "village",
+     "at15": 13,
+     "most": 2.88
+    },
+    {
+     "name": "Nidu",
+     "kind": "village",
+     "at15": 13,
+     "most": 4.28
+    },
+    {
+     "name": "Lengak",
+     "kind": "village",
+     "at15": 10,
+     "most": 2.65
+    },
+    {
+     "name": "Skipul",
+     "kind": "village",
+     "at15": 9,
+     "most": 3.6
+    },
+    {
+     "name": "Drektru",
+     "kind": "village",
+     "at15": 13,
+     "most": 3.51
+    },
+    {
+     "name": "Bral",
+     "kind": "village",
+     "at15": 10,
+     "most": 3.63
+    }
+   ],
+   "61": [
+    {
+     "name": "Azizu",
+     "kind": "village",
+     "at15": 9,
+     "most": 4.49
+    },
+    {
+     "name": "Maalsu",
+     "kind": "village",
+     "at15": 8,
+     "most": 1.93
+    },
+    {
+     "name": "Maramara",
+     "kind": "village",
+     "at15": 10,
+     "most": 2.79
+    },
+    {
+     "name": "Ishaafara",
+     "kind": "village",
+     "at15": 7,
+     "most": 3.42
+    },
+    {
+     "name": "Nadinsaa",
+     "kind": "village",
+     "at15": 17,
+     "most": 3.13
+    },
+    {
+     "name": "Shar",
+     "kind": "village",
+     "at15": 13,
+     "most": 2.43
+    },
+    {
+     "name": "Nairza",
+     "kind": "village",
+     "at15": 18,
+     "most": 3.21
+    },
+    {
+     "name": "Muzarnaa",
+     "kind": "village",
+     "at15": 14,
+     "most": 5.56
+    },
+    {
+     "name": "Shaisharaqash",
+     "kind": "village",
+     "at15": 16,
+     "most": 2.33
+    },
+    {
+     "name": "Mirsahesh",
+     "kind": "village",
+     "at15": 15,
+     "most": 5.5
+    },
+    {
+     "name": "Mush",
+     "kind": "village",
+     "at15": 14,
+     "most": 3.1
+    },
+    {
+     "name": "Azarasaresh",
+     "kind": "village",
+     "at15": 13,
+     "most": 3.21
+    },
+    {
+     "name": "Qadin",
+     "kind": "village",
+     "at15": 15,
+     "most": 4.46
+    },
+    {
+     "name": "Azilazu",
+     "kind": "village",
+     "at15": 11,
+     "most": 4.17
+    }
+   ]
+  }
+ },
+ "standing": {
+  "painterly": 0,
+  "inked": 0
+ },
+ "apart": {
+  "seat and town": {
+   "painterly": 47,
+   "inked": 49,
+   "first sitting's": 54
+  },
+  "village and ruin": {
+   "painterly": 48,
+   "inked": 62,
+   "first sitting's": 50
+  },
+  "hamlet and farmstead": {
+   "painterly": 67,
+   "inked": 68,
+   "first sitting's": 52
+  },
+  "hamlet and mill": {
+   "painterly": 67,
+   "inked": 63,
+   "first sitting's": 27
+  },
+  "farmstead and mill": {
+   "painterly": 60,
+   "inked": 61,
+   "first sitting's": 40
+  }
+ },
+ "seatTown": {
+  "painterly": 47,
+  "inked": 49,
+  "first sitting's": 54
+ },
+ "reeds": {
+  "painterly": {
+   "tufts": 45,
+   "each": 13.2
+  },
+  "inked": {
+   "tufts": 45,
+   "each": 17.9
+  },
+  "first sitting's": {
+   "tufts": 45,
+   "each": 10.5
+  }
+ },
+ "under": [
+  {
+   "sheet": "34-close",
+   "name": "Gor",
+   "thin": 51,
+   "clear": 222,
+   "most": 2.37,
+   "share": 23,
+   "covered": 55
+  },
+  {
+   "sheet": "34-close",
+   "name": "Tatgan",
+   "thin": 2,
+   "clear": 60,
+   "most": 1.88,
+   "share": 3,
+   "covered": 54
+  },
+  {
+   "sheet": "61",
+   "name": "Nairza",
+   "thin": 4,
+   "clear": 70,
+   "most": 1.79,
+   "share": 6,
+   "covered": 100
+  },
+  {
+   "sheet": "34",
+   "name": "Duugbalik",
+   "thin": 0,
+   "clear": 58,
+   "most": 1,
+   "share": 0,
+   "covered": 100
+  },
+  {
+   "sheet": "34",
+   "name": "Tengkebalik",
+   "thin": 22,
+   "clear": 48,
+   "most": 1.84,
+   "share": 46,
+   "covered": 74
+  },
+  {
+   "sheet": "42-deepest",
+   "name": "Toatarautani",
+   "thin": 7,
+   "clear": 93,
+   "most": 1.84,
+   "share": 8,
+   "covered": 100
+  }
+ ],
+ "naimnaa": 68
+}

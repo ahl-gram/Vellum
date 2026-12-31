@@ -1,0 +1,6 @@
+cd /Users/ahl/CodeProjects/Vellum/out/1616-second/charts
+D=/private/tmp/claude-501/s/966721801775/scratchpad/a
+strip(){ sed -E 's/href="data:image[^"]*"/href="X"/g' $1.svg | tr '>' '\n' > $D/$1.txt; }
+for p in "42-deep 42-deep-fine-2" "42-deep 42-deep-fine-1" "42-deep 42-deep-quality-70" "42-deep 42-deep-quality-90" "42-deep-colour-full 42-deep-colour-half" "42-bright-colour-full 42-bright-colour-half" "42-deep 42-lone-50" "42-deep 42-lone-0" "42-capital-2 42-capital-2-lone-0" "42-deepest 42-deepest-lone-0" "depth-5-step depth-5-castle" "depth-3-step depth-3-castle" "depth-5-step depth-5-round-one" "depth-3-step depth-3-round-one" "34-close-home 34-close-move" "34-close-home 34-close-through" "61-home 61-move" "34-home 34-move" "42-deepest-home 42-deepest-move" "42-deep 42-deep-pen" "42-deep 42-deep-first" "42-limned 42-limned-pale"; do set -- $p; strip $1; strip $2; echo "== $1 vs $2: +$(diff $D/$1.txt $D/$2.txt | grep -c '^>') -$(diff $D/$1.txt $D/$2.txt | grep -c '^<'); img $(grep -o 'data:image[^"]*' $1.svg | shasum | cut -c1-8) $(grep -o 'data:image[^"]*' $2.svg | shasum | cut -c1-8)"; done
+echo; echo names deep vs first
+for f in 42-deep 42-deep-first; do grep -E '</(text|tspan|textPath)$' $D/$f.txt | sed -E 's/<\/.*//' | sort > $D/$f.names; done; diff $D/42-deep.names $D/42-deep-first.names

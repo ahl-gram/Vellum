@@ -1,0 +1,42 @@
+34-antique-key: 26 places; under a panel: #16 under key 100%, #17 under key 100%, #24 under key 100%; compass y 64.4..183.4 x 1244..1338
+34-antique: 26 places; under a panel: none; compass y 64.4..183.4 x 1244..1338
+34-bright-key: 26 places; under a panel: Gangaibalik (village) under key 17%, Duugbalik (village) under key 100%, Tengkebalik (village) under key 80%; compass none
+34-bright: 26 places; under a panel: none; compass none
+34-close-antique: 3 places; under a panel: Gor under title 100%, Tatgan under scale 67%; compass y 438.6..527.6 x 87..151
+34-close-bright: 3 places; under a panel: Tatgan (village) under scale 50%, Gor (town) under title 59%; compass y 438.6..527.6 x 87..151
+34-close-deep: 3 places; under a panel: Tatgan (village) under scale 50%, Gor (town) under title 59%; compass y 438.6..527.6 x 87..151
+34-close-limned: 3 places; under a panel: Tatgan (village) under scale 50%, Gor (town) under title 59%; compass y 438.6..527.6 x 87..151
+34-deep: 26 places; under a panel: none; compass none
+34-limned: 26 places; under a panel: none; compass none
+42-antique-key: 26 places; under a panel: none; compass y 893.9..1012.9 x 89..183
+42-antique: 26 places; under a panel: none; compass y 893.9..1012.9 x 89..183
+42-bright-key-night: 26 places; under a panel: none; compass none
+42-bright-key: 26 places; under a panel: none; compass none
+42-bright: 26 places; under a panel: none; compass none
+42-deep-key-night: 26 places; under a panel: none; compass none
+42-deep-key: 26 places; under a panel: none; compass none
+42-deep: 26 places; under a panel: none; compass none
+42-deepest-antique: 17 places; under a panel: Toatarautani under title 100%; compass y 62.3..151.3 x 643..707
+42-deepest-bright-key: 17 places; under a panel: Toatarautani (farmstead) under title 100%; compass y 62.3..151.3 x 643..707
+42-deepest-bright: 17 places; under a panel: Toatarautani (farmstead) under title 100%; compass y 62.3..151.3 x 643..707
+42-deepest-deep: 17 places; under a panel: Toatarautani (farmstead) under title 100%; compass y 62.3..151.3 x 643..707
+42-deepest-limned: 17 places; under a panel: Toatarautani (farmstead) under title 100%; compass y 62.3..151.3 x 643..707
+42-limned-key-night: 26 places; under a panel: none; compass none
+42-limned-key: 26 places; under a panel: none; compass none
+42-limned: 26 places; under a panel: none; compass none
+47-antique-key: 26 places; under a panel: none; compass y 902.5..1021.5 x 89..183
+47-antique: 26 places; under a panel: none; compass y 893.9..1012.9 x 1321..1415
+47-bright-key: 26 places; under a panel: none; compass none
+47-bright: 26 places; under a panel: none; compass none
+47-deep: 26 places; under a panel: none; compass none
+47-limned: 26 places; under a panel: none; compass none
+61-antique-key: 26 places; under a panel: #17 under key 100%; compass y 64.4..183.4 x 89..183
+61-antique: 26 places; under a panel: none; compass y 64.4..183.4 x 89..183
+61-bright-key: 26 places; under a panel: Nairza (village) under key 100%; compass none
+61-bright: 26 places; under a panel: none; compass none
+61-close-antique: 1 places; under a panel: none; compass y 951.7..1040.7 x 865..929
+61-close-bright: 1 places; under a panel: none; compass y 951.7..1040.7 x 865..929
+61-close-deep: 1 places; under a panel: none; compass y 951.7..1040.7 x 865..929
+61-close-limned: 1 places; under a panel: none; compass y 951.7..1040.7 x 865..929
+61-deep: 26 places; under a panel: none; compass none
+61-limned: 26 places; under a panel: none; compass none

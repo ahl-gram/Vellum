@@ -1,0 +1,351 @@
+words in panels/key/margin/compass under 4.5 (round-one mask) ; letters under a panel
+34-antique-key
+   1500: Leagues [scalebar 10.5px] 3.86, 0 [scalebar 9.5px] 3.36, 10 [scalebar 9.5px] 3.52, 20 [scalebar 9.5px] 3.76, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.65, by Eirchul the Wayfarer in the year 1253 of the Pale Age [cartouche 10.5px] 2.65, CHART № 34 [cartouche 9px] 2.54, KEY [legend 9.5px] null, Town [legend 10.5px] 3.71, Marsh [legend 10.5px] 4.3, Track [legend 10.5px] 4.43, Realm & border [legend 10.5px] 4.49, italic = water · SPACED CAPS = realm [legend 8.5px] 2.36, VELLUM · CHART № 34 · ANTIQUE [frame 11px] 2.59
+   806: N [compass 9.13px] 3.76, Leagues [scalebar 5.64px] 2.59, 0 [scalebar 5.1px] 1.79, 10 [scalebar 5.1px] 1.99, 20 [scalebar 5.1px] 2.05, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.13, by Eirchul the Wayfarer in the year 1253 of the Pale Age [cartouche 5.64px] 2.07, CHART № 34 [cartouche 4.84px] 1.91, KEY [legend 5.1px] null, Capital [legend 5.64px] 2.82, Realm seat [legend 5.64px] 2.89, Town [legend 5.64px] 3.25, Village [legend 5.64px] 3.02, Ruins [legend 5.64px] 3.53, Mountains [legend 5.64px] 3.08, Hills [legend 5.64px] 2.51, Forest [legend 5.64px] 3.05, Marsh [legend 5.64px] 3.05, River [legend 5.64px] 3.22, Road [legend 5.64px] 3.04, Track [legend 5.64px] 2.85, Realm & border [legend 5.64px] 2.79, italic = water · SPACED CAPS = realm [legend 4.57px] 1.96, VELLUM · CHART № 34 · ANTIQUE [frame 5.91px] 2.18
+34-antique-lit
+   1500: Leagues [scalebar 10.5px] 3.86, 0 [scalebar 9.5px] 3.36, 10 [scalebar 9.5px] 3.52, 20 [scalebar 9.5px] 3.76, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.65, by Eirchul the Wayfarer in the year 1253 of the Pale Age [cartouche 10.5px] 2.65, CHART № 34 [cartouche 9px] 2.54, VELLUM · CHART № 34 · ANTIQUE [frame 11px] 2.59
+   1612: Leagues [scalebar 11.28px] 4.07, 0 [scalebar 10.21px] 3.38, 10 [scalebar 10.21px] 3.36, 20 [scalebar 10.21px] 3.62, Being a true & faithful chart of these waters, as surveyed [cartouche 11.28px] 2.65, by Eirchul the Wayfarer in the year 1253 of the Pale Age [cartouche 11.28px] 2.63, CHART № 34 [cartouche 9.67px] 2.55, VELLUM · CHART № 34 · ANTIQUE [frame 11.82px] 2.76
+   806: N [compass 9.13px] 3.76, Leagues [scalebar 5.64px] 2.59, 0 [scalebar 5.1px] 1.79, 10 [scalebar 5.1px] 1.99, 20 [scalebar 5.1px] 2.05, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.13, by Eirchul the Wayfarer in the year 1253 of the Pale Age [cartouche 5.64px] 2.07, CHART № 34 [cartouche 4.84px] 1.91, VELLUM · CHART № 34 · ANTIQUE [frame 5.91px] 2.18
+34-antique
+   1500: Leagues [scalebar 10.5px] 3.86, 0 [scalebar 9.5px] 3.36, 10 [scalebar 9.5px] 3.52, 20 [scalebar 9.5px] 3.76, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.65, by Eirchul the Wayfarer in the year 1253 of the Pale Age [cartouche 10.5px] 2.65, CHART № 34 [cartouche 9px] 2.54, VELLUM · CHART № 34 · ANTIQUE [frame 11px] 2.59
+   1612: Leagues [scalebar 11.28px] 4.07, 0 [scalebar 10.21px] 3.38, 10 [scalebar 10.21px] 3.36, 20 [scalebar 10.21px] 3.62, Being a true & faithful chart of these waters, as surveyed [cartouche 11.28px] 2.65, by Eirchul the Wayfarer in the year 1253 of the Pale Age [cartouche 11.28px] 2.63, CHART № 34 [cartouche 9.67px] 2.55, VELLUM · CHART № 34 · ANTIQUE [frame 11.82px] 2.76
+   806: N [compass 9.13px] 3.76, Leagues [scalebar 5.64px] 2.59, 0 [scalebar 5.1px] 1.79, 10 [scalebar 5.1px] 1.99, 20 [scalebar 5.1px] 2.05, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.13, by Eirchul the Wayfarer in the year 1253 of the Pale Age [cartouche 5.64px] 2.07, CHART № 34 [cartouche 4.84px] 1.91, VELLUM · CHART № 34 · ANTIQUE [frame 5.91px] 2.18
+34-bright-key
+   1500: none
+   806: 0 [scalebar 5.1px] 3.27, 10 [scalebar 5.1px] 3.31, 20 [scalebar 5.1px] 3.37, by Eirchul the Wayfarer in the year 1253 of the Pale Age [cartouche 5.64px] 4.37, KEY [legend 5.37px] 3.93, italic = water · SPACED CAPS = realm [legend 4.84px] 4.47
+34-bright-names-fall
+   1500: none
+34-bright-names-keep
+   1500: none
+34-bright
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.27, 10 [scalebar 5.1px] 3.31, 20 [scalebar 5.1px] 3.37, by Eirchul the Wayfarer in the year 1253 of the Pale Age [cartouche 5.64px] 4.37
+34-close-antique
+   1500: N [compass 17px] 4.03, Leagues [scalebar 10.5px] 3.85, 0 [scalebar 9.5px] 3.36, 2 [scalebar 9.5px] 3.05, 4 [scalebar 9.5px] 3.01, A regional survey, drawn from the greater chart of The [cartouche 10.5px] 2.61, Realm of Googdush [cartouche 10.5px] 2.53, CHART № 34 [cartouche 9px] 2.54, VELLUM · CHART № 34 · ANTIQUE [frame 11px] 2.59
+   1612: Leagues [scalebar 11.28px] 3.85, 0 [scalebar 10.21px] 3.38, 2 [scalebar 10.21px] 4.02, 4 [scalebar 10.21px] 3.24, A regional survey, drawn from the greater chart of The [cartouche 11.28px] 2.68, Realm of Googdush [cartouche 11.28px] 2.7, CHART № 34 [cartouche 9.67px] 2.55, VELLUM · CHART № 34 · ANTIQUE [frame 11.82px] 2.76
+   806: N [compass 9.13px] 3.89, Leagues [scalebar 5.64px] 2.7, 0 [scalebar 5.1px] 1.79, 2 [scalebar 5.1px] null, 4 [scalebar 5.1px] 1.76, A regional survey, drawn from the greater chart of The [cartouche 5.64px] 2.13, Realm of Googdush [cartouche 5.64px] 2.11, CHART № 34 [cartouche 4.84px] 1.91, VELLUM · CHART № 34 · ANTIQUE [frame 5.91px] 2.18
+   under panel: Gor {"title panel":158}
+34-close-bright
+   1500: none
+   1612: none
+   806: N [compass 9.13px] 4.19, 0 [scalebar 5.1px] 3.27, 2 [scalebar 5.1px] 2.8, 4 [scalebar 5.1px] 2.75
+34-close-deep
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.17, 2 [scalebar 5.1px] 2.75, 4 [scalebar 5.1px] 2.68
+34-close-limned
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.17, 2 [scalebar 5.1px] 2.74, 4 [scalebar 5.1px] 2.65, VELLUM · CHART № 34 · PAINTED [frame 5.91px] 4.23
+34-deep
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.17, 10 [scalebar 5.1px] 3.26, 20 [scalebar 5.1px] 3.22, by Eirchul the Wayfarer in the year 1253 of the Pale Age [cartouche 5.64px] 4.31
+34-limned
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.17, 10 [scalebar 5.1px] 3.21, 20 [scalebar 5.1px] 3.24, by Eirchul the Wayfarer in the year 1253 of the Pale Age [cartouche 5.64px] 4.26, VELLUM · CHART № 34 · PAINTED [frame 5.91px] 4.23
+42-antique-climate
+   1500: N [compass 17px] 3.93, Leagues [scalebar 10.5px] 3.97, 0 [scalebar 9.5px] 3.21, 10 [scalebar 9.5px] 3.48, 20 [scalebar 9.5px] 3.41, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.7, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 10.5px] 2.56, CHART № 42 [cartouche 9px] 2.72, KEY [legend 9.5px] 2.94, Cold [legend 10.5px] 4.3, Cool [legend 10.5px] 4.38, Temperate [legend 10.5px] 4.02, Isotherm [legend 10.5px] 4.18, Capital [legend 10.5px] 3.95, Realm seat [legend 10.5px] 4.05, Town [legend 10.5px] 4.21, Village [legend 10.5px] 4.05, River [legend 10.5px] 4.23, Road [legend 10.5px] 4.22, Track [legend 10.5px] 3.99, warm to cool, by latitude & height [legend 8.5px] 2.25, VELLUM · CHART № 42 · ANTIQUE [frame 11px] 2.56
+   1612: Leagues [scalebar 11.28px] 4.13, 0 [scalebar 10.21px] 3.21, 10 [scalebar 10.21px] 3.38, 20 [scalebar 10.21px] 3.29, Being a true & faithful chart of these waters, as surveyed [cartouche 11.28px] 2.72, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 11.28px] 2.65, CHART № 42 [cartouche 9.67px] 2.51, KEY [legend 10.21px] 2.75, Cold [legend 11.28px] 4.4, Cool [legend 11.28px] 3.77, Temperate [legend 11.28px] 4.45, Capital [legend 11.28px] 4.28, Realm seat [legend 11.28px] 4.07, Village [legend 11.28px] 3.93, Ruins [legend 11.28px] 4.39, River [legend 11.28px] 4.07, Road [legend 11.28px] 4.03, Track [legend 11.28px] 4.15, warm to cool, by latitude & height [legend 9.13px] 2.29, VELLUM · CHART № 42 · ANTIQUE [frame 11.82px] 2.75
+   806: N [compass 9.13px] 3.72, Leagues [scalebar 5.64px] 2.54, 0 [scalebar 5.1px] 1.71, 10 [scalebar 5.1px] 2, 20 [scalebar 5.1px] 1.97, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.17, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 5.64px] 2.16, CHART № 42 [cartouche 4.84px] 2.21, KEY [legend 5.1px] 2.04, Cold [legend 5.64px] 2.68, Cool [legend 5.64px] 2.34, Temperate [legend 5.64px] 2.82, Warm [legend 5.64px] 3.26, Hot [legend 5.64px] 2.6, Isotherm [legend 5.64px] 2.83, Capital [legend 5.64px] 2.75, Realm seat [legend 5.64px] 2.97, Town [legend 5.64px] 3.21, Village [legend 5.64px] 2.79, Ruins [legend 5.64px] 3.32, River [legend 5.64px] 3.17, Road [legend 5.64px] 2.95, Track [legend 5.64px] 2.74, warm to cool, by latitude & height [legend 4.57px] 1.94, VELLUM · CHART № 42 · ANTIQUE [frame 5.91px] 2.16
+42-antique-inked
+   1500: N [compass 17px] 3.93, Leagues [scalebar 10.5px] 3.97, 0 [scalebar 9.5px] 3.21, 10 [scalebar 9.5px] 3.48, 20 [scalebar 9.5px] 3.41, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.7, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 10.5px] 2.56, CHART № 42 [cartouche 9px] 2.72, VELLUM · CHART № 42 · ANTIQUE [frame 11px] 2.56
+   806: N [compass 9.13px] 3.72, Leagues [scalebar 5.64px] 2.54, 0 [scalebar 5.1px] 1.71, 10 [scalebar 5.1px] 2, 20 [scalebar 5.1px] 1.97, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.17, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 5.64px] 2.16, CHART № 42 [cartouche 4.84px] 2.21, VELLUM · CHART № 42 · ANTIQUE [frame 5.91px] 2.16
+42-antique-key
+   1500: N [compass 17px] 3.93, Leagues [scalebar 10.5px] 3.97, 0 [scalebar 9.5px] 3.21, 10 [scalebar 9.5px] 3.48, 20 [scalebar 9.5px] 3.41, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.7, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 10.5px] 2.56, CHART № 42 [cartouche 9px] 2.72, KEY [legend 9.5px] 2.6, Town [legend 10.5px] 3.68, Forest [legend 10.5px] 4.46, Marsh [legend 10.5px] 4.37, Track [legend 10.5px] 4.22, Realm & border [legend 10.5px] 4.41, italic = water · SPACED CAPS = realm [legend 8.5px] 2.28, VELLUM · CHART № 42 · ANTIQUE [frame 11px] 2.56
+   806: N [compass 9.13px] 3.72, Leagues [scalebar 5.64px] 2.54, 0 [scalebar 5.1px] 1.71, 10 [scalebar 5.1px] 2, 20 [scalebar 5.1px] 1.97, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.17, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 5.64px] 2.16, CHART № 42 [cartouche 4.84px] 2.21, KEY [legend 5.1px] 2.03, Capital [legend 5.64px] 2.71, Realm seat [legend 5.64px] 3.02, Town [legend 5.64px] 3.19, Village [legend 5.64px] 2.97, Ruins [legend 5.64px] 3.46, Mountains [legend 5.64px] 3.07, Hills [legend 5.64px] 2.98, Forest [legend 5.64px] 3.09, Marsh [legend 5.64px] 3.04, River [legend 5.64px] 3.2, Road [legend 5.64px] 3.03, Track [legend 5.64px] 2.82, Realm & border [legend 5.64px] 2.84, italic = water · SPACED CAPS = realm [legend 4.57px] 1.96, VELLUM · CHART № 42 · ANTIQUE [frame 5.91px] 2.16
+42-antique-lit
+   1500: N [compass 17px] 3.93, Leagues [scalebar 10.5px] 3.97, 0 [scalebar 9.5px] 3.21, 10 [scalebar 9.5px] 3.48, 20 [scalebar 9.5px] 3.41, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.7, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 10.5px] 2.56, CHART № 42 [cartouche 9px] 2.72, VELLUM · CHART № 42 · ANTIQUE [frame 11px] 2.56
+   1612: Leagues [scalebar 11.28px] 4.13, 0 [scalebar 10.21px] 3.21, 10 [scalebar 10.21px] 3.38, 20 [scalebar 10.21px] 3.29, Being a true & faithful chart of these waters, as surveyed [cartouche 11.28px] 2.72, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 11.28px] 2.65, CHART № 42 [cartouche 9.67px] 2.51, VELLUM · CHART № 42 · ANTIQUE [frame 11.82px] 2.75
+   806: N [compass 9.13px] 3.72, Leagues [scalebar 5.64px] 2.54, 0 [scalebar 5.1px] 1.71, 10 [scalebar 5.1px] 2, 20 [scalebar 5.1px] 1.97, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.17, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 5.64px] 2.16, CHART № 42 [cartouche 4.84px] 2.21, VELLUM · CHART № 42 · ANTIQUE [frame 5.91px] 2.16
+42-antique-moisture
+   1500: N [compass 17px] 3.93, Leagues [scalebar 10.5px] 3.97, 0 [scalebar 9.5px] 3.21, 10 [scalebar 9.5px] 3.48, 20 [scalebar 9.5px] 3.41, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.7, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 10.5px] 2.56, CHART № 42 [cartouche 9px] 2.72, KEY [legend 9.5px] 2.34, Dry [legend 10.5px] 3.84, Humid [legend 10.5px] 4.13, Isohyet [legend 10.5px] 3.98, Capital [legend 10.5px] 3.84, Realm seat [legend 10.5px] 3.97, Village [legend 10.5px] 4.14, Ruins [legend 10.5px] 4.44, Road [legend 10.5px] 3.88, Track [legend 10.5px] 4.18, dry to wet rainfall; streaks mark the prevailing wind [legend 8.5px] 2.31, VELLUM · CHART № 42 · ANTIQUE [frame 11px] 2.56
+   1612: Leagues [scalebar 11.28px] 4.13, 0 [scalebar 10.21px] 3.21, 10 [scalebar 10.21px] 3.38, 20 [scalebar 10.21px] 3.29, Being a true & faithful chart of these waters, as surveyed [cartouche 11.28px] 2.72, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 11.28px] 2.65, CHART № 42 [cartouche 9.67px] 2.51, KEY [legend 10.21px] 2.4, Arid [legend 11.28px] 4.13, Moderate [legend 11.28px] 4.36, Capital [legend 11.28px] 4.37, Town [legend 11.28px] 3.8, Road [legend 11.28px] 4.38, Track [legend 11.28px] 4.41, dry to wet rainfall; streaks mark the prevailing wind [legend 9.13px] 2.43, VELLUM · CHART № 42 · ANTIQUE [frame 11.82px] 2.75
+   806: N [compass 9.13px] 3.72, Leagues [scalebar 5.64px] 2.54, 0 [scalebar 5.1px] 1.71, 10 [scalebar 5.1px] 2, 20 [scalebar 5.1px] 1.97, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.17, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 5.64px] 2.16, CHART № 42 [cartouche 4.84px] 2.21, KEY [legend 5.1px] 2.09, Arid [legend 5.64px] 3.17, Dry [legend 5.64px] 2.82, Moderate [legend 5.64px] 2.89, Humid [legend 5.64px] 3.05, Wet [legend 5.64px] 3.34, Isohyet [legend 5.64px] 2.85, Capital [legend 5.64px] 3.19, Realm seat [legend 5.64px] 2.89, Town [legend 5.64px] 2.94, Village [legend 5.64px] 3.27, Ruins [legend 5.64px] 3.03, River [legend 5.64px] 3.02, Road [legend 5.64px] 3.32, Track [legend 5.64px] 2.96, dry to wet rainfall; streaks mark the prevailing wind [legend 4.57px] 2, VELLUM · CHART № 42 · ANTIQUE [frame 5.91px] 2.16
+42-antique-population
+   1500: N [compass 17px] 3.93, Leagues [scalebar 10.5px] 3.97, 0 [scalebar 9.5px] 3.21, 10 [scalebar 9.5px] 3.48, 20 [scalebar 9.5px] 3.41, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.7, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 10.5px] 2.56, CHART № 42 [cartouche 9px] 2.72, KEY [legend 9.5px] 2.7, Moderate [legend 10.5px] 3.93, Settled [legend 10.5px] 4.03, Dense [legend 10.5px] 4.04, Capital [legend 10.5px] 3.77, Realm seat [legend 10.5px] 4.03, Village [legend 10.5px] 3.77, Ruins [legend 10.5px] 4.03, River [legend 10.5px] 4.09, Road [legend 10.5px] 4.03, Track [legend 10.5px] 3.72, realms shaded by settlement density [legend 8.5px] 2.25, VELLUM · CHART № 42 · ANTIQUE [frame 11px] 2.56
+   1612: Leagues [scalebar 11.28px] 4.13, 0 [scalebar 10.21px] 3.21, 10 [scalebar 10.21px] 3.38, 20 [scalebar 10.21px] 3.29, Being a true & faithful chart of these waters, as surveyed [cartouche 11.28px] 2.72, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 11.28px] 2.65, CHART № 42 [cartouche 9.67px] 2.51, KEY [legend 10.21px] 2.7, Sparse [legend 11.28px] 4.18, Light [legend 11.28px] 4.43, Moderate [legend 11.28px] 3.88, Settled [legend 11.28px] 3.48, Dense [legend 11.28px] 3.99, Capital [legend 11.28px] 4.32, Realm seat [legend 11.28px] 4.13, Village [legend 11.28px] 4.25, Ruins [legend 11.28px] 4.33, River [legend 11.28px] 4.17, Road [legend 11.28px] 4.31, Track [legend 11.28px] 4.16, realms shaded by settlement density [legend 9.13px] 2.35, VELLUM · CHART № 42 · ANTIQUE [frame 11.82px] 2.75
+   806: N [compass 9.13px] 3.72, Leagues [scalebar 5.64px] 2.54, 0 [scalebar 5.1px] 1.71, 10 [scalebar 5.1px] 2, 20 [scalebar 5.1px] 1.97, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.17, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 5.64px] 2.16, CHART № 42 [cartouche 4.84px] 2.21, KEY [legend 5.1px] 2.2, Sparse [legend 5.64px] 2.5, Light [legend 5.64px] 2.67, Moderate [legend 5.64px] 2.88, Settled [legend 5.64px] 2.97, Dense [legend 5.64px] 3, Capital [legend 5.64px] 2.94, Realm seat [legend 5.64px] 2.73, Town [legend 5.64px] 2.71, Village [legend 5.64px] 3.2, Ruins [legend 5.64px] 3.03, River [legend 5.64px] 2.54, Road [legend 5.64px] 2.7, Track [legend 5.64px] 2.71, realms shaded by settlement density [legend 4.57px] 1.94, VELLUM · CHART № 42 · ANTIQUE [frame 5.91px] 2.16
+42-antique-vegetation
+   1500: N [compass 17px] 3.93, Leagues [scalebar 10.5px] 3.97, 0 [scalebar 9.5px] 3.21, 10 [scalebar 9.5px] 3.48, 20 [scalebar 9.5px] 3.41, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.7, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 10.5px] 2.56, CHART № 42 [cartouche 9px] 2.72, KEY [legend 9.5px] 2.72, Forest [legend 10.5px] 3.88, Grass & steppe [legend 10.5px] 4.25, Wetland & shore [legend 10.5px] 4.22, Tundra & alpine [legend 10.5px] 3.82, Snow & ice [legend 10.5px] 4.32, Capital [legend 10.5px] null, Realm seat [legend 10.5px] 3.89, Village [legend 10.5px] 3.83, Ruins [legend 10.5px] 4.02, River [legend 10.5px] 4.08, Road [legend 10.5px] 3.73, Track [legend 10.5px] 3.74, land coloured by biome [legend 8.5px] 2.24, VELLUM · CHART № 42 · ANTIQUE [frame 11px] 2.56
+   1612: Leagues [scalebar 11.28px] 4.13, 0 [scalebar 10.21px] 3.21, 10 [scalebar 10.21px] 3.38, 20 [scalebar 10.21px] 3.29, Being a true & faithful chart of these waters, as surveyed [cartouche 11.28px] 2.72, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 11.28px] 2.65, CHART № 42 [cartouche 9.67px] 2.51, KEY [legend 10.21px] 2.69, Grass & steppe [legend 11.28px] 3.88, Wetland & shore [legend 11.28px] 4.41, Capital [legend 11.28px] null, Realm seat [legend 11.28px] 3.89, Ruins [legend 11.28px] 4.43, Road [legend 11.28px] 4.29, Track [legend 11.28px] 4.03, land coloured by biome [legend 9.13px] 2.35, VELLUM · CHART № 42 · ANTIQUE [frame 11.82px] 2.75
+   806: N [compass 9.13px] 3.72, Leagues [scalebar 5.64px] 2.54, 0 [scalebar 5.1px] 1.71, 10 [scalebar 5.1px] 2, 20 [scalebar 5.1px] 1.97, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.17, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 5.64px] 2.16, CHART № 42 [cartouche 4.84px] 2.21, KEY [legend 5.1px] 2.05, Forest [legend 5.64px] 3.16, Grass & steppe [legend 5.64px] 2.9, Wetland & shore [legend 5.64px] 3.25, Tundra & alpine [legend 5.64px] 3.18, Snow & ice [legend 5.64px] 2.97, Capital [legend 5.64px] null, Realm seat [legend 5.64px] 2.97, Town [legend 5.64px] 3.19, Village [legend 5.64px] 2.81, Ruins [legend 5.64px] 3.41, River [legend 5.64px] 3.02, Road [legend 5.64px] 2.96, Track [legend 5.64px] 2.74, land coloured by biome [legend 4.57px] 1.95, VELLUM · CHART № 42 · ANTIQUE [frame 5.91px] 2.16
+42-antique
+   1500: N [compass 17px] 3.93, Leagues [scalebar 10.5px] 3.97, 0 [scalebar 9.5px] 3.21, 10 [scalebar 9.5px] 3.48, 20 [scalebar 9.5px] 3.41, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.7, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 10.5px] 2.56, CHART № 42 [cartouche 9px] 2.72, VELLUM · CHART № 42 · ANTIQUE [frame 11px] 2.56
+   1612: Leagues [scalebar 11.28px] 4.13, 0 [scalebar 10.21px] 3.21, 10 [scalebar 10.21px] 3.38, 20 [scalebar 10.21px] 3.29, Being a true & faithful chart of these waters, as surveyed [cartouche 11.28px] 2.72, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 11.28px] 2.65, CHART № 42 [cartouche 9.67px] 2.51, VELLUM · CHART № 42 · ANTIQUE [frame 11.82px] 2.75
+   806: N [compass 9.13px] 3.72, Leagues [scalebar 5.64px] 2.54, 0 [scalebar 5.1px] 1.71, 10 [scalebar 5.1px] 2, 20 [scalebar 5.1px] 1.97, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.17, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 5.64px] 2.16, CHART № 42 [cartouche 4.84px] 2.21, VELLUM · CHART № 42 · ANTIQUE [frame 5.91px] 2.16
+42-bright-climate-aside
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21, KEY [legend 5.37px] 3.7
+42-bright-climate-beneath
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21, KEY [legend 5.37px] 3.7
+42-bright-dots
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21
+42-bright-edge-one
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21
+42-bright-edge-strong
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21
+42-bright-key-night
+   1500: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21
+42-bright-key
+   1500: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21, KEY [legend 5.37px] 3.93, italic = water · SPACED CAPS = realm [legend 4.84px] 4.47
+42-bright-moisture-aside
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21, KEY [legend 5.37px] 3.73, dry to wet rainfall; streaks mark the prevailing wind [legend 4.84px] 4.44
+42-bright-moisture-beneath
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21, KEY [legend 5.37px] 3.73, dry to wet rainfall; streaks mark the prevailing wind [legend 4.84px] 4.44
+42-bright-names-fall
+   1500: none
+42-bright-names-keep
+   1500: none
+42-bright-no-reeds
+   1500: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21
+42-bright-population-aside
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21, KEY [legend 5.37px] 3.77, realms shaded by settlement density [legend 4.84px] 4.31
+42-bright-population-beneath
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21, KEY [legend 5.37px] 3.77, realms shaded by settlement density [legend 4.84px] 4.31
+42-bright-vegetation-aside
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21, KEY [legend 5.37px] 3.69
+42-bright-vegetation-beneath
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21, KEY [legend 5.37px] 3.69
+42-bright-winter
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21
+42-bright-words-sea
+   1500: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21
+42-bright
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21
+42-deep-climate-aside
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08, KEY [legend 5.37px] 3.65
+42-deep-climate-beneath
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08, KEY [legend 5.37px] 3.65
+42-deep-dots
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08
+42-deep-edge-one
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08
+42-deep-edge-strong
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08
+42-deep-key-night
+   1500: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08
+42-deep-key
+   1500: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08, KEY [legend 5.37px] 3.89, italic = water · SPACED CAPS = realm [legend 4.84px] 4.45
+42-deep-moisture-aside
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08, KEY [legend 5.37px] 3.63, dry to wet rainfall; streaks mark the prevailing wind [legend 4.84px] 4.36
+42-deep-moisture-beneath
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08, KEY [legend 5.37px] 3.63, dry to wet rainfall; streaks mark the prevailing wind [legend 4.84px] 4.36
+42-deep-population-aside
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08, KEY [legend 5.37px] 3.75, Ruins [legend 6.18px] 4.4, realms shaded by settlement density [legend 4.84px] 4.22
+42-deep-population-beneath
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08, KEY [legend 5.37px] 3.75, Ruins [legend 6.18px] 4.4, realms shaded by settlement density [legend 4.84px] 4.22
+42-deep-vegetation-aside
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08, KEY [legend 5.37px] 3.67, land coloured by biome [legend 4.84px] 4.49
+42-deep-vegetation-beneath
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08, KEY [legend 5.37px] 3.67, land coloured by biome [legend 4.84px] 4.49
+42-deep-winter
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08
+42-deep-words-sea
+   1500: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08
+42-deep
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08
+42-deepest-antique
+   1500: Leagues [scalebar 10.5px] 3.76, 0 [scalebar 9.5px] 3.24, ¼ [scalebar 9.5px] 2.14, ½ [scalebar 9.5px] 2.45, A regional survey, drawn from the greater chart of The [cartouche 10.5px] 2.61, Isle of Rahai [cartouche 10.5px] 2.47, CHART № 42 [cartouche 9px] 2.64, VELLUM · CHART № 42 · ANTIQUE [frame 11px] 2.56
+   1612: Leagues [scalebar 11.28px] 3.81, 0 [scalebar 10.21px] 3.28, ¼ [scalebar 10.21px] 2.76, ½ [scalebar 10.21px] 2.69, A regional survey, drawn from the greater chart of The [cartouche 11.28px] 2.67, Isle of Rahai [cartouche 11.28px] 2.56, CHART № 42 [cartouche 9.67px] 2.62, VELLUM · CHART № 42 · ANTIQUE [frame 11.82px] 2.75
+   806: N [compass 9.13px] 3.9, Leagues [scalebar 5.64px] 2.71, 0 [scalebar 5.1px] 1.76, ¼ [scalebar 5.1px] 1.46, ½ [scalebar 5.1px] 1.43, A regional survey, drawn from the greater chart of The [cartouche 5.64px] 2.12, Isle of Rahai [cartouche 5.64px] 2.04, CHART № 42 [cartouche 4.84px] 1.82, VELLUM · CHART № 42 · ANTIQUE [frame 5.91px] 2.16
+42-deepest-bright-key
+   1500: none
+   806: N [compass 9.13px] 4.11, 0 [scalebar 5.1px] 3.27, ¼ [scalebar 5.1px] 2.28, ½ [scalebar 5.1px] 2.67, Isle of Rahai [cartouche 5.64px] 4.19, CHART № 42 [cartouche 4.84px] 4.39, KEY [legend 5.37px] 3.93, italic = water · SPACED CAPS = realm [legend 4.84px] 4.47
+42-deepest-bright
+   1500: none
+   1612: none
+   806: N [compass 9.13px] 4.11, 0 [scalebar 5.1px] 3.27, ¼ [scalebar 5.1px] 2.28, ½ [scalebar 5.1px] 2.67, Isle of Rahai [cartouche 5.64px] 4.19, CHART № 42 [cartouche 4.84px] 4.39
+42-deepest-deep
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.17, ¼ [scalebar 5.1px] 2.24, ½ [scalebar 5.1px] 2.61, Isle of Rahai [cartouche 5.64px] 4.18, CHART № 42 [cartouche 4.84px] 4.28
+42-deepest-limned
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.17, ¼ [scalebar 5.1px] 2.24, ½ [scalebar 5.1px] 2.59, Isle of Rahai [cartouche 5.64px] 4.12, CHART № 42 [cartouche 4.84px] 4.26, VELLUM · CHART № 42 · PAINTED [frame 5.91px] 4.2
+42-limned-edge-one
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.12, 20 [scalebar 5.1px] 3.13, VELLUM · CHART № 42 · PAINTED [frame 5.91px] 4.2
+42-limned-edge-strong
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.12, 20 [scalebar 5.1px] 3.13, VELLUM · CHART № 42 · PAINTED [frame 5.91px] 4.2
+42-limned-key-night
+   1500: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.12, 20 [scalebar 5.1px] 3.13, KEY [legend 5.37px] 3.6, Capital [legend 6.18px] 4.34, Village [legend 6.18px] 4.35, Ruins [legend 6.18px] 4.42, Hills [legend 6.18px] 4.47, Forest [legend 6.18px] 4.32, Marsh [legend 6.18px] 4.39, Road [legend 6.18px] 4.41, italic = water · SPACED CAPS = realm [legend 4.84px] 3.88, VELLUM · CHART № 42 · PAINTED [frame 5.91px] 4.2
+42-limned-key
+   1500: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.12, 20 [scalebar 5.1px] 3.13, KEY [legend 5.37px] 3.83, italic = water · SPACED CAPS = realm [legend 4.84px] 4.36, VELLUM · CHART № 42 · PAINTED [frame 5.91px] 4.2
+42-limned-winter
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.12, 20 [scalebar 5.1px] 3.13, VELLUM · CHART № 42 · PAINTED [frame 5.91px] 4.2
+42-limned-words-sea
+   1500: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.12, 20 [scalebar 5.1px] 3.13, VELLUM · CHART № 42 · PAINTED, LIMNED SEA [frame 5.91px] 4.23
+42-limned
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.12, 20 [scalebar 5.1px] 3.13, VELLUM · CHART № 42 · PAINTED [frame 5.91px] 4.2
+47-antique-key
+   1500: N [compass 17px] 3.88, Leagues [scalebar 10.5px] 3.77, 0 [scalebar 9.5px] 3.17, 10 [scalebar 9.5px] 3.31, 20 [scalebar 9.5px] 3.6, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.66, by Gylmy the Wayfarer in the year 571 of the Cedar Age [cartouche 10.5px] 2.65, CHART № 47 [cartouche 9px] 2.63, KEY [legend 9.5px] 2.61, Town [legend 10.5px] null, italic = water · SPACED CAPS = realm [legend 8.5px] 2.36, VELLUM · CHART № 47 · ANTIQUE [frame 11px] 2.5
+   806: N [compass 9.13px] 3.63, Leagues [scalebar 5.64px] 2.52, 0 [scalebar 5.1px] 1.7, 10 [scalebar 5.1px] 1.95, 20 [scalebar 5.1px] 2, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.16, by Gylmy the Wayfarer in the year 571 of the Cedar Age [cartouche 5.64px] 2.22, CHART № 47 [cartouche 4.84px] 1.83, KEY [legend 5.1px] 2.05, Capital [legend 5.64px] 2.71, Realm seat [legend 5.64px] 3.08, Town [legend 5.64px] null, Village [legend 5.64px] 2.92, Ruins [legend 5.64px] 3.4, Mountains [legend 5.64px] 3.02, Hills [legend 5.64px] 3.18, Forest [legend 5.64px] 3.23, Marsh [legend 5.64px] 3.24, Dunes [legend 5.64px] 2.86, River [legend 5.64px] 3.27, Road [legend 5.64px] 3.1, Track [legend 5.64px] 2.92, Realm & border [legend 5.64px] 2.92, italic = water · SPACED CAPS = realm [legend 4.57px] 1.98, VELLUM · CHART № 47 · ANTIQUE [frame 5.91px] 2.14
+47-antique-lit
+   1500: Leagues [scalebar 10.5px] 3.77, 0 [scalebar 9.5px] 3.17, 10 [scalebar 9.5px] 3.31, 20 [scalebar 9.5px] 3.6, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.66, by Gylmy the Wayfarer in the year 571 of the Cedar Age [cartouche 10.5px] 2.65, CHART № 47 [cartouche 9px] 2.63, VELLUM · CHART № 47 · ANTIQUE [frame 11px] 2.5
+   1612: Leagues [scalebar 11.28px] 4.06, 0 [scalebar 10.21px] 3.18, 10 [scalebar 10.21px] 3.21, 20 [scalebar 10.21px] 3.46, Being a true & faithful chart of these waters, as surveyed [cartouche 11.28px] 2.7, by Gylmy the Wayfarer in the year 571 of the Cedar Age [cartouche 11.28px] 2.64, CHART № 47 [cartouche 9.67px] 2.64, VELLUM · CHART № 47 · ANTIQUE [frame 11.82px] 2.7
+   806: N [compass 9.13px] 3.1, Leagues [scalebar 5.64px] 2.52, 0 [scalebar 5.1px] 1.7, 10 [scalebar 5.1px] 1.95, 20 [scalebar 5.1px] 2, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.16, by Gylmy the Wayfarer in the year 571 of the Cedar Age [cartouche 5.64px] 2.22, CHART № 47 [cartouche 4.84px] 1.83, VELLUM · CHART № 47 · ANTIQUE [frame 5.91px] 2.14
+47-antique
+   1500: Leagues [scalebar 10.5px] 3.77, 0 [scalebar 9.5px] 3.17, 10 [scalebar 9.5px] 3.31, 20 [scalebar 9.5px] 3.6, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.66, by Gylmy the Wayfarer in the year 571 of the Cedar Age [cartouche 10.5px] 2.65, CHART № 47 [cartouche 9px] 2.63, VELLUM · CHART № 47 · ANTIQUE [frame 11px] 2.5
+   1612: Leagues [scalebar 11.28px] 4.06, 0 [scalebar 10.21px] 3.18, 10 [scalebar 10.21px] 3.21, 20 [scalebar 10.21px] 3.46, Being a true & faithful chart of these waters, as surveyed [cartouche 11.28px] 2.7, by Gylmy the Wayfarer in the year 571 of the Cedar Age [cartouche 11.28px] 2.64, CHART № 47 [cartouche 9.67px] 2.64, VELLUM · CHART № 47 · ANTIQUE [frame 11.82px] 2.7
+   806: N [compass 9.13px] 3.1, Leagues [scalebar 5.64px] 2.52, 0 [scalebar 5.1px] 1.7, 10 [scalebar 5.1px] 1.95, 20 [scalebar 5.1px] 2, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.16, by Gylmy the Wayfarer in the year 571 of the Cedar Age [cartouche 5.64px] 2.22, CHART № 47 [cartouche 4.84px] 1.83, VELLUM · CHART № 47 · ANTIQUE [frame 5.91px] 2.14
+47-bright-key
+   1500: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21, by Gylmy the Wayfarer in the year 571 of the Cedar Age [cartouche 5.64px] 4.48, CHART № 47 [cartouche 4.84px] 3.57, KEY [legend 5.37px] 3.93, italic = water · SPACED CAPS = realm [legend 4.84px] 4.47
+47-bright-names-fall
+   1500: none
+47-bright-names-keep
+   1500: none
+47-bright
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.22, 20 [scalebar 5.1px] 3.21, by Gylmy the Wayfarer in the year 571 of the Cedar Age [cartouche 5.64px] 4.48, CHART № 47 [cartouche 4.84px] 3.57
+47-deep
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.08, by Gylmy the Wayfarer in the year 571 of the Cedar Age [cartouche 5.64px] 4.46, CHART № 47 [cartouche 4.84px] 3.52
+47-limned
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 10 [scalebar 5.1px] 3.12, 20 [scalebar 5.1px] 3.13, by Gylmy the Wayfarer in the year 571 of the Cedar Age [cartouche 5.64px] 4.41, CHART № 47 [cartouche 4.84px] 3.53, VELLUM · CHART № 47 · PAINTED [frame 5.91px] 4.39
+61-antique-key
+   1500: N [compass 17px] 4.04, Leagues [scalebar 10.5px] 4.17, 0 [scalebar 9.5px] 3.4, 10 [scalebar 9.5px] 3.64, 20 [scalebar 9.5px] 3.72, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.67, by Ishu the Wayfarer in the year 972 of the Ember Age [cartouche 10.5px] 2.61, CHART № 61 [cartouche 9px] 2.6, KEY [legend 9.5px] 2.56, Town [legend 10.5px] 3.74, Marsh [legend 10.5px] 4.34, italic = water · SPACED CAPS = realm [legend 8.5px] 2.32, VELLUM · CHART № 61 · ANTIQUE [frame 11px] 2.52
+   806: N [compass 9.13px] 3.86, Leagues [scalebar 5.64px] 2.81, 0 [scalebar 5.1px] 1.77, 10 [scalebar 5.1px] 2.05, 20 [scalebar 5.1px] 2.18, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.15, by Ishu the Wayfarer in the year 972 of the Ember Age [cartouche 5.64px] 2.12, CHART № 61 [cartouche 4.84px] 1.8, KEY [legend 5.1px] 2, Capital [legend 5.64px] 2.75, Realm seat [legend 5.64px] 2.93, Town [legend 5.64px] 3.28, Village [legend 5.64px] 2.9, Ruins [legend 5.64px] 3.68, Mountains [legend 5.64px] 3.19, Hills [legend 5.64px] 3.03, Forest [legend 5.64px] 3.11, Marsh [legend 5.64px] 3.05, Dunes [legend 5.64px] 2.77, River [legend 5.64px] 3.27, Road [legend 5.64px] 3.12, Track [legend 5.64px] 2.93, Realm & border [legend 5.64px] 2.88, italic = water · SPACED CAPS = realm [legend 4.57px] 1.93, VELLUM · CHART № 61 · ANTIQUE [frame 5.91px] 2.14
+61-antique-lit
+   1500: N [compass 17px] 4.04, Leagues [scalebar 10.5px] 4.17, 0 [scalebar 9.5px] 3.4, 10 [scalebar 9.5px] 3.64, 20 [scalebar 9.5px] 3.72, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.67, by Ishu the Wayfarer in the year 972 of the Ember Age [cartouche 10.5px] 2.61, CHART № 61 [cartouche 9px] 2.6, VELLUM · CHART № 61 · ANTIQUE [frame 11px] 2.52
+   1612: Leagues [scalebar 11.28px] 3.79, 0 [scalebar 10.21px] 3.82, 10 [scalebar 10.21px] 3.86, 20 [scalebar 10.21px] 4.16, Being a true & faithful chart of these waters, as surveyed [cartouche 11.28px] 2.68, by Ishu the Wayfarer in the year 972 of the Ember Age [cartouche 11.28px] 2.61, CHART № 61 [cartouche 9.67px] 2.63, VELLUM · CHART № 61 · ANTIQUE [frame 11.82px] 2.7
+   806: N [compass 9.13px] 3.86, Leagues [scalebar 5.64px] 2.81, 0 [scalebar 5.1px] 1.77, 10 [scalebar 5.1px] 2.05, 20 [scalebar 5.1px] 2.18, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.15, by Ishu the Wayfarer in the year 972 of the Ember Age [cartouche 5.64px] 2.12, CHART № 61 [cartouche 4.84px] 1.8, VELLUM · CHART № 61 · ANTIQUE [frame 5.91px] 2.14
+61-antique
+   1500: N [compass 17px] 4.04, Leagues [scalebar 10.5px] 4.17, 0 [scalebar 9.5px] 3.4, 10 [scalebar 9.5px] 3.64, 20 [scalebar 9.5px] 3.72, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.67, by Ishu the Wayfarer in the year 972 of the Ember Age [cartouche 10.5px] 2.61, CHART № 61 [cartouche 9px] 2.6, VELLUM · CHART № 61 · ANTIQUE [frame 11px] 2.52
+   1612: Leagues [scalebar 11.28px] 3.79, 0 [scalebar 10.21px] 3.82, 10 [scalebar 10.21px] 3.86, 20 [scalebar 10.21px] 4.16, Being a true & faithful chart of these waters, as surveyed [cartouche 11.28px] 2.68, by Ishu the Wayfarer in the year 972 of the Ember Age [cartouche 11.28px] 2.61, CHART № 61 [cartouche 9.67px] 2.63, VELLUM · CHART № 61 · ANTIQUE [frame 11.82px] 2.7
+   806: N [compass 9.13px] 3.86, Leagues [scalebar 5.64px] 2.81, 0 [scalebar 5.1px] 1.77, 10 [scalebar 5.1px] 2.05, 20 [scalebar 5.1px] 2.18, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.15, by Ishu the Wayfarer in the year 972 of the Ember Age [cartouche 5.64px] 2.12, CHART № 61 [cartouche 4.84px] 1.8, VELLUM · CHART № 61 · ANTIQUE [frame 5.91px] 2.14
+61-bright-key
+   1500: none
+   806: 0 [scalebar 5.1px] 3.3, 10 [scalebar 5.1px] 3.27, 20 [scalebar 5.1px] 3.34, by Ishu the Wayfarer in the year 972 of the Ember Age [cartouche 5.64px] 4.48, CHART № 61 [cartouche 4.84px] 3.74, KEY [legend 5.37px] 3.93, italic = water · SPACED CAPS = realm [legend 4.84px] 4.47
+61-bright-names-fall
+   1500: none
+61-bright-names-keep
+   1500: none
+61-bright-winter
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.3, 10 [scalebar 5.1px] 3.27, 20 [scalebar 5.1px] 3.34, by Ishu the Wayfarer in the year 972 of the Ember Age [cartouche 5.64px] 4.48, CHART № 61 [cartouche 4.84px] 3.74
+61-bright
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.3, 10 [scalebar 5.1px] 3.27, 20 [scalebar 5.1px] 3.34, by Ishu the Wayfarer in the year 972 of the Ember Age [cartouche 5.64px] 4.48, CHART № 61 [cartouche 4.84px] 3.74
+61-close-antique
+   1500: N [compass 17px] null, Leagues [scalebar 10.5px] 4.03, 0 [scalebar 9.5px] 3.26, 2 [scalebar 9.5px] 3.19, 4 [scalebar 9.5px] 3.31, A regional survey, drawn from the greater chart of The [cartouche 10.5px] 2.6, Gilded Reaches of Mai [cartouche 10.5px] 2.55, CHART № 61 [cartouche 9px] 2.6, VELLUM · CHART № 61 · ANTIQUE [frame 11px] 2.52
+   1612: N [compass 18.27px] null, Leagues [scalebar 11.28px] 3.88, 0 [scalebar 10.21px] 3.31, 2 [scalebar 10.21px] 4.39, 4 [scalebar 10.21px] 3.33, A regional survey, drawn from the greater chart of The [cartouche 11.28px] 2.64, Gilded Reaches of Mai [cartouche 11.28px] 2.58, CHART № 61 [cartouche 9.67px] 2.42, VELLUM · CHART № 61 · ANTIQUE [frame 11.82px] 2.7
+   806: N [compass 9.13px] null, Leagues [scalebar 5.64px] 2.68, 0 [scalebar 5.1px] 1.7, 2 [scalebar 5.1px] 1.68, 4 [scalebar 5.1px] 2.46, A regional survey, drawn from the greater chart of The [cartouche 5.64px] 2.02, Gilded Reaches of Mai [cartouche 5.64px] 2.14, CHART № 61 [cartouche 4.84px] 2.16, VELLUM · CHART № 61 · ANTIQUE [frame 5.91px] 2.14
+61-close-bright
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.19, 2 [scalebar 5.1px] 2.57, A regional survey, drawn from the greater chart of The [cartouche 5.64px] 4.33
+61-close-deep
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 2 [scalebar 5.1px] 2.51, A regional survey, drawn from the greater chart of The [cartouche 5.64px] 4.27
+61-close-limned
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.08, 2 [scalebar 5.1px] 2.52, A regional survey, drawn from the greater chart of The [cartouche 5.64px] 4.23, VELLUM · CHART № 61 · PAINTED [frame 5.91px] 4.27
+61-deep-winter
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.21, 10 [scalebar 5.1px] 3.18, 20 [scalebar 5.1px] 3.2, by Ishu the Wayfarer in the year 972 of the Ember Age [cartouche 5.64px] 4.46, CHART № 61 [cartouche 4.84px] 3.71
+61-deep
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.21, 10 [scalebar 5.1px] 3.18, 20 [scalebar 5.1px] 3.2, by Ishu the Wayfarer in the year 972 of the Ember Age [cartouche 5.64px] 4.46, CHART № 61 [cartouche 4.84px] 3.71
+61-limned
+   1500: none
+   1612: none
+   806: 0 [scalebar 5.1px] 3.19, 10 [scalebar 5.1px] 3.17, 20 [scalebar 5.1px] 3.26, by Ishu the Wayfarer in the year 972 of the Ember Age [cartouche 5.64px] 4.41, CHART № 61 [cartouche 4.84px] 3.66, VELLUM · CHART № 61 · PAINTED [frame 5.91px] 4.27
+r1-42-bright
+   1500: 0 [scalebar 9.5px] 3.95, 10 [scalebar 9.5px] 4.3, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 4.16, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 10.5px] 3.89, CHART № 42 [cartouche 9px] 3.53
+   1612: 0 [scalebar 10.21px] 4.07, 10 [scalebar 10.21px] 4.1, Being a true & faithful chart of these waters, as surveyed [cartouche 11.28px] 4.25, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 11.28px] 4.04, CHART № 42 [cartouche 9.67px] 3.19
+   806: Leagues [scalebar 5.64px] 2.85, 0 [scalebar 5.1px] 2, 10 [scalebar 5.1px] 2.23, 20 [scalebar 5.1px] 2.11, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.88, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 5.64px] 2.87, CHART № 42 [cartouche 4.84px] 2.78
+r1-42-deep
+   1500: 0 [scalebar 9.5px] 3.69, 10 [scalebar 9.5px] 4.09, 20 [scalebar 9.5px] 4.42, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 4.27, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 10.5px] 4, CHART № 42 [cartouche 9px] 3.41
+   1612: 0 [scalebar 10.21px] 3.82, 10 [scalebar 10.21px] 3.9, 20 [scalebar 10.21px] 4.46, Being a true & faithful chart of these waters, as surveyed [cartouche 11.28px] 4.37, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 11.28px] 4.17, CHART № 42 [cartouche 9.67px] 3.05
+   806: Leagues [scalebar 5.64px] 2.78, 0 [scalebar 5.1px] 1.95, 10 [scalebar 5.1px] 2.21, 20 [scalebar 5.1px] 2.06, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.95, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 5.64px] 2.92, CHART № 42 [cartouche 4.84px] 2.8, VELLUM · CHART № 42 · PAINTED [frame 5.91px] 3.84
+r1-42-limned
+   1500: Leagues [scalebar 10.5px] 4.32, 0 [scalebar 9.5px] 3.67, 10 [scalebar 9.5px] 3.98, 20 [scalebar 9.5px] 4.04, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 10.5px] 4.42, CHART № 42 [cartouche 9px] 4.22, VELLUM · CHART № 42 · PAINTED [frame 11px] 4.02
+   1612: 0 [scalebar 10.21px] 3.88, 10 [scalebar 10.21px] 3.78, 20 [scalebar 10.21px] 4.03, CHART № 42 [cartouche 9.67px] 3.76
+   806: Leagues [scalebar 5.64px] 2.65, 0 [scalebar 5.1px] 1.95, 10 [scalebar 5.1px] 2.11, 20 [scalebar 5.1px] 2.04, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 3.15, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 5.64px] 3.15, CHART № 42 [cartouche 4.84px] 3.14, VELLUM · CHART № 42 · PAINTED [frame 5.91px] 3.07
+r1-today-42-antique
+   1500: N [compass 17px] 3.93, Leagues [scalebar 10.5px] 3.97, 0 [scalebar 9.5px] 3.21, 10 [scalebar 9.5px] 3.48, 20 [scalebar 9.5px] 3.41, Being a true & faithful chart of these waters, as surveyed [cartouche 10.5px] 2.7, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 10.5px] 2.56, CHART № 42 [cartouche 9px] 2.72, VELLUM · CHART № 42 · ANTIQUE [frame 11px] 2.56
+   1612: Leagues [scalebar 11.28px] 4.13, 0 [scalebar 10.21px] 3.21, 10 [scalebar 10.21px] 3.38, 20 [scalebar 10.21px] 3.29, Being a true & faithful chart of these waters, as surveyed [cartouche 11.28px] 2.72, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 11.28px] 2.65, CHART № 42 [cartouche 9.67px] 2.51, VELLUM · CHART № 42 · ANTIQUE [frame 11.82px] 2.75
+   806: N [compass 9.13px] 3.72, Leagues [scalebar 5.64px] 2.54, 0 [scalebar 5.1px] 1.71, 10 [scalebar 5.1px] 2, 20 [scalebar 5.1px] 1.97, Being a true & faithful chart of these waters, as surveyed [cartouche 5.64px] 2.17, by Taiki the Wayfarer in the year 1059 of the Cedar Age [cartouche 5.64px] 2.16, CHART № 42 [cartouche 4.84px] 2.21, VELLUM · CHART № 42 · ANTIQUE [frame 5.91px] 2.16

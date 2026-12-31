@@ -1,0 +1,16 @@
+chart 75, whole map: 26 places, 0 pairs of marks that touch
+  Fiela, depth 1: 11 places, 0 pairs of marks that touch
+  Fiela, depth 2: 5 places, 0 pairs of marks that touch
+  Fiela, depth 3: 14 places, 0 pairs of marks that touch
+  Fiela, depth 4: 5 places, 0 pairs of marks that touch
+  Fiela, depth 5: 16 places, 0 pairs of marks that touch
+chart 84, whole map: 26 places, 0 pairs of marks that touch
+  Leal, depth 1: 9 places, 0 pairs of marks that touch
+  Leal, depth 2: 4 places, 0 pairs of marks that touch
+  Leal, depth 3: 15 places, 0 pairs of marks that touch
+  Leal, depth 4: 3 places, 0 pairs of marks that touch
+  Leal, depth 5: 11 places, 1 pairs of marks that touch: Leal (capital) and Talair (mill)
+chart 42, whole map: 26 places, 0 pairs of marks that touch
+chart 61, whole map: 26 places, 0 pairs of marks that touch
+chart 47, whole map: 26 places, 0 pairs of marks that touch
+chart 34, whole map: 26 places, 0 pairs of marks that touch

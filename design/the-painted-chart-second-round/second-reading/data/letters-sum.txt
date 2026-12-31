@@ -1,0 +1,44 @@
+==  letters
+119-deep 1500: 0/45 (mask 0) low 9.91; panel/frame under: 0 | 806: 0/45 (mask 3) low 6.22; panel/frame under: 7 | 1612: 0/45 (mask 0) low 10.96; panel/frame under: 0
+34-deep 1500: 0/43 (mask 0) low 9.97; panel/frame under: 0 | 806: 0/43 (mask 3) low 5.17; panel/frame under: 6 | 1612: 0/43 (mask 0) low 10.92; panel/frame under: 0
+42-antique-stay 1500: 29/45 (mask 29) low 2.01; panel/frame under: 8 | 806: 44/45 (mask 44) low 1.54; panel/frame under: 8 | 1612: 24/45 (mask 24) low 2.1; panel/frame under: 8
+42-antique 1500: 27/43 (mask 27) low 2.01; panel/frame under: 8 | 806: 42/43 (mask 42) low 1.56; panel/frame under: 8 | 1612: 23/43 (mask 23) low 2.1; panel/frame under: 8
+42-bright 1500: 0/44 (mask 0) low 9.62; panel/frame under: 0 | 806: 1/44 (mask 5) low 4.38; panel/frame under: 5 | 1612: 0/44 (mask 0) low 10.9; panel/frame under: 0
+42-deep-pen 1500: 0/44 (mask 0) low 10.88; panel/frame under: 0 | 806: 0/44 (mask 0) low 6.24; panel/frame under: 5 | 1612: 0/44 (mask 0) low 11.65; panel/frame under: 0
+42-deep 1500: 0/44 (mask 0) low 10.88; panel/frame under: 0 | 806: 0/44 (mask 0) low 6.24; panel/frame under: 5 | 1612: 0/44 (mask 0) low 11.68; panel/frame under: 0
+42-limned-pale 1500: 0/44 (mask 0) low 5.72; panel/frame under: 0 | 806: 5/44 (mask 13) low 3.86; panel/frame under: 6 | 1612: 0/44 (mask 0) low 6.26; panel/frame under: 0
+42-limned-parchment 1500: 0/44 (mask 0) low 5.72; panel/frame under: 0 | 806: 5/44 (mask 13) low 3.86; panel/frame under: 6 | 1612: 0/44 (mask 0) low 6.26; panel/frame under: 0
+42-limned 1500: 0/44 (mask 0) low 5.72; panel/frame under: 0 | 806: 5/44 (mask 13) low 3.86; panel/frame under: 6 | 1612: 0/44 (mask 0) low 6.26; panel/frame under: 0
+47-deep 1500: 0/39 (mask 0) low 11; panel/frame under: 0 | 806: 0/39 (mask 0) low 6.1; panel/frame under: 7 | 1612: 0/39 (mask 0) low 11.76; panel/frame under: 0
+61-deep 1500: 0/42 (mask 0) low 10.9; panel/frame under: 0 | 806: 0/42 (mask 1) low 6.36; panel/frame under: 7 | 1612: 0/42 (mask 0) low 11.73; panel/frame under: 0
+84-antique 1500: 28/41 (mask 28) low 2.13; panel/frame under: 8 | 806: 41/41 (mask 41) low 1.64; panel/frame under: 9 | 1612: 21/41 (mask 21) low 2.13; panel/frame under: 8
+==  letters-far
+119-deep 1500: 11/45 (mask 20) low 2.55; panel/frame under: 0 | 806: 18/45 (mask 31) low 2.31; panel/frame under: 5 | 1612: 8/45 (mask 14) low 2.8; panel/frame under: 0
+34-deep 1500: 18/43 (mask 23) low 1.98; panel/frame under: 0 | 806: 24/43 (mask 31) low 1.63; panel/frame under: 5 | 1612: 12/43 (mask 19) low 2.23; panel/frame under: 0
+42-antique-stay 1500: 31/45 (mask 31) low 2.03; panel/frame under: 8 | 806: 44/45 (mask 44) low 1.52; panel/frame under: 8 | 1612: 29/45 (mask 29) low 2.1; panel/frame under: 8
+42-antique 1500: 28/43 (mask 28) low 2; panel/frame under: 8 | 806: 42/43 (mask 42) low 1.52; panel/frame under: 8 | 1612: 26/43 (mask 26) low 2.1; panel/frame under: 8
+42-bright 1500: 27/44 (mask 33) low 1.68; panel/frame under: 0 | 806: 33/44 (mask 41) low 1.38; panel/frame under: 4 | 1612: 25/44 (mask 29) low 2.13; panel/frame under: 0
+42-deep-pen 1500: 14/44 (mask 19) low 2.54; panel/frame under: 0 | 806: 23/44 (mask 32) low 2.3; panel/frame under: 4 | 1612: 9/44 (mask 15) low 3.24; panel/frame under: 0
+42-deep 1500: 14/44 (mask 19) low 2.54; panel/frame under: 0 | 806: 23/44 (mask 32) low 2.34; panel/frame under: 4 | 1612: 9/44 (mask 15) low 3.3; panel/frame under: 0
+42-limned-pale 1500: 13/44 (mask 13) low 1.42; panel/frame under: 0 | 806: 13/44 (mask 27) low 1.31; panel/frame under: 5 | 1612: 13/44 (mask 13) low 1.93; panel/frame under: 0
+42-limned-parchment 1500: 13/44 (mask 13) low 1.42; panel/frame under: 0 | 806: 13/44 (mask 27) low 1.31; panel/frame under: 5 | 1612: 13/44 (mask 13) low 1.93; panel/frame under: 0
+42-limned 1500: 13/44 (mask 13) low 1.42; panel/frame under: 0 | 806: 13/44 (mask 27) low 1.31; panel/frame under: 5 | 1612: 13/44 (mask 13) low 1.93; panel/frame under: 0
+47-deep 1500: 8/39 (mask 17) low 3.71; panel/frame under: 0 | 806: 17/39 (mask 28) low 2.69; panel/frame under: 5 | 1612: 6/39 (mask 11) low 3.82; panel/frame under: 0
+61-deep 1500: 10/42 (mask 15) low 3.02; panel/frame under: 0 | 806: 15/42 (mask 29) low 2.29; panel/frame under: 5 | 1612: 4/42 (mask 10) low 3.24; panel/frame under: 0
+84-antique 1500: 28/41 (mask 28) low 2.11; panel/frame under: 8 | 806: 41/41 (mask 41) low 1.56; panel/frame under: 9 | 1612: 22/41 (mask 22) low 2.13; panel/frame under: 8
+42-deep panel words under 4.5 at 806: 0 3.08, 10 3.17, 20 3.08, KEY 3.91, italic = water · SPACED CAPS = realm 4.45
+   margin line: 806: 8.69 (5.91px)  1500: 10.2 (11px)  1612: 10.78 (11.82px)
+42-bright panel words under 4.5 at 806: 0 3.19, 10 3.22, 20 3.21, KEY 3.93, italic = water · SPACED CAPS = realm 4.47
+   margin line: 806: 9.15 (5.91px)  1500: 10.67 (11px)  1612: 11.22 (11.82px)
+42-limned panel words under 4.5 at 806: 0 3.08, 10 3.12, 20 3.13, KEY 3.83, italic = water · SPACED CAPS = realm 4.36, VELLUM · CHART № 42 · PAINTED, LIMNED SEA 4.23
+   margin line: 806: 4.23 (5.91px)  1500: 5.97 (11px)  1612: 7.48 (11.82px)
+42-limned-parchment panel words under 4.5 at 806: 0 3.08, 10 3.12, 20 3.13, KEY 3.83, italic = water · SPACED CAPS = realm 4.36, VELLUM · CHART № 42 · PAINTED, PARCHMENT SEA 4.21
+   margin line: 806: 4.21 (5.91px)  1500: 5.97 (11px)  1612: 7.22 (11.82px)
+42-limned-pale panel words under 4.5 at 806: 0 3.08, 10 3.12, 20 3.13, KEY 3.83, italic = water · SPACED CAPS = realm 4.36, VELLUM · CHART № 42 · PAINTED, PALE SEA 4.16
+   margin line: 806: 4.16 (5.91px)  1500: 6.06 (11px)  1612: 7.34 (11.82px)
+42-antique panel words under 4.5 at 806: Leagues 2.54, 0 1.71, 10 2, 20 1.97, Being a true & faithful chart of these waters, as surveyed 2.17, by Taiki the Wayfarer in the year 1059 of the Cedar Age 2.16, CHART № 42 2.21, VELLUM · CHART № 42 · ANTIQUE 2.16
+   margin line: 806: 2.16 (5.91px)  1500: 2.56 (11px)  1612: 2.75 (11.82px)
+119 [{"t":"Naimnaa","ink":160,"onTown":0,"town":{}},{"t":"The Qaafara Flow","ink":290,"onTown":23,"town":{"Naimnaa (village)":23}}]
+lalo stay [[272,68,{"#pm-antique-capital":65,"?":1,"":2}]]
+42-deep lalo [[260,64,{"Laukuwelua (capital)":64},64,{"mark Laukuwelua (capital)":64}]]
+42-antique lalo [[272,11,{"?":10,"":1},11,{"mark ":1}]]

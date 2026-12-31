@@ -1,0 +1,81 @@
+themes: names on the map under 4.5 to 1, as round one read them / with each letter drawn once.
+42-antique-vegetation, 41 names on the map: 1500: 31 / 31, lowest 1.25   806: 40 / 40, lowest 1.16
+   under at 1500: Naukoa 3.32, Loatunui 3.7, Lamahai 3.79, Noloatatani 3.66, Waun 4.42, Rauhelunui 3.99, Kai 3.63, Pong 3.01, Nanawotani 3.33, Poalo 2.49, Pelo 3.74, Won 4.06, Nurunui 4.48, Laihoanui 2.11, Kehenainui 3.26, Pale 3.85, Homaitani 2.24, Wuwatau 3.7, Haireno 3.63, The Great Woaku 2.51, River Naikana 1.51, The Waters of Nulo 1.33, River Noa 1.47, The Roki Falls 1.25, River Naikai 1.45, River Potaule 1.34, The Roanono Falls 1.81, The Waters of Lalo 1.57, River Ren 1.87, The Mairoa Pool 2.01, The Ferns of Peroa 1.82
+   words in the panels and frame under at 1500: N 3.93, Leagues 3.97, 0 3.21, 10 3.48, 20 3.41, Being a true & faithful chart of these waters, as surveyed 2.7, by Taiki the Wayfarer in the year 1059 of the Cedar Age 2.56, CHART № 42 2.72, KEY 2.72, Forest 3.88, Grass & steppe 4.25, Wetland & shore 4.22, Tundra & alpine 3.82, Snow & ice 4.32, Realm seat 3.89, Village 3.83, Ruins 4.02, River 4.08, Road 3.73, Track 3.74, land coloured by biome 2.24, VELLUM · CHART № 42 · ANTIQUE 2.56; at 806: N 3.72, Leagues 2.54, 0 1.71, 10 2, 20 1.97, Being a true & faithful chart of these waters, as surveyed 2.17, by Taiki the Wayfarer in the year 1059 of the Cedar Age 2.16, CHART № 42 2.21, KEY 2.05, Forest 3.16, Grass & steppe 2.9, Wetland & shore 3.25, Tundra & alpine 3.18, Snow & ice 2.97, Realm seat 2.97, Town 3.19, Village 2.81, Ruins 3.41, River 3.02, Road 2.96, Track 2.74, land coloured by biome 1.95, VELLUM · CHART № 42 · ANTIQUE 2.16
+   letters on a mark: LAUKUWELUA 2 of 1002 (mark  2), River Noa 2 of 155 (mark  1), The Roanono Falls 4 of 277 (mark  4), The Waters of Lalo 11 of 272 (mark  1)
+42-bright-vegetation-aside, 43 names on the map: 1500: 0 / 0, lowest 6.66   806: 8 / 1, lowest 2.95
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.19, 10 3.22, 20 3.21, KEY 3.69
+   letters on a mark: none
+42-bright-vegetation-beneath, 43 names on the map: 1500: 0 / 0, lowest 7   806: 7 / 0, lowest 3.25
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.19, 10 3.22, 20 3.21, KEY 3.69
+   letters on a mark: none
+42-deep-vegetation-aside, 43 names on the map: 1500: 0 / 0, lowest 6.87   806: 7 / 1, lowest 2.88
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08, KEY 3.67, land coloured by biome 4.49
+   letters on a mark: none
+42-deep-vegetation-beneath, 43 names on the map: 1500: 0 / 0, lowest 7.43   806: 5 / 0, lowest 3.4
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08, KEY 3.67, land coloured by biome 4.49
+   letters on a mark: none
+42-antique-climate, 41 names on the map: 1500: 29 / 29, lowest 1.67   806: 40 / 40, lowest 1.19
+   under at 1500: Naukoa 3.93, Noloatatani 4.12, Waun 3.9, Rauhelunui 4.34, Kai 3.36, Pong 3.39, Nanawotani 3.04, Poalo 2.44, Pelo 3.74, Won 4.06, Nurunui 4.32, Laihoanui 2.16, Kehenainui 3.48, Pale 3.85, Homaitani 2.28, Wuwatau 3.68, Haireno 3.48, The Great Woaku 2.51, River Naikana 1.87, The Waters of Nulo 1.82, River Noa 1.69, The Roki Falls 1.73, River Naikai 1.83, River Potaule 1.86, The Roanono Falls 1.67, The Waters of Lalo 1.79, River Ren 1.83, The Mairoa Pool 2.01, The Ferns of Peroa 2.29
+   words in the panels and frame under at 1500: N 3.93, Leagues 3.97, 0 3.21, 10 3.48, 20 3.41, Being a true & faithful chart of these waters, as surveyed 2.7, by Taiki the Wayfarer in the year 1059 of the Cedar Age 2.56, CHART № 42 2.72, KEY 2.94, Cold 4.3, Cool 4.38, Temperate 4.02, Isotherm 4.18, Capital 3.95, Realm seat 4.05, Town 4.21, Village 4.05, River 4.23, Road 4.22, Track 3.99, warm to cool, by latitude & height 2.25, VELLUM · CHART № 42 · ANTIQUE 2.56; at 806: N 3.72, Leagues 2.54, 0 1.71, 10 2, 20 1.97, Being a true & faithful chart of these waters, as surveyed 2.17, by Taiki the Wayfarer in the year 1059 of the Cedar Age 2.16, CHART № 42 2.21, KEY 2.04, Cold 2.68, Cool 2.34, Temperate 2.82, Warm 3.26, Hot 2.6, Isotherm 2.83, Capital 2.75, Realm seat 2.97, Town 3.21, Village 2.79, Ruins 3.32, River 3.17, Road 2.95, Track 2.74, warm to cool, by latitude & height 1.94, VELLUM · CHART № 42 · ANTIQUE 2.16
+   letters on a mark: LAUKUWELUA 2 of 1002 (mark  2), River Noa 2 of 155 (mark  1), The Roanono Falls 4 of 277 (mark  4), The Waters of Lalo 11 of 272 (mark  1)
+42-bright-climate-aside, 43 names on the map: 1500: 0 / 0, lowest 5.54   806: 12 / 3, lowest 2.57
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.19, 10 3.22, 20 3.21, KEY 3.7
+   letters on a mark: none
+42-bright-climate-beneath, 43 names on the map: 1500: 0 / 0, lowest 6.1   806: 11 / 1, lowest 3.02
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.19, 10 3.22, 20 3.21, KEY 3.7
+   letters on a mark: none
+42-deep-climate-aside, 43 names on the map: 1500: 0 / 0, lowest 5.69   806: 9 / 3, lowest 2.46
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08, KEY 3.65
+   letters on a mark: none
+42-deep-climate-beneath, 43 names on the map: 1500: 0 / 0, lowest 6.44   806: 8 / 1, lowest 3.19
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08, KEY 3.65
+   letters on a mark: none
+42-antique-moisture, 41 names on the map: 1500: 31 / 31, lowest 1.36   806: 40 / 40, lowest 1.09
+   under at 1500: Naukoa 3.56, Loatunui 4.18, Lamahai 3.68, Noloatatani 3.72, Waun 4.31, Rauhelunui 4.14, Kai 3.42, Pong 2.92, Nanawotani 3.22, Poalo 2.2, Pelo 3.74, Won 4.06, Nurunui 4.15, Laihoanui 2.06, Kehenainui 3.49, Pale 3.85, Homaitani 2.23, Wuwatau 3.68, Haireno 3.37, The Great Woaku 2.51, River Naikana 1.63, The Waters of Nulo 1.55, River Noa 1.36, The Roki Falls 1.61, River Naikai 1.66, River Potaule 1.44, The Roanono Falls 1.59, The Waters of Lalo 1.66, River Ren 1.63, The Mairoa Pool 2.01, The Ferns of Peroa 2.21
+   words in the panels and frame under at 1500: N 3.93, Leagues 3.97, 0 3.21, 10 3.48, 20 3.41, Being a true & faithful chart of these waters, as surveyed 2.7, by Taiki the Wayfarer in the year 1059 of the Cedar Age 2.56, CHART № 42 2.72, KEY 2.34, Dry 3.84, Humid 4.13, Isohyet 3.98, Capital 3.84, Realm seat 3.97, Village 4.14, Ruins 4.44, Road 3.88, Track 4.18, dry to wet rainfall; streaks mark the prevailing wind 2.31, VELLUM · CHART № 42 · ANTIQUE 2.56; at 806: N 3.72, Leagues 2.54, 0 1.71, 10 2, 20 1.97, Being a true & faithful chart of these waters, as surveyed 2.17, by Taiki the Wayfarer in the year 1059 of the Cedar Age 2.16, CHART № 42 2.21, KEY 2.09, Arid 3.17, Dry 2.82, Moderate 2.89, Humid 3.05, Wet 3.34, Isohyet 2.85, Capital 3.19, Realm seat 2.89, Town 2.94, Village 3.27, Ruins 3.03, River 3.02, Road 3.32, Track 2.96, dry to wet rainfall; streaks mark the prevailing wind 2, VELLUM · CHART № 42 · ANTIQUE 2.16
+   letters on a mark: LAUKUWELUA 2 of 1002 (mark  2), River Noa 2 of 155 (mark  1), The Roanono Falls 4 of 277 (mark  4), The Waters of Lalo 11 of 272 (mark  1)
+42-bright-moisture-aside, 43 names on the map: 1500: 0 / 0, lowest 6.45   806: 11 / 1, lowest 2.96
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.19, 10 3.22, 20 3.21, KEY 3.73, dry to wet rainfall; streaks mark the prevailing wind 4.44
+   letters on a mark: none
+42-bright-moisture-beneath, 43 names on the map: 1500: 0 / 0, lowest 6.87   806: 9 / 0, lowest 3.34
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.19, 10 3.22, 20 3.21, KEY 3.73, dry to wet rainfall; streaks mark the prevailing wind 4.44
+   letters on a mark: none
+42-deep-moisture-aside, 43 names on the map: 1500: 0 / 0, lowest 6.56   806: 9 / 1, lowest 2.95
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08, KEY 3.63, dry to wet rainfall; streaks mark the prevailing wind 4.36
+   letters on a mark: none
+42-deep-moisture-beneath, 43 names on the map: 1500: 0 / 0, lowest 7.17   806: 6 / 0, lowest 3.41
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08, KEY 3.63, dry to wet rainfall; streaks mark the prevailing wind 4.36
+   letters on a mark: none
+42-antique-population, 41 names on the map: 1500: 31 / 31, lowest 1.34   806: 41 / 41, lowest 1.12
+   under at 1500: TOATAUHE 3.85, Naukoa 2.39, Loatunui 3.04, Lamahai 3.51, Noloatatani 2.99, Waun 2.72, Kai 2.27, Pong 2.26, Nanawotani 1.86, Poalo 2.52, Pelo 3.74, Won 4.06, Nurunui 4.07, Laihoanui 1.47, Kehenainui 2.84, Pale 3.83, Homaitani 1.8, Wuwatau 3.68, Haireno 3.2, The Great Woaku 2.51, River Naikana 1.56, The Waters of Nulo 2.21, River Noa 1.34, The Roki Falls 1.65, River Naikai 1.72, River Potaule 1.64, The Roanono Falls 1.65, The Waters of Lalo 1.63, River Ren 1.69, The Mairoa Pool 2.01, The Ferns of Peroa 1.34
+   words in the panels and frame under at 1500: N 3.93, Leagues 3.97, 0 3.21, 10 3.48, 20 3.41, Being a true & faithful chart of these waters, as surveyed 2.7, by Taiki the Wayfarer in the year 1059 of the Cedar Age 2.56, CHART № 42 2.72, KEY 2.7, Moderate 3.93, Settled 4.03, Dense 4.04, Capital 3.77, Realm seat 4.03, Village 3.77, Ruins 4.03, River 4.09, Road 4.03, Track 3.72, realms shaded by settlement density 2.25, VELLUM · CHART № 42 · ANTIQUE 2.56; at 806: N 3.72, Leagues 2.54, 0 1.71, 10 2, 20 1.97, Being a true & faithful chart of these waters, as surveyed 2.17, by Taiki the Wayfarer in the year 1059 of the Cedar Age 2.16, CHART № 42 2.21, KEY 2.2, Sparse 2.5, Light 2.67, Moderate 2.88, Settled 2.97, Dense 3, Capital 2.94, Realm seat 2.73, Town 2.71, Village 3.2, Ruins 3.03, River 2.54, Road 2.7, Track 2.71, realms shaded by settlement density 1.94, VELLUM · CHART № 42 · ANTIQUE 2.16
+   letters on a mark: LAUKUWELUA 2 of 1002 (mark  2), River Noa 2 of 155 (mark  1), The Roanono Falls 4 of 277 (mark  4), The Waters of Lalo 11 of 272 (mark  1)
+42-bright-population-aside, 43 names on the map: 1500: 0 / 0, lowest 6.26   806: 7 / 2, lowest 2.09
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.19, 10 3.22, 20 3.21, KEY 3.77, realms shaded by settlement density 4.31
+   letters on a mark: none
+42-bright-population-beneath, 43 names on the map: 1500: 0 / 0, lowest 6.82   806: 7 / 1, lowest 2.64
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.19, 10 3.22, 20 3.21, KEY 3.77, realms shaded by settlement density 4.31
+   letters on a mark: none
+42-deep-population-aside, 43 names on the map: 1500: 0 / 0, lowest 6.57   806: 6 / 2, lowest 2.02
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08, KEY 3.75, Ruins 4.4, realms shaded by settlement density 4.22
+   letters on a mark: none
+42-deep-population-beneath, 43 names on the map: 1500: 0 / 0, lowest 7.28   806: 5 / 1, lowest 2.71
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08, KEY 3.75, Ruins 4.4, realms shaded by settlement density 4.22
+   letters on a mark: none

@@ -1,0 +1,74 @@
+Node v26.15.1. Times are the middle one of three for the paint and of five for the press.
+42-bright, where half colour moves it most: {"px":[2250,1737],"fullToHalf":36.79,"worst":{"x":700,"y":1000,"mean":5}}
+  ours, 1.5 times, quality 80          665 kB,   887 in the sheet, 36.76 dB, paint 1595 ms, press 101 ms
+  ours, 1.5 times, quality 70          509 kB,   678 in the sheet, 35.44 dB, press 152 ms
+  ours, 1.5 times, quality 90         1043 kB,  1391 in the sheet, 39.37 dB, press 164 ms
+  trial, full colour, quality 80       665 kB,   887 in the sheet, 36.76 dB, press 153 ms
+  trial, half colour, quality 80       515 kB,   687 in the sheet, 34.39 dB, press 85 ms
+  ours, 1 times, quality 80            330 kB,   441 in the sheet, 35.44 dB, paint 782 ms, press 42 ms
+  ours, 2 times, quality 80           1078 kB,  1437 in the sheet, 37.80 dB, paint 2669 ms, press 261 ms
+42-deep, where half colour moves it most: {"px":[2250,1737],"fullToHalf":38.37,"worst":{"x":1200,"y":725,"mean":3.89}}
+  ours, 1.5 times, quality 80          638 kB,   850 in the sheet, 37.34 dB, paint 1594 ms, press 150 ms
+  ours, 1.5 times, quality 70          486 kB,   649 in the sheet, 36.04 dB, press 146 ms
+  ours, 1.5 times, quality 90          997 kB,  1330 in the sheet, 39.87 dB, press 158 ms
+  trial, full colour, quality 80       638 kB,   850 in the sheet, 37.34 dB, press 149 ms
+  trial, half colour, quality 80       510 kB,   680 in the sheet, 35.38 dB, press 85 ms
+  ours, 1 times, quality 80            313 kB,   417 in the sheet, 36.04 dB, paint 787 ms, press 68 ms
+  ours, 2 times, quality 80           1051 kB,  1402 in the sheet, 38.37 dB, paint 2670 ms, press 262 ms
+42-limned, where half colour moves it most: {"px":[2250,1737],"fullToHalf":38.56,"worst":{"x":1200,"y":750,"mean":3.85}}
+  ours, 1.5 times, quality 80          672 kB,   896 in the sheet, 37.30 dB, paint 1593 ms, press 151 ms
+  ours, 1.5 times, quality 70          517 kB,   690 in the sheet, 35.93 dB, press 148 ms
+  ours, 1.5 times, quality 90         1034 kB,  1379 in the sheet, 39.95 dB, press 159 ms
+  trial, full colour, quality 80       672 kB,   896 in the sheet, 37.30 dB, press 150 ms
+  trial, half colour, quality 80       548 kB,   731 in the sheet, 35.45 dB, press 87 ms
+  ours, 1 times, quality 80            335 kB,   447 in the sheet, 35.89 dB, paint 783 ms, press 68 ms
+  ours, 2 times, quality 80           1084 kB,  1445 in the sheet, 38.38 dB, paint 2684 ms, press 264 ms
+61-deep, where half colour moves it most: {"px":[2250,1737],"fullToHalf":37.95,"worst":{"x":400,"y":400,"mean":3.83}}
+  ours, 1.5 times, quality 80          741 kB,   989 in the sheet, 36.31 dB, paint 1736 ms, press 153 ms
+  ours, 1.5 times, quality 70          569 kB,   758 in the sheet, 34.88 dB, press 147 ms
+  ours, 1.5 times, quality 90         1145 kB,  1527 in the sheet, 39.06 dB, press 161 ms
+  trial, full colour, quality 80       741 kB,   989 in the sheet, 36.31 dB, press 152 ms
+  trial, half colour, quality 80       595 kB,   793 in the sheet, 34.58 dB, press 88 ms
+  ours, 1 times, quality 80            364 kB,   485 in the sheet, 35.10 dB, paint 863 ms, press 69 ms
+  ours, 2 times, quality 80           1216 kB,  1621 in the sheet, 37.29 dB, paint 2915 ms, press 266 ms
+47-deep, where half colour moves it most: {"px":[2250,1737],"fullToHalf":38.56,"worst":{"x":1175,"y":975,"mean":4.01}}
+  ours, 1.5 times, quality 80          576 kB,   768 in the sheet, 37.95 dB, paint 1561 ms, press 148 ms
+  ours, 1.5 times, quality 70          437 kB,   583 in the sheet, 36.77 dB, press 144 ms
+  ours, 1.5 times, quality 90          912 kB,  1215 in the sheet, 40.36 dB, press 158 ms
+  trial, full colour, quality 80       576 kB,   768 in the sheet, 37.95 dB, press 149 ms
+  trial, half colour, quality 80       460 kB,   613 in the sheet, 35.84 dB, press 85 ms
+  ours, 1 times, quality 80            281 kB,   374 in the sheet, 36.62 dB, paint 756 ms, press 66 ms
+  ours, 2 times, quality 80            953 kB,  1271 in the sheet, 39.06 dB, paint 2573 ms, press 261 ms
+34-deep, where half colour moves it most: {"px":[2250,1737],"fullToHalf":39.89,"worst":{"x":975,"y":1025,"mean":3.57}}
+  ours, 1.5 times, quality 80          686 kB,   915 in the sheet, 36.88 dB, paint 1701 ms, press 150 ms
+  ours, 1.5 times, quality 70          529 kB,   705 in the sheet, 35.26 dB, press 146 ms
+  ours, 1.5 times, quality 90         1051 kB,  1402 in the sheet, 39.86 dB, press 159 ms
+  trial, full colour, quality 80       686 kB,   915 in the sheet, 36.88 dB, press 151 ms
+  trial, half colour, quality 80       571 kB,   762 in the sheet, 35.62 dB, press 87 ms
+  ours, 1 times, quality 80            339 kB,   453 in the sheet, 35.69 dB, paint 857 ms, press 68 ms
+  ours, 2 times, quality 80           1123 kB,  1497 in the sheet, 37.79 dB, paint 2869 ms, press 192 ms
+34-close, where half colour moves it most: {"px":[2250,1737],"fullToHalf":37.93,"worst":{"x":825,"y":950,"mean":3.21}}
+  ours, 1.5 times, quality 80         1007 kB,  1343 in the sheet, 34.37 dB, paint 2407 ms, press 159 ms
+  ours, 1.5 times, quality 70          780 kB,  1039 in the sheet, 32.77 dB, press 153 ms
+  ours, 1.5 times, quality 90         1520 kB,  2027 in the sheet, 37.51 dB, press 173 ms
+  trial, full colour, quality 80      1007 kB,  1343 in the sheet, 34.37 dB, press 159 ms
+  trial, half colour, quality 80       836 kB,  1115 in the sheet, 33.21 dB, press 94 ms
+  ours, 1 times, quality 80            509 kB,   679 in the sheet, 33.13 dB, paint 1172 ms, press 72 ms
+  ours, 2 times, quality 80           1600 kB,  2133 in the sheet, 35.41 dB, paint 4137 ms, press 276 ms
+42-deepest, where half colour moves it most: {"px":[2250,1737],"fullToHalf":39.74,"worst":{"x":1600,"y":525,"mean":2.42}}
+  ours, 1.5 times, quality 80          690 kB,   920 in the sheet, 37.95 dB, paint 1974 ms, press 152 ms
+  ours, 1.5 times, quality 70          533 kB,   711 in the sheet, 36.70 dB, press 147 ms
+  ours, 1.5 times, quality 90         1059 kB,  1412 in the sheet, 40.49 dB, press 159 ms
+  trial, full colour, quality 80       690 kB,   920 in the sheet, 37.95 dB, press 152 ms
+  trial, half colour, quality 80       573 kB,   764 in the sheet, 36.39 dB, press 87 ms
+  ours, 1 times, quality 80            360 kB,   480 in the sheet, 36.30 dB, paint 962 ms, press 69 ms
+  ours, 2 times, quality 80           1074 kB,  1432 in the sheet, 39.40 dB, paint 3479 ms, press 266 ms
+half colour against full, both by the trial encoder, over the eight sheets:
+  42-bright: 22.6% lighter, 2.37 dB further from the paint; the trial's full colour against the shipped encoder's: -37 bytes, 0.00 dB
+  42-deep: 20.1% lighter, 1.96 dB further from the paint; the trial's full colour against the shipped encoder's: +42 bytes, 0.00 dB
+  42-limned: 18.4% lighter, 1.85 dB further from the paint; the trial's full colour against the shipped encoder's: -13 bytes, 0.00 dB
+  61-deep: 19.8% lighter, 1.73 dB further from the paint; the trial's full colour against the shipped encoder's: +1 bytes, 0.00 dB
+  47-deep: 20.1% lighter, 2.11 dB further from the paint; the trial's full colour against the shipped encoder's: +28 bytes, 0.00 dB
+  34-deep: 16.8% lighter, 1.26 dB further from the paint; the trial's full colour against the shipped encoder's: +44 bytes, 0.00 dB
+  34-close: 17.0% lighter, 1.16 dB further from the paint; the trial's full colour against the shipped encoder's: +28 bytes, 0.00 dB
+  42-deepest: 17.0% lighter, 1.56 dB further from the paint; the trial's full colour against the shipped encoder's: -7 bytes, 0.00 dB

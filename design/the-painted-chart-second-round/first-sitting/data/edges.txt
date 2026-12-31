@@ -1,0 +1,37 @@
+Chart 42. Names on the map under 4.5 to 1, as round one read them / with each letter drawn once.
+edge-bright-one            of 42: 1500: 10 / 4, lowest 3.23   1612: 3 / 0, lowest 3.87   806: 25 / 15, lowest 2.29
+   at 1500 under: Lokai 3.27, Kai 4.08, Nanawotani 3.49, Pelo 3.43, Won 3.23, Pale 3.65, Wuwatau 3.38, Tewetulua 4.01, The Mairoa Pool 4.26, THE RATOA ATOLLS 4.09
+edge-bright-firm           of 42: 1500: 0 / 0, lowest 8.07   1612: 0 / 0, lowest 8.91   806: 2 / 0, lowest 4.49
+   at 1500 under: none
+edge-bright-strong         of 42: 1500: 0 / 0, lowest 9.57   1612: 0 / 0, lowest 10.16   806: 0 / 0, lowest 5.5
+   at 1500 under: none
+edge-deep-one              of 42: 1500: 0 / 0, lowest 4.58   1612: 0 / 0, lowest 5.71   806: 11 / 2, lowest 3.35
+   at 1500 under: none
+edge-deep-firm             of 42: 1500: 0 / 0, lowest 8.77   1612: 0 / 0, lowest 9.62   806: 0 / 0, lowest 5.15
+   at 1500 under: none
+edge-deep-strong           of 42: 1500: 0 / 0, lowest 9.8   1612: 0 / 0, lowest 10.38   806: 0 / 0, lowest 5.97
+   at 1500 under: none
+edge-limned-one            of 42: 1500: 24 / 3, lowest 2.57   1612: 15 / 3, lowest 2.69   806: 38 / 37, lowest 1.82
+   at 1500 under: Rauhoahai, the Eater of Anchors 2.57, THE GREAT WOAKU 3.22, Noloatatani 3.22, Lokai 3.89, Rauhelunui 3.88, Kai 3.68, Pong 4.12, Nanawotani 3.82, Poalo 3.98, Pelo 4.04, Won 4.07, Laihoanui 3.24, Kehenainui 3.85, Pale 3.72, Homaitani 3.68, Wuwatau 3.32, Tewetulua 4.49, Haireno 4.35, The Mairoa Pool 2.66, The Ferns of Peroa 3.48, River Noa 4.01, River Naikai 4.37, The Roanono Falls 4.48, The Roruke Falls 4.44
+edge-limned-firm           of 42: 1500: 7 / 0, lowest 3.98   1612: 1 / 0, lowest 4.29   806: 37 / 25, lowest 2.35
+   at 1500 under: Noloatatani 4.36, Lokai 4.14, Kai 3.98, Nanawotani 4.15, Laihoanui 4.23, Homaitani 4.06, Wuwatau 3.98
+edge-limned-strong         of 42: 1500: 7 / 0, lowest 4.01   1612: 1 / 0, lowest 4.39   806: 31 / 15, lowest 2.58
+   at 1500 under: Noloatatani 4.48, Lokai 4.16, Kai 4.01, Nanawotani 4.22, Laihoanui 4.46, Homaitani 4.14, Wuwatau 4.08
+edge-bright-winter-one     of 42: 1500: 13 / 4, lowest 2.97   1612: 3 / 0, lowest 4.19   806: 37 / 27, lowest 2.17
+   at 1500 under: Lokai 3.27, Kai 3.5, Nanawotani 2.97, Pelo 4.07, Won 3.76, Pale 4.15, Wuwatau 3.66, The Mairoa Pool 4.44, River Noa 4.24, River Naikai 4.21, River Potaule 4.38, The Roruke Falls 4.48, THE RATOA ATOLLS 4.01
+edge-bright-winter-firm    of 42: 1500: 0 / 0, lowest 6.77   1612: 0 / 0, lowest 7.83   806: 7 / 1, lowest 3.39
+   at 1500 under: none
+edge-bright-winter-strong  of 42: 1500: 0 / 0, lowest 9.28   1612: 0 / 0, lowest 10.02   806: 0 / 0, lowest 4.72
+   at 1500 under: none
+edge-deep-winter-one       of 42: 1500: 7 / 1, lowest 3.16   1612: 1 / 0, lowest 4.15   806: 33 / 18, lowest 2.09
+   at 1500 under: Lokai 3.99, Kai 4.04, Nanawotani 3.16, River Noa 4.08, River Naikai 4.07, River Potaule 4.27, The Roruke Falls 4.38
+edge-deep-winter-firm      of 42: 1500: 0 / 0, lowest 6.8   1612: 0 / 0, lowest 8.12   806: 7 / 1, lowest 3.35
+   at 1500 under: none
+edge-deep-winter-strong    of 42: 1500: 0 / 0, lowest 9.44   1612: 0 / 0, lowest 10.11   806: 0 / 0, lowest 4.73
+   at 1500 under: none
+edge-limned-winter-one     of 42: 1500: 26 / 5, lowest 3.01   1612: 17 / 3, lowest 3.12   806: 38 / 36, lowest 2.03
+   at 1500 under: Rauhoahai, the Eater of Anchors 3.01, THE GREAT WOAKU 3.71, Noloatatani 3.67, Lokai 4.05, Rauhelunui 4.35, Kai 3.88, Pong 4.44, Nanawotani 4.07, Poalo 4.19, Pelo 3.97, Won 3.95, Laihoanui 3.62, Kehenainui 3.96, Pale 3.71, Homaitani 4.03, Wuwatau 3.46, Tewetulua 4.33, Haireno 4.36, The Mairoa Pool 3.09, The Ferns of Peroa 4.06, The Waters of Nulo 4.09, River Noa 3.44, River Naikai 3.68, River Potaule 3.64, The Roanono Falls 4.09, The Roruke Falls 3.68
+edge-limned-winter-firm    of 42: 1500: 7 / 0, lowest 3.97   1612: 1 / 0, lowest 4.32   806: 37 / 27, lowest 2.46
+   at 1500 under: Noloatatani 4.37, Lokai 4.14, Kai 4.01, Nanawotani 4.19, Laihoanui 4.29, Homaitani 4.1, Wuwatau 3.97
+edge-limned-winter-strong  of 42: 1500: 6 / 0, lowest 4.03   1612: 1 / 0, lowest 4.41   806: 32 / 15, lowest 2.57
+   at 1500 under: Lokai 4.19, Kai 4.03, Nanawotani 4.23, Laihoanui 4.47, Homaitani 4.17, Wuwatau 4.08

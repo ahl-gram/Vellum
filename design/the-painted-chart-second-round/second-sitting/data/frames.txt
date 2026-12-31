@@ -1,0 +1,29 @@
+Milliseconds from the reader's asking, as they came on this Mac (data/times-sequence.txt; today's, data/times-page.txt); a phone will be slower, by how much is UNVERIFIABLE here.
+wait-old: 0 ms. The last map is still on the desk (chart 61).
+wait-lines: 705 ms. Coast, roads, marks and names, on plain ground.
+wait-rough: 1323 ms. The same, over a painting a third as fine.
+wait-after: 3018 ms. The finished sheet, after a rough one.
+wait-painted: 2375 ms. The finished sheet.
+close-old: 0 ms. The whole map, enlarged.
+close-lines: 1099 ms. The close-up's coast, roads, marks and names, on plain ground.
+close-rough: 1890 ms. The same, over a painting a third as fine.
+close-painted: 3586 ms. The finished close-up.
+today-150: 555 ms. Today's antique.
+today-400: 805 ms. Today's antique.
+today-800: 1205 ms. Today's antique.
+today-1600: 2005 ms. Today's antique.
+ink-150: 855 ms. The coast is being inked.
+ink-400: 1105 ms. The coast is being inked.
+ink-800: 1505 ms. The coast is being inked.
+ink-1600: 2305 ms. The coast is being inked.
+wash-150: 2525 ms. The paint is coming up under the lines.
+wash-400: 2775 ms. The paint is coming up under the lines.
+wash-1200: 3575 ms. The paint is coming up under the lines.
+fade-60: 2435 ms. The whole sheet comes up at once.
+fade-120: 2495 ms. The whole sheet comes up at once.
+fade-240: 2615 ms. The whole sheet comes up at once.
+fade-340: 2715 ms. The whole sheet comes up at once.
+spread-150: 2525 ms. The paint runs out from the coast.
+spread-400: 2775 ms. The paint runs out from the coast.
+spread-750: 3125 ms. The paint runs out from the coast.
+spread-1200: 3575 ms. The paint runs out from the coast.

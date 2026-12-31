@@ -1,0 +1,26 @@
+seeds 1 to 60: kinds on a world sheet: capital, ruin, seat, town, village
+805 deepest windows hold two or more of the world's own places
+{"seed":3,"cx":0.25,"cy":0.6171875,"title":"The Environs of Sahishu","kinds":4,"count":{"village":1,"ruin":1,"hamlet":1,"farmstead":17}}
+{"seed":3,"cx":0.25,"cy":0.62109375,"title":"The Environs of Sahishu","kinds":4,"count":{"village":1,"ruin":1,"hamlet":1,"farmstead":14}}
+{"seed":3,"cx":0.25,"cy":0.625,"title":"The Environs of Sahishu","kinds":4,"count":{"village":1,"ruin":1,"hamlet":1,"farmstead":12}}
+{"seed":11,"cx":0.36328125,"cy":0.57421875,"title":"The Environs of Memopapua","kinds":4,"count":{"village":1,"ruin":1,"hamlet":2,"farmstead":10}}
+{"seed":14,"cx":0.578125,"cy":0.265625,"title":"The Environs of Tugrei","kinds":4,"count":{"capital":1,"village":1,"hamlet":1,"farmstead":11}}
+{"seed":14,"cx":0.5859375,"cy":0.265625,"title":"The Environs of Lekebulak","kinds":4,"count":{"capital":1,"village":1,"hamlet":1,"farmstead":10}}
+{"seed":14,"cx":0.58203125,"cy":0.265625,"title":"The Environs of Tugrei","kinds":4,"count":{"capital":1,"village":1,"hamlet":1,"farmstead":9}}
+{"seed":7,"cx":0.74609375,"cy":0.57421875,"title":"The Environs of Mewohonui","kinds":4,"count":{"village":1,"ruin":1,"hamlet":1,"farmstead":8}}
+{"seed":11,"cx":0.36328125,"cy":0.578125,"title":"The Environs of Memopapua","kinds":4,"count":{"village":1,"ruin":1,"hamlet":1,"farmstead":8}}
+{"seed":1,"cx":0.7109375,"cy":0.55078125,"title":"The Environs of Uaxo","kinds":4,"count":{"town":1,"village":1,"farmstead":7,"mill":1}}
+{"seed":1,"cx":0.7109375,"cy":0.5546875,"title":"The Environs of Uaxo","kinds":4,"count":{"town":1,"village":1,"farmstead":7,"mill":1}}
+{"seed":7,"cx":0.74609375,"cy":0.578125,"title":"The Environs of Mewohonui","kinds":4,"count":{"village":1,"ruin":1,"hamlet":1,"farmstead":7}}
+{"seed":14,"cx":0.58984375,"cy":0.265625,"title":"The Environs of Lekebulak","kinds":4,"count":{"capital":1,"village":1,"hamlet":1,"farmstead":7}}
+{"seed":1,"cx":0.7109375,"cy":0.55859375,"title":"The Environs of Uaxo","kinds":4,"count":{"town":1,"village":1,"farmstead":6,"mill":1}}
+{"seed":1,"cx":0.7109375,"cy":0.5625,"title":"The Environs of Uatil","kinds":4,"count":{"town":1,"village":1,"farmstead":6,"mill":1}}
+{"seed":20,"cx":0.734375,"cy":0.3046875,"title":"The Environs of Tliahue","kinds":4,"count":{"seat":1,"village":1,"hamlet":1,"farmstead":6}}
+{"seed":7,"cx":0.74609375,"cy":0.58203125,"title":"The Environs of Mewau","kinds":4,"count":{"village":1,"ruin":1,"hamlet":1,"farmstead":4}}
+{"seed":17,"cx":0.3828125,"cy":0.421875,"title":"The Environs of Thyargdrekeep","kinds":4,"count":{"town":1,"village":1,"hamlet":1,"farmstead":4}}
+{"seed":22,"cx":0.70703125,"cy":0.76953125,"title":"The Environs of Khaamza","kinds":4,"count":{"town":1,"village":1,"farmstead":4,"mill":1}}
+{"seed":22,"cx":0.70703125,"cy":0.7734375,"title":"The Environs of Khaamza","kinds":4,"count":{"town":1,"village":1,"farmstead":4,"mill":1}}
+{"seed":17,"cx":0.38671875,"cy":0.421875,"title":"The Environs of Thyargdrekeep","kinds":4,"count":{"town":1,"village":1,"hamlet":1,"farmstead":3}}
+{"seed":6,"cx":0.3359375,"cy":0.375,"title":"The Environs of Filore","kinds":3,"count":{"town":1,"village":1,"farmstead":15}}
+{"seed":6,"cx":0.3359375,"cy":0.37890625,"title":"The Environs of Filore","kinds":3,"count":{"town":1,"village":1,"farmstead":13}}
+{"seed":18,"cx":0.71484375,"cy":0.3515625,"title":"The Environs of Godkeep","kinds":3,"count":{"village":1,"ruin":1,"farmstead":13}}

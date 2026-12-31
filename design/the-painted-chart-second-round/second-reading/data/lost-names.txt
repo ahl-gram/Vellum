@@ -1,0 +1,21 @@
+16 Loralelae today bare 1 today with key 1 painted key home 0 key moved 0
+45 Matlua today bare 1 today with key 1 painted key home 0 key moved 0
+33 Svo Reka today bare 1 today with key 1 painted key home 2 key moved 0
+100 Demargya today bare 1 today with key 1 painted key home 0 key moved 0
+46 Kro today bare 1 today with key 1 painted key home 0 key moved 2
+46 Steva today bare 1 today with key 1 painted key home 0 key moved 2
+6 Fenen today bare 1 today with key 0 painted key home 0 key moved 2
+34 Duugbalik today bare 1 today with key 0 painted key home 0 key moved 2
+61 Nairza today bare 1 today with key 0 painted key home 0 key moved 2
+84 Casso today bare 1 today with key 0 painted key home 0 key moved 2
+97 Cainean today bare 1 today with key 0 painted key home 0 key moved 2
+46 Brikditsa today bare 1 today with key 0 painted key home 0 key moved 2
+beast 32 [ 'Braukhjok, the Thousand Arms' ] [ 'Braukhjok' ]
+beast 42 [ 'Rauhoahai, the Eater of Anchors' ] [ 'Rauhoahai' ]
+beast 52 [ 'Dathdra, the Drowned Hill' ] [ 'Dathdra' ]
+beast 72 [ 'Thilasli, the Thousand Arms' ] [ 'Thilasli' ]
+beast 81 [ 'Kred, the Island that Swims' ] [ 'Kred' ]
+beast 90 [ 'Pakgra, the Drowned Hill' ] [ 'The Cold Sea of Krikdri' ]
+beast 98 [ 'Shechagi, the Reaching Dark' ] [ 'Shechagi' ]
+beast 104 [ 'Ishirza, the Thousand Arms' ] [ 'Ishirza' ]
+beast 115 [ 'Metule, the Knot in the Tide' ] [ 'Metule' ]

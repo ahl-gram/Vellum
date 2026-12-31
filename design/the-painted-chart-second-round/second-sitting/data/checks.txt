@@ -1,0 +1,15 @@
+chart 42, bright: shipped c428250116b7679a, written out c428250116b7679a, the same
+chart 42, deep: shipped 53d7219a00a75190, written out 53d7219a00a75190, the same
+chart 42, limned: shipped cc3b007e5297b79e, written out cc3b007e5297b79e, the same
+antique, chart 42: renderMap's own sheet, byte for byte
+antique, chart 75: renderMap's own sheet, byte for byte
+antique, chart 84: renderMap's own sheet, byte for byte
+antique, chart 34: renderMap's own sheet, byte for byte
+antique, chart 61: renderMap's own sheet, byte for byte
+antique, chart 47: renderMap's own sheet, byte for byte
+antique, chart 42 with its key: renderMap's own sheet, byte for byte
+antique, 34-close: renderMap's own sheet, byte for byte
+antique, 42-deepest: renderMap's own sheet, byte for byte
+trees, chart 42: 9563 here, 9563 by the shipped planter, the same places; 775 of them stand outside the woods
+trees, chart 34: 3452 here, 3452 by the shipped planter, the same places; 358 of them stand outside the woods
+trees, 42-deepest: 393 here, 393 by the shipped planter, the same places; 393 of them stand outside the woods

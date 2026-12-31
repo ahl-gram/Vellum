@@ -1,0 +1,16 @@
+depth 1 step peaks 94 hills 421 trees 8593
+depth 1 round-one peaks 74 hills 286 trees 6588
+depth 2 step peaks 62 hills 341 trees 3746
+depth 2 round-one peaks 31 hills 157 trees 2254
+depth 3 step peaks 26 hills 171 trees 1120
+depth 3 round-one peaks 12 hills 46 trees 504
+depth 4 step peaks 26 hills 33 trees 194
+depth 4 round-one peaks 5 hills 9 trees 65
+depth 5 step peaks 7 hills 24 trees 249
+depth 5 round-one peaks 0 hills 6 trees 67
+chart 42 peaks at fineness 0.5 : 136 ; of the 139 at 1.5 stay put 59
+chart 42 peaks at fineness 1 : 135 ; of the 139 at 1.5 stay put 64
+chart 42 peaks at fineness 2 : 132 ; of the 139 at 1.5 stay put 57
+lone share 1 lone trees kept 775 of 775 ; wood trees kept 8788 of 8788
+lone share 0.5 lone trees kept 391 of 775 ; wood trees kept 8788 of 8788
+lone share 0 lone trees kept 0 of 775 ; wood trees kept 8788 of 8788

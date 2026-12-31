@@ -1,0 +1,327 @@
+{
+ "ask-01-lettering": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/ask-01-lettering.png",
+  "width": 1170,
+  "laidOut": 1170
+ },
+ "ask-02-limned": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/ask-02-limned.png",
+  "width": 1170,
+  "laidOut": 1170
+ },
+ "ask-03-which-sea": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/ask-03-which-sea.png",
+  "width": 1170,
+  "laidOut": 1170
+ },
+ "ask-04-marks": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/ask-04-marks.png",
+  "width": 1170,
+  "laidOut": 1170
+ },
+ "ask-05-whom": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/ask-05-whom.png",
+  "width": 1170,
+  "laidOut": 1170
+ },
+ "ask-06-names": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/ask-06-names.png",
+  "width": 1170,
+  "laidOut": 1170
+ },
+ "ask-07-key": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/ask-07-key.png",
+  "width": 1170,
+  "laidOut": 1170
+ },
+ "ask-08-reeds": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/ask-08-reeds.png",
+  "width": 1170,
+  "laidOut": 1170
+ },
+ "ask-09-words": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/ask-09-words.png",
+  "width": 1170,
+  "laidOut": 1170
+ },
+ "ask-10-theme": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/ask-10-theme.png",
+  "width": 1170,
+  "laidOut": 1170
+ },
+ "ask-11-road-strip": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/ask-11-road-strip.png",
+  "width": 1170,
+  "laidOut": 1170
+ },
+ "card-sizes": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/card-sizes.png",
+  "width": 3424,
+  "laidOut": 3424
+ },
+ "every-kind": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/every-kind.png",
+  "width": 3120,
+  "laidOut": 3120
+ },
+ "key-on-the-sheet": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/key-on-the-sheet.png",
+  "width": 3120,
+  "laidOut": 3120
+ },
+ "key": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/key.png",
+  "width": 3000,
+  "laidOut": 3000
+ },
+ "lettering-explorer-size": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/lettering-explorer-size.png",
+  "width": 2578,
+  "laidOut": 2578
+ },
+ "lettering": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/lettering.png",
+  "width": 3160,
+  "laidOut": 3160
+ },
+ "limned": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/limned.png",
+  "width": 2520,
+  "laidOut": 2520
+ },
+ "marks-dots-or-pictures": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/marks-dots-or-pictures.png",
+  "width": 3160,
+  "laidOut": 3160
+ },
+ "marks-in-antique": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/marks-in-antique.png",
+  "width": 3120,
+  "laidOut": 3120
+ },
+ "marks": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/marks.png",
+  "width": 1580,
+  "laidOut": 1580
+ },
+ "midwinter": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/midwinter.png",
+  "width": 3120,
+  "laidOut": 3120
+ },
+ "names-against-marks": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/names-against-marks.png",
+  "width": 3460,
+  "laidOut": 3460
+ },
+ "road-strip": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/road-strip.png",
+  "width": 3120,
+  "laidOut": 3120
+ },
+ "seas-up-close": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/seas-up-close.png",
+  "width": 3000,
+  "laidOut": 3000
+ },
+ "themes-bright": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/themes-bright.png",
+  "width": 3460,
+  "laidOut": 3460
+ },
+ "themes-deep": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/themes-deep.png",
+  "width": 3460,
+  "laidOut": 3460
+ },
+ "words-in-the-frame": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/words-in-the-frame.png",
+  "width": 2520,
+  "laidOut": 2520
+ },
+ "world-34-close": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/world-34-close.png",
+  "width": 3120,
+  "laidOut": 3120
+ },
+ "world-34": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/world-34.png",
+  "width": 3120,
+  "laidOut": 3120
+ },
+ "world-42": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/world-42.png",
+  "width": 3120,
+  "laidOut": 3120
+ },
+ "world-47": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/world-47.png",
+  "width": 3120,
+  "laidOut": 3120
+ },
+ "world-61-close": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/world-61-close.png",
+  "width": 3120,
+  "laidOut": 3120
+ },
+ "world-61": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/world-61.png",
+  "width": 3120,
+  "laidOut": 3120
+ },
+ "full-42-antique": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-42-antique.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-42-bright": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-42-bright.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-42-deep": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-42-deep.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-42-limned": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-42-limned.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-61-antique": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-61-antique.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-61-bright": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-61-bright.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-61-deep": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-61-deep.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-61-limned": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-61-limned.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-47-antique": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-47-antique.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-47-bright": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-47-bright.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-47-deep": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-47-deep.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-47-limned": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-47-limned.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-34-antique": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-34-antique.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-34-bright": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-34-bright.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-34-deep": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-34-deep.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-34-limned": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-34-limned.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-34-close-antique": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-34-close-antique.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-34-close-bright": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-34-close-bright.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-34-close-deep": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-34-close-deep.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-34-close-limned": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-34-close-limned.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-61-close-antique": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-61-close-antique.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-61-close-bright": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-61-close-bright.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-61-close-deep": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-61-close-deep.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-61-close-limned": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-61-close-limned.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-42-deepest-antique": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-42-deepest-antique.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-42-deepest-bright": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-42-deepest-bright.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-42-deepest-deep": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-42-deepest-deep.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-42-deepest-limned": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-42-deepest-limned.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-42-bright-winter": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-42-bright-winter.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-42-deep-winter": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-42-deep-winter.png",
+  "width": 1500,
+  "laidOut": 1500
+ },
+ "full-42-limned-winter": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1616/stills/full-42-limned-winter.png",
+  "width": 1500,
+  "laidOut": 1500
+ }
+}

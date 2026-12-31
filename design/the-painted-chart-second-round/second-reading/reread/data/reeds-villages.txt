@@ -1,0 +1,16 @@
+tufts 45
+brush reeds per clump: browser at 806 13.5 ; browser at 1612 shrunk by ImageMagick 13.4
+pen reeds per clump: browser at 806 18.0 ; browser at 1612 shrunk by ImageMagick 17.8
+first reeds per clump: browser at 806 10.4 ; browser at 1612 shrunk by ImageMagick 10.6
+34-brush-home villages 14 faintest Duugbalik 0, Tengkebalik 0, Guutoor 5
+34-brush-move villages 14 faintest Guutoor 5, Yeikhot 6, Geg 11
+34-pen-home villages 14 faintest Duugbalik 0, Tengkebalik 1, Geintoolbalik 7
+34-pen-move villages 14 faintest Geintoolbalik 7, Mendeikhot 8, Tatgan 8
+47-brush-home villages 14 faintest Gela 6, Leksik 11, Drektru 11
+47-brush-move villages 14 faintest Gela 6, Leksik 11, Drektru 11
+47-pen-home villages 14 faintest Gela 8, Leksik 9, Skipul 10
+47-pen-move villages 14 faintest Gela 8, Leksik 9, Skipul 10
+61-brush-home villages 14 faintest Nairza 0, Maalsu 6, Maramara 7
+61-brush-move villages 14 faintest Maalsu 6, Maramara 7, Azilazu 8
+61-pen-home villages 14 faintest Nairza 0, Ishaafara 8, Maalsu 9
+61-pen-move villages 14 faintest Ishaafara 8, Maalsu 9, Maramara 9

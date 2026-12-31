@@ -1,0 +1,21 @@
+winter: names on the map under 4.5 to 1, as round one read them / with each letter drawn once.
+42-bright-winter, 43 names on the map: 1500: 0 / 0, lowest 6.77   1612: 0 / 0, lowest 7.83   806: 8 / 1, lowest 3.39
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.19, 10 3.22, 20 3.21
+   letters on a mark: none
+42-deep-winter, 43 names on the map: 1500: 0 / 0, lowest 6.8   1612: 0 / 0, lowest 8.12   806: 8 / 1, lowest 3.35
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08
+   letters on a mark: none
+42-limned-winter, 43 names on the map: 1500: 0 / 0, lowest 5.11   1612: 0 / 0, lowest 5.54   806: 12 / 7, lowest 2.47
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.12, 20 3.13, VELLUM · CHART № 42 · PAINTED 4.2
+   letters on a mark: none
+61-bright-winter, 43 names on the map: 1500: 0 / 0, lowest 6.57   1612: 0 / 0, lowest 7.98   806: 11 / 1, lowest 3.13
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.3, 10 3.27, 20 3.34, by Ishu the Wayfarer in the year 972 of the Ember Age 4.48, CHART № 61 3.74
+   letters on a mark: none
+61-deep-winter, 43 names on the map: 1500: 0 / 0, lowest 6.81   1612: 0 / 0, lowest 8.19   806: 7 / 0, lowest 3.13
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.21, 10 3.18, 20 3.2, by Ishu the Wayfarer in the year 972 of the Ember Age 4.46, CHART № 61 3.71
+   letters on a mark: none

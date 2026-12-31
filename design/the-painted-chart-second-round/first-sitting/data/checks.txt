@@ -1,0 +1,2 @@
+chart 42 bright: shipped 661bee192c1c2e54, the season's copy with nothing lowered 661bee192c1c2e54, EQUAL; lowered by 0.34 0edfbb6febd9aaa1, changed, as it must
+chart 34 deep: shipped 71a1e6a102745ef9, the season's copy with nothing lowered 71a1e6a102745ef9, EQUAL; lowered by 0.34 356fa7743ac56b42, changed, as it must

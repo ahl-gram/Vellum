@@ -1,0 +1,288 @@
+ask-01-lettering 42-antique [640,390,420,250] antique
+     whole: LAUKUWELUA / Loatunui / Nanawotani / Wuwatau / Haireno / THE CHIEFDOM OF REKEKOA / River Naikana / River Naikai / The Waters of Lalo
+     cut: MOUNT TAUWAU (1% in)
+ask-01-lettering 42-bright-edge-one [640,390,420,250] AAs round one drew it
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / River Naikana / River Naikai / THE CHIEFDOM OF REKEKOA
+     cut: MOUNT TAUWAU (1% in)
+ask-01-lettering 42-bright [640,390,420,250] BFirm
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / River Naikana / River Naikai / THE CHIEFDOM OF REKEKOA
+     cut: MOUNT TAUWAU (1% in)
+ask-01-lettering 42-bright-edge-strong [640,390,420,250] CStrong
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / River Naikana / River Naikai / THE CHIEFDOM OF REKEKOA
+     cut: MOUNT TAUWAU (1% in)
+ask-01-lettering 42-bright-winter [640,390,420,250] 
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / River Naikana / River Naikai / THE CHIEFDOM OF REKEKOA
+     cut: MOUNT TAUWAU (1% in)
+ask-04-marks 42-bright [600,395,400,200] APictures at every size
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / River Naikai
+     cut: The Mairoa Pool (20% in) / River Naikana (12% in) / THE CHIEFDOM OF REKEKOA (72% in)
+ask-04-marks 42-bright-dots [600,395,400,200] BTowns and villages stay dots until you zoom in
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / River Naikai
+     cut: The Mairoa Pool (20% in) / River Naikana (12% in) / THE CHIEFDOM OF REKEKOA (73% in)
+ask-04-marks 42-antique [600,395,400,200] antique
+     whole: LAUKUWELUA / Loatunui / Nanawotani / Wuwatau / Haireno / River Naikai / The Waters of Lalo
+     cut: THE CHIEFDOM OF REKEKOA (85% in) / River Naikana (12% in) / The Mairoa Pool (20% in)
+ask-04-marks 42-deepest-bright [100,70,480,300] Zoomed all the way in, both ways
+     whole: Noloatatani / Pehoakoa / Wulo Mill / Hama
+     cut: -
+ask-05-whom 42-antique [600,395,400,200] AThe painted map alone
+     whole: LAUKUWELUA / Loatunui / Nanawotani / Wuwatau / Haireno / River Naikai / The Waters of Lalo
+     cut: THE CHIEFDOM OF REKEKOA (85% in) / River Naikana (12% in) / The Mairoa Pool (20% in)
+ask-05-whom 42-antique-inked [600,395,400,200] BToday's maps as well, inked
+     whole: Wuwatau / LAUKUWELUA / Haireno / Loatunui / Nanawotani / River Naikai / The Waters of Lalo
+     cut: THE CHIEFDOM OF REKEKOA (85% in) / River Naikana (12% in) / The Mairoa Pool (20% in)
+ask-06-names 42-bright-names-fall [672,396,210,138] 
+     whole: Wuwatau / The Waters of Lalo
+     cut: LAUKUWELUA (66% in) / Loatunui (47% in) / Haireno (86% in) / THE CHIEFDOM OF REKEKOA (51% in)
+ask-06-names 42-bright-names-fall [748,708,210,138] 
+     whole: Lamahai / Noloatatani / River Noa
+     cut: TOATAUHE (53% in) / River Potaule (88% in) / THE HAUWAIWA ATOLLS (36% in)
+ask-06-names 42-bright-names-keep [672,396,210,138] 
+     whole: LAUKUWELUA / Wuwatau
+     cut: Loatunui (47% in) / Lokai (88% in) / Haireno (86% in) / THE CHIEFDOM OF REKEKOA (30% in)
+ask-06-names 42-bright-names-keep [748,708,210,138] 
+     whole: Lamahai / Noloatatani
+     cut: TOATAUHE (53% in) / River Potaule (88% in) / THE HAUWAIWA ATOLLS (36% in)
+ask-06-names 42-bright [672,396,210,138] 
+     whole: LAUKUWELUA / Wuwatau
+     cut: Loatunui (47% in) / Lokai (88% in) / Haireno (86% in) / THE CHIEFDOM OF REKEKOA (38% in)
+ask-06-names 42-bright [748,708,210,138] 
+     whole: Lamahai / Noloatatani / River Noa
+     cut: TOATAUHE (53% in) / River Potaule (88% in) / THE HAUWAIWA ATOLLS (40% in)
+ask-06-names 42-antique [672,396,210,138] 
+     whole: Wuwatau / The Waters of Lalo
+     cut: LAUKUWELUA (69% in) / Loatunui (55% in) / Haireno (82% in) / THE CHIEFDOM OF REKEKOA (51% in)
+ask-06-names 42-antique [748,708,210,138] 
+     whole: Lamahai / Noloatatani / River Noa
+     cut: TOATAUHE (38% in) / THE HAUWAIWA ATOLLS (40% in) / River Potaule (88% in)
+ask-07-key 42-bright-key [1230,715,200,370] APale vellum
+     whole: KEY / Capital / Realm seat / Town / Village / Ruins / Mountains / Hills / Forest / Marsh / River / Road / Track / Realm & border / italic = water · SPACED CAPS = realm
+     cut: -
+ask-07-key 42-bright-key-night [1230,715,200,370] BThe frame's dark
+     whole: KEY / Capital / Realm seat / Town / Village / Ruins / Mountains / Hills / Forest / Marsh / River / Road / Track / Realm & border / italic = water · SPACED CAPS = realm
+     cut: -
+ask-07-key 42-antique-key [1100,740,340,350] antique
+     whole: KEY / Capital / Realm seat / Town / Village / Ruins / Mountains / Hills / Forest / Marsh / River / Road / Track / Realm & border / italic = water · SPACED CAPS = realm
+     cut: Won (27% in)
+ask-07-key 42-deep-key [900,700,540,400] 
+     whole: Rauhoahai / Won / KEY / Capital / Realm seat / Town / Village / Ruins / Mountains / Hills / Forest / Marsh / River / Road / Track / Realm & border / italic = water · SPACED CAPS = realm
+     cut: TOATAUHE (66% in) / River Noa (16% in) / THE HAUWAIWA ATOLLS (80% in)
+ask-07-key 42-deep-key-night [900,700,540,400] 
+     whole: Rauhoahai / Won / KEY / Capital / Realm seat / Town / Village / Ruins / Mountains / Hills / Forest / Marsh / River / Road / Track / Realm & border / italic = water · SPACED CAPS = realm
+     cut: TOATAUHE (66% in) / River Noa (16% in) / THE HAUWAIWA ATOLLS (80% in)
+ask-08-reeds 42-bright [728,688,180,104] AReeds
+     whole: Noloatatani / River Noa / River Potaule
+     cut: The Ferns of Peroa (33% in) / THE HAUWAIWA ATOLLS (23% in)
+ask-08-reeds 42-bright-no-reeds [728,688,180,104] BGreener ground alone
+     whole: Noloatatani / River Noa / River Potaule
+     cut: The Ferns of Peroa (33% in) / THE HAUWAIWA ATOLLS (23% in)
+ask-08-reeds 42-antique [728,688,180,104] antique
+     whole: Noloatatani / River Potaule
+     cut: THE HAUWAIWA ATOLLS (23% in) / River Noa (68% in)
+ask-09-words 42-bright [560,1070,380,80] APainted
+     whole: VELLUM · CHART № 42 · PAINTED
+     cut: -
+ask-09-words 42-bright-words-sea [560,1070,380,80] BPainted, and which sea
+     whole: VELLUM · CHART № 42 · PAINTED, BRIGHT SEA
+     cut: -
+ask-09-words 42-antique [560,1070,380,80] antique
+     whole: VELLUM · CHART № 42 · ANTIQUE
+     cut: -
+ask-09-words 42-bright [900,60,540,170] 
+     whole: The Isle of Rahai / Being a true & faithful chart of these waters, as surveyed / by Taiki the Wayfarer in the year 1059 of the Cedar Age / CHART № 42
+     cut: -
+ask-09-words 42-deep [900,60,540,170] 
+     whole: The Isle of Rahai / Being a true & faithful chart of these waters, as surveyed / by Taiki the Wayfarer in the year 1059 of the Cedar Age / CHART № 42
+     cut: -
+ask-09-words 42-bright [60,1000,540,100] 
+     whole: Leagues / 0 / 10 / 20
+     cut: -
+key 42-antique-key [1190,690,250,390] antique
+     whole: KEY / Capital / Realm seat / Town / Village / Ruins / Mountains / Hills / Forest / Marsh / River / Road / Track / Realm & border / italic = water · SPACED CAPS = realm
+     cut: -
+key 42-bright-key [1190,690,250,390] On vellum
+     whole: KEY / Capital / Realm seat / Town / Village / Ruins / Mountains / Hills / Forest / Marsh / River / Road / Track / Realm & border / italic = water · SPACED CAPS = realm
+     cut: -
+key 42-bright-key-night [1190,690,250,390] On the frame's dark ground
+     whole: KEY / Capital / Realm seat / Town / Village / Ruins / Mountains / Hills / Forest / Marsh / River / Road / Track / Realm & border / italic = water · SPACED CAPS = realm
+     cut: -
+key 42-antique-key [1190,690,250,390] antique
+     whole: KEY / Capital / Realm seat / Town / Village / Ruins / Mountains / Hills / Forest / Marsh / River / Road / Track / Realm & border / italic = water · SPACED CAPS = realm
+     cut: -
+key 42-deep-key [1190,690,250,390] On vellum
+     whole: KEY / Capital / Realm seat / Town / Village / Ruins / Mountains / Hills / Forest / Marsh / River / Road / Track / Realm & border / italic = water · SPACED CAPS = realm
+     cut: -
+key 42-deep-key-night [1190,690,250,390] On the frame's dark ground
+     whole: KEY / Capital / Realm seat / Town / Village / Ruins / Mountains / Hills / Forest / Marsh / River / Road / Track / Realm & border / italic = water · SPACED CAPS = realm
+     cut: -
+key 42-antique-key [1190,690,250,390] antique
+     whole: KEY / Capital / Realm seat / Town / Village / Ruins / Mountains / Hills / Forest / Marsh / River / Road / Track / Realm & border / italic = water · SPACED CAPS = realm
+     cut: -
+key 42-limned-key [1190,690,250,390] On vellum
+     whole: KEY / Capital / Realm seat / Town / Village / Ruins / Mountains / Hills / Forest / Marsh / River / Road / Track / Realm & border / italic = water · SPACED CAPS = realm
+     cut: -
+key 42-limned-key-night [1190,690,250,390] On the frame's own ground
+     whole: KEY / Capital / Realm seat / Town / Village / Ruins / Mountains / Hills / Forest / Marsh / River / Road / Track / Realm & border / italic = water · SPACED CAPS = realm
+     cut: -
+lettering 42-antique [640,380,400,260] antique, up close
+     whole: LAUKUWELUA / Loatunui / Nanawotani / Wuwatau / Haireno / River Naikana / River Naikai / The Waters of Lalo
+     cut: MOUNT TAUWAU (1% in) / THE CHIEFDOM OF REKEKOA (96% in)
+lettering 42-bright-edge-one [640,380,400,260] As round one drew it, up close
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / River Naikana / River Naikai
+     cut: MOUNT TAUWAU (1% in) / THE CHIEFDOM OF REKEKOA (93% in)
+lettering 42-bright [640,380,400,260] Firm, up close
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / River Naikana / River Naikai
+     cut: MOUNT TAUWAU (1% in) / THE CHIEFDOM OF REKEKOA (93% in)
+lettering 42-bright-edge-strong [640,380,400,260] Strong, up close
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / River Naikana / River Naikai
+     cut: MOUNT TAUWAU (1% in) / THE CHIEFDOM OF REKEKOA (93% in)
+lettering 42-deep-edge-one [640,380,400,260] As round one drew it, up close
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / River Naikana / River Naikai
+     cut: MOUNT TAUWAU (1% in) / THE CHIEFDOM OF REKEKOA (93% in)
+lettering 42-deep [640,380,400,260] Firm, up close
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / River Naikana / River Naikai
+     cut: MOUNT TAUWAU (1% in) / THE CHIEFDOM OF REKEKOA (93% in)
+lettering 42-deep-edge-strong [640,380,400,260] Strong, up close
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / River Naikana / River Naikai
+     cut: MOUNT TAUWAU (1% in) / THE CHIEFDOM OF REKEKOA (93% in)
+lettering 42-limned-edge-one [640,380,400,260] As round one drew it, up close
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / River Naikana / River Naikai
+     cut: MOUNT TAUWAU (1% in) / THE CHIEFDOM OF REKEKOA (93% in)
+lettering 42-limned [640,380,400,260] Firm, up close
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / River Naikana / River Naikai
+     cut: MOUNT TAUWAU (1% in) / THE CHIEFDOM OF REKEKOA (93% in)
+lettering 42-limned-edge-strong [640,380,400,260] Strong, up close
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / River Naikana / River Naikai
+     cut: MOUNT TAUWAU (1% in) / THE CHIEFDOM OF REKEKOA (93% in)
+limned 42-antique [560,380,560,430] antique, up close
+     whole: LAUKUWELUA / Paukilua / Loatunui / Lamahai / Noloatatani / Nanawotani / Won / Wuwatau / Haireno / THE CHIEFDOM OF REKEKOA / River Naikana / River Noa / River Naikai / River Potaule / The Waters of Lalo / River Ren / The Ferns of Peroa
+     cut: Naukoa (33% in) / MOUNT TAUWAU (70% in) / THE HAUWAIWA ATOLLS (95% in) / THE RATOA ATOLLS (25% in) / The Mairoa Pool (73% in)
+limned 42-limned [560,380,560,430] Limned sea, up close
+     whole: LAUKUWELUA / Paukilua / Loatunui / Lamahai / Noloatatani / Lokai / Nanawotani / Won / Wuwatau / Haireno / The Ferns of Peroa / River Naikana / River Noa / River Naikai / River Potaule / River Ren / THE CHIEFDOM OF REKEKOA
+     cut: Naukoa (24% in) / MOUNT TAUWAU (70% in) / The Mairoa Pool (73% in) / THE HAUWAIWA ATOLLS (95% in) / THE RATOA ATOLLS (22% in)
+limned 47-antique [700,560,560,430] antique, up close
+     whole: ZVE / Vlak / Zilve / Delmy / Zonmud / Brardy / Pyknu / Grylbrysk / Leksik / Gela / Lengak / Pazyk / MOUNT ZVUKDI / River Kykran / The Gasteva / The Vlodles
+     cut: Zvinby (35% in) / Nidu (25% in) / THE BRONNY VOIVODESHIP (36% in) / The Krisan Reka (13% in)
+limned 47-limned [700,560,560,430] Limned sea, up close
+     whole: ZVE / Vlak / Zilve / Delmy / Zonmud / Brardy / Pyknu / Grylbrysk / Leksik / Gela / Lengak / Pazyk / MOUNT ZVUKDI / The Vlodles / River Kykran / The Lorzva Reka / The Gasteva
+     cut: Zvinby (45% in) / Nidu (33% in) / The Krisan Reka (5% in) / THE BRONNY VOIVODESHIP (36% in)
+limned 34-antique [560,440,560,430] antique, up close
+     whole: Lutyei / Chutbuug / Rig / Guutoor / Geg / Khilol / MOUNT GHONNAI / The Waters of Khuulyu / River Redu / The Der Gol / River Yoo
+     cut: Ringghol (25% in) / THE DOSH ORDA (74% in) / THE RUSH HORDE (58% in) / THE GHEGGOT ORDA (50% in) / The Einlai Gol (90% in) / The Khe Gol (64% in) / The Kuugsair Woods (34% in)
+limned 34-limned [560,440,560,430] Limned sea, up close
+     whole: Lutyei / Chutbuug / Rig / Guutoor / Geg / Khilol / MOUNT GHONNAI / The Waters of Khuulyu / River Redu / The Der Gol / River Yoo / The Waters of Soongchun
+     cut: Ringghol (8% in) / The Kuugsair Woods (34% in) / The Einlai Gol (90% in) / The Khe Gol (64% in) / THE RUSH HORDE (59% in) / THE GHEGGOT ORDA (37% in)
+limned 61-antique [560,430,560,430] antique, up close
+     whole: MAM / Saha / Naa / Azizu / Muzarnaa / Qadin / Azilazu / Wadi Zaraazi / Nusu Thicket
+     cut: ZAAZA (67% in) / Sur (47% in) / Azarasaresh (44% in) / The Sea of Nuqara (8% in) / THE MAIDIN EXPANSE (84% in) / The Waters of Ishu (5% in) / The Waters of Azainai (40% in)
+limned 61-limned [560,430,560,430] Limned sea, up close
+     whole: MAM / Saha / Naa / Azizu / Muzarnaa / Qadin / Azilazu / Nusu Thicket / The Waters of Azainai / Wadi Zaraazi
+     cut: ZAAZA (58% in) / Sur (68% in) / Azarasaresh (46% in) / THE MAIDIN EXPANSE (65% in)
+marks-dots-or-pictures 42-antique [560,380,500,380] antique
+     whole: LAUKUWELUA / Loatunui / Nanawotani / Wuwatau / Haireno / THE CHIEFDOM OF REKEKOA / River Naikana / River Naikai / River Potaule / The Waters of Lalo / The Ferns of Peroa
+     cut: Noloatatani (33% in) / MOUNT TAUWAU (70% in) / THE HAUWAIWA ATOLLS (75% in) / THE RATOA ATOLLS (25% in) / The Mairoa Pool (73% in)
+marks-dots-or-pictures 42-bright [560,380,500,380] Pictures at every size
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / The Ferns of Peroa / River Naikana / River Naikai / River Potaule / THE CHIEFDOM OF REKEKOA
+     cut: Noloatatani (50% in) / MOUNT TAUWAU (70% in) / The Mairoa Pool (73% in) / River Noa (46% in) / THE HAUWAIWA ATOLLS (74% in) / THE RATOA ATOLLS (22% in)
+marks-dots-or-pictures 42-bright-dots [560,380,500,380] Dots here, pictures once you zoom in
+     whole: LAUKUWELUA / Loatunui / Lokai / Nanawotani / Wuwatau / Haireno / The Ferns of Peroa / River Naikana / River Naikai / River Potaule / THE CHIEFDOM OF REKEKOA
+     cut: Noloatatani (50% in) / MOUNT TAUWAU (70% in) / The Mairoa Pool (73% in) / River Noa (46% in) / THE HAUWAIWA ATOLLS (74% in) / THE RATOA ATOLLS (22% in)
+marks-in-antique 42-antique [560,380,560,430] antique
+     whole: LAUKUWELUA / Paukilua / Loatunui / Lamahai / Noloatatani / Nanawotani / Won / Wuwatau / Haireno / THE CHIEFDOM OF REKEKOA / River Naikana / River Noa / River Naikai / River Potaule / The Waters of Lalo / River Ren / The Ferns of Peroa
+     cut: Naukoa (33% in) / MOUNT TAUWAU (70% in) / THE HAUWAIWA ATOLLS (95% in) / THE RATOA ATOLLS (25% in) / The Mairoa Pool (73% in)
+marks-in-antique 42-antique-inked [560,380,560,430] Antique, the new marks inked
+     whole: Wuwatau / LAUKUWELUA / Haireno / Loatunui / Nanawotani / Won / Noloatatani / Paukilua / Lamahai / THE CHIEFDOM OF REKEKOA / River Naikana / River Noa / River Naikai / River Potaule / The Waters of Lalo / River Ren / The Ferns of Peroa
+     cut: Naukoa (24% in) / MOUNT TAUWAU (70% in) / THE HAUWAIWA ATOLLS (95% in) / THE RATOA ATOLLS (25% in) / The Mairoa Pool (73% in)
+seas-up-close 42-antique [560,380,560,430] antique
+     whole: LAUKUWELUA / Paukilua / Loatunui / Lamahai / Noloatatani / Nanawotani / Won / Wuwatau / Haireno / THE CHIEFDOM OF REKEKOA / River Naikana / River Noa / River Naikai / River Potaule / The Waters of Lalo / River Ren / The Ferns of Peroa
+     cut: Naukoa (33% in) / MOUNT TAUWAU (70% in) / THE HAUWAIWA ATOLLS (95% in) / THE RATOA ATOLLS (25% in) / The Mairoa Pool (73% in)
+seas-up-close 42-bright [560,380,560,430] Bright sea
+     whole: LAUKUWELUA / Paukilua / Loatunui / Lamahai / Noloatatani / Lokai / Nanawotani / Won / Wuwatau / Haireno / The Ferns of Peroa / River Naikana / River Noa / River Naikai / River Potaule / River Ren / THE CHIEFDOM OF REKEKOA
+     cut: Naukoa (24% in) / MOUNT TAUWAU (70% in) / The Mairoa Pool (73% in) / THE HAUWAIWA ATOLLS (95% in) / THE RATOA ATOLLS (22% in)
+seas-up-close 42-deep [560,380,560,430] Deep sea
+     whole: LAUKUWELUA / Paukilua / Loatunui / Lamahai / Noloatatani / Lokai / Nanawotani / Won / Wuwatau / Haireno / The Ferns of Peroa / River Naikana / River Noa / River Naikai / River Potaule / River Ren / THE CHIEFDOM OF REKEKOA
+     cut: Naukoa (24% in) / MOUNT TAUWAU (70% in) / The Mairoa Pool (73% in) / THE HAUWAIWA ATOLLS (95% in) / THE RATOA ATOLLS (22% in)
+seas-up-close 42-limned [560,380,560,430] Limned sea
+     whole: LAUKUWELUA / Paukilua / Loatunui / Lamahai / Noloatatani / Lokai / Nanawotani / Won / Wuwatau / Haireno / The Ferns of Peroa / River Naikana / River Noa / River Naikai / River Potaule / River Ren / THE CHIEFDOM OF REKEKOA
+     cut: Naukoa (24% in) / MOUNT TAUWAU (70% in) / The Mairoa Pool (73% in) / THE HAUWAIWA ATOLLS (95% in) / THE RATOA ATOLLS (22% in)
+seas-up-close 61-antique [560,430,560,430] antique
+     whole: MAM / Saha / Naa / Azizu / Muzarnaa / Qadin / Azilazu / Wadi Zaraazi / Nusu Thicket
+     cut: ZAAZA (67% in) / Sur (47% in) / Azarasaresh (44% in) / The Sea of Nuqara (8% in) / THE MAIDIN EXPANSE (84% in) / The Waters of Ishu (5% in) / The Waters of Azainai (41% in)
+seas-up-close 61-bright [560,430,560,430] Bright sea
+     whole: MAM / Saha / Naa / Azizu / Muzarnaa / Qadin / Azilazu / Nusu Thicket / The Waters of Azainai / Wadi Zaraazi
+     cut: ZAAZA (58% in) / Sur (68% in) / Azarasaresh (46% in) / THE MAIDIN EXPANSE (65% in)
+seas-up-close 61-deep [560,430,560,430] Deep sea
+     whole: MAM / Saha / Naa / Azizu / Muzarnaa / Qadin / Azilazu / Nusu Thicket / The Waters of Azainai / Wadi Zaraazi
+     cut: ZAAZA (58% in) / Sur (68% in) / Azarasaresh (46% in) / THE MAIDIN EXPANSE (65% in)
+seas-up-close 61-limned [560,430,560,430] Limned sea
+     whole: MAM / Saha / Naa / Azizu / Muzarnaa / Qadin / Azilazu / Nusu Thicket / The Waters of Azainai / Wadi Zaraazi
+     cut: ZAAZA (58% in) / Sur (68% in) / Azarasaresh (46% in) / THE MAIDIN EXPANSE (65% in)
+seas-up-close 47-antique [700,560,560,430] antique
+     whole: ZVE / Vlak / Zilve / Delmy / Zonmud / Brardy / Pyknu / Grylbrysk / Leksik / Gela / Lengak / Pazyk / MOUNT ZVUKDI / River Kykran / The Gasteva / The Vlodles
+     cut: Zvinby (35% in) / Nidu (25% in) / THE BRONNY VOIVODESHIP (36% in) / The Krisan Reka (13% in)
+seas-up-close 47-bright [700,560,560,430] Bright sea
+     whole: ZVE / Vlak / Zilve / Delmy / Zonmud / Brardy / Pyknu / Grylbrysk / Leksik / Gela / Lengak / Pazyk / MOUNT ZVUKDI / The Vlodles / River Kykran / The Lorzva Reka / The Gasteva
+     cut: Zvinby (45% in) / Nidu (33% in) / The Krisan Reka (5% in) / THE BRONNY VOIVODESHIP (36% in)
+seas-up-close 47-deep [700,560,560,430] Deep sea
+     whole: ZVE / Vlak / Zilve / Delmy / Zonmud / Brardy / Pyknu / Grylbrysk / Leksik / Gela / Lengak / Pazyk / MOUNT ZVUKDI / The Vlodles / River Kykran / The Lorzva Reka / The Gasteva
+     cut: Zvinby (45% in) / Nidu (33% in) / The Krisan Reka (5% in) / THE BRONNY VOIVODESHIP (36% in)
+seas-up-close 47-limned [700,560,560,430] Limned sea
+     whole: ZVE / Vlak / Zilve / Delmy / Zonmud / Brardy / Pyknu / Grylbrysk / Leksik / Gela / Lengak / Pazyk / MOUNT ZVUKDI / The Vlodles / River Kykran / The Lorzva Reka / The Gasteva
+     cut: Zvinby (45% in) / Nidu (33% in) / The Krisan Reka (5% in) / THE BRONNY VOIVODESHIP (36% in)
+seas-up-close 34-antique [560,440,560,430] antique
+     whole: Lutyei / Chutbuug / Rig / Guutoor / Geg / Khilol / MOUNT GHONNAI / The Waters of Khuulyu / River Redu / The Der Gol / River Yoo
+     cut: Ringghol (25% in) / THE DOSH ORDA (77% in) / THE RUSH HORDE (58% in) / THE GHEGGOT ORDA (50% in) / The Einlai Gol (91% in) / The Khe Gol (64% in) / The Kuugsair Woods (34% in)
+seas-up-close 34-bright [560,440,560,430] Bright sea
+     whole: Lutyei / Chutbuug / Rig / Guutoor / Geg / Khilol / MOUNT GHONNAI / The Waters of Khuulyu / River Redu / The Der Gol / River Yoo / The Waters of Soongchun
+     cut: Ringghol (8% in) / The Kuugsair Woods (34% in) / The Einlai Gol (91% in) / The Khe Gol (64% in) / THE RUSH HORDE (59% in) / THE GHEGGOT ORDA (37% in)
+seas-up-close 34-deep [560,440,560,430] Deep sea
+     whole: Lutyei / Chutbuug / Rig / Guutoor / Geg / Khilol / MOUNT GHONNAI / The Waters of Khuulyu / River Redu / The Der Gol / River Yoo / The Waters of Soongchun
+     cut: Ringghol (8% in) / The Kuugsair Woods (34% in) / The Einlai Gol (91% in) / The Khe Gol (64% in) / THE RUSH HORDE (59% in) / THE GHEGGOT ORDA (37% in)
+seas-up-close 34-limned [560,440,560,430] Limned sea
+     whole: Lutyei / Chutbuug / Rig / Guutoor / Geg / Khilol / MOUNT GHONNAI / The Waters of Khuulyu / River Redu / The Der Gol / River Yoo / The Waters of Soongchun
+     cut: Ringghol (8% in) / The Kuugsair Woods (34% in) / The Einlai Gol (91% in) / The Khe Gol (64% in) / THE RUSH HORDE (59% in) / THE GHEGGOT ORDA (37% in)
+words-in-the-frame 42-antique [380,1000,740,158] antique
+     whole: VELLUM · CHART № 42 · ANTIQUE
+     cut: -
+words-in-the-frame 42-bright [380,1000,740,158] Bright sea: the style alone
+     whole: VELLUM · CHART № 42 · PAINTED
+     cut: -
+words-in-the-frame 42-bright-words-sea [380,1000,740,158] Bright sea: the style and its sea
+     whole: VELLUM · CHART № 42 · PAINTED, BRIGHT SEA
+     cut: -
+words-in-the-frame 42-deep [380,1000,740,158] Deep sea: the style alone
+     whole: VELLUM · CHART № 42 · PAINTED
+     cut: -
+words-in-the-frame 42-deep-words-sea [380,1000,740,158] Deep sea: the style and its sea
+     whole: VELLUM · CHART № 42 · PAINTED, DEEP SEA
+     cut: -
+words-in-the-frame 42-limned [380,1000,740,158] Limned sea: the style alone
+     whole: VELLUM · CHART № 42 · PAINTED
+     cut: -
+words-in-the-frame 42-limned-words-sea [380,1000,740,158] Limned sea: the style and its sea
+     whole: VELLUM · CHART № 42 · PAINTED, LIMNED SEA
+     cut: -
+words-in-the-frame 42-antique [900,60,540,170] antique
+     whole: The Isle of Rahai / Being a true & faithful chart of these waters, as surveyed / by Taiki the Wayfarer in the year 1059 of the Cedar Age / CHART № 42
+     cut: -
+words-in-the-frame 42-bright [900,60,540,170] Bright sea
+     whole: The Isle of Rahai / Being a true & faithful chart of these waters, as surveyed / by Taiki the Wayfarer in the year 1059 of the Cedar Age / CHART № 42
+     cut: -
+words-in-the-frame 42-deep [900,60,540,170] Deep sea
+     whole: The Isle of Rahai / Being a true & faithful chart of these waters, as surveyed / by Taiki the Wayfarer in the year 1059 of the Cedar Age / CHART № 42
+     cut: -
+words-in-the-frame 42-limned [900,60,540,170] Limned sea
+     whole: The Isle of Rahai / Being a true & faithful chart of these waters, as surveyed / by Taiki the Wayfarer in the year 1059 of the Cedar Age / CHART № 42
+     cut: -
+words-in-the-frame 42-antique [60,1000,540,100] antique
+     whole: Leagues / 0 / 10 / 20
+     cut: -
+words-in-the-frame 42-bright [60,1000,540,100] Bright sea
+     whole: Leagues / 0 / 10 / 20
+     cut: -
+words-in-the-frame 42-deep [60,1000,540,100] Deep sea
+     whole: Leagues / 0 / 10 / 20
+     cut: -
+words-in-the-frame 42-limned [60,1000,540,100] Limned sea
+     whole: Leagues / 0 / 10 / 20
+     cut: -

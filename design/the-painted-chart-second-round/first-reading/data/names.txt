@@ -1,0 +1,350 @@
+per sheet: map names (compass N and panel words excluded, as round one). Each cell: under 4.5 [round-one mask / each letter once / letter as drawn], lowest (round-one mask | as drawn)
+34-antique-key
+   1500: 24/24/24 of 38; low The Waters of Khuulyu 2.17 | The Waters of Khuulyu 2.17
+   806: 35/35/35 of 38; low River Ban 1.64 | River Ban 1.64
+34-antique-lit
+   1500: 28/28/28 of 42; low Nelchir 2.13 | Nelchir 2.13
+   1612: 23/23/23 of 42; low Nelchir 2.15 | Nelchir 2.15
+   806: 39/39/39 of 42; low River Ban 1.64 | River Ban 1.64
+34-antique
+   1500: 27/27/27 of 41; low The Waters of Khuulyu 2.17 | The Waters of Khuulyu 2.17
+   1612: 22/22/22 of 41; low River Nen 2.19 | River Nen 2.19
+   806: 38/38/38 of 41; low River Ban 1.64 | River Ban 1.64
+34-bright-key
+   1500: 0/0/0 of 42; low The Waters of Soongchun 6.61 | River Yoo 8.57
+   806: 12/3/3 of 42; low The Waters of Soongchun 2.59 | The Waters of Soongchun 4.09
+34-bright-names-fall
+   1500: 0/0/0 of 42; low River Redu 6.89 | River Yoo 8.57
+34-bright-names-keep
+   1500: 0/0/0 of 42; low River Redu 6.89 | River Yoo 8.57
+34-bright
+   1500: 0/0/0 of 43; low The Waters of Soongchun 6.61 | River Yoo 8.57
+   1612: 0/0/0 of 43; low The Waters of Soongchun 7.66 | The Waters of Soongchun 9.75
+   806: 12/3/3 of 43; low The Waters of Soongchun 2.59 | The Waters of Soongchun 4.09
+34-close-antique
+   1500: 1/1/1 of 6; low The Sea of Lait 2.49 | The Sea of Lait 2.49
+   1612: 1/1/1 of 6; low The Sea of Lait 2.49 | The Sea of Lait 2.49
+   806: 5/5/5 of 6; low The Sea of Lait 2.24 | The Sea of Lait 2.24
+34-close-bright
+   1500: 0/0/0 of 6; low The Sea of Lait 7.84 | The Sea of Lait 8.26
+   1612: 0/0/0 of 6; low The Sea of Lait 8.64 | The Sea of Lait 9.19
+   806: 0/0/0 of 6; low The Sea of Lait 4.64 | The Sea of Lait 5.51
+34-close-deep
+   1500: 0/0/0 of 6; low The Sea of Lait 9.72 | The Sea of Lait 10.16
+   1612: 0/0/0 of 6; low The Sea of Lait 10.54 | The Sea of Lait 11.13
+   806: 0/0/0 of 6; low The Sea of Lait 5.92 | The Sea of Lait 7.11
+34-close-limned
+   1500: 0/0/0 of 6; low The Sea of Lait 5.14 | The Sea of Lait 5.34
+   1612: 0/0/0 of 6; low The Sea of Lait 5.68 | The Sea of Lait 5.99
+   806: 1/1/1 of 6; low The Sea of Lait 3.51 | The Sea of Lait 4.08
+34-deep
+   1500: 0/0/0 of 43; low River Nen 7.65 | The Waters of Soongchun 9.97
+   1612: 0/0/0 of 43; low The Waters of Soongchun 8.79 | The Waters of Soongchun 10.92
+   806: 3/0/0 of 43; low The Waters of Soongchun 3.13 | The Waters of Soongchun 5.17
+34-limned
+   1500: 0/0/0 of 43; low Nelchir 4.75 | Nelchir 5.43
+   1612: 0/0/0 of 43; low Nelchir 5.25 | Nelchir 5.98
+   806: 12/8/8 of 43; low The Waters of Soongchun 2.31 | The Waters of Soongchun 3.42
+42-antique-climate
+   1500: 29/29/29 of 41; low The Roanono Falls 1.67 | The Roanono Falls 1.67
+   1612: 25/25/25 of 41; low The Roanono Falls 1.72 | The Roanono Falls 1.72
+   806: 40/40/40 of 41; low The Roanono Falls 1.19 | The Roanono Falls 1.19
+42-antique-inked
+   1500: 27/27/27 of 41; low The Mairoa Pool 2.01 | The Mairoa Pool 2.01
+   806: 40/40/40 of 41; low The Waters of Nulo 1.56 | The Waters of Nulo 1.56
+42-antique-key
+   1500: 25/25/25 of 41; low The Mairoa Pool 2.01 | The Mairoa Pool 2.01
+   806: 40/40/40 of 41; low The Waters of Nulo 1.56 | The Waters of Nulo 1.56
+42-antique-lit
+   1500: 26/26/26 of 42; low The Mairoa Pool 2.01 | The Mairoa Pool 2.01
+   1612: 23/23/23 of 42; low Rauhoahai, the Eater of Anchors 2.1 | Rauhoahai, the Eater of Anchors 2.1
+   806: 41/41/41 of 42; low The Waters of Nulo 1.56 | The Waters of Nulo 1.56
+42-antique-moisture
+   1500: 31/31/31 of 41; low River Noa 1.36 | River Noa 1.36
+   1612: 26/26/26 of 41; low River Potaule 1.47 | River Potaule 1.47
+   806: 40/40/40 of 41; low The Waters of Nulo 1.09 | The Waters of Nulo 1.09
+42-antique-population
+   1500: 31/31/31 of 41; low River Noa 1.34 | River Noa 1.34
+   1612: 28/28/28 of 41; low The Ferns of Peroa 1.25 | The Ferns of Peroa 1.25
+   806: 41/41/41 of 41; low Waun 1.12 | Waun 1.12
+42-antique-vegetation
+   1500: 31/31/31 of 41; low The Roki Falls 1.25 | The Roki Falls 1.25
+   1612: 25/25/25 of 41; low The Roki Falls 1.3 | The Roki Falls 1.3
+   806: 40/40/40 of 41; low River Potaule 1.16 | River Potaule 1.16
+42-antique
+   1500: 25/25/25 of 41; low The Mairoa Pool 2.01 | The Mairoa Pool 2.01
+   1612: 22/22/22 of 41; low The Mairoa Pool 2.14 | The Mairoa Pool 2.14
+   806: 40/40/40 of 41; low The Waters of Nulo 1.56 | The Waters of Nulo 1.56
+42-bright-climate-aside
+   1500: 0/0/0 of 43; low River Noa 5.54 | River Ren 7.92
+   1612: 0/0/0 of 43; low River Potaule 7.35 | River Naikai 9.57
+   806: 12/3/3 of 43; low The Waters of Nulo 2.57 | The Waters of Nulo 3.65
+42-bright-climate-beneath
+   1500: 0/0/0 of 43; low River Noa 6.1 | River Ren 8.49
+   1612: 0/0/0 of 43; low River Potaule 7.81 | River Noa 9.8
+   806: 11/1/1 of 43; low River Naikai 3.02 | The Waters of Nulo 4.09
+42-bright-dots
+   1500: 0/0/0 of 43; low River Noa 8.04 | The Mairoa Pool 9.81
+   1612: 0/0/0 of 43; low River Potaule 8.91 | River Noa 11.12
+   806: 5/0/0 of 43; low Pale 3.16 | Pelo 5.58
+42-bright-edge-one
+   1500: 10/4/4 of 43; low Won 3.23 | Won 3.89
+   1612: 3/0/0 of 43; low Pelo 3.87 | Pelo 4.89
+   806: 26/15/15 of 43; low Pelo 2.29 | Pelo 2.86
+42-bright-edge-strong
+   1500: 0/0/0 of 43; low River Noa 9.57 | River Naikai 11.65
+   1612: 0/0/0 of 43; low The Waters of Nulo 10.16 | River Noa 12.31
+   806: 0/0/0 of 43; low River Noa 5.5 | The Waters of Nulo 6.71
+42-bright-key-night
+   1500: 0/0/0 of 43; low River Noa 8.07 | River Ren 9.62
+   806: 3/0/0 of 43; low River Ren 4.36 | Pale 5.79
+42-bright-key
+   1500: 0/0/0 of 43; low River Noa 8.07 | River Ren 9.62
+   806: 3/0/0 of 43; low River Ren 4.36 | Pale 5.79
+42-bright-moisture-aside
+   1500: 0/0/0 of 43; low River Noa 6.45 | River Ren 8.35
+   1612: 0/0/0 of 43; low The Waters of Nulo 8.06 | River Noa 9.89
+   806: 11/1/1 of 43; low River Naikai 2.96 | The Waters of Nulo 4
+42-bright-moisture-beneath
+   1500: 0/0/0 of 43; low River Noa 6.87 | River Ren 8.73
+   1612: 0/0/0 of 43; low River Ren 8.39 | River Noa 10.2
+   806: 9/0/0 of 43; low River Ren 3.34 | The Waters of Nulo 4.53
+42-bright-names-fall
+   1500: 0/0/0 of 42; low River Ren 8.19 | The Mairoa Pool 9.81
+42-bright-names-keep
+   1500: 0/0/0 of 38; low Lokai 8.6 | The Mairoa Pool 9.81
+42-bright-no-reeds
+   1500: 0/0/0 of 43; low River Noa 8.07 | River Ren 9.62
+   806: 3/0/0 of 43; low River Ren 4.36 | Pale 5.79
+42-bright-population-aside
+   1500: 0/0/0 of 43; low The Waters of Nulo 6.26 | The Waters of Nulo 8.39
+   1612: 0/0/0 of 43; low The Waters of Nulo 7.06 | The Waters of Nulo 9.38
+   806: 7/2/2 of 43; low The Waters of Nulo 2.09 | The Waters of Nulo 2.87
+42-bright-population-beneath
+   1500: 0/0/0 of 43; low The Waters of Nulo 6.82 | The Waters of Nulo 9.23
+   1612: 0/0/0 of 43; low The Waters of Nulo 7.67 | The Waters of Nulo 10.07
+   806: 7/1/1 of 43; low The Waters of Nulo 2.64 | The Waters of Nulo 3.66
+42-bright-vegetation-aside
+   1500: 0/0/0 of 43; low River Ren 6.66 | River Ren 8.48
+   1612: 0/0/0 of 43; low River Ren 7.92 | River Ren 10.25
+   806: 8/1/1 of 43; low River Ren 2.95 | The Waters of Nulo 4.47
+42-bright-vegetation-beneath
+   1500: 0/0/0 of 43; low River Ren 7 | River Ren 8.73
+   1612: 0/0/0 of 43; low River Ren 8.18 | River Ren 10.37
+   806: 7/0/0 of 43; low River Ren 3.25 | The Waters of Nulo 4.85
+42-bright-winter
+   1500: 0/0/0 of 43; low River Noa 6.77 | River Ren 8.59
+   1612: 0/0/0 of 43; low River Potaule 7.83 | River Ren 10.2
+   806: 8/1/1 of 43; low River Naikai 3.39 | The Waters of Nulo 4.39
+42-bright-words-sea
+   1500: 0/0/0 of 43; low River Noa 8.07 | River Ren 9.62
+   806: 3/0/0 of 43; low River Ren 4.36 | Pale 5.79
+42-bright
+   1500: 0/0/0 of 43; low River Noa 8.07 | River Ren 9.62
+   1612: 0/0/0 of 43; low River Potaule 8.91 | River Noa 11.04
+   806: 3/0/0 of 43; low River Ren 4.36 | Pale 5.79
+42-deep-climate-aside
+   1500: 0/0/0 of 43; low River Noa 5.69 | River Ren 8.21
+   1612: 0/0/0 of 43; low River Potaule 7.67 | River Noa 10.07
+   806: 9/3/3 of 43; low The Waters of Nulo 2.46 | The Waters of Nulo 3.61
+42-deep-climate-beneath
+   1500: 0/0/0 of 43; low River Noa 6.44 | River Ren 9.06
+   1612: 0/0/0 of 43; low River Potaule 8.28 | River Noa 10.4
+   806: 8/1/1 of 43; low River Naikai 3.19 | The Waters of Nulo 4.38
+42-deep-dots
+   1500: 0/0/0 of 43; low River Noa 8.78 | River Naikai 11.14
+   1612: 0/0/0 of 43; low River Potaule 9.62 | River Noa 11.98
+   806: 0/0/0 of 43; low Pale 5 | The Waters of Nulo 6.62
+42-deep-edge-one
+   1500: 0/0/0 of 43; low Nanawotani 4.58 | Nanawotani 5.87
+   1612: 0/0/0 of 43; low Lokai 5.71 | Lokai 7.08
+   806: 12/2/2 of 43; low Nanawotani 3.35 | Nanawotani 4.05
+42-deep-edge-strong
+   1500: 0/0/0 of 43; low River Noa 9.8 | River Naikai 12.19
+   1612: 0/0/0 of 43; low The Waters of Nulo 10.38 | River Noa 12.68
+   806: 0/0/0 of 43; low River Noa 5.97 | The Waters of Nulo 7.4
+42-deep-key-night
+   1500: 0/0/0 of 43; low River Noa 8.77 | River Ren 10.88
+   806: 0/0/0 of 43; low River Naikai 5.15 | The Waters of Nulo 6.62
+42-deep-key
+   1500: 0/0/0 of 43; low River Noa 8.77 | River Ren 10.88
+   806: 0/0/0 of 43; low River Naikai 5.15 | The Waters of Nulo 6.62
+42-deep-moisture-aside
+   1500: 0/0/0 of 43; low River Noa 6.56 | River Ren 8.89
+   1612: 0/0/0 of 43; low The Waters of Nulo 8.33 | River Noa 10.35
+   806: 9/1/1 of 43; low River Naikai 2.95 | The Waters of Nulo 4.02
+42-deep-moisture-beneath
+   1500: 0/0/0 of 43; low River Noa 7.17 | River Ren 9.41
+   1612: 0/0/0 of 43; low River Potaule 8.77 | River Noa 10.77
+   806: 6/0/0 of 43; low River Naikai 3.41 | The Waters of Nulo 4.72
+42-deep-population-aside
+   1500: 0/0/0 of 43; low The Waters of Nulo 6.57 | The Waters of Nulo 8.85
+   1612: 0/0/0 of 43; low The Waters of Nulo 7.41 | The Waters of Nulo 9.9
+   806: 6/2/2 of 43; low The Waters of Nulo 2.02 | The Waters of Nulo 2.83
+42-deep-population-beneath
+   1500: 0/0/0 of 43; low The Waters of Nulo 7.28 | The Waters of Nulo 9.8
+   1612: 0/0/0 of 43; low The Waters of Nulo 8.14 | The Waters of Nulo 10.58
+   806: 5/1/1 of 43; low The Waters of Nulo 2.71 | The Waters of Nulo 3.85
+42-deep-vegetation-aside
+   1500: 0/0/0 of 43; low River Ren 6.87 | River Ren 8.9
+   1612: 0/0/0 of 43; low River Ren 8.37 | River Ren 10.7
+   806: 7/1/1 of 43; low River Ren 2.88 | The Waters of Nulo 4.46
+42-deep-vegetation-beneath
+   1500: 0/0/0 of 43; low River Ren 7.43 | River Ren 9.34
+   1612: 0/0/0 of 43; low River Ren 8.85 | River Noa 11.09
+   806: 5/0/0 of 43; low River Ren 3.4 | The Waters of Nulo 5.09
+42-deep-winter
+   1500: 0/0/0 of 43; low River Noa 6.8 | River Ren 9.1
+   1612: 0/0/0 of 43; low River Potaule 8.12 | River Potaule 10.79
+   806: 8/1/1 of 43; low The Waters of Nulo 3.35 | The Waters of Nulo 4.37
+42-deep-words-sea
+   1500: 0/0/0 of 43; low River Noa 8.77 | River Ren 10.88
+   806: 0/0/0 of 43; low River Naikai 5.15 | The Waters of Nulo 6.62
+42-deep
+   1500: 0/0/0 of 43; low River Noa 8.77 | River Ren 10.88
+   1612: 0/0/0 of 43; low River Potaule 9.62 | River Noa 11.95
+   806: 0/0/0 of 43; low River Naikai 5.15 | The Waters of Nulo 6.62
+42-deepest-antique
+   1500: 1/1/1 of 18; low Pehoakoa 3.7 | Pehoakoa 3.7
+   1612: 0/0/0 of 18; low Pentani 4.89 | Pentani 4.89
+   806: 18/18/18 of 18; low Tong 2.77 | Tong 2.77
+42-deepest-bright-key
+   1500: 0/0/0 of 18; low THE CHIEFDOM OF REKEKOA 10.53 | THE CHIEFDOM OF REKEKOA 11.48
+   806: 0/0/0 of 18; low Noloatatani 5.08 | Noloatatani 6.15
+42-deepest-bright
+   1500: 0/0/0 of 18; low THE CHIEFDOM OF REKEKOA 10.53 | THE CHIEFDOM OF REKEKOA 11.48
+   1612: 0/0/0 of 18; low Kuponupua 13.06 | Kuponupua 13.55
+   806: 0/0/0 of 18; low Noloatatani 5.08 | Noloatatani 6.15
+42-deepest-deep
+   1500: 0/0/0 of 18; low Pehoakoa 12.34 | Hama 13.73
+   1612: 0/0/0 of 18; low Kuponupua 14.14 | Kuponupua 14.68
+   806: 0/0/0 of 18; low Hama 6.07 | Noloatatani 7.88
+42-deepest-limned
+   1500: 0/0/0 of 18; low Pehoakoa 11.82 | Wai 12.03
+   1612: 0/0/0 of 18; low Wai 13.51 | Wai 13.85
+   806: 0/0/0 of 18; low Naupuru 4.83 | Naupuru 5.85
+42-limned-edge-one
+   1500: 28/6/6 of 43; low Rauhoahai, the Eater of Anchors 2.57 | Rauhoahai, the Eater of Anchors 2.87
+   1612: 20/3/3 of 43; low Rauhoahai, the Eater of Anchors 2.69 | Rauhoahai, the Eater of Anchors 3
+   806: 41/39/39 of 43; low The Mairoa Pool 1.82 | Rauhoahai, the Eater of Anchors 2.32
+42-limned-edge-strong
+   1500: 0/0/0 of 43; low River Noa 7.18 | Rauhoahai, the Eater of Anchors 7.78
+   1612: 0/0/0 of 43; low Rauhoahai, the Eater of Anchors 7.36 | Rauhoahai, the Eater of Anchors 7.93
+   806: 6/0/0 of 43; low River Ren 3.94 | Rauhoahai, the Eater of Anchors 4.94
+42-limned-key-night
+   1500: 0/0/0 of 43; low Rauhoahai 4.93 | Rauhoahai 5.72
+   806: 12/5/5 of 43; low River Ren 2.89 | Rauhoahai 3.86
+42-limned-key
+   1500: 0/0/0 of 43; low Rauhoahai 4.93 | Rauhoahai 5.72
+   806: 12/5/5 of 43; low River Ren 2.89 | Rauhoahai 3.86
+42-limned-winter
+   1500: 0/0/0 of 43; low Rauhoahai, the Eater of Anchors 5.11 | Rauhoahai, the Eater of Anchors 5.81
+   1612: 0/0/0 of 43; low Rauhoahai, the Eater of Anchors 5.54 | Rauhoahai, the Eater of Anchors 6.35
+   806: 12/7/7 of 43; low River Ren 2.47 | The Waters of Nulo 3.81
+42-limned-words-sea
+   1500: 0/0/0 of 43; low Rauhoahai, the Eater of Anchors 4.74 | Rauhoahai, the Eater of Anchors 5.43
+   806: 12/5/5 of 43; low Rauhoahai, the Eater of Anchors 2.84 | Rauhoahai, the Eater of Anchors 3.52
+42-limned
+   1500: 0/0/0 of 43; low Rauhoahai, the Eater of Anchors 4.74 | Rauhoahai, the Eater of Anchors 5.43
+   1612: 0/0/0 of 43; low Rauhoahai, the Eater of Anchors 5.21 | Rauhoahai, the Eater of Anchors 6.07
+   806: 12/5/5 of 43; low Rauhoahai, the Eater of Anchors 2.84 | Rauhoahai, the Eater of Anchors 3.52
+47-antique-key
+   1500: 21/21/21 of 37; low The Gasteva 2.15 | The Gasteva 2.15
+   806: 35/35/35 of 37; low The Gasteva 1.58 | The Gasteva 1.58
+47-antique-lit
+   1500: 22/22/22 of 38; low Tro, the Eater of Anchors 2.09 | Tro, the Eater of Anchors 2.09
+   1612: 20/20/20 of 38; low Tro, the Eater of Anchors 2.12 | Tro, the Eater of Anchors 2.12
+   806: 36/36/36 of 38; low The Gasteva 1.58 | The Gasteva 1.58
+47-antique
+   1500: 21/21/21 of 37; low The Gasteva 2.15 | The Gasteva 2.15
+   1612: 19/19/19 of 37; low The Trova 2.13 | The Trova 2.13
+   806: 35/35/35 of 37; low The Gasteva 1.58 | The Gasteva 1.58
+47-bright-key
+   1500: 0/0/0 of 39; low Tro, the Eater of Anchors 6.97 | Tro, the Eater of Anchors 8.4
+   806: 9/0/0 of 39; low Stysvengrad 2.83 | Zvinby 4.89
+47-bright-names-fall
+   1500: 0/0/0 of 37; low Tro, the Eater of Anchors 6.97 | Tro, the Eater of Anchors 8.4
+47-bright-names-keep
+   1500: 0/0/0 of 37; low Tro, the Eater of Anchors 6.97 | Tro, the Eater of Anchors 8.4
+47-bright
+   1500: 0/0/0 of 39; low Tro, the Eater of Anchors 6.97 | Tro, the Eater of Anchors 8.4
+   1612: 0/0/0 of 39; low Tro, the Eater of Anchors 8.05 | Tro, the Eater of Anchors 9.36
+   806: 9/0/0 of 39; low Stysvengrad 2.83 | Zvinby 4.89
+47-deep
+   1500: 0/0/0 of 39; low River Stad 8.77 | River Stad 11
+   1612: 0/0/0 of 39; low The Lorzva Reka 9.61 | The Krisan Reka 11.76
+   806: 0/0/0 of 39; low Stysvengrad 4.72 | River Stad 6.1
+47-limned
+   1500: 0/0/0 of 39; low Tro, the Eater of Anchors 4.79 | Tro, the Eater of Anchors 5.57
+   1612: 0/0/0 of 39; low Tro, the Eater of Anchors 5.33 | Tro, the Eater of Anchors 6.06
+   806: 9/5/5 of 39; low Tro, the Eater of Anchors 2.87 | Tro, the Eater of Anchors 3.57
+61-antique-key
+   1500: 25/25/25 of 40; low Lake Faramkhu 2.14 | Lake Faramkhu 2.14
+   806: 38/38/38 of 40; low The Sunara Flow 1.52 | The Sunara Flow 1.52
+61-antique-lit
+   1500: 27/27/27 of 42; low Farimazai, the Weed That Wakes 2.12 | Farimazai, the Weed That Wakes 2.12
+   1612: 24/24/24 of 42; low Farimazai, the Weed That Wakes 2.12 | Farimazai, the Weed That Wakes 2.12
+   806: 40/40/40 of 42; low The Sunara Flow 1.52 | The Sunara Flow 1.52
+61-antique
+   1500: 26/26/26 of 41; low Lake Faramkhu 2.14 | Lake Faramkhu 2.14
+   1612: 23/23/23 of 41; low Lake Faramkhu 2.17 | Lake Faramkhu 2.17
+   806: 39/39/39 of 41; low The Sunara Flow 1.52 | The Sunara Flow 1.52
+61-bright-key
+   1500: 0/0/0 of 42; low The Waters of Azainai 7.65 | ZAAZA 9.43
+   806: 5/0/0 of 42; low Sur 3.53 | Sur 5.35
+61-bright-names-fall
+   1500: 0/0/0 of 42; low Mush 7.91 | ZAAZA 9.43
+61-bright-names-keep
+   1500: 0/0/0 of 40; low Mush 7.91 | ZAAZA 9.43
+61-bright-winter
+   1500: 0/0/0 of 43; low The Waters of Azainai 6.57 | The Waters of Azainai 8.55
+   1612: 0/0/0 of 43; low The Waters of Azainai 7.98 | The Waters of Azainai 9.77
+   806: 11/1/1 of 43; low The Waters of Azainai 3.13 | The Waters of Azainai 4.39
+61-bright
+   1500: 0/0/0 of 43; low The Waters of Azainai 7.65 | ZAAZA 9.43
+   1612: 0/0/0 of 43; low The Waters of Azainai 8.85 | The Waters of Azainai 10.67
+   806: 5/0/0 of 43; low Sur 3.53 | Sur 5.35
+61-close-antique
+   1500: 0/0/0 of 3; low THE SHARAR EXPANSE 5.65 | THE SHARAR EXPANSE 5.65
+   1612: 0/0/0 of 3; low THE SHARAR EXPANSE 6.19 | THE SHARAR EXPANSE 6.19
+   806: 2/2/2 of 3; low GREATER ISHIKHARA 3.75 | GREATER ISHIKHARA 3.75
+61-close-bright
+   1500: 0/0/0 of 3; low MAM 12.02 | MAM 12.32
+   1612: 0/0/0 of 3; low MAM 13.01 | MAM 13.34
+   806: 0/0/0 of 3; low THE SHARAR EXPANSE 9.04 | THE SHARAR EXPANSE 9.53
+61-close-deep
+   1500: 0/0/0 of 3; low MAM 14.8 | MAM 14.94
+   1612: 0/0/0 of 3; low MAM 15.51 | MAM 15.46
+   806: 0/0/0 of 3; low THE SHARAR EXPANSE 11.83 | THE SHARAR EXPANSE 12.49
+61-close-limned
+   1500: 0/0/0 of 3; low MAM 15.52 | MAM 15.59
+   1612: 0/0/0 of 3; low MAM 15.84 | MAM 16.11
+   806: 0/0/0 of 3; low MAM 13.51 | MAM 13.55
+61-deep-winter
+   1500: 0/0/0 of 43; low The Waters of Azainai 6.81 | The Waters of Azainai 9.03
+   1612: 0/0/0 of 43; low The Waters of Azainai 8.19 | The Waters of Azainai 10.33
+   806: 7/0/0 of 43; low The Waters of Azainai 3.13 | The Waters of Azainai 4.55
+61-deep
+   1500: 0/0/0 of 43; low The Waters of Azainai 8.57 | The Waters of Azainai 10.9
+   1612: 0/0/0 of 43; low The Waters of Azainai 9.66 | The Waters of Azainai 11.73
+   806: 0/0/0 of 43; low The Waters of Azainai 4.97 | The Waters of Azainai 6.78
+61-limned
+   1500: 0/0/0 of 43; low Farimazai, the Weed That Wakes 4.83 | Farimazai, the Weed That Wakes 5.63
+   1612: 0/0/0 of 43; low Farimazai, the Weed That Wakes 5.35 | Farimazai, the Weed That Wakes 6.27
+   806: 10/3/3 of 43; low Farimazai, the Weed That Wakes 2.85 | Farimazai, the Weed That Wakes 3.49
+r1-42-bright
+   1500: 9/3/3 of 42; low Won 3.03 | Rauhoahai, the Eater of Anchors 3.25
+   1612: 3/1/1 of 42; low Rauhoahai, the Eater of Anchors 3.33 | Rauhoahai, the Eater of Anchors 3.33
+   806: 27/20/20 of 42; low Pale 2.44 | Rauhoahai, the Eater of Anchors 3.06
+r1-42-deep
+   1500: 0/0/0 of 42; low Nanawotani 5.01 | Rauhoahai, the Eater of Anchors 5.72
+   1612: 0/0/0 of 42; low Rauhoahai, the Eater of Anchors 5.79 | Rauhoahai, the Eater of Anchors 5.79
+   806: 13/1/1 of 42; low Nanawotani 3.3 | Nanawotani 3.86
+r1-42-limned
+   1500: 31/14/14 of 42; low River Naikana 1.74 | River Noa 2.35
+   1612: 26/12/12 of 42; low The Waters of Nulo 1.86 | The Waters of Nulo 2.63
+   806: 40/38/38 of 42; low The Waters of Nulo 1.25 | The Waters of Nulo 1.39
+r1-today-42-antique
+   1500: 26/26/26 of 42; low The Mairoa Pool 2.01 | The Mairoa Pool 2.01
+   1612: 23/23/23 of 42; low Rauhoahai, the Eater of Anchors 2.1 | Rauhoahai, the Eater of Anchors 2.1
+   806: 41/41/41 of 42; low The Waters of Nulo 1.56 | The Waters of Nulo 1.56

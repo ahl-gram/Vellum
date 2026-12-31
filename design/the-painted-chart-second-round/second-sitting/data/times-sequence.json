@@ -1,0 +1,29 @@
+{
+ "world-plain": {
+  "lines": 705,
+  "painted": 2375
+ },
+ "world-rough": {
+  "lines": 714,
+  "rough": 1323,
+  "painted": 3018
+ },
+ "close-plain": {
+  "lines": 1099,
+  "painted": 3586
+ },
+ "close-rough": {
+  "lines": 1105,
+  "rough": 1890,
+  "painted": 4459
+ },
+ "deepest-plain": {
+  "lines": 2026,
+  "painted": 4086
+ },
+ "deepest-rough": {
+  "lines": 2037,
+  "rough": 2692,
+  "painted": 4761
+ }
+}

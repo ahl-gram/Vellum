@@ -1,0 +1,33 @@
+names: names on the map under 4.5 to 1, as round one read them / with each letter drawn once.
+42-bright-names-fall, 42 names on the map: 1500: 0 / 0, lowest 8.19
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: LAUKUWELUA 8 of 1078 (mark Wuwatau (village) 8), River Noa 35 of 170 (mark Lamahai (town) 35), The Roanono Falls 2 of 314 (mark Kehenainui (village) 2), The Waters of Lalo 88 of 300 (mark Laukuwelua (capital) 84), River Ren 5 of 167 (mark Naukoa (town) 5)
+42-bright-names-keep, 38 names on the map: 1500: 0 / 0, lowest 8.6
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: none
+61-bright-names-fall, 42 names on the map: 1500: 0 / 0, lowest 7.91
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: Mirsahesh 5 of 232 (mark Shaisharaqash (village) 5), The Waters of Ishu 6 of 302 (mark Saha (town) 4), The Waters of Azainai 26 of 374 (mark Azilazu (village) 26)
+61-bright-names-keep, 40 names on the map: 1500: 0 / 0, lowest 7.91
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: none
+47-bright-names-fall, 37 names on the map: 1500: 0 / 0, lowest 6.97
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: Rusve 24 of 119 (mark Byndad (village) 19), The Mer Reka 3 of 257 (mark Rusve (village) 1)
+47-bright-names-keep, 37 names on the map: 1500: 0 / 0, lowest 6.97
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: none
+34-bright-names-fall, 42 names on the map: 1500: 0 / 0, lowest 6.89
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: SHEIGAN 2 of 748 (mark Loollo (village) 1)
+34-bright-names-keep, 42 names on the map: 1500: 0 / 0, lowest 6.89
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: none

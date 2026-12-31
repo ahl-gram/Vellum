@@ -1,0 +1,57 @@
+set | kind | sheet scale | 806: w x h dots (solid px) | 1500: w x h dots (solid px) | 1612: w x h dots (solid px)
+painted-world | capital | 1 | 13 x 17 (127) | 24 x 33 (448) | 26 x 35 (489)
+painted-world | seat | 1 | 10 x 14 (68) | 18 x 26 (230) | 20 x 28 (256)
+painted-world | town | 1 | 9 x 8 (38) | 17 x 16 (130) | 19 x 16 (156)
+painted-world | village | 1 | 7 x 5 (23) | 13 x 8 (68) | 14 x 8 (77)
+painted-world | ruin | 1 | 6 x 5 (18) | 11 x 11 (77) | 11 x 11 (85)
+antique-world | capital | 1 | 8 x 7 (49) | 16 x 12 (172) | 17 x 12 (188)
+antique-world | seat | 1 | 6 x 5 (23) | 10 x 8 (74) | 11 x 9 (89)
+antique-world | town | 1 | 5 x 4 (15) | 8 x 8 (52) | 9 x 8 (55)
+antique-world | village | 1 | 3 x 3 (7) | 6 x 6 (32) | 7 x 6 (33)
+antique-world | ruin | 1 | 4 x 4 (12) | 6 x 8 (41) | 7 x 9 (51)
+painted-deepest | town | 3.175 | 29 x 26 (383) | 55 x 48 (1322) | 59 x 52 (1528)
+painted-deepest | hamlet | 3.175 | 11 x 10 (95) | 21 x 19 (334) | 24 x 20 (379)
+painted-deepest | mill | 3.175 | 10 x 8 (67) | 20 x 15 (219) | 21 x 16 (242)
+painted-deepest | farmstead | 3.175 | 11 x 6 (48) | 19 x 12 (176) | 20 x 13 (198)
+antique-deepest | town | 1 | 13 x 13 (142) | 26 x 26 (500) | 27 x 27 (587)
+antique-deepest | hamlet | 1 | 6 x 6 (34) | 12 x 12 (112) | 13 x 13 (131)
+antique-deepest | mill | 1 | 7 x 6 (36) | 12 x 13 (128) | 13 x 14 (149)
+antique-deepest | farmstead | 1 | 7 x 6 (33) | 12 x 12 (114) | 13 x 13 (137)
+dots-world | town | 1 | 4 x 4 (13) | 8 x 8 (52) | 9 x 8 (58)
+dots-world | village | 1 | 3 x 3 (7) | 6 x 6 (32) | 7 x 6 (32)
+key | capital | 0.86 | 11 x 16 (100) | 21 x 28 (327) | 23 x 30 (383)
+key | seat | 0.86 | 8 x 13 (50) | 16 x 23 (176) | 17 x 24 (191)
+key | town | 1.15 | 10 x 9 (49) | 20 x 18 (180) | 21 x 18 (201)
+key | village | 1.15 | 8 x 5 (27) | 15 x 8 (84) | 15 x 10 (103)
+key | hamlet | 1.15 | 4 x 4 (13) | 8 x 7 (47) | 9 x 8 (57)
+key | ruin | 1.15 | 6 x 6 (26) | 13 x 12 (102) | 13 x 13 (112)
+key | farmstead | 2.6 | 9 x 5 (33) | 15 x 10 (120) | 17 x 10 (135)
+key | mill | 2.6 | 9 x 7 (46) | 16 x 13 (148) | 17 x 13 (165)
+
+pairs: width ratio / solid-area ratio / share of covered pixels that differ
+painted-world | capital vs seat | 806: 1.30 / 1.87 / 88% | 1500: 1.33 / 1.95 / 87% | 1612: 1.30 / 1.91 / 88%
+painted-world | seat vs town | 806: 1.11 / 1.79 / 96% | 1500: 1.06 / 1.77 / 96% | 1612: 1.05 / 1.64 / 94%
+painted-world | town vs village | 806: 1.29 / 1.65 / 87% | 1500: 1.31 / 1.91 / 91% | 1612: 1.36 / 2.03 / 94%
+painted-world | village vs ruin | 806: 1.17 / 1.28 / 92% | 1500: 1.18 / 0.88 / 90% | 1612: 1.27 / 0.91 / 93%
+painted-world | town vs ruin | 806: 1.50 / 2.11 / 93% | 1500: 1.55 / 1.69 / 96% | 1612: 1.73 / 1.84 / 94%
+painted-deepest | hamlet vs farmstead | 806: 1.00 / 1.98 / 91% | 1500: 1.11 / 1.90 / 84% | 1612: 1.20 / 1.91 / 83%
+painted-deepest | hamlet vs mill | 806: 1.10 / 1.42 / 92% | 1500: 1.05 / 1.53 / 87% | 1612: 1.14 / 1.57 / 90%
+painted-deepest | farmstead vs mill | 806: 1.10 / 0.72 / 85% | 1500: 0.95 / 0.80 / 89% | 1612: 0.95 / 0.82 / 93%
+antique-world | capital vs seat | 806: 1.33 / 2.13 / 84% | 1500: 1.60 / 2.32 / 84% | 1612: 1.55 / 2.11 / 84%
+antique-world | seat vs town | 806: 1.20 / 1.53 / 93% | 1500: 1.25 / 1.42 / 91% | 1612: 1.22 / 1.62 / 88%
+antique-world | town vs village | 806: 1.67 / 2.14 / 93% | 1500: 1.33 / 1.63 / 92% | 1612: 1.29 / 1.67 / 82%
+antique-world | village vs ruin | 806: 0.75 / 0.58 / 93% | 1500: 1.00 / 0.78 / 92% | 1612: 1.00 / 0.65 / 95%
+antique-world | town vs ruin | 806: 1.25 / 1.25 / 86% | 1500: 1.33 / 1.27 / 95% | 1612: 1.29 / 1.08 / 91%
+antique-deepest | hamlet vs farmstead | 806: 0.86 / 1.03 / 100% | 1500: 1.00 / 0.98 / 91% | 1612: 1.00 / 0.96 / 93%
+antique-deepest | hamlet vs mill | 806: 0.86 / 0.94 / 96% | 1500: 1.00 / 0.88 / 91% | 1612: 1.00 / 0.88 / 89%
+antique-deepest | farmstead vs mill | 806: 1.00 / 0.92 / 82% | 1500: 1.00 / 0.89 / 75% | 1612: 1.00 / 0.92 / 77%
+key | capital vs seat | 806: 1.38 / 2.00 / 85% | 1500: 1.31 / 1.86 / 88% | 1612: 1.35 / 2.01 / 86%
+key | seat vs town | 806: 0.80 / 1.02 / 97% | 1500: 0.80 / 0.98 / 94% | 1612: 0.81 / 0.95 / 94%
+key | town vs village | 806: 1.25 / 1.81 / 84% | 1500: 1.33 / 2.14 / 91% | 1612: 1.40 / 1.95 / 91%
+key | village vs hamlet | 806: 2.00 / 2.08 / 79% | 1500: 1.88 / 1.79 / 95% | 1612: 1.67 / 1.81 / 95%
+key | hamlet vs farmstead | 806: 0.44 / 0.39 / 85% | 1500: 0.53 / 0.39 / 86% | 1612: 0.53 / 0.42 / 90%
+key | hamlet vs mill | 806: 0.44 / 0.28 / 91% | 1500: 0.50 / 0.32 / 95% | 1612: 0.53 / 0.35 / 93%
+key | farmstead vs mill | 806: 1.00 / 0.72 / 89% | 1500: 0.94 / 0.81 / 91% | 1612: 1.00 / 0.82 / 90%
+key | village vs ruin | 806: 1.33 / 1.04 / 88% | 1500: 1.15 / 0.82 / 93% | 1612: 1.15 / 0.92 / 92%
+key | town vs ruin | 806: 1.67 / 1.88 / 92% | 1500: 1.54 / 1.76 / 95% | 1612: 1.62 / 1.79 / 93%
+dots-world | town vs village | 806: 1.33 / 1.86 / 77% | 1500: 1.33 / 1.63 / 92% | 1612: 1.29 / 1.81 / 83%

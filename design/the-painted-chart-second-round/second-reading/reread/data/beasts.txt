@@ -1,0 +1,31 @@
+c32 today no key: BRAUKHJOK, THE THOUSAND ARMS | today keyed: BRAUKHJOK | painted home: BRAUKHJOK | move: BRAUKHJOK | none: BRAUKHJOK, THE THOUSAND ARMS
+c42 today no key: RAUHOAHAI, THE EATER OF ANCHORS | today keyed: RAUHOAHAI | painted home: RAUHOAHAI | move: RAUHOAHAI | none: RAUHOAHAI, THE EATER OF ANCHORS
+c52 today no key: DATHDRA, THE DROWNED HILL | today keyed: DATHDRA | painted home: DATHDRA | move: DATHDRA | none: DATHDRA, THE DROWNED HILL
+c53 today no key: ROTALE, THE LONG COIL | today keyed: ROTALE | painted home: ROTALE, THE LONG COIL | move: ROTALE, THE LONG COIL | none: ROTALE, THE LONG COIL
+c60 today no key: AISHSUUL, THE THOUSAND ARMS | today keyed: AISHSUUL | painted home: AISHSUUL, THE THOUSAND ARMS | move: AISHSUUL, THE THOUSAND ARMS | none: AISHSUUL, THE THOUSAND ARMS
+c68 today no key: REI, THE THOUSAND ARMS | today keyed: none | painted home: REI, THE THOUSAND ARMS | move: REI, THE THOUSAND ARMS | none: REI, THE THOUSAND ARMS
+c81 today no key: KRED, THE ISLAND THAT SWIMS | today keyed: KRED | painted home: KRED | move: KRED | none: KRED, THE ISLAND THAT SWIMS
+c90 today no key: PAKGRA, THE DROWNED HILL | today keyed: none | painted home: none | move: none | none: PAKGRA, THE DROWNED HILL
+c98 today no key: SHECHAGI, THE REACHING DARK | today keyed: SHECHAGI | painted home: SHECHAGI | move: SHECHAGI | none: SHECHAGI, THE REACHING DARK
+c104 today no key: ISHIRZA, THE THOUSAND ARMS | today keyed: ISHIRZA | painted home: ISHIRZA | move: ISHIRZA | none: ISHIRZA, THE THOUSAND ARMS
+{
+ "home vs today-no-key beasts": [
+  "c32 BRAUKHJOK, THE THOUSAND ARMS (cut short)",
+  "c42 RAUHOAHAI, THE EATER OF ANCHORS (cut short)",
+  "c52 DATHDRA, THE DROWNED HILL (cut short)",
+  "c81 KRED, THE ISLAND THAT SWIMS (cut short)",
+  "c90 PAKGRA, THE DROWNED HILL (missing)",
+  "c98 SHECHAGI, THE REACHING DARK (cut short)",
+  "c104 ISHIRZA, THE THOUSAND ARMS (cut short)"
+ ],
+ "move vs today-no-key beasts": [
+  "c32 BRAUKHJOK, THE THOUSAND ARMS (cut short)",
+  "c42 RAUHOAHAI, THE EATER OF ANCHORS (cut short)",
+  "c52 DATHDRA, THE DROWNED HILL (cut short)",
+  "c81 KRED, THE ISLAND THAT SWIMS (cut short)",
+  "c90 PAKGRA, THE DROWNED HILL (missing)",
+  "c98 SHECHAGI, THE REACHING DARK (cut short)",
+  "c104 ISHIRZA, THE THOUSAND ARMS (cut short)",
+  "c117 VLIDOD (missing)"
+ ]
+}

@@ -1,0 +1,5 @@
+bundle 302705 bytes, 97419 gzipped
+HeadlessChrome/159.0.0.0
+whole map, chart 42: survey 344 first, 323 after; lines and names 61 first, 42 after; paint 1502 first, 1559 after; encode 131 first, 110 after; all four 2038 first, 2044 after; finding where the mountains stand 232 first, 220 after; a picture a third as fine with them, painted and encoded, 255 first, 255 after; the picture 636 kB; read by the browser 9
+close-up at the second depth, chart 34: survey 743 first, 713 after; lines and names 35 first, 35 after; paint 2311 first, 2336 after; encode 113 first, 148 after; all four 3202 first, 3228 after; finding where the mountains stand 305 first, 296 after; a picture a third as fine with them, painted and encoded, 352 first, 367 after; the picture 920 kB; read by the browser 11
+close-up at the deepest, chart 42: survey 1509 first, 1505 after; lines and names 33 first, 29 after; paint 1980 first, 1961 after; encode 146 first, 144 after; all four 3668 first, 3637 after; finding where the mountains stand 218 first, 209 after; a picture a third as fine with them, painted and encoded, 404 first, 298 after; the picture 734 kB; read by the browser 10

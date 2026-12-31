@@ -1,0 +1,9 @@
+Node v26.15.1, times the middle one of five.
+chart 42, one and a half times against half: peaks 139 and 136, 59 in the same place; hills 385 and 378, 262 in the same place; trees 9563 and 9587, 9358 in the same place
+chart 42, one and a half times against once: peaks 139 and 135, 64 in the same place; hills 385 and 371, 253 in the same place; trees 9563 and 9558, 9422 in the same place
+chart 42, one and a half times against twice: peaks 139 and 132, 57 in the same place; hills 385 and 375, 273 in the same place; trees 9563 and 9578, 9471 in the same place
+chart 42: laying the fine planes 253 ms, seating from them 11 ms, a painting at half with those seats, pressed, 265 ms, the fine one whole 1683 ms
+34-close, one and a half times against half: peaks 187 and 179, 39 in the same place; hills 298 and 299, 153 in the same place; trees 3778 and 3776, 3747 in the same place
+34-close, one and a half times against once: peaks 187 and 188, 36 in the same place; hills 298 and 295, 147 in the same place; trees 3778 and 3774, 3758 in the same place
+34-close, one and a half times against twice: peaks 187 and 179, 34 in the same place; hills 298 and 310, 145 in the same place; trees 3778 and 3771, 3756 in the same place
+34-close: laying the fine planes 333 ms, seating from them 20 ms, a painting at half with those seats, pressed, 368 ms, the fine one whole 2491 ms

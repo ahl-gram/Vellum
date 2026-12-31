@@ -1,0 +1,15 @@
+42-deep jpeg bytes 637646 in sheet (base64) 850196 dims 2250x1737 1x1,1x1,1x1 file 2.11 MB
+42-deep-fine-1 jpeg bytes 312608 in sheet (base64) 416812 dims 1500x1158 1x1,1x1,1x1 file 1.68 MB
+42-deep-fine-2 jpeg bytes 1051138 in sheet (base64) 1401520 dims 3000x2316 1x1,1x1,1x1 file 2.66 MB
+42-deep-quality-70 jpeg bytes 486385 in sheet (base64) 648516 dims 2250x1737 1x1,1x1,1x1 file 1.91 MB
+42-deep-quality-90 jpeg bytes 997328 in sheet (base64) 1329772 dims 2250x1737 1x1,1x1,1x1 file 2.59 MB
+42-deep-colour-full jpeg bytes 637688 in sheet (base64) 850252 dims 2250x1737 1x1,1x1,1x1 file 2.11 MB
+42-deep-colour-half jpeg bytes 509819 in sheet (base64) 679760 dims 2250x1737 2x2,1x1,1x1 file 1.94 MB
+42-bright jpeg bytes 665185 in sheet (base64) 886916 dims 2250x1737 1x1,1x1,1x1 file 2.15 MB
+42-bright-colour-full jpeg bytes 665148 in sheet (base64) 886864 dims 2250x1737 1x1,1x1,1x1 file 2.15 MB
+42-bright-colour-half jpeg bytes 514956 in sheet (base64) 686608 dims 2250x1737 2x2,1x1,1x1 file 1.95 MB
+34-close-move jpeg bytes 1007232 in sheet (base64) 1342976 dims 2250x1737 1x1,1x1,1x1 file 1.73 MB
+42-deep-pen jpeg bytes 635312 in sheet (base64) 847084 dims 2250x1737 1x1,1x1,1x1 file 1.78 MB
+42-deep-first jpeg bytes 635142 in sheet (base64) 846856 dims 2250x1737 1x1,1x1,1x1 file 1.74 MB
+full trial vs shipped deep RMSE 1.96725 (3.00183e-05) bright 2.48023 (3.78459e-05)
+half vs full RMSE deep 717.285 (0.0109451)

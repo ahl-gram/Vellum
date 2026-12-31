@@ -1,0 +1,41 @@
+keys: names on the map under 4.5 to 1, as round one read them / with each letter drawn once.
+42-bright-key, 43 names on the map: 1500: 0 / 0, lowest 8.07
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: none
+42-bright-key-night, 43 names on the map: 1500: 0 / 0, lowest 8.07
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: none
+42-deep-key, 43 names on the map: 1500: 0 / 0, lowest 8.77
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: none
+42-deep-key-night, 43 names on the map: 1500: 0 / 0, lowest 8.77
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: none
+42-limned-key, 43 names on the map: 1500: 0 / 0, lowest 4.93
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: none
+42-limned-key-night, 43 names on the map: 1500: 0 / 0, lowest 4.93
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: none
+42-antique-key, 41 names on the map: 1500: 25 / 25, lowest 2.01
+   under at 1500: Naukoa 4.44, Kai 4.16, Pong 3.94, Nanawotani 3.69, Poalo 2.7, Pelo 3.74, Won 4.06, Laihoanui 2.57, Kehenainui 3.84, Pale 3.87, Homaitani 2.6, Wuwatau 3.76, Haireno 3.92, The Great Woaku 2.51, River Naikana 2.28, The Waters of Nulo 2.24, River Noa 2.04, The Roki Falls 2.16, River Naikai 2.18, River Potaule 2.25, The Roanono Falls 2.21, The Waters of Lalo 2.14, River Ren 2.22, The Mairoa Pool 2.01, The Ferns of Peroa 2.82
+   words in the panels and frame under at 1500: N 3.93, Leagues 3.97, 0 3.21, 10 3.48, 20 3.41, Being a true & faithful chart of these waters, as surveyed 2.7, by Taiki the Wayfarer in the year 1059 of the Cedar Age 2.56, CHART № 42 2.72, KEY 2.6, Town 3.68, Forest 4.46, Marsh 4.37, Track 4.22, Realm & border 4.41, italic = water · SPACED CAPS = realm 2.28, VELLUM · CHART № 42 · ANTIQUE 2.56; at 1500: N 3.93, Leagues 3.97, 0 3.21, 10 3.48, 20 3.41, Being a true & faithful chart of these waters, as surveyed 2.7, by Taiki the Wayfarer in the year 1059 of the Cedar Age 2.56, CHART № 42 2.72, KEY 2.6, Town 3.68, Forest 4.46, Marsh 4.37, Track 4.22, Realm & border 4.41, italic = water · SPACED CAPS = realm 2.28, VELLUM · CHART № 42 · ANTIQUE 2.56
+   letters on a mark: LAUKUWELUA 2 of 1002 (mark  2), River Noa 2 of 155 (mark  1), The Roanono Falls 4 of 277 (mark  4), The Waters of Lalo 11 of 272 (mark  1)
+61-bright-key, 42 names on the map: 1500: 0 / 0, lowest 7.65
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: none
+47-bright-key, 39 names on the map: 1500: 0 / 0, lowest 6.97
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: none
+34-bright-key, 42 names on the map: 1500: 0 / 0, lowest 6.61
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: none

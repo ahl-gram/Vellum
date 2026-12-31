@@ -1,0 +1,9 @@
+whole maps, charts 1 to 120: 7 places hidden by today's panels and the new alike; 2 by the new alone: chart 46 Kro (village, 0 in 100 under today's); chart 89 Elaelas (seat, 28 in 100 under today's)
+close-ups of charts 1 to 24: on 23 of 1121 the new panels alone hide a place, 23 places in all
+46-home fresh drawing equals the delivered one (picture bytes aside): true 744898 744898
+46-move fresh drawing equals the delivered one (picture bytes aside): true 745500 745500
+42-move fresh drawing equals the delivered one (picture bytes aside): true 848288 848288
+34-move fresh drawing equals the delivered one (picture bytes aside): true 774597 774597
+119-move fresh drawing equals the delivered one (picture bytes aside): true 879136 879136
+
+[exited with code 0]

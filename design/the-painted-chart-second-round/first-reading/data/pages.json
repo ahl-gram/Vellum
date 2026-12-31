@@ -1,0 +1,5474 @@
+{
+ "ask-01-lettering": {
+  "designed": 1148,
+  "desk": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 4041,
+   "scale": 1,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 35px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "42-antique.svg",
+     "shown": 1080,
+     "perUnit": 2.5714,
+     "clip": [
+      640.0015555728397,
+      390.0210002333359,
+      420.00466671851905,
+      250.05833398148866
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique 40 of 41 names faint in the Explorer on a plain screen."
+    },
+    {
+     "src": "42-bright-edge-one.svg",
+     "shown": 1080,
+     "perUnit": 2.5714,
+     "clip": [
+      640.0015555728397,
+      390.0210002333359,
+      420.00466671851905,
+      250.05833398148866
+     ],
+     "head": "As round one drew it",
+     "badge": "A",
+     "text": "AAs round one drew it 10 names faint at full size, 26 in the Explorer on a plain screen."
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1080,
+     "perUnit": 2.5714,
+     "clip": [
+      640.0015555728397,
+      390.0210002333359,
+      420.00466671851905,
+      250.05833398148866
+     ],
+     "head": "Firm",
+     "badge": "B",
+     "text": "BFirm 0 names faint at full size, 3 in the Explorer on a plain screen."
+    },
+    {
+     "src": "42-bright-edge-strong.svg",
+     "shown": 1080,
+     "perUnit": 2.5714,
+     "clip": [
+      640.0015555728397,
+      390.0210002333359,
+      420.00466671851905,
+      250.05833398148866
+     ],
+     "head": "Strong",
+     "badge": "C",
+     "text": "CStrong 0 names faint at full size, 0 in the Explorer on a plain screen."
+    },
+    {
+     "src": "42-bright-winter.svg",
+     "shown": 1080,
+     "perUnit": 2.5714,
+     "clip": [
+      640.0015555728397,
+      390.0210002333359,
+      420.00466671851905,
+      250.05833398148866
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.note": "IM FELL English",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC",
+    "figcaption .badge": "IM FELL English SC"
+   }
+  },
+  "phone": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 4041,
+   "scale": 0.3397212624549866,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 35px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "42-antique.svg",
+     "shown": 1080,
+     "perUnit": 2.5714,
+     "clip": [
+      640.0015555728397,
+      390.0210002333359,
+      420.00466671851905,
+      250.05833398148866
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique 40 of 41 names faint in the Explorer on a plain screen."
+    },
+    {
+     "src": "42-bright-edge-one.svg",
+     "shown": 1080,
+     "perUnit": 2.5714,
+     "clip": [
+      640.0015555728397,
+      390.0210002333359,
+      420.00466671851905,
+      250.05833398148866
+     ],
+     "head": "As round one drew it",
+     "badge": "A",
+     "text": "AAs round one drew it 10 names faint at full size, 26 in the Explorer on a plain screen."
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1080,
+     "perUnit": 2.5714,
+     "clip": [
+      640.0015555728397,
+      390.0210002333359,
+      420.00466671851905,
+      250.05833398148866
+     ],
+     "head": "Firm",
+     "badge": "B",
+     "text": "BFirm 0 names faint at full size, 3 in the Explorer on a plain screen."
+    },
+    {
+     "src": "42-bright-edge-strong.svg",
+     "shown": 1080,
+     "perUnit": 2.5714,
+     "clip": [
+      640.0015555728397,
+      390.0210002333359,
+      420.00466671851905,
+      250.05833398148866
+     ],
+     "head": "Strong",
+     "badge": "C",
+     "text": "CStrong 0 names faint at full size, 0 in the Explorer on a plain screen."
+    },
+    {
+     "src": "42-bright-winter.svg",
+     "shown": 1080,
+     "perUnit": 2.5714,
+     "clip": [
+      640.0015555728397,
+      390.0210002333359,
+      420.00466671851905,
+      250.05833398148866
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": []
+  }
+ },
+ "ask-02-limned": {
+  "designed": 1148,
+  "desk": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 4166,
+   "scale": 1,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "42-limned.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "Chart 42, a temperate island",
+     "badge": "",
+     "text": "Chart 42, a temperate island 0 names faint at full size; 12 in the Explorer on a plain screen, where today's antique has 40."
+    },
+    {
+     "src": "47-limned.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "Chart 47, a tropical archipelago",
+     "badge": "",
+     "text": "Chart 47, a tropical archipelago 0 names faint at full size; 9 in the Explorer on a plain screen, where today's antique has 35."
+    },
+    {
+     "src": "34-limned.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "Chart 34, a polar mainland",
+     "badge": "",
+     "text": "Chart 34, a polar mainland 0 names faint at full size; 12 in the Explorer on a plain screen, where today's antique has 38."
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "antique, chart 42",
+     "badge": "",
+     "text": "antique, chart 42 "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC"
+   }
+  },
+  "phone": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 4166,
+   "scale": 0.3397212624549866,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "42-limned.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "Chart 42, a temperate island",
+     "badge": "",
+     "text": "Chart 42, a temperate island 0 names faint at full size; 12 in the Explorer on a plain screen, where today's antique has 40."
+    },
+    {
+     "src": "47-limned.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "Chart 47, a tropical archipelago",
+     "badge": "",
+     "text": "Chart 47, a tropical archipelago 0 names faint at full size; 9 in the Explorer on a plain screen, where today's antique has 35."
+    },
+    {
+     "src": "34-limned.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "Chart 34, a polar mainland",
+     "badge": "",
+     "text": "Chart 34, a polar mainland 0 names faint at full size; 12 in the Explorer on a plain screen, where today's antique has 38."
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "antique, chart 42",
+     "badge": "",
+     "text": "antique, chart 42 "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": []
+  }
+ },
+ "ask-03-which-sea": {
+  "designed": 1148,
+  "desk": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 3943,
+   "scale": 1,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 35px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic"
+   ],
+   "figs": [
+    {
+     "src": "42-bright.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "Bright sea",
+     "badge": "A",
+     "text": "ABright sea "
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "Deep sea",
+     "badge": "B",
+     "text": "BDeep sea "
+    },
+    {
+     "src": "47-bright.svg",
+     "shown": 525,
+     "perUnit": 0.35,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "47-deep.svg",
+     "shown": 525,
+     "perUnit": 0.35,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "34-bright.svg",
+     "shown": 525,
+     "perUnit": 0.35,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "34-deep.svg",
+     "shown": 525,
+     "perUnit": 0.35,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.note": "IM FELL English",
+    "figcaption": "IM FELL English SC",
+    "figcaption b": "IM FELL English SC",
+    "figcaption .badge": "IM FELL English SC"
+   }
+  },
+  "phone": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 3943,
+   "scale": 0.3397212624549866,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 35px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic"
+   ],
+   "figs": [
+    {
+     "src": "42-bright.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "Bright sea",
+     "badge": "A",
+     "text": "ABright sea "
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "Deep sea",
+     "badge": "B",
+     "text": "BDeep sea "
+    },
+    {
+     "src": "47-bright.svg",
+     "shown": 525,
+     "perUnit": 0.35,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "47-deep.svg",
+     "shown": 525,
+     "perUnit": 0.35,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "34-bright.svg",
+     "shown": 525,
+     "perUnit": 0.35,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "34-deep.svg",
+     "shown": 525,
+     "perUnit": 0.35,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": []
+  }
+ },
+ "ask-04-marks": {
+  "designed": 1148,
+  "desk": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 4103,
+   "scale": 1,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 35px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond italic"
+   ],
+   "figs": [
+    {
+     "src": "42-bright.svg",
+     "shown": 1080,
+     "perUnit": 2.7,
+     "clip": [
+      600,
+      395,
+      400,
+      200
+     ],
+     "head": "Pictures at every size",
+     "badge": "A",
+     "text": "APictures at every size "
+    },
+    {
+     "src": "42-bright-dots.svg",
+     "shown": 1080,
+     "perUnit": 2.7,
+     "clip": [
+      600,
+      395,
+      400,
+      200
+     ],
+     "head": "Towns and villages stay dots until you zoom in",
+     "badge": "B",
+     "text": "BTowns and villages stay dots until you zoom in "
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 1080,
+     "perUnit": 2.7,
+     "clip": [
+      600,
+      395,
+      400,
+      200
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-deepest-bright.svg",
+     "shown": 1080,
+     "perUnit": 2.25,
+     "clip": [
+      100,
+      70,
+      480,
+      300
+     ],
+     "head": "Zoomed all the way in, both ways",
+     "badge": "",
+     "text": "Zoomed all the way in, both ways "
+    }
+   ],
+   "clipped": [
+    {
+     "w": 1080,
+     "h": 1048,
+     "cw": {
+      "x": -112.71875,
+      "y": 246.59375,
+      "width": 1226.71875,
+      "height": 1053.234375,
+      "top": 246.59375,
+      "right": 1114,
+      "bottom": 1299.828125,
+      "left": -112.71875
+     },
+     "dw": {
+      "x": 34,
+      "y": 246.59375,
+      "width": 1080,
+      "height": 1048,
+      "top": 246.59375,
+      "right": 1114,
+      "bottom": 1294.59375,
+      "left": 34
+     }
+    }
+   ],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.note": "IM FELL English",
+    "figcaption": "IM FELL English SC",
+    "figcaption b": "IM FELL English SC",
+    "figcaption .badge": "IM FELL English SC",
+    ".drawn svg text": "EB Garamond, IM FELL English SC"
+   }
+  },
+  "phone": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 4103,
+   "scale": 0.3397212624549866,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 35px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond italic"
+   ],
+   "figs": [
+    {
+     "src": "42-bright.svg",
+     "shown": 1080,
+     "perUnit": 2.7,
+     "clip": [
+      600,
+      395,
+      400,
+      200
+     ],
+     "head": "Pictures at every size",
+     "badge": "A",
+     "text": "APictures at every size "
+    },
+    {
+     "src": "42-bright-dots.svg",
+     "shown": 1080,
+     "perUnit": 2.7,
+     "clip": [
+      600,
+      395,
+      400,
+      200
+     ],
+     "head": "Towns and villages stay dots until you zoom in",
+     "badge": "B",
+     "text": "BTowns and villages stay dots until you zoom in "
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 1080,
+     "perUnit": 2.7,
+     "clip": [
+      600,
+      395,
+      400,
+      200
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-deepest-bright.svg",
+     "shown": 1080,
+     "perUnit": 2.25,
+     "clip": [
+      100,
+      70,
+      480,
+      300
+     ],
+     "head": "Zoomed all the way in, both ways",
+     "badge": "",
+     "text": "Zoomed all the way in, both ways "
+    }
+   ],
+   "clipped": [
+    {
+     "w": 1080,
+     "h": 1048,
+     "cw": {
+      "x": -112.71875,
+      "y": 246.59375,
+      "width": 1226.71875,
+      "height": 1053.234375,
+      "top": 246.59375,
+      "right": 1114,
+      "bottom": 1299.828125,
+      "left": -112.71875
+     },
+     "dw": {
+      "x": 34,
+      "y": 246.59375,
+      "width": 1080,
+      "height": 1048,
+      "top": 246.59375,
+      "right": 1114,
+      "bottom": 1294.59375,
+      "left": 34
+     }
+    }
+   ],
+   "http4xx": [],
+   "errors": []
+  }
+ },
+ "ask-05-whom": {
+  "designed": 1148,
+  "desk": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 2269,
+   "scale": 1,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "EB Garamond normal",
+    "EB Garamond italic"
+   ],
+   "figs": [
+    {
+     "src": "42-antique.svg",
+     "shown": 1080,
+     "perUnit": 2.7,
+     "clip": [
+      600,
+      395,
+      400,
+      200
+     ],
+     "head": "The painted map alone",
+     "badge": "A",
+     "text": "AThe painted map alone Today's maps keep their dots, as here."
+    },
+    {
+     "src": "42-antique-inked.svg",
+     "shown": 1080,
+     "perUnit": 2.7,
+     "clip": [
+      600,
+      395,
+      400,
+      200
+     ],
+     "head": "Today's maps as well, inked",
+     "badge": "B",
+     "text": "BToday's maps as well, inked "
+    }
+   ],
+   "clipped": [
+    {
+     "w": 1080,
+     "h": 737,
+     "cw": {
+      "x": 34,
+      "y": 1497.578125,
+      "width": 1080,
+      "height": 737.265625,
+      "top": 1497.578125,
+      "right": 1114,
+      "bottom": 2234.84375,
+      "left": 34
+     },
+     "dw": {
+      "x": 34,
+      "y": 1497.578125,
+      "width": 1080,
+      "height": 737.265625,
+      "top": 1497.578125,
+      "right": 1114,
+      "bottom": 2234.84375,
+      "left": 34
+     }
+    }
+   ],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC",
+    "figcaption .badge": "IM FELL English SC",
+    ".drawn svg text": "IM FELL English SC, EB Garamond"
+   }
+  },
+  "phone": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 2485,
+   "scale": 0.3397212624549866,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "EB Garamond normal",
+    "EB Garamond italic"
+   ],
+   "figs": [
+    {
+     "src": "42-antique.svg",
+     "shown": 1080,
+     "perUnit": 2.7,
+     "clip": [
+      600,
+      395,
+      400,
+      200
+     ],
+     "head": "The painted map alone",
+     "badge": "A",
+     "text": "AThe painted map alone Today's maps keep their dots, as here."
+    },
+    {
+     "src": "42-antique-inked.svg",
+     "shown": 1080,
+     "perUnit": 2.7,
+     "clip": [
+      600,
+      395,
+      400,
+      200
+     ],
+     "head": "Today's maps as well, inked",
+     "badge": "B",
+     "text": "BToday's maps as well, inked "
+    }
+   ],
+   "clipped": [
+    {
+     "w": 1080,
+     "h": 737,
+     "cw": {
+      "x": 34,
+      "y": 1497.578125,
+      "width": 1080,
+      "height": 737.265625,
+      "top": 1497.578125,
+      "right": 1114,
+      "bottom": 2234.84375,
+      "left": 34
+     },
+     "dw": {
+      "x": 34,
+      "y": 1497.578125,
+      "width": 1080,
+      "height": 737.265625,
+      "top": 1497.578125,
+      "right": 1114,
+      "bottom": 2234.84375,
+      "left": 34
+     }
+    }
+   ],
+   "http4xx": [],
+   "errors": []
+  }
+ },
+ "ask-06-names": {
+  "designed": 1148,
+  "desk": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 2349,
+   "scale": 1,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "42-bright-names-fall.svg",
+     "shown": 530,
+     "perUnit": 2.5238,
+     "clip": [
+      672.0025358586258,
+      395.99017354782467,
+      210.00079245582057,
+      137.8873127823124
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright-names-fall.svg",
+     "shown": 530,
+     "perUnit": 2.5238,
+     "clip": [
+      747.9990490530153,
+      708.0196529043506,
+      210.00079245582057,
+      137.8873127823124
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": null,
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "Names as they fall",
+     "badge": "A",
+     "text": "ANames as they fall Over 120 charts: 1114 of 1398 waters and woods named, 494 names on a mark."
+    },
+    {
+     "src": "42-bright-names-keep.svg",
+     "shown": 530,
+     "perUnit": 2.5238,
+     "clip": [
+      672.0025358586258,
+      395.99017354782467,
+      210.00079245582057,
+      137.8873127823124
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright-names-keep.svg",
+     "shown": 530,
+     "perUnit": 2.5238,
+     "clip": [
+      747.9990490530153,
+      708.0196529043506,
+      210.00079245582057,
+      137.8873127823124
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": null,
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "Names keep out, or go",
+     "badge": "B",
+     "text": "BNames keep out, or go Over 120 charts: 914 of 1398 waters and woods named, 85 names on a mark."
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 530,
+     "perUnit": 2.5238,
+     "clip": [
+      672.0025358586258,
+      395.99017354782467,
+      210.00079245582057,
+      137.8873127823124
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 530,
+     "perUnit": 2.5238,
+     "clip": [
+      747.9990490530153,
+      708.0196529043506,
+      210.00079245582057,
+      137.8873127823124
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": null,
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "Names look harder",
+     "badge": "C",
+     "text": "CNames look harder Over 120 charts: 1185 of 1398 waters and woods named, 3 names on a mark."
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 530,
+     "perUnit": 2.5238,
+     "clip": [
+      672.0025358586258,
+      395.99017354782467,
+      210.00079245582057,
+      137.8873127823124
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 530,
+     "perUnit": 2.5238,
+     "clip": [
+      747.9990490530153,
+      708.0196529043506,
+      210.00079245582057,
+      137.8873127823124
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": null,
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique 1102 of 1398 named."
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC",
+    "figcaption .badge": "IM FELL English SC"
+   }
+  },
+  "phone": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 2485,
+   "scale": 0.3397212624549866,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "42-bright-names-fall.svg",
+     "shown": 530,
+     "perUnit": 2.5238,
+     "clip": [
+      672.0025358586258,
+      395.99017354782467,
+      210.00079245582057,
+      137.8873127823124
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright-names-fall.svg",
+     "shown": 530,
+     "perUnit": 2.5238,
+     "clip": [
+      747.9990490530153,
+      708.0196529043506,
+      210.00079245582057,
+      137.8873127823124
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": null,
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "Names as they fall",
+     "badge": "A",
+     "text": "ANames as they fall Over 120 charts: 1114 of 1398 waters and woods named, 494 names on a mark."
+    },
+    {
+     "src": "42-bright-names-keep.svg",
+     "shown": 530,
+     "perUnit": 2.5238,
+     "clip": [
+      672.0025358586258,
+      395.99017354782467,
+      210.00079245582057,
+      137.8873127823124
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright-names-keep.svg",
+     "shown": 530,
+     "perUnit": 2.5238,
+     "clip": [
+      747.9990490530153,
+      708.0196529043506,
+      210.00079245582057,
+      137.8873127823124
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": null,
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "Names keep out, or go",
+     "badge": "B",
+     "text": "BNames keep out, or go Over 120 charts: 914 of 1398 waters and woods named, 85 names on a mark."
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 530,
+     "perUnit": 2.5238,
+     "clip": [
+      672.0025358586258,
+      395.99017354782467,
+      210.00079245582057,
+      137.8873127823124
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 530,
+     "perUnit": 2.5238,
+     "clip": [
+      747.9990490530153,
+      708.0196529043506,
+      210.00079245582057,
+      137.8873127823124
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": null,
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "Names look harder",
+     "badge": "C",
+     "text": "CNames look harder Over 120 charts: 1185 of 1398 waters and woods named, 3 names on a mark."
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 530,
+     "perUnit": 2.5238,
+     "clip": [
+      672.0025358586258,
+      395.99017354782467,
+      210.00079245582057,
+      137.8873127823124
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 530,
+     "perUnit": 2.5238,
+     "clip": [
+      747.9990490530153,
+      708.0196529043506,
+      210.00079245582057,
+      137.8873127823124
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": null,
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique 1102 of 1398 named."
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": []
+  }
+ },
+ "ask-07-key": {
+  "designed": 1148,
+  "desk": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 2551,
+   "scale": 1,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 35px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic"
+   ],
+   "figs": [
+    {
+     "src": "42-bright-key.svg",
+     "shown": 530,
+     "perUnit": 2.65,
+     "clip": [
+      1230,
+      715.0188679245283,
+      200,
+      370.188679245283
+     ],
+     "head": "Pale vellum",
+     "badge": "A",
+     "text": "APale vellum "
+    },
+    {
+     "src": "42-bright-key-night.svg",
+     "shown": 530,
+     "perUnit": 2.65,
+     "clip": [
+      1230,
+      715.0188679245283,
+      200,
+      370.188679245283
+     ],
+     "head": "The frame's dark",
+     "badge": "B",
+     "text": "BThe frame's dark "
+    },
+    {
+     "src": "42-antique-key.svg",
+     "shown": 700,
+     "perUnit": 2.0587999999999997,
+     "clip": [
+      1100.009714396736,
+      739.9941713619585,
+      340.0038857586944,
+      350.2040023314553
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-deep-key.svg",
+     "shown": 530,
+     "perUnit": 0.9814666666666667,
+     "clip": [
+      899.979622333922,
+      699.9728297785626,
+      540.0081510664312,
+      400.4211384322782
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-deep-key-night.svg",
+     "shown": 530,
+     "perUnit": 0.9814666666666667,
+     "clip": [
+      899.979622333922,
+      699.9728297785626,
+      540.0081510664312,
+      400.4211384322782
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.note": "IM FELL English",
+    "figcaption": "IM FELL English SC",
+    "figcaption b": "IM FELL English SC",
+    "figcaption .badge": "IM FELL English SC"
+   }
+  },
+  "phone": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 2551,
+   "scale": 0.3397212624549866,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 35px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic"
+   ],
+   "figs": [
+    {
+     "src": "42-bright-key.svg",
+     "shown": 530,
+     "perUnit": 2.65,
+     "clip": [
+      1230,
+      715.0188679245283,
+      200,
+      370.188679245283
+     ],
+     "head": "Pale vellum",
+     "badge": "A",
+     "text": "APale vellum "
+    },
+    {
+     "src": "42-bright-key-night.svg",
+     "shown": 530,
+     "perUnit": 2.65,
+     "clip": [
+      1230,
+      715.0188679245283,
+      200,
+      370.188679245283
+     ],
+     "head": "The frame's dark",
+     "badge": "B",
+     "text": "BThe frame's dark "
+    },
+    {
+     "src": "42-antique-key.svg",
+     "shown": 700,
+     "perUnit": 2.0587999999999997,
+     "clip": [
+      1100.009714396736,
+      739.9941713619585,
+      340.0038857586944,
+      350.2040023314553
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-deep-key.svg",
+     "shown": 530,
+     "perUnit": 0.9814666666666667,
+     "clip": [
+      899.979622333922,
+      699.9728297785626,
+      540.0081510664312,
+      400.4211384322782
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-deep-key-night.svg",
+     "shown": 530,
+     "perUnit": 0.9814666666666667,
+     "clip": [
+      899.979622333922,
+      699.9728297785626,
+      540.0081510664312,
+      400.4211384322782
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": []
+  }
+ },
+ "ask-08-reeds": {
+  "designed": 1148,
+  "desk": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 2373,
+   "scale": 1,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal"
+   ],
+   "figs": [
+    {
+     "src": "42-bright.svg",
+     "shown": 1080,
+     "perUnit": 6,
+     "clip": [
+      728,
+      688,
+      180,
+      104
+     ],
+     "head": "Reeds",
+     "badge": "A",
+     "text": "AReeds "
+    },
+    {
+     "src": "42-bright-no-reeds.svg",
+     "shown": 1080,
+     "perUnit": 6,
+     "clip": [
+      728,
+      688,
+      180,
+      104
+     ],
+     "head": "Greener ground alone",
+     "badge": "B",
+     "text": "BGreener ground alone "
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 1080,
+     "perUnit": 6,
+     "clip": [
+      728,
+      688,
+      180,
+      104
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "figcaption": "IM FELL English SC",
+    "figcaption b": "IM FELL English SC",
+    "figcaption .badge": "IM FELL English SC"
+   }
+  },
+  "phone": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 2485,
+   "scale": 0.3397212624549866,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal"
+   ],
+   "figs": [
+    {
+     "src": "42-bright.svg",
+     "shown": 1080,
+     "perUnit": 6,
+     "clip": [
+      728,
+      688,
+      180,
+      104
+     ],
+     "head": "Reeds",
+     "badge": "A",
+     "text": "AReeds "
+    },
+    {
+     "src": "42-bright-no-reeds.svg",
+     "shown": 1080,
+     "perUnit": 6,
+     "clip": [
+      728,
+      688,
+      180,
+      104
+     ],
+     "head": "Greener ground alone",
+     "badge": "B",
+     "text": "BGreener ground alone "
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 1080,
+     "perUnit": 6,
+     "clip": [
+      728,
+      688,
+      180,
+      104
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": []
+  }
+ },
+ "ask-09-words": {
+  "designed": 1148,
+  "desk": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 2191,
+   "scale": 1,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 35px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic"
+   ],
+   "figs": [
+    {
+     "src": "42-bright.svg",
+     "shown": 1080,
+     "perUnit": 2.8421333333333334,
+     "clip": [
+      560.0018765246763,
+      1070.006098705198,
+      379.9962469506474,
+      79.86958153499718
+     ],
+     "head": "Painted",
+     "badge": "A",
+     "text": "APainted "
+    },
+    {
+     "src": "42-bright-words-sea.svg",
+     "shown": 1080,
+     "perUnit": 2.8421333333333334,
+     "clip": [
+      560.0018765246763,
+      1070.006098705198,
+      379.9962469506474,
+      79.86958153499718
+     ],
+     "head": "Painted, and which sea",
+     "badge": "B",
+     "text": "BPainted, and which sea "
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 1080,
+     "perUnit": 2.8421333333333334,
+     "clip": [
+      560.0018765246763,
+      1070.006098705198,
+      379.9962469506474,
+      79.86958153499718
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1080,
+     "perUnit": 2,
+     "clip": [
+      900,
+      60,
+      540,
+      170
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 1080,
+     "perUnit": 2,
+     "clip": [
+      900,
+      60,
+      540,
+      170
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1080,
+     "perUnit": 2,
+     "clip": [
+      60,
+      1000,
+      540,
+      100
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.note": "IM FELL English",
+    "figcaption": "IM FELL English SC",
+    "figcaption b": "IM FELL English SC",
+    "figcaption .badge": "IM FELL English SC"
+   }
+  },
+  "phone": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 2485,
+   "scale": 0.3397212624549866,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 35px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic"
+   ],
+   "figs": [
+    {
+     "src": "42-bright.svg",
+     "shown": 1080,
+     "perUnit": 2.8421333333333334,
+     "clip": [
+      560.0018765246763,
+      1070.006098705198,
+      379.9962469506474,
+      79.86958153499718
+     ],
+     "head": "Painted",
+     "badge": "A",
+     "text": "APainted "
+    },
+    {
+     "src": "42-bright-words-sea.svg",
+     "shown": 1080,
+     "perUnit": 2.8421333333333334,
+     "clip": [
+      560.0018765246763,
+      1070.006098705198,
+      379.9962469506474,
+      79.86958153499718
+     ],
+     "head": "Painted, and which sea",
+     "badge": "B",
+     "text": "BPainted, and which sea "
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 1080,
+     "perUnit": 2.8421333333333334,
+     "clip": [
+      560.0018765246763,
+      1070.006098705198,
+      379.9962469506474,
+      79.86958153499718
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1080,
+     "perUnit": 2,
+     "clip": [
+      900,
+      60,
+      540,
+      170
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 1080,
+     "perUnit": 2,
+     "clip": [
+      900,
+      60,
+      540,
+      170
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1080,
+     "perUnit": 2,
+     "clip": [
+      60,
+      1000,
+      540,
+      100
+     ],
+     "head": "",
+     "badge": "",
+     "text": ""
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": []
+  }
+ },
+ "ask-10-theme": {
+  "designed": 1148,
+  "desk": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 4482,
+   "scale": 1,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 35px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "42-bright-vegetation-aside.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "It steps aside",
+     "badge": "A",
+     "text": "AIt steps aside Every part reads as its own colour of the key."
+    },
+    {
+     "src": "42-bright-vegetation-beneath.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "It stays, faint",
+     "badge": "B",
+     "text": "BIt stays, faint 26 parts in 100 of the land read as the wrong colour of the key."
+    },
+    {
+     "src": "42-bright-climate-aside.svg",
+     "shown": 530,
+     "perUnit": 0.35333333333333333,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright-climate-beneath.svg",
+     "shown": 530,
+     "perUnit": 0.35333333333333333,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright-moisture-aside.svg",
+     "shown": 530,
+     "perUnit": 0.35333333333333333,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright-moisture-beneath.svg",
+     "shown": 530,
+     "perUnit": 0.35333333333333333,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright-population-aside.svg",
+     "shown": 530,
+     "perUnit": 0.35333333333333333,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright-population-beneath.svg",
+     "shown": 530,
+     "perUnit": 0.35333333333333333,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-antique-vegetation.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "antique, vegetation",
+     "badge": "",
+     "text": "antique, vegetation "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.note": "IM FELL English",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC",
+    "figcaption .badge": "IM FELL English SC"
+   }
+  },
+  "phone": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 4482,
+   "scale": 0.3397212624549866,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 35px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "42-bright-vegetation-aside.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "It steps aside",
+     "badge": "A",
+     "text": "AIt steps aside Every part reads as its own colour of the key."
+    },
+    {
+     "src": "42-bright-vegetation-beneath.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "It stays, faint",
+     "badge": "B",
+     "text": "BIt stays, faint 26 parts in 100 of the land read as the wrong colour of the key."
+    },
+    {
+     "src": "42-bright-climate-aside.svg",
+     "shown": 530,
+     "perUnit": 0.35333333333333333,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright-climate-beneath.svg",
+     "shown": 530,
+     "perUnit": 0.35333333333333333,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright-moisture-aside.svg",
+     "shown": 530,
+     "perUnit": 0.35333333333333333,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright-moisture-beneath.svg",
+     "shown": 530,
+     "perUnit": 0.35333333333333333,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright-population-aside.svg",
+     "shown": 530,
+     "perUnit": 0.35333333333333333,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-bright-population-beneath.svg",
+     "shown": 530,
+     "perUnit": 0.35333333333333333,
+     "clip": null,
+     "head": "",
+     "badge": "",
+     "text": ""
+    },
+    {
+     "src": "42-antique-vegetation.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "antique, vegetation",
+     "badge": "",
+     "text": "antique, vegetation "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": []
+  }
+ },
+ "ask-11-road-strip": {
+  "designed": 1148,
+  "desk": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 2122,
+   "scale": 1,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 35px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic"
+   ],
+   "figs": [
+    {
+     "src": "42-ribbon.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "the Wayfarer's Ribbon, hand-coloured",
+     "badge": "",
+     "text": "the Wayfarer's Ribbon, hand-coloured "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "The painted sheet it would sit beside",
+     "badge": "",
+     "text": "The painted sheet it would sit beside "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.note": "IM FELL English",
+    "figcaption": "IM FELL English SC",
+    "figcaption b": "IM FELL English SC"
+   }
+  },
+  "phone": {
+   "sw": 1148,
+   "cw": 1148,
+   "h": 2485,
+   "scale": 0.3397212624549866,
+   "iw": 1148,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 35px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 43px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 35px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 58px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic"
+   ],
+   "figs": [
+    {
+     "src": "42-ribbon.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "the Wayfarer's Ribbon, hand-coloured",
+     "badge": "",
+     "text": "the Wayfarer's Ribbon, hand-coloured "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1080,
+     "perUnit": 0.72,
+     "clip": null,
+     "head": "The painted sheet it would sit beside",
+     "badge": "",
+     "text": "The painted sheet it would sit beside "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": []
+  }
+ },
+ "card-sizes": {
+  "designed": 3424,
+  "desk": {
+   "sw": 3424,
+   "cw": 3424,
+   "h": 4200,
+   "scale": 1,
+   "iw": 3424,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px",
+     "\"IM Fell English SC\", serif 32px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic"
+   ],
+   "figs": [
+    {
+     "src": "42-antique.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea "
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea "
+    },
+    {
+     "src": "42-limned.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea "
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 734,
+     "perUnit": 0.48933333333333334,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 734,
+     "perUnit": 0.48933333333333334,
+     "clip": null,
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea "
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 734,
+     "perUnit": 0.48933333333333334,
+     "clip": null,
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea "
+    },
+    {
+     "src": "42-limned.svg",
+     "shown": 734,
+     "perUnit": 0.48933333333333334,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea "
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 435,
+     "perUnit": 0.29,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 435,
+     "perUnit": 0.29,
+     "clip": null,
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea "
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 435,
+     "perUnit": 0.29,
+     "clip": null,
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea "
+    },
+    {
+     "src": "42-limned.svg",
+     "shown": 435,
+     "perUnit": 0.29,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea "
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 363,
+     "perUnit": 0.242,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 363,
+     "perUnit": 0.242,
+     "clip": null,
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea "
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 363,
+     "perUnit": 0.242,
+     "clip": null,
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea "
+    },
+    {
+     "src": "42-limned.svg",
+     "shown": 363,
+     "perUnit": 0.242,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea "
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 120,
+     "perUnit": 0.08,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 120,
+     "perUnit": 0.08,
+     "clip": null,
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea "
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 120,
+     "perUnit": 0.08,
+     "clip": null,
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea "
+    },
+    {
+     "src": "42-limned.svg",
+     "shown": 120,
+     "perUnit": 0.08,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea "
+    },
+    {
+     "src": "61-antique.svg",
+     "shown": 435,
+     "perUnit": 0.29,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "61-bright.svg",
+     "shown": 435,
+     "perUnit": 0.29,
+     "clip": null,
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea "
+    },
+    {
+     "src": "61-deep.svg",
+     "shown": 435,
+     "perUnit": 0.29,
+     "clip": null,
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea "
+    },
+    {
+     "src": "61-limned.svg",
+     "shown": 435,
+     "perUnit": 0.29,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea "
+    },
+    {
+     "src": "47-antique.svg",
+     "shown": 435,
+     "perUnit": 0.29,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "47-bright.svg",
+     "shown": 435,
+     "perUnit": 0.29,
+     "clip": null,
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea "
+    },
+    {
+     "src": "47-deep.svg",
+     "shown": 435,
+     "perUnit": 0.29,
+     "clip": null,
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea "
+    },
+    {
+     "src": "47-limned.svg",
+     "shown": 435,
+     "perUnit": 0.29,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea "
+    },
+    {
+     "src": "34-antique.svg",
+     "shown": 435,
+     "perUnit": 0.29,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "34-bright.svg",
+     "shown": 435,
+     "perUnit": 0.29,
+     "clip": null,
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea "
+    },
+    {
+     "src": "34-deep.svg",
+     "shown": 435,
+     "perUnit": 0.29,
+     "clip": null,
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea "
+    },
+    {
+     "src": "34-limned.svg",
+     "shown": 435,
+     "perUnit": 0.29,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "h2": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "every-kind": {
+  "designed": 3120,
+  "desk": {
+   "sw": 3120,
+   "cw": 3120,
+   "h": 2689,
+   "scale": 1,
+   "iw": 3120,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "42-antique.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Painted",
+     "badge": "",
+     "text": "Painted "
+    },
+    {
+     "src": "42-deepest-antique.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "antique, the environs of Noloatatani",
+     "badge": "",
+     "text": "antique, the environs of Noloatatani "
+    },
+    {
+     "src": "42-deepest-bright.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Painted, the environs of Noloatatani",
+     "badge": "",
+     "text": "Painted, the environs of Noloatatani How large the paint is drawn this far in is not ruled."
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "key": {
+  "designed": 3000,
+  "desk": {
+   "sw": 3000,
+   "cw": 3000,
+   "h": 4612,
+   "scale": 1,
+   "iw": 3000,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px",
+     "\"IM Fell English\", serif 22px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px",
+     "\"IM Fell English SC\", serif 32px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "42-antique-key.svg",
+     "shown": 700,
+     "perUnit": 2.8,
+     "clip": [
+      1190,
+      690,
+      250.00000000000003,
+      390
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright-key.svg",
+     "shown": 700,
+     "perUnit": 2.8,
+     "clip": [
+      1190,
+      690,
+      250.00000000000003,
+      390
+     ],
+     "head": "On vellum",
+     "badge": "",
+     "text": "On vellum "
+    },
+    {
+     "src": "42-bright-key-night.svg",
+     "shown": 700,
+     "perUnit": 2.8,
+     "clip": [
+      1190,
+      690,
+      250.00000000000003,
+      390
+     ],
+     "head": "On the frame's dark ground",
+     "badge": "",
+     "text": "On the frame's dark ground "
+    },
+    {
+     "src": "42-antique-key.svg",
+     "shown": 700,
+     "perUnit": 2.8,
+     "clip": [
+      1190,
+      690,
+      250.00000000000003,
+      390
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-deep-key.svg",
+     "shown": 700,
+     "perUnit": 2.8,
+     "clip": [
+      1190,
+      690,
+      250.00000000000003,
+      390
+     ],
+     "head": "On vellum",
+     "badge": "",
+     "text": "On vellum "
+    },
+    {
+     "src": "42-deep-key-night.svg",
+     "shown": 700,
+     "perUnit": 2.8,
+     "clip": [
+      1190,
+      690,
+      250.00000000000003,
+      390
+     ],
+     "head": "On the frame's dark ground",
+     "badge": "",
+     "text": "On the frame's dark ground "
+    },
+    {
+     "src": "42-antique-key.svg",
+     "shown": 700,
+     "perUnit": 2.8,
+     "clip": [
+      1190,
+      690,
+      250.00000000000003,
+      390
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-limned-key.svg",
+     "shown": 700,
+     "perUnit": 2.8,
+     "clip": [
+      1190,
+      690,
+      250.00000000000003,
+      390
+     ],
+     "head": "On vellum",
+     "badge": "",
+     "text": "On vellum "
+    },
+    {
+     "src": "42-limned-key-night.svg",
+     "shown": 700,
+     "perUnit": 2.8,
+     "clip": [
+      1190,
+      690,
+      250.00000000000003,
+      390
+     ],
+     "head": "On the frame's own ground",
+     "badge": "",
+     "text": "On the frame's own ground "
+    },
+    {
+     "src": "61-bright-key.svg",
+     "shown": 700,
+     "perUnit": 0.4666666666666667,
+     "clip": null,
+     "head": "Chart 61, a temperate mainland",
+     "badge": "",
+     "text": "Chart 61, a temperate mainland It lies over Nairza, a village, as today's does."
+    },
+    {
+     "src": "47-bright-key.svg",
+     "shown": 700,
+     "perUnit": 0.4666666666666667,
+     "clip": null,
+     "head": "Chart 47, a tropical archipelago",
+     "badge": "",
+     "text": "Chart 47, a tropical archipelago It lies over no place."
+    },
+    {
+     "src": "34-bright-key.svg",
+     "shown": 700,
+     "perUnit": 0.4666666666666667,
+     "clip": null,
+     "head": "Chart 34, a polar mainland",
+     "badge": "",
+     "text": "Chart 34, a polar mainland It lies over three villages, Duugbalik, Tengkebalik and Gangaibalik, as today's does."
+    },
+    {
+     "src": "42-deepest-bright-key.svg",
+     "shown": 700,
+     "perUnit": 0.4666666666666667,
+     "clip": null,
+     "head": "Chart 42, the environs of Noloatatani",
+     "badge": "",
+     "text": "Chart 42, the environs of Noloatatani "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "h2": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "p.note": "IM FELL English",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "key-on-the-sheet": {
+  "designed": 3120,
+  "desk": {
+   "sw": 3120,
+   "cw": 3120,
+   "h": 2567,
+   "scale": 1,
+   "iw": 3120,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [],
+    "h": [
+     "\"IM Fell English SC\", serif 46px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal"
+   ],
+   "figs": [
+    {
+     "src": "42-antique-key.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright-key.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Bright, on vellum",
+     "badge": "",
+     "text": "Bright, on vellum "
+    },
+    {
+     "src": "42-bright-key-night.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Bright, on the frame's dark ground",
+     "badge": "",
+     "text": "Bright, on the frame's dark ground "
+    },
+    {
+     "src": "42-deep-key-night.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Deep, on the frame's dark ground",
+     "badge": "",
+     "text": "Deep, on the frame's dark ground "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "figcaption": "IM FELL English SC",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "lettering": {
+  "designed": 3160,
+  "desk": {
+   "sw": 3160,
+   "cw": 3160,
+   "h": 5999,
+   "scale": 1,
+   "iw": 3160,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px",
+     "\"IM Fell English SC\", serif 32px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "42-antique.svg",
+     "shown": 1000,
+     "perUnit": 0.6666666666666666,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique 25 of 41 names too faint at full size, 22 and 40 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 1000,
+     "perUnit": 2.5,
+     "clip": [
+      640,
+      380,
+      400,
+      260
+     ],
+     "head": "antique, up close",
+     "badge": "",
+     "text": "antique, up close "
+    },
+    {
+     "src": "42-bright-edge-one.svg",
+     "shown": 1000,
+     "perUnit": 0.6666666666666666,
+     "clip": null,
+     "head": "As round one drew it",
+     "badge": "",
+     "text": "As round one drew it 10 of 43 names too faint at full size, 3 and 26 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1000,
+     "perUnit": 0.6666666666666666,
+     "clip": null,
+     "head": "Firm",
+     "badge": "",
+     "text": "Firm 0 of 43 names too faint at full size, 0 and 3 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-bright-edge-strong.svg",
+     "shown": 1000,
+     "perUnit": 0.6666666666666666,
+     "clip": null,
+     "head": "Strong",
+     "badge": "",
+     "text": "Strong 0 of 43 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-bright-edge-one.svg",
+     "shown": 1000,
+     "perUnit": 2.5,
+     "clip": [
+      640,
+      380,
+      400,
+      260
+     ],
+     "head": "As round one drew it, up close",
+     "badge": "",
+     "text": "As round one drew it, up close "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1000,
+     "perUnit": 2.5,
+     "clip": [
+      640,
+      380,
+      400,
+      260
+     ],
+     "head": "Firm, up close",
+     "badge": "",
+     "text": "Firm, up close "
+    },
+    {
+     "src": "42-bright-edge-strong.svg",
+     "shown": 1000,
+     "perUnit": 2.5,
+     "clip": [
+      640,
+      380,
+      400,
+      260
+     ],
+     "head": "Strong, up close",
+     "badge": "",
+     "text": "Strong, up close "
+    },
+    {
+     "src": "42-deep-edge-one.svg",
+     "shown": 1000,
+     "perUnit": 0.6666666666666666,
+     "clip": null,
+     "head": "As round one drew it",
+     "badge": "",
+     "text": "As round one drew it 0 of 43 names too faint at full size, 0 and 12 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 1000,
+     "perUnit": 0.6666666666666666,
+     "clip": null,
+     "head": "Firm",
+     "badge": "",
+     "text": "Firm 0 of 43 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-deep-edge-strong.svg",
+     "shown": 1000,
+     "perUnit": 0.6666666666666666,
+     "clip": null,
+     "head": "Strong",
+     "badge": "",
+     "text": "Strong 0 of 43 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-deep-edge-one.svg",
+     "shown": 1000,
+     "perUnit": 2.5,
+     "clip": [
+      640,
+      380,
+      400,
+      260
+     ],
+     "head": "As round one drew it, up close",
+     "badge": "",
+     "text": "As round one drew it, up close "
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 1000,
+     "perUnit": 2.5,
+     "clip": [
+      640,
+      380,
+      400,
+      260
+     ],
+     "head": "Firm, up close",
+     "badge": "",
+     "text": "Firm, up close "
+    },
+    {
+     "src": "42-deep-edge-strong.svg",
+     "shown": 1000,
+     "perUnit": 2.5,
+     "clip": [
+      640,
+      380,
+      400,
+      260
+     ],
+     "head": "Strong, up close",
+     "badge": "",
+     "text": "Strong, up close "
+    },
+    {
+     "src": "42-limned-edge-one.svg",
+     "shown": 1000,
+     "perUnit": 0.6666666666666666,
+     "clip": null,
+     "head": "As round one drew it",
+     "badge": "",
+     "text": "As round one drew it 28 of 43 names too faint at full size, 20 and 41 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-limned.svg",
+     "shown": 1000,
+     "perUnit": 0.6666666666666666,
+     "clip": null,
+     "head": "Firm",
+     "badge": "",
+     "text": "Firm 0 of 43 names too faint at full size, 0 and 12 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-limned-edge-strong.svg",
+     "shown": 1000,
+     "perUnit": 0.6666666666666666,
+     "clip": null,
+     "head": "Strong",
+     "badge": "",
+     "text": "Strong 0 of 43 names too faint at full size, 0 and 6 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-limned-edge-one.svg",
+     "shown": 1000,
+     "perUnit": 2.5,
+     "clip": [
+      640,
+      380,
+      400,
+      260
+     ],
+     "head": "As round one drew it, up close",
+     "badge": "",
+     "text": "As round one drew it, up close "
+    },
+    {
+     "src": "42-limned.svg",
+     "shown": 1000,
+     "perUnit": 2.5,
+     "clip": [
+      640,
+      380,
+      400,
+      260
+     ],
+     "head": "Firm, up close",
+     "badge": "",
+     "text": "Firm, up close "
+    },
+    {
+     "src": "42-limned-edge-strong.svg",
+     "shown": 1000,
+     "perUnit": 2.5,
+     "clip": [
+      640,
+      380,
+      400,
+      260
+     ],
+     "head": "Strong, up close",
+     "badge": "",
+     "text": "Strong, up close "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "h2": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "lettering-explorer-size": {
+  "designed": 2578,
+  "desk": {
+   "sw": 2578,
+   "cw": 2578,
+   "h": 3255,
+   "scale": 1,
+   "iw": 2578,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px",
+     "\"IM Fell English SC\", serif 32px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "42-antique.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique 40 names too faint."
+    },
+    {
+     "src": "42-bright-edge-one.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "As round one drew it",
+     "badge": "",
+     "text": "As round one drew it 26 names too faint."
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "Firm",
+     "badge": "",
+     "text": "Firm 3 names too faint."
+    },
+    {
+     "src": "42-bright-edge-strong.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "Strong",
+     "badge": "",
+     "text": "Strong 0 names too faint."
+    },
+    {
+     "src": "42-deep-edge-one.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "As round one drew it",
+     "badge": "",
+     "text": "As round one drew it 12 names too faint."
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "Firm",
+     "badge": "",
+     "text": "Firm 0 names too faint."
+    },
+    {
+     "src": "42-deep-edge-strong.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "Strong",
+     "badge": "",
+     "text": "Strong 0 names too faint."
+    },
+    {
+     "src": "42-limned-edge-one.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "As round one drew it",
+     "badge": "",
+     "text": "As round one drew it 41 names too faint."
+    },
+    {
+     "src": "42-limned.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "Firm",
+     "badge": "",
+     "text": "Firm 12 names too faint."
+    },
+    {
+     "src": "42-limned-edge-strong.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "Strong",
+     "badge": "",
+     "text": "Strong 6 names too faint."
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "h2": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "limned": {
+  "designed": 2520,
+  "desk": {
+   "sw": 2520,
+   "cw": 2520,
+   "h": 8546,
+   "scale": 1,
+   "iw": 2520,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px",
+     "\"IM Fell English SC\", serif 32px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "42-antique.svg",
+     "shown": 1200,
+     "perUnit": 0.8,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique 25 of 41 names too faint at full size, 22 and 40 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-limned.svg",
+     "shown": 1200,
+     "perUnit": 0.8,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea 0 of 43 names too faint at full size, 0 and 12 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 1200,
+     "perUnit": 2.142866666666667,
+     "clip": [
+      559.9975111221727,
+      380.00497775565435,
+      559.9975111221727,
+      429.79808978626755
+     ],
+     "head": "antique, up close",
+     "badge": "",
+     "text": "antique, up close "
+    },
+    {
+     "src": "42-limned.svg",
+     "shown": 1200,
+     "perUnit": 2.142866666666667,
+     "clip": [
+      559.9975111221727,
+      380.00497775565435,
+      559.9975111221727,
+      429.79808978626755
+     ],
+     "head": "Limned sea, up close",
+     "badge": "",
+     "text": "Limned sea, up close "
+    },
+    {
+     "src": "47-antique.svg",
+     "shown": 1200,
+     "perUnit": 0.8,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique 21 of 37 names too faint at full size, 19 and 35 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "47-limned.svg",
+     "shown": 1200,
+     "perUnit": 0.8,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea 0 of 39 names too faint at full size, 0 and 9 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "47-antique.svg",
+     "shown": 1200,
+     "perUnit": 2.142866666666667,
+     "clip": [
+      699.9968889027159,
+      559.9975111221727,
+      559.9975111221727,
+      429.79808978626755
+     ],
+     "head": "antique, up close",
+     "badge": "",
+     "text": "antique, up close "
+    },
+    {
+     "src": "47-limned.svg",
+     "shown": 1200,
+     "perUnit": 2.142866666666667,
+     "clip": [
+      699.9968889027159,
+      559.9975111221727,
+      559.9975111221727,
+      429.79808978626755
+     ],
+     "head": "Limned sea, up close",
+     "badge": "",
+     "text": "Limned sea, up close "
+    },
+    {
+     "src": "34-antique.svg",
+     "shown": 1200,
+     "perUnit": 0.8,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique 27 of 41 names too faint at full size, 22 and 38 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "34-limned.svg",
+     "shown": 1200,
+     "perUnit": 0.8,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea 0 of 43 names too faint at full size, 0 and 12 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "34-antique.svg",
+     "shown": 1200,
+     "perUnit": 2.142866666666667,
+     "clip": [
+      559.9975111221727,
+      440.0180443642472,
+      559.9975111221727,
+      429.79808978626755
+     ],
+     "head": "antique, up close",
+     "badge": "",
+     "text": "antique, up close "
+    },
+    {
+     "src": "34-limned.svg",
+     "shown": 1200,
+     "perUnit": 2.142866666666667,
+     "clip": [
+      559.9975111221727,
+      440.0180443642472,
+      559.9975111221727,
+      429.79808978626755
+     ],
+     "head": "Limned sea, up close",
+     "badge": "",
+     "text": "Limned sea, up close "
+    },
+    {
+     "src": "61-antique.svg",
+     "shown": 1200,
+     "perUnit": 0.8,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique 26 of 41 names too faint at full size, 23 and 39 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "61-limned.svg",
+     "shown": 1200,
+     "perUnit": 0.8,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea 0 of 43 names too faint at full size, 0 and 10 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "61-antique.svg",
+     "shown": 1200,
+     "perUnit": 2.142866666666667,
+     "clip": [
+      559.9975111221727,
+      429.9847556233083,
+      559.9975111221727,
+      429.79808978626755
+     ],
+     "head": "antique, up close",
+     "badge": "",
+     "text": "antique, up close "
+    },
+    {
+     "src": "61-limned.svg",
+     "shown": 1200,
+     "perUnit": 2.142866666666667,
+     "clip": [
+      559.9975111221727,
+      429.9847556233083,
+      559.9975111221727,
+      429.79808978626755
+     ],
+     "head": "Limned sea, up close",
+     "badge": "",
+     "text": "Limned sea, up close "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "h2": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "marks": {
+  "designed": 1580,
+  "desk": {
+   "sw": 1580,
+   "cw": 1580,
+   "h": 3067,
+   "scale": 1,
+   "iw": 1580,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [],
+    "b": [],
+    "note": [
+     "\"IM Fell English\", serif 24px",
+     "\"IM Fell English\", serif 22px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px",
+     "\"IM Fell English SC\", serif 32px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond italic"
+   ],
+   "figs": [],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "h2": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "p.note": "IM FELL English",
+    ".drawn svg text": "EB Garamond, IM FELL English SC"
+   }
+  }
+ },
+ "marks-dots-or-pictures": {
+  "designed": 3160,
+  "desk": {
+   "sw": 3160,
+   "cw": 3160,
+   "h": 1826,
+   "scale": 1,
+   "iw": 3160,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px",
+     "\"IM Fell English SC\", serif 32px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic"
+   ],
+   "figs": [
+    {
+     "src": "42-antique.svg",
+     "shown": 1000,
+     "perUnit": 2,
+     "clip": [
+      560,
+      380,
+      500,
+      380
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1000,
+     "perUnit": 2,
+     "clip": [
+      560,
+      380,
+      500,
+      380
+     ],
+     "head": "Pictures at every size",
+     "badge": "",
+     "text": "Pictures at every size "
+    },
+    {
+     "src": "42-bright-dots.svg",
+     "shown": 1000,
+     "perUnit": 2,
+     "clip": [
+      560,
+      380,
+      500,
+      380
+     ],
+     "head": "Dots here, pictures once you zoom in",
+     "badge": "",
+     "text": "Dots here, pictures once you zoom in "
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "Pictures at every size",
+     "badge": "",
+     "text": "Pictures at every size "
+    },
+    {
+     "src": "42-bright-dots.svg",
+     "shown": 806,
+     "perUnit": 0.5373333333333333,
+     "clip": null,
+     "head": "Dots here, pictures once you zoom in",
+     "badge": "",
+     "text": "Dots here, pictures once you zoom in "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "h2": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "marks-in-antique": {
+  "designed": 3120,
+  "desk": {
+   "sw": 3120,
+   "cw": 3120,
+   "h": 2620,
+   "scale": 1,
+   "iw": 3120,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic"
+   ],
+   "figs": [
+    {
+     "src": "42-antique.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-antique-inked.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Antique, the new marks inked",
+     "badge": "",
+     "text": "Antique, the new marks inked "
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 1500,
+     "perUnit": 2.6785999999999994,
+     "clip": [
+      559.9940267303816,
+      380.01194653923693,
+      559.9940267303816,
+      430.07541252893304
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-antique-inked.svg",
+     "shown": 1500,
+     "perUnit": 2.6785999999999994,
+     "clip": [
+      559.9940267303816,
+      380.01194653923693,
+      559.9940267303816,
+      430.07541252893304
+     ],
+     "head": "Antique, the new marks inked",
+     "badge": "",
+     "text": "Antique, the new marks inked "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "midwinter": {
+  "designed": 3120,
+  "desk": {
+   "sw": 3120,
+   "cw": 3120,
+   "h": 3944,
+   "scale": 1,
+   "iw": 3120,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "42-antique.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique 25 of 41 names too faint at full size, 22 and 40 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-bright-winter.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Bright sea, midwinter",
+     "badge": "",
+     "text": "Bright sea, midwinter 0 of 43 names too faint at full size, 0 and 8 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-deep-winter.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Deep sea, midwinter",
+     "badge": "",
+     "text": "Deep sea, midwinter 0 of 43 names too faint at full size, 0 and 8 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-limned-winter.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Limned sea, midwinter",
+     "badge": "",
+     "text": "Limned sea, midwinter 0 of 43 names too faint at full size, 0 and 12 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "61-bright-winter.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Bright sea, midwinter, chart 61",
+     "badge": "",
+     "text": "Bright sea, midwinter, chart 61 0 of 43 names too faint at full size, 0 and 11 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "61-deep-winter.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Deep sea, midwinter, chart 61",
+     "badge": "",
+     "text": "Deep sea, midwinter, chart 61 0 of 43 names too faint at full size, 0 and 7 at the Explorer's size on a sharp and a plain screen."
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "names-against-marks": {
+  "designed": 3460,
+  "desk": {
+   "sw": 3460,
+   "cw": 3460,
+   "h": 4261,
+   "scale": 1,
+   "iw": 3460,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px",
+     "\"IM Fell English SC\", serif 32px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "42-bright-names-fall.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Names as they fall",
+     "badge": "",
+     "text": "Names as they fall 11 waters and woods named; places named 25 of 26. Letters on a mark: LAUKUWELUA, River Noa, The Roanono Falls, The Waters of Lalo, River Ren."
+    },
+    {
+     "src": "42-bright-names-keep.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Names keep out, or go",
+     "badge": "",
+     "text": "Names keep out, or go 6 waters and woods named; places named 26 of 26. Letters on a mark: none."
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Names look harder",
+     "badge": "",
+     "text": "Names look harder 11 waters and woods named; places named 26 of 26. Letters on a mark: none."
+    },
+    {
+     "src": "61-bright-names-fall.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Names as they fall",
+     "badge": "",
+     "text": "Names as they fall 9 waters and woods named; places named 26 of 26. Letters on a mark: Mirsahesh, The Waters of Ishu, The Waters of Azainai."
+    },
+    {
+     "src": "61-bright-names-keep.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Names keep out, or go",
+     "badge": "",
+     "text": "Names keep out, or go 7 waters and woods named; places named 26 of 26. Letters on a mark: none."
+    },
+    {
+     "src": "61-bright.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Names look harder",
+     "badge": "",
+     "text": "Names look harder 10 waters and woods named; places named 26 of 26. Letters on a mark: none."
+    },
+    {
+     "src": "47-bright-names-fall.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Names as they fall",
+     "badge": "",
+     "text": "Names as they fall 7 waters and woods named; places named 25 of 26. Letters on a mark: Rusve, The Mer Reka."
+    },
+    {
+     "src": "47-bright-names-keep.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Names keep out, or go",
+     "badge": "",
+     "text": "Names keep out, or go 6 waters and woods named; places named 26 of 26. Letters on a mark: none."
+    },
+    {
+     "src": "47-bright.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Names look harder",
+     "badge": "",
+     "text": "Names look harder 8 waters and woods named; places named 26 of 26. Letters on a mark: none."
+    },
+    {
+     "src": "34-bright-names-fall.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Names as they fall",
+     "badge": "",
+     "text": "Names as they fall 11 waters and woods named; places named 25 of 26. Letters on a mark: SHEIGAN."
+    },
+    {
+     "src": "34-bright-names-keep.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Names keep out, or go",
+     "badge": "",
+     "text": "Names keep out, or go 10 waters and woods named; places named 26 of 26. Letters on a mark: none."
+    },
+    {
+     "src": "34-bright.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Names look harder",
+     "badge": "",
+     "text": "Names look harder 11 waters and woods named; places named 26 of 26. Letters on a mark: none."
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "h2": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "road-strip": {
+  "designed": 3120,
+  "desk": {
+   "sw": 3120,
+   "cw": 3120,
+   "h": 2596,
+   "scale": 1,
+   "iw": 3120,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic"
+   ],
+   "figs": [
+    {
+     "src": "42-ribbon.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "the Wayfarer's Ribbon, hand-coloured",
+     "badge": "",
+     "text": "the Wayfarer's Ribbon, hand-coloured "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Painted, bright sea",
+     "badge": "",
+     "text": "Painted, bright sea "
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "antique, the sheet it goes with now",
+     "badge": "",
+     "text": "antique, the sheet it goes with now "
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Painted, deep sea",
+     "badge": "",
+     "text": "Painted, deep sea "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "seas-up-close": {
+  "designed": 3000,
+  "desk": {
+   "sw": 3000,
+   "cw": 3000,
+   "h": 2869,
+   "scale": 1,
+   "iw": 3000,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px",
+     "\"IM Fell English SC\", serif 32px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic"
+   ],
+   "figs": [
+    {
+     "src": "42-antique.svg",
+     "shown": 700,
+     "perUnit": 1.25,
+     "clip": [
+      560,
+      380,
+      560,
+      430.4
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 700,
+     "perUnit": 1.25,
+     "clip": [
+      560,
+      380,
+      560,
+      430.4
+     ],
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea "
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 700,
+     "perUnit": 1.25,
+     "clip": [
+      560,
+      380,
+      560,
+      430.4
+     ],
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea "
+    },
+    {
+     "src": "42-limned.svg",
+     "shown": 700,
+     "perUnit": 1.25,
+     "clip": [
+      560,
+      380,
+      560,
+      430.4
+     ],
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea "
+    },
+    {
+     "src": "61-antique.svg",
+     "shown": 700,
+     "perUnit": 1.25,
+     "clip": [
+      560,
+      430,
+      560,
+      430.4
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "61-bright.svg",
+     "shown": 700,
+     "perUnit": 1.25,
+     "clip": [
+      560,
+      430,
+      560,
+      430.4
+     ],
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea "
+    },
+    {
+     "src": "61-deep.svg",
+     "shown": 700,
+     "perUnit": 1.25,
+     "clip": [
+      560,
+      430,
+      560,
+      430.4
+     ],
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea "
+    },
+    {
+     "src": "61-limned.svg",
+     "shown": 700,
+     "perUnit": 1.25,
+     "clip": [
+      560,
+      430,
+      560,
+      430.4
+     ],
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea "
+    },
+    {
+     "src": "47-antique.svg",
+     "shown": 700,
+     "perUnit": 1.25,
+     "clip": [
+      700,
+      560,
+      560,
+      430.4
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "47-bright.svg",
+     "shown": 700,
+     "perUnit": 1.25,
+     "clip": [
+      700,
+      560,
+      560,
+      430.4
+     ],
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea "
+    },
+    {
+     "src": "47-deep.svg",
+     "shown": 700,
+     "perUnit": 1.25,
+     "clip": [
+      700,
+      560,
+      560,
+      430.4
+     ],
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea "
+    },
+    {
+     "src": "47-limned.svg",
+     "shown": 700,
+     "perUnit": 1.25,
+     "clip": [
+      700,
+      560,
+      560,
+      430.4
+     ],
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea "
+    },
+    {
+     "src": "34-antique.svg",
+     "shown": 700,
+     "perUnit": 1.25,
+     "clip": [
+      560,
+      440,
+      560,
+      430.4
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "34-bright.svg",
+     "shown": 700,
+     "perUnit": 1.25,
+     "clip": [
+      560,
+      440,
+      560,
+      430.4
+     ],
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea "
+    },
+    {
+     "src": "34-deep.svg",
+     "shown": 700,
+     "perUnit": 1.25,
+     "clip": [
+      560,
+      440,
+      560,
+      430.4
+     ],
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea "
+    },
+    {
+     "src": "34-limned.svg",
+     "shown": 700,
+     "perUnit": 1.25,
+     "clip": [
+      560,
+      440,
+      560,
+      430.4
+     ],
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "h2": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "themes-bright": {
+  "designed": 3460,
+  "desk": {
+   "sw": 3460,
+   "cw": 3460,
+   "h": 4148,
+   "scale": 1,
+   "iw": 3460,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px",
+     "\"IM Fell English SC\", serif 32px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic"
+   ],
+   "figs": [
+    {
+     "src": "42-antique-vegetation.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright-vegetation-aside.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Paint steps aside",
+     "badge": "",
+     "text": "Paint steps aside "
+    },
+    {
+     "src": "42-bright-vegetation-beneath.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Paint stays underneath",
+     "badge": "",
+     "text": "Paint stays underneath "
+    },
+    {
+     "src": "42-antique-climate.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright-climate-aside.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Paint steps aside",
+     "badge": "",
+     "text": "Paint steps aside "
+    },
+    {
+     "src": "42-bright-climate-beneath.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Paint stays underneath",
+     "badge": "",
+     "text": "Paint stays underneath "
+    },
+    {
+     "src": "42-antique-moisture.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright-moisture-aside.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Paint steps aside",
+     "badge": "",
+     "text": "Paint steps aside "
+    },
+    {
+     "src": "42-bright-moisture-beneath.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Paint stays underneath",
+     "badge": "",
+     "text": "Paint stays underneath "
+    },
+    {
+     "src": "42-antique-population.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright-population-aside.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Paint steps aside",
+     "badge": "",
+     "text": "Paint steps aside "
+    },
+    {
+     "src": "42-bright-population-beneath.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Paint stays underneath",
+     "badge": "",
+     "text": "Paint stays underneath "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "h2": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "themes-deep": {
+  "designed": 3460,
+  "desk": {
+   "sw": 3460,
+   "cw": 3460,
+   "h": 4148,
+   "scale": 1,
+   "iw": 3460,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px",
+     "\"IM Fell English SC\", serif 32px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic"
+   ],
+   "figs": [
+    {
+     "src": "42-antique-vegetation.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-deep-vegetation-aside.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Paint steps aside",
+     "badge": "",
+     "text": "Paint steps aside "
+    },
+    {
+     "src": "42-deep-vegetation-beneath.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Paint stays underneath",
+     "badge": "",
+     "text": "Paint stays underneath "
+    },
+    {
+     "src": "42-antique-climate.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-deep-climate-aside.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Paint steps aside",
+     "badge": "",
+     "text": "Paint steps aside "
+    },
+    {
+     "src": "42-deep-climate-beneath.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Paint stays underneath",
+     "badge": "",
+     "text": "Paint stays underneath "
+    },
+    {
+     "src": "42-antique-moisture.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-deep-moisture-aside.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Paint steps aside",
+     "badge": "",
+     "text": "Paint steps aside "
+    },
+    {
+     "src": "42-deep-moisture-beneath.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Paint stays underneath",
+     "badge": "",
+     "text": "Paint stays underneath "
+    },
+    {
+     "src": "42-antique-population.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-deep-population-aside.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Paint steps aside",
+     "badge": "",
+     "text": "Paint steps aside "
+    },
+    {
+     "src": "42-deep-population-beneath.svg",
+     "shown": 1100,
+     "perUnit": 0.7333333333333333,
+     "clip": null,
+     "head": "Paint stays underneath",
+     "badge": "",
+     "text": "Paint stays underneath "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "h2": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "words-in-the-frame": {
+  "designed": 2520,
+  "desk": {
+   "sw": 2520,
+   "cw": 2520,
+   "h": 3070,
+   "scale": 1,
+   "iw": 2520,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px",
+     "\"IM Fell English SC\", serif 32px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic"
+   ],
+   "figs": [
+    {
+     "src": "42-antique.svg",
+     "shown": 1200,
+     "perUnit": 1.6216000000000002,
+     "clip": [
+      379.995066600888,
+      999.9999999999999,
+      740.0098667982239,
+      157.8687715836211
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1200,
+     "perUnit": 1.6216000000000002,
+     "clip": [
+      379.995066600888,
+      999.9999999999999,
+      740.0098667982239,
+      157.8687715836211
+     ],
+     "head": "Bright sea: the style alone",
+     "badge": "",
+     "text": "Bright sea: the style alone "
+    },
+    {
+     "src": "42-bright-words-sea.svg",
+     "shown": 1200,
+     "perUnit": 1.6216000000000002,
+     "clip": [
+      379.995066600888,
+      999.9999999999999,
+      740.0098667982239,
+      157.8687715836211
+     ],
+     "head": "Bright sea: the style and its sea",
+     "badge": "",
+     "text": "Bright sea: the style and its sea "
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 1200,
+     "perUnit": 1.6216000000000002,
+     "clip": [
+      379.995066600888,
+      999.9999999999999,
+      740.0098667982239,
+      157.8687715836211
+     ],
+     "head": "Deep sea: the style alone",
+     "badge": "",
+     "text": "Deep sea: the style alone "
+    },
+    {
+     "src": "42-deep-words-sea.svg",
+     "shown": 1200,
+     "perUnit": 1.6216000000000002,
+     "clip": [
+      379.995066600888,
+      999.9999999999999,
+      740.0098667982239,
+      157.8687715836211
+     ],
+     "head": "Deep sea: the style and its sea",
+     "badge": "",
+     "text": "Deep sea: the style and its sea "
+    },
+    {
+     "src": "42-limned.svg",
+     "shown": 1200,
+     "perUnit": 1.6216000000000002,
+     "clip": [
+      379.995066600888,
+      999.9999999999999,
+      740.0098667982239,
+      157.8687715836211
+     ],
+     "head": "Limned sea: the style alone",
+     "badge": "",
+     "text": "Limned sea: the style alone "
+    },
+    {
+     "src": "42-limned-words-sea.svg",
+     "shown": 1200,
+     "perUnit": 1.6216000000000002,
+     "clip": [
+      379.995066600888,
+      999.9999999999999,
+      740.0098667982239,
+      157.8687715836211
+     ],
+     "head": "Limned sea: the style and its sea",
+     "badge": "",
+     "text": "Limned sea: the style and its sea "
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 1200,
+     "perUnit": 2.2222,
+     "clip": [
+      900.0090000900009,
+      59.985599855998565,
+      540.0054000540006,
+      170.10170101701019
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1200,
+     "perUnit": 2.2222,
+     "clip": [
+      900.0090000900009,
+      59.985599855998565,
+      540.0054000540006,
+      170.10170101701019
+     ],
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea "
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 1200,
+     "perUnit": 2.2222,
+     "clip": [
+      900.0090000900009,
+      59.985599855998565,
+      540.0054000540006,
+      170.10170101701019
+     ],
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea "
+    },
+    {
+     "src": "42-limned.svg",
+     "shown": 1200,
+     "perUnit": 2.2222,
+     "clip": [
+      900.0090000900009,
+      59.985599855998565,
+      540.0054000540006,
+      170.10170101701019
+     ],
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea "
+    },
+    {
+     "src": "42-antique.svg",
+     "shown": 1200,
+     "perUnit": 2.2222,
+     "clip": [
+      59.985599855998565,
+      999.9999999999999,
+      540.0054000540006,
+      99.9009990099901
+     ],
+     "head": "antique",
+     "badge": "",
+     "text": "antique "
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1200,
+     "perUnit": 2.2222,
+     "clip": [
+      59.985599855998565,
+      999.9999999999999,
+      540.0054000540006,
+      99.9009990099901
+     ],
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea "
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 1200,
+     "perUnit": 2.2222,
+     "clip": [
+      59.985599855998565,
+      999.9999999999999,
+      540.0054000540006,
+      99.9009990099901
+     ],
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea "
+    },
+    {
+     "src": "42-limned.svg",
+     "shown": 1200,
+     "perUnit": 2.2222,
+     "clip": [
+      59.985599855998565,
+      999.9999999999999,
+      540.0054000540006,
+      99.9009990099901
+     ],
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea "
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "h2": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "world-34": {
+  "designed": 3120,
+  "desk": {
+   "sw": 3120,
+   "cw": 3120,
+   "h": 2685,
+   "scale": 1,
+   "iw": 3120,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "34-antique.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique 27 of 41 names too faint at full size, 22 and 38 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "34-bright.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea 0 of 43 names too faint at full size, 0 and 12 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "34-deep.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea 0 of 43 names too faint at full size, 0 and 3 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "34-limned.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea 0 of 43 names too faint at full size, 0 and 12 at the Explorer's size on a sharp and a plain screen."
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "world-34-close": {
+  "designed": 3120,
+  "desk": {
+   "sw": 3120,
+   "cw": 3120,
+   "h": 2685,
+   "scale": 1,
+   "iw": 3120,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "34-close-antique.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique 1 of 6 names too faint at full size, 1 and 5 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "34-close-bright.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea 0 of 6 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "34-close-deep.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea 0 of 6 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "34-close-limned.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea 0 of 6 names too faint at full size, 0 and 1 at the Explorer's size on a sharp and a plain screen."
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "world-42": {
+  "designed": 3120,
+  "desk": {
+   "sw": 3120,
+   "cw": 3120,
+   "h": 2685,
+   "scale": 1,
+   "iw": 3120,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "42-antique.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique 25 of 41 names too faint at full size, 22 and 40 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-bright.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea 0 of 43 names too faint at full size, 0 and 3 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-deep.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea 0 of 43 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "42-limned.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea 0 of 43 names too faint at full size, 0 and 12 at the Explorer's size on a sharp and a plain screen."
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "world-47": {
+  "designed": 3120,
+  "desk": {
+   "sw": 3120,
+   "cw": 3120,
+   "h": 2685,
+   "scale": 1,
+   "iw": 3120,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "47-antique.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique 21 of 37 names too faint at full size, 19 and 35 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "47-bright.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea 0 of 39 names too faint at full size, 0 and 9 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "47-deep.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea 0 of 39 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "47-limned.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea 0 of 39 names too faint at full size, 0 and 9 at the Explorer's size on a sharp and a plain screen."
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "world-61": {
+  "designed": 3120,
+  "desk": {
+   "sw": 3120,
+   "cw": 3120,
+   "h": 2685,
+   "scale": 1,
+   "iw": 3120,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "61-antique.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique 26 of 41 names too faint at full size, 23 and 39 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "61-bright.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea 0 of 43 names too faint at full size, 0 and 5 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "61-deep.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea 0 of 43 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "61-limned.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea 0 of 43 names too faint at full size, 0 and 10 at the Explorer's size on a sharp and a plain screen."
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ },
+ "world-61-close": {
+  "designed": 3120,
+  "desk": {
+   "sw": 3120,
+   "cw": 3120,
+   "h": 2685,
+   "scale": 1,
+   "iw": 3120,
+   "broken": [],
+   "over": 0,
+   "fonts": {
+    "caption": [
+     "\"EB Garamond\", serif 21px"
+    ],
+    "b": [
+     "\"IM Fell English SC\", serif 25px"
+    ],
+    "note": [
+     "\"IM Fell English\", serif 24px"
+    ],
+    "h": [
+     "\"IM Fell English SC\", serif 46px"
+    ]
+   },
+   "loaded": [
+    "IM Fell English SC normal",
+    "IM Fell English italic",
+    "EB Garamond normal"
+   ],
+   "figs": [
+    {
+     "src": "61-close-antique.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "antique",
+     "badge": "",
+     "text": "antique 0 of 3 names too faint at full size, 0 and 2 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "61-close-bright.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Bright sea",
+     "badge": "",
+     "text": "Bright sea 0 of 3 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "61-close-deep.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Deep sea",
+     "badge": "",
+     "text": "Deep sea 0 of 3 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen."
+    },
+    {
+     "src": "61-close-limned.svg",
+     "shown": 1500,
+     "perUnit": 1,
+     "clip": null,
+     "head": "Limned sea",
+     "badge": "",
+     "text": "Limned sea 0 of 3 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen."
+    }
+   ],
+   "clipped": [],
+   "http4xx": [],
+   "errors": [],
+   "faces": {
+    "h1": "IM FELL English SC",
+    "p.lede": "IM FELL English",
+    "figcaption": "IM FELL English SC, EB Garamond",
+    "figcaption b": "IM FELL English SC"
+   }
+  }
+ }
+}

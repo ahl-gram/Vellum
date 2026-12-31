@@ -1,0 +1,295 @@
+[
+ {
+  "page": "ask-01a-marks-map",
+  "pics": 12,
+  "changed": [],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-01b-marks-close",
+  "pics": 12,
+  "changed": [],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-01c-marks-all",
+  "pics": 6,
+  "changed": [],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-01d-marks-explorer",
+  "pics": 12,
+  "changed": [],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-02-today-names",
+  "pics": 8,
+  "changed": [
+   "#0 42-antique-stay.svg 0.00%",
+   "#1 42-antique-stay.svg 0.00%",
+   "#2 42-antique-stay.svg 0.00%",
+   "#3 42-antique-fall.svg 0.00%",
+   "#4 42-antique-fall.svg 0.00%",
+   "#5 42-antique-fall.svg 0.01%",
+   "#6 42-antique.svg 2.19%",
+   "#7 42-antique.svg 0.80%"
+  ],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-03a-today-maps",
+  "pics": 9,
+  "changed": [
+   "#0 84-antique-pictures.svg 0.00%",
+   "#1 84-antique-pictures.svg 0.00%",
+   "#3 84-antique-dots.svg 1.14%",
+   "#4 84-antique-dots.svg 0.00%",
+   "#5 84-antique-dots-plain.png 0.50%",
+   "#6 84-antique.svg 0.00%",
+   "#7 84-antique.svg 0.84%",
+   "#8 84-antique-plain.png 0.77%"
+  ],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-03b-today-close",
+  "pics": 12,
+  "changed": [
+   "#0 84-depth-1-antique.svg 1.05%",
+   "#1 84-depth-1-pictures.svg 1.05%",
+   "#2 84-depth-1-antique.svg 1.15%",
+   "#3 84-depth-1-pictures.svg 1.41%",
+   "#10 84-depth-5-antique.svg 0.29%",
+   "#11 84-depth-5-pictures.svg 0.34%"
+  ],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-04a-wait-map",
+  "pics": 12,
+  "changed": [
+   "#0 wait-lines.png 0.08%",
+   "#1 wait-old.png 0.13%",
+   "#2 wait-painted.png 0.08%",
+   "#3 wait-old.png 0.14%",
+   "#4 wait-painted.png 0.08%",
+   "#5 wait-rough.png 0.08%",
+   "#6 wait-lines.png 0.18%",
+   "#7 wait-after.png 0.07%",
+   "#8 wait-rough.png 0.18%",
+   "#9 wait-after.png 0.12%",
+   "#10 61-antique.svg 1.16%"
+  ],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-04b-wait-close",
+  "pics": 9,
+  "changed": [
+   "#6 close-rough.png 0.09%",
+   "#7 close-lines.png 0.15%",
+   "#8 close-painted.png 0.07%"
+  ],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-05a-arrival",
+  "pics": 8,
+  "changed": [
+   "#0 ink-150.png 2.29%",
+   "#2 wash-150.png 0.95%",
+   "#3 wash-400.png 2.20%",
+   "#5 spread-150.png 1.00%",
+   "#6 spread-400.png 2.33%",
+   "#7 spread-1200.png 0.07%"
+  ],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-05b-arrival",
+  "pics": 7,
+  "changed": [
+   "#0 fade-60.png 0.16%",
+   "#1 fade-120.png 0.15%",
+   "#2 fade-240.png 0.08%",
+   "#3 today-150.png 0.07%",
+   "#4 today-400.png 0.07%",
+   "#5 today-800.png 0.06%",
+   "#6 today-1600.png 0.07%"
+  ],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-06a-panels",
+  "pics": 7,
+  "changed": [
+   "#0 34-close-move.svg 0.00%",
+   "#1 34-close-move.svg 0.00%",
+   "#2 34-close-through.svg 1.22%",
+   "#3 34-close-through.svg 0.12%",
+   "#4 34-close-home.svg 1.29%",
+   "#5 34-close-home.svg 0.00%",
+   "#6 34-close-antique.svg 0.00%"
+  ],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-06b-panels-key",
+  "pics": 14,
+  "changed": [
+   "#2 61-move.svg 0.00%",
+   "#4 61-through.svg 0.00%",
+   "#5 34-through.svg 0.01%",
+   "#6 61-through.svg 0.23%",
+   "#7 34-through.svg 0.54%",
+   "#8 61-home.svg 1.38%",
+   "#9 34-home.svg 1.37%",
+   "#11 34-home.svg 1.25%",
+   "#12 42-deepest-move.svg 0.41%",
+   "#13 42-deepest-home.svg 1.45%"
+  ],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-06c-kro",
+  "pics": 9,
+  "changed": [],
+  "added": [
+   "#0 46-antique-key.svg 0,0,1500,1158",
+   "#1 46-antique-key.svg 1236,696,179,138",
+   "#2 46-antique-key.svg 1130,690,300,105",
+   "#3 46-home.svg 0,0,1500,1158",
+   "#4 46-home.svg 1236,696,179,138",
+   "#5 46-home.svg 1130,690,300,105",
+   "#6 46-move.svg 0,0,1500,1158",
+   "#7 46-move.svg 1236,696,179,138",
+   "#8 46-move.svg 1130,690,300,105"
+  ],
+  "gone": []
+ },
+ {
+  "page": "ask-07-depths",
+  "pics": 12,
+  "changed": [
+   "#0 depth-1-step.svg 1.20%",
+   "#1 depth-1-round-one.svg 1.34%",
+   "#2 depth-2-step.svg 1.50%",
+   "#3 depth-2-round-one.svg 1.26%",
+   "#4 depth-3-step.svg 1.06%",
+   "#5 depth-3-round-one.svg 1.02%",
+   "#6 depth-4-step.svg 1.23%",
+   "#7 depth-4-round-one.svg 1.10%"
+  ],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-08-castles",
+  "pics": 7,
+  "changed": [
+   "#0 depth-5-step.svg 0.00%",
+   "#1 depth-5-step.svg 0.56%",
+   "#2 depth-3-step.svg 0.67%",
+   "#3 depth-5-castle.svg 0.78%",
+   "#6 depth-5-antique.svg 0.00%"
+  ],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-09-trees",
+  "pics": 12,
+  "changed": [
+   "#0 42-deep.svg 3.15%",
+   "#1 42-deepest.svg 2.75%",
+   "#2 42-capital-2.svg 0.47%",
+   "#3 42-deepest.svg 0.01%",
+   "#6 42-capital-2-lone-50.svg 0.47%",
+   "#7 42-deepest-lone-50.svg 0.01%"
+  ],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-10-fineness",
+  "pics": 4,
+  "changed": [
+   "#3 42-deep.svg 1.16%"
+  ],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-11-compression",
+  "pics": 5,
+  "changed": [
+   "#3 42-deep.svg 1.36%",
+   "#4 42-deep-quality-70.svg 1.37%"
+  ],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-12-half-colour",
+  "pics": 4,
+  "changed": [
+   "#0 42-bright-colour-full-press.png 0.06%",
+   "#1 42-deep-colour-full-press.png 0.05%",
+   "#2 42-bright-colour-half-press.png 0.06%",
+   "#3 42-deep-colour-half-press.png 0.05%"
+  ],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "ask-13-margin",
+  "pics": 9,
+  "changed": [
+   "#0 42-limned.svg 1.16%",
+   "#6 42-bright.svg 1.45%",
+   "#7 42-deep.svg 1.33%"
+  ],
+  "added": [],
+  "gone": []
+ },
+ {
+  "page": "see-01-names",
+  "pics": 8,
+  "changed": [],
+  "added": [
+   "#0 42-move.svg 0,0,1500,1158",
+   "#1 42-move.svg 672,418,262,125",
+   "#2 42-move.svg 760,716,262,125",
+   "#3 34-move.svg 0,0,1500,1158",
+   "#4 47-move.svg 0,0,1500,1158",
+   "#5 61-move.svg 0,0,1500,1158",
+   "#6 119-move.svg 0,0,1500,1158",
+   "#7 119-move.svg 1010,482,262,125"
+  ],
+  "gone": [
+   "42-deep.svg 0,0,1500,1158",
+   "42-deep.svg 672,418,262,125",
+   "42-deep.svg 760,716,262,125",
+   "34-deep.svg 0,0,1500,1158",
+   "47-deep.svg 0,0,1500,1158",
+   "61-deep.svg 0,0,1500,1158",
+   "119-deep.svg 0,0,1500,1158",
+   "119-deep.svg 1010,482,262,125"
+  ]
+ }
+]

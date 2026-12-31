@@ -1,0 +1,32 @@
+as round one read it today-42-antique 1500 names 52, on the map 42, under 4.5: 26 LAUKUWELUA 2/1002 {"mark ":2} | River Noa 2/155 {"mark ":1
+as round one read it today-42-antique 1612 names 52, on the map 42, under 4.5: 23 
+as round one read it today-42-antique 806 names 52, on the map 42, under 4.5: 41 
+as round one read it today-42-antique 3000 names 52, on the map 42, under 4.5: 15 
+as round one read it 42-bright 1500 names 51, on the map 42, under 4.5: 9 LAUKUWELUA 5/1066 {"mark #pm-village":5} | Lamahai 1/230 {"mark #p
+as round one read it 42-bright 1612 names 51, on the map 42, under 4.5: 3 
+as round one read it 42-bright 806 names 51, on the map 42, under 4.5: 27 
+as round one read it 42-bright 3000 names 51, on the map 42, under 4.5: 9 
+as round one read it 42-deep 1500 names 51, on the map 42, under 4.5: 0 LAUKUWELUA 5/1066 {"mark #pm-village":5} | Lamahai 1/230 {"mark #pm-
+as round one read it 42-deep 1612 names 51, on the map 42, under 4.5: 0 
+as round one read it 42-deep 806 names 51, on the map 42, under 4.5: 13 
+as round one read it 42-deep 3000 names 51, on the map 42, under 4.5: 0 
+as round one read it 42-limned 1500 names 51, on the map 42, under 4.5: 31 LAUKUWELUA 5/1066 {"mark #pm-village":5} | Lamahai 1/230 {"mark #
+as round one read it 42-limned 1612 names 51, on the map 42, under 4.5: 26 
+as round one read it 42-limned 806 names 51, on the map 42, under 4.5: 40 
+as round one read it 42-limned 3000 names 51, on the map 42, under 4.5: 10 
+each letter once today-42-antique 1500 names 52, on the map 42, under 4.5: 26 LAUKUWELUA 2/1002 {"mark ":2} | River Noa 2/155 {"mark ":1} | 
+each letter once today-42-antique 1612 names 52, on the map 42, under 4.5: 23 
+each letter once today-42-antique 806 names 52, on the map 42, under 4.5: 41 
+each letter once today-42-antique 3000 names 52, on the map 42, under 4.5: 15 
+each letter once 42-bright 1500 names 51, on the map 42, under 4.5: 3 LAUKUWELUA 4/987 {"mark #pm-village":4} | Lamahai 1/209 {"mark #pm-tow
+each letter once 42-bright 1612 names 51, on the map 42, under 4.5: 1 
+each letter once 42-bright 806 names 51, on the map 42, under 4.5: 20 
+each letter once 42-bright 3000 names 51, on the map 42, under 4.5: 5 
+each letter once 42-deep 1500 names 51, on the map 42, under 4.5: 0 LAUKUWELUA 4/987 {"mark #pm-village":4} | Lamahai 1/209 {"mark #pm-town"
+each letter once 42-deep 1612 names 51, on the map 42, under 4.5: 0 
+each letter once 42-deep 806 names 51, on the map 42, under 4.5: 1 
+each letter once 42-deep 3000 names 51, on the map 42, under 4.5: 0 
+each letter once 42-limned 1500 names 51, on the map 42, under 4.5: 14 LAUKUWELUA 4/987 {"mark #pm-village":4} | Lamahai 1/209 {"mark #pm-to
+each letter once 42-limned 1612 names 51, on the map 42, under 4.5: 12 
+each letter once 42-limned 806 names 51, on the map 42, under 4.5: 38 
+each letter once 42-limned 3000 names 51, on the map 42, under 4.5: 9 

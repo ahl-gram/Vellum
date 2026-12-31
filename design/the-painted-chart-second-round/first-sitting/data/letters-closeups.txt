@@ -1,0 +1,49 @@
+closeups: names on the map under 4.5 to 1, as round one read them / with each letter drawn once.
+34-close-antique, 6 names on the map: 1500: 1 / 1, lowest 2.49   1612: 1 / 1, lowest 2.49   806: 5 / 5, lowest 2.24
+   under at 1500: The Sea of Lait 2.49
+   words in the panels and frame under at 1500: N 4.03, Leagues 3.85, 0 3.36, 2 3.05, 4 3.01, A regional survey, drawn from the greater chart of The 2.61, Realm of Googdush 2.53, CHART № 34 2.54, VELLUM · CHART № 34 · ANTIQUE 2.59; at 806: N 3.89, Leagues 2.7, 0 1.79, 4 1.76, A regional survey, drawn from the greater chart of The 2.13, Realm of Googdush 2.11, CHART № 34 1.91, VELLUM · CHART № 34 · ANTIQUE 2.18
+   letters on a mark: none
+34-close-bright, 6 names on the map: 1500: 0 / 0, lowest 7.84   1612: 0 / 0, lowest 8.64   806: 0 / 0, lowest 4.64
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: N 4.19, 0 3.27, 2 2.8, 4 2.75
+   letters on a mark: none
+34-close-deep, 6 names on the map: 1500: 0 / 0, lowest 9.72   1612: 0 / 0, lowest 10.54   806: 0 / 0, lowest 5.92
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.17, 2 2.75, 4 2.68
+   letters on a mark: none
+34-close-limned, 6 names on the map: 1500: 0 / 0, lowest 5.14   1612: 0 / 0, lowest 5.68   806: 1 / 1, lowest 3.51
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.17, 2 2.74, 4 2.65, VELLUM · CHART № 34 · PAINTED 4.23
+   letters on a mark: none
+61-close-antique, 3 names on the map: 1500: 0 / 0, lowest 5.65   1612: 0 / 0, lowest 6.19   806: 2 / 2, lowest 3.75
+   under at 1500: none
+   words in the panels and frame under at 1500: Leagues 4.03, 0 3.26, 2 3.19, 4 3.31, A regional survey, drawn from the greater chart of The 2.6, Gilded Reaches of Mai 2.55, CHART № 61 2.6, VELLUM · CHART № 61 · ANTIQUE 2.52; at 806: Leagues 2.68, 0 1.7, 2 1.68, 4 2.46, A regional survey, drawn from the greater chart of The 2.02, Gilded Reaches of Mai 2.14, CHART № 61 2.16, VELLUM · CHART № 61 · ANTIQUE 2.14
+   letters on a mark: none
+61-close-bright, 3 names on the map: 1500: 0 / 0, lowest 12.02   1612: 0 / 0, lowest 13.01   806: 0 / 0, lowest 9.04
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.19, 2 2.57, A regional survey, drawn from the greater chart of The 4.33
+   letters on a mark: none
+61-close-deep, 3 names on the map: 1500: 0 / 0, lowest 14.8   1612: 0 / 0, lowest 15.51   806: 0 / 0, lowest 11.83
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 2 2.51, A regional survey, drawn from the greater chart of The 4.27
+   letters on a mark: none
+61-close-limned, 3 names on the map: 1500: 0 / 0, lowest 15.52   1612: 0 / 0, lowest 15.84   806: 0 / 0, lowest 13.51
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 2 2.52, A regional survey, drawn from the greater chart of The 4.23, VELLUM · CHART № 61 · PAINTED 4.27
+   letters on a mark: none
+42-deepest-antique, 18 names on the map: 1500: 1 / 1, lowest 3.7   1612: 0 / 0, lowest 4.89   806: 18 / 18, lowest 2.77
+   under at 1500: Pehoakoa 3.7
+   words in the panels and frame under at 1500: Leagues 3.76, 0 3.24, ¼ 2.14, ½ 2.45, A regional survey, drawn from the greater chart of The 2.61, Isle of Rahai 2.47, CHART № 42 2.64, VELLUM · CHART № 42 · ANTIQUE 2.56; at 806: N 3.9, Leagues 2.71, 0 1.76, ¼ 1.46, ½ 1.43, A regional survey, drawn from the greater chart of The 2.12, Isle of Rahai 2.04, CHART № 42 1.82, VELLUM · CHART № 42 · ANTIQUE 2.16
+   letters on a mark: The Environs of Noloatatani 23 of 2368 (mark Toatarautani 23)
+42-deepest-bright, 18 names on the map: 1500: 0 / 0, lowest 10.53   1612: 0 / 0, lowest 13.06   806: 0 / 0, lowest 5.08
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: N 4.11, 0 3.27, ¼ 2.28, ½ 2.67, Isle of Rahai 4.19, CHART № 42 4.39
+   letters on a mark: The Environs of Noloatatani 22 of 2336 (mark Toatarautani (farmstead) 22)
+42-deepest-deep, 18 names on the map: 1500: 0 / 0, lowest 12.34   1612: 0 / 0, lowest 14.14   806: 0 / 0, lowest 6.07
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.17, ¼ 2.24, ½ 2.61, Isle of Rahai 4.18, CHART № 42 4.28
+   letters on a mark: The Environs of Noloatatani 22 of 2336 (mark Toatarautani (farmstead) 22)
+42-deepest-limned, 18 names on the map: 1500: 0 / 0, lowest 11.82   1612: 0 / 0, lowest 13.51   806: 0 / 0, lowest 4.83
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.17, ¼ 2.24, ½ 2.59, Isle of Rahai 4.12, CHART № 42 4.26, VELLUM · CHART № 42 · PAINTED 4.2
+   letters on a mark: The Environs of Noloatatani 22 of 2336 (mark Toatarautani (farmstead) 22)
