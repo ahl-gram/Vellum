@@ -30,6 +30,18 @@ test("a read taken after a style change waits out the transition standing at its
   assert.equal((await restyled(ctx, read, "a held ink")).ink, "end");
 });
 
+test("a read still changing after the last transition has left the page's list is handed over only once two reads in a row agree (Issue #1637)", async () => {
+  const { ctx } = recording(
+    (expression, so) =>
+      vm.runInNewContext(expression, {
+        document: { getAnimations: () => [] },
+        row: Math.min(so.length, STALL_READS),
+      }) as unknown,
+  );
+  const read: Payload<{ row: number }> = `({ row })`;
+  assert.equal((await restyled(ctx, read, "a moving row")).row, STALL_READS);
+});
+
 test("EZ1's focus ring is read once the mark shows its focus and the ring's own transition has ended (Issue #1637)", async () => {
   const START = { visible: true, colour: [107, 90, 64, 255], reach: 3 };
   const END = { visible: true, colour: [74, 56, 38, 255], reach: 4 };
