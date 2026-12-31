@@ -1,5 +1,6 @@
 import { el, type SvgNode } from "../svg.ts";
 import type { RenderCtx } from "../context.ts";
+import type { MapStyle } from "../style.ts";
 import type { Projection } from "../transform.ts";
 
 function frameTicks(proj: Projection, ink: string): SvgNode[] {
@@ -34,6 +35,8 @@ function frameMetrics(proj: Projection) {
   const innerH = h - 2 * m;
   return { m, w, h, outerInset, innerW, innerH };
 }
+
+const styleWords = ({ name, paint }: MapStyle): string => (paint === null ? name : `${name}, ${paint.sea}`);
 
 export function frameLayer(ctx: RenderCtx): SvgNode {
   const { proj, style } = ctx;
@@ -79,7 +82,7 @@ export function frameLayer(ctx: RenderCtx): SvgNode {
         "letter-spacing": "2.5",
         fill: style.inkSoft,
       },
-      [`VELLUM · CHART № ${ctx.world.recipe.seed} · ${ctx.style.name.toUpperCase()}`],
+      [`VELLUM · CHART № ${ctx.world.recipe.seed} · ${styleWords(style).toUpperCase()}`],
     ),
   ]);
 }

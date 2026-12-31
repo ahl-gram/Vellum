@@ -4,6 +4,7 @@ import { chainBorderSegments, labelBorderSegments } from "../../core/segment-cha
 import { chaikinSmooth, marchingSquares } from "../../terrain/contours.ts";
 import { el, pathFrom, type SvgNode } from "../svg.ts";
 import type { RenderCtx } from "../context.ts";
+import { casingLayer } from "./casing.ts";
 import type { MapStyle } from "../style.ts";
 import type { World } from "../../world/types.ts";
 
@@ -113,9 +114,11 @@ export function realmBordersLayer(ctx: RenderCtx): SvgNode | null {
   const paths = borderPaths(ctx);
   if (paths.length === 0 && world.region?.realmBorders === undefined) return null;
   const k = proj.widthPx / 1500;
+  const lines = paths.map((d) => borderPathNode(d, style, k));
+  const cased = paths.map((d) => ({ d, width: style.borderWidth * k }));
   return el(
     "g",
     { id: "layer-realm-borders" },
-    paths.map((d) => borderPathNode(d, style, k)),
+    style.paint === null ? lines : [casingLayer(cased, style.paint.borderCasing, k), ...lines],
   );
 }

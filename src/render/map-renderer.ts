@@ -32,7 +32,10 @@ import { seaDecorLayer } from "./layers/sea-decor.ts";
 import { beastsLayer } from "./layers/beasts.ts";
 import { textureDefs, textureOverlay } from "./layers/texture.ts";
 import { roadsLayer } from "./layers/roads.ts";
+import { realmBandsLayer } from "./layers/realm-bands.ts";
 import { realmBordersLayer, realmTintsLayer } from "./layers/realms.ts";
+import type { InkedPart } from "./painted-style.ts";
+import { joinPicture, paintPicture, pictureFrame } from "./picture.ts";
 import { realmTintIndices } from "./realm-tints.ts";
 import { soundingsLayer } from "./layers/soundings.ts";
 import { windsLayer, windStreamsLayer } from "./layers/winds.ts";
@@ -154,13 +157,17 @@ type LabelledLayers = {
   readonly nameBoxes: ReadonlyArray<Box>;
 };
 
+const inkedFor = (part: InkedPart, ctx: RenderCtx): RenderCtx =>
+  ctx.style.paint === null ? ctx : { ...ctx, style: { ...ctx.style, ...ctx.style.paint.inks[part] } };
+
 function labelledLayers(ctx: RenderCtx, plans: ChartPlans, opts: RenderOptions): LabelledLayers {
   // Evaluation order IS label priority: settlements claim before feature labels, the finer tier's names after them, then decorative art.
   const settlementsDraft = settlementsLayer(ctx);
   const featureLabels = featureLabelsLayer(ctx, closeUpRoom(ctx, plans));
   const placed = settlementsDraft.finish();
-  const bestiary = opts.beasts ? beastsLayer(ctx, plans.cartouche, plans.compass) : null;
-  const seaDecor = seaDecorLayer(ctx, plans.cartouche, plans.compass, { serpent: bestiary === null });
+  const seaCtx = inkedFor("openWater", ctx);
+  const bestiary = opts.beasts ? beastsLayer(seaCtx, plans.cartouche, plans.compass) : null;
+  const seaDecor = seaDecorLayer(seaCtx, plans.cartouche, plans.compass, { serpent: bestiary === null });
   const heraldry = opts.arms ? heraldryLayer(ctx, featureLabels.realmAnchors) : null;
   const nameBoxes = [...placed.nameBoxes, ...featureLabels.realmAnchors.map(realmNameBox)];
   return { settlements: placed.node, featureLabels, bestiary, seaDecor, heraldry, nameBoxes };
@@ -182,19 +189,21 @@ function mapLayersFor(
 ): Array<SvgNode | null> {
   const { cartouche: cartouchePlan, compass: compassPlan } = plans;
   const themed = ctx.theme !== undefined;
+  const painted = ctx.style.paint !== null;
   return [
-    oceanLayer(ctx),
+    painted ? null : oceanLayer(ctx),
     compassPlan ? rhumbLayer(ctx, compassPlan) : null,
-    waterlinesLayer(ctx),
+    painted ? null : waterlinesLayer(ctx),
     landLayer(ctx),
     themed ? fieldLayer(ctx) : null,
     themed ? windStreamsLayer(ctx) : null,
     themed ? isoLayer(ctx) : null,
     themed ? null : hypsometricLayer(ctx),
     themed ? null : contoursLayer(ctx),
-    themed ? null : clipRegionLandMaybe(landClip, realmTintsLayer(ctx)),
-    clipRegionLand(landClip, riversLayer(ctx)),
-    themed ? null : glyphsLayer(ctx, labelled.nameBoxes),
+    themed || painted ? null : clipRegionLandMaybe(landClip, realmTintsLayer(ctx)),
+    themed ? null : realmBandsLayer(ctx),
+    painted && !themed ? null : clipRegionLand(landClip, riversLayer(inkedFor("themeRiver", ctx))),
+    themed || painted ? null : glyphsLayer(ctx, labelled.nameBoxes),
     roadsLayer(ctx),
     clipRegionLandMaybe(landClip, realmBordersLayer(ctx)),
     soundingsLayer(ctx, cartouchePlan, compassPlan),
@@ -209,11 +218,12 @@ function mapLayersFor(
 }
 
 function furnitureFor(ctx: RenderCtx, plans: ChartPlans): Array<SvgNode | null> {
+  const panelCtx = inkedFor("panel", ctx);
   return [
-    plans.compass ? compassLayer(ctx, plans.compass) : null,
-    scalebarLayer(ctx, plans.scalebar),
-    cartoucheLayer(ctx, plans.cartouche),
-    plans.legend ? legendLayer(ctx, plans.legend) : null,
+    plans.compass ? compassLayer(inkedFor("compass", ctx), plans.compass) : null,
+    scalebarLayer(panelCtx, plans.scalebar),
+    cartoucheLayer(panelCtx, plans.cartouche),
+    plans.legend ? legendLayer(panelCtx, plans.legend) : null,
   ];
 }
 
@@ -274,8 +284,9 @@ function chartRoot(ctx: RenderCtx, opts: RenderOptions, body: ChartBody): SvgNod
         y: 0,
         width: proj.widthPx,
         height: proj.heightPx,
-        fill: style.paper,
+        fill: style.paint?.margin ?? style.paper,
       }),
+      ...(style.paint === null ? [] : [pictureFrame(proj)]),
       el(
         "g",
         { id: "map", "clip-path": "url(#map-clip)" },
@@ -287,7 +298,7 @@ function chartRoot(ctx: RenderCtx, opts: RenderOptions, body: ChartBody): SvgNod
         furniture.filter((l): l is SvgNode => l !== null),
       ),
       textureOverlay(ctx) ?? el("g", {}),
-      frameLayer(ctx),
+      frameLayer(inkedFor("margin", ctx)),
     ],
   );
 }
@@ -296,6 +307,8 @@ export type SheetLayout = { readonly ctx: RenderCtx; readonly plans: ChartPlans;
 
 export function layOut(world: World, opts: RenderOptions = {}): SheetLayout {
   const style = STYLES[opts.style ?? "antique"];
+  if (style.paint !== null && world.region !== undefined)
+    throw new Error("a close-up cannot be painted yet: draw the whole map, or draw the close-up in another style");
   const widthPx = opts.widthPx ?? 1500;
   const proj = createProjection(world.elev.w, world.elev.h, widthPx, marginFor(widthPx));
   const ctx = renderContext(world, style, proj, projectedCoastRings(world, proj), opts.theme);
@@ -315,7 +328,14 @@ export function drawInTwoParts(world: World, opts: RenderOptions = {}): TwoParts
   const furniture = furnitureFor(ctx, plans);
   const defs = chartDefs(ctx, coastD, landClip);
 
-  return { lines: renderSvg(chartRoot(ctx, opts, { description, defs, mapLayers, furniture })), picture: null };
+  const { paint } = ctx.style;
+  return {
+    lines: renderSvg(chartRoot(ctx, opts, { description, defs, mapLayers, furniture })),
+    picture: paint === null ? null : () => paintPicture(ctx, labelled.nameBoxes, paint.look),
+  };
 }
 
-export const renderMap = (world: World, opts: RenderOptions = {}): string => drawInTwoParts(world, opts).lines;
+export function renderMap(world: World, opts: RenderOptions = {}): string {
+  const { lines, picture } = drawInTwoParts(world, opts);
+  return picture === null ? lines : joinPicture(lines, picture());
+}
