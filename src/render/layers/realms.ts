@@ -28,8 +28,8 @@ function carriedTintPaths(ctx: RenderCtx, carried: CarriedRings): SvgNode[] {
   );
 }
 
-function realmTintPath(ctx: RenderCtx, realm: number): SvgNode | null {
-  const { world, proj, style } = ctx;
+export function realmGround(ctx: RenderCtx, realm: number): string | null {
+  const { world, proj } = ctx;
   const { labels } = world.realms;
   const { w, h } = world.elev;
   const indicator = createField(w, h, (x, y) => (labels[x + y * w] === realm ? 1 : 0));
@@ -38,7 +38,7 @@ function realmTintPath(ctx: RenderCtx, realm: number): SvgNode | null {
     .filter((c) => c.closed)
     .map((c) => chaikinSmooth(c.points, true, 2));
   if (rings.length === 0) return null;
-  const d = rings
+  return rings
     .map((r) =>
       pathFrom(
         r.map(([x, y]) => [proj.px(x), proj.py(y)] as const),
@@ -46,6 +46,12 @@ function realmTintPath(ctx: RenderCtx, realm: number): SvgNode | null {
       ),
     )
     .join("");
+}
+
+function realmTintPath(ctx: RenderCtx, realm: number): SvgNode | null {
+  const { style } = ctx;
+  const d = realmGround(ctx, realm);
+  if (d === null) return null;
   return el("path", {
     d,
     fill: style.realmTints[ctx.realmTint[realm] as number] as string,
@@ -84,42 +90,32 @@ function borderPathNode(path: string, style: MapStyle, k: number): SvgNode {
   });
 }
 
+export function borderPaths(ctx: RenderCtx): ReadonlyArray<string> {
+  const { world, proj } = ctx;
+  const { labels, seats } = world.realms;
+  if (seats.length <= 1) return [];
+  const { w, h } = world.elev;
+  // Per-realm rings trace a shared seam twice, and the coincident dash phases measured as a SOLID line in real paint (plate-reader, seed 42), which no structural test can see.
+  const chains =
+    world.region?.realmBorders ??
+    chainBorderSegments(labelBorderSegments(labels, w, h)).map((chain) => chaikinSmooth(chain, false, 2));
+  return chains.map((chain) =>
+    pathFrom(
+      chain.map(([x, y]) => [proj.px(x), proj.py(y)] as const),
+      false,
+    ),
+  );
+}
+
 export function realmBordersLayer(ctx: RenderCtx): SvgNode | null {
   const { world, proj, style } = ctx;
-  const { labels, seats } = world.realms;
-  if (seats.length <= 1) return null;
-  const { w, h } = world.elev;
+  if (world.realms.seats.length <= 1) return null;
+  const paths = borderPaths(ctx);
+  if (paths.length === 0 && world.region?.realmBorders === undefined) return null;
   const k = proj.widthPx / 1500;
-
-  // Per-realm rings trace a shared seam twice, and the coincident dash phases measured as a SOLID line in real paint (plate-reader, seed 42), which no structural test can see.
-  const carried = world.region?.realmBorders;
-  if (carried) {
-    return el(
-      "g",
-      { id: "layer-realm-borders" },
-      carried.map((chain) =>
-        borderPathNode(
-          pathFrom(
-            chain.map(([x, y]) => [proj.px(x), proj.py(y)] as const),
-            false,
-          ),
-          style,
-          k,
-        ),
-      ),
-    );
-  }
-
-  const segs = labelBorderSegments(labels, w, h);
-  if (segs.length === 0) return null;
-
-  const chains = chainBorderSegments(segs).map((chain) =>
-    chaikinSmooth(chain, false, 2).map(([x, y]) => [proj.px(x), proj.py(y)] as const),
-  );
-
   return el(
     "g",
     { id: "layer-realm-borders" },
-    chains.map((chain) => borderPathNode(pathFrom(chain, false), style, k)),
+    paths.map((d) => borderPathNode(d, style, k)),
   );
 }
