@@ -70,7 +70,7 @@
     "vite": "^8.3.5"
   },
   "overrides": {
-    "minimatch": "^11.0.7",
+    "minimatch": "^11.0.25",
     "domutils": "^4.1.0",
     "css-what": "^8.1.0"
   }
