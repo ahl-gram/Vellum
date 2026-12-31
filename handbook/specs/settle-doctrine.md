@@ -525,10 +525,14 @@ section points there rather than restating it.
   of the property can both be its old value, and its own events are no rest signal either; a
   check that reads such a property waits, after a departure that shows the change was made,
   until the element carrying it lists no animation, as `reducedSwitch` in
-  `e2e/suites/ribbon/ink.ts` does for `#map`'s ground. And this harness is
-  Chromium only (it drives the browser over the debug port, `e2e/harness.ts`), whose
-  computed style spells the blanket's `0.01ms` as `1e-05s`, so a check reads the duration as a
-  number (CD46) and never compares the string. Gate 2 item 6 carries the typing-moment half.
+  `e2e/suites/ribbon/ink.ts` does for `#map`'s ground. A focus is such a change, and so is a style
+  the check itself injects. A read that takes several elements after one waits until the page lists
+  no `CSSTransition`, as `restyled` in `e2e/suites/stage/restyled.ts` does, and never until
+  `document.getAnimations()` is empty: the Explorer's drawing animations stay in that list as
+  finished. And this harness is Chromium only (it drives the browser over the debug port,
+  `e2e/harness.ts`), whose computed style spells the blanket's `0.01ms` as `1e-05s`, so a check
+  reads the duration as a number (CD46) and never compares the string. Gate 2 item 6 carries the
+  typing-moment half.
 - **A fold's slide starts on the frame after its press and pends at the box it starts from.** The
   room lays a fold out at its press and starts the sheet's slide on the next animation frame
   (`createSheetSlide` in `src/site/shared/sheet-slide.ts`). So for one frame `#sheet` stands at its
