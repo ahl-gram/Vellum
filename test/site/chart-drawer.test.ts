@@ -257,7 +257,7 @@ test("CT3 thumbNames takes a prospect's name from the TOWN and its world line fr
 test("CT4 a prospect's cutting names the dress the PLATE is drawn in, so a hand-typed style the plate cannot wear does not label the picture beside it (#522)", () => {
   assert.equal(subOf(prospect()), "a prospect, pen & ink, 1059");
   assert.equal(subOf(prospect({ style: "antique" })), "a prospect, antique, 1059");
-  // parseTable accepts all four chart styles, and plateDressFor sends these two to the antique plate.
+  // parseTable accepts every chart style, and plateDressFor sends these two to the antique plate.
   assert.equal(
     subOf(prospect({ style: "nautical" })),
     "a prospect, antique, 1059",

@@ -14,7 +14,7 @@ draw the same world; only the colours, the paper, the lettering, the marks and w
 the sea are painted change. Antique is the default and is what a bare request draws.
 
 **A style also names its marks.** A capital and a realm seat wear the style's `seatMark`, one row of
-`SEAT_MARKS` in `src/render/seat-marks.ts`: the castle in antique and ink, the star in topographic
+`SEAT_MARKS` in `src/render/seat-marks.ts`: the castle in antique, ink and painted, the star in topographic
 and nautical. The row holds the mark's box, which its name stands off, its halo, and whether the
 feature names keep out of that box (`featureNamesKeepOff`); no row asks for that today.
 

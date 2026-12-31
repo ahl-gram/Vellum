@@ -105,7 +105,7 @@ test("each theme's fill palette differs between two distinct styles", () => {
   }
 });
 
-test("colored styles differ for scalar themes but share the vegetation palette", () => {
+test("antique and topographic differ for scalar themes, and topographic and nautical share antique's vegetation palette where ink does not", () => {
   for (const theme of ["climate", "moisture", "population"] as ThemeName[]) {
     const s = THEMES[theme];
     assert.notDeepEqual(

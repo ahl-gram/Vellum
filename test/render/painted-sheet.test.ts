@@ -7,7 +7,7 @@ import { drawInTwoParts, layOut, renderMap, type RenderOptions } from "../../src
 import { encodeJpeg } from "../../src/render/paint/jpeg.ts";
 import { paint } from "../../src/render/paint/paint.ts";
 import { layPlanes } from "../../src/render/paint/planes.ts";
-import { readSheet } from "../../src/render/paint/reading.ts";
+import { readSheet, type PaintSource } from "../../src/render/paint/reading.ts";
 import { seatStamps } from "../../src/render/paint/seats.ts";
 import { joinPicture, PICTURE_VIEW, pictureSource } from "../../src/render/picture.ts";
 import { STYLES, type StyleName } from "../../src/render/style.ts";
@@ -290,16 +290,20 @@ test("at every width the picture lies true under its sheet's lines: the land und
 });
 
 test("a sheet of any width has the mountains and hills of the 1500 one (Issue #1641)", () => {
-  const heights = (widthPx: number): string[] => {
-    const { ctx, labelled } = layOut(realms, { ...FULL, widthPx });
-    const reading = readSheet(pictureSource(ctx, labelled.nameBoxes));
+  const heights = (source: PaintSource): string[] => {
+    const reading = readSheet(source);
     return seatStamps(reading, layPlanes(reading, PICTURE_VIEW))
       .filter((stamp) => stamp.kind !== "tree")
       .map((stamp) => `${stamp.kind} ${stamp.x.toFixed(2)} ${stamp.y.toFixed(2)} ${stamp.hh.toFixed(2)}`);
   };
-  const plain = heights(1500);
-  assert.ok(plain.length > 0, "chart 42 has mountains");
-  for (const widthPx of [900, 2000, 3000]) assert.deepEqual(heights(widthPx), plain, `${widthPx} wide`);
+  const { ctx: plain, labelled: named } = layOut(realms, { ...FULL, widthPx: 1500 });
+  const itself = { proj: plain.proj, coast: plain.coastRings, names: named.nameBoxes };
+  const own = heights({ ...pictureSource(plain, named.nameBoxes), ...itself });
+  assert.ok(own.length > 0, "chart 42 has mountains");
+  for (const widthPx of [1500, 900, 2000, 3000]) {
+    const { ctx, labelled } = layOut(realms, { ...FULL, widthPx });
+    assert.deepEqual(heights(pictureSource(ctx, labelled.nameBoxes)), own, `${widthPx} wide`);
+  }
 });
 
 test("a close-up is refused in the painted style with a sentence, until one can be painted (Issue #1641)", () => {

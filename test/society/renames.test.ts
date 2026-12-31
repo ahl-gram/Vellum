@@ -4,7 +4,8 @@ import { nameSetOf, worldNameSet } from "../../src/society/hamlets.ts";
 import { assignFormerNames } from "../../src/society/renames.ts";
 import { CULTURES, isNearExisting, type Culture } from "../../src/society/names.ts";
 import { createRng } from "../../src/core/rng.ts";
-import { renderMap } from "../../src/render/map-renderer.ts";
+import { drawInTwoParts } from "../../src/render/map-renderer.ts";
+import { STYLES, type StyleName } from "../../src/render/style.ts";
 import { editDistanceWithin1 } from "../../src/core/text.ts";
 import type { World } from "../../src/world/types.ts";
 import { worldFor } from "../../test-support/seed-worlds.ts";
@@ -165,8 +166,8 @@ test("a former name reserves the word against hamlet naming", () => {
 test("no former name reaches the rendered chart, in any style", () => {
   for (const seed of [42, 3, 7]) {
     const w = worldFor(seed);
-    for (const style of ["antique", "ink", "nautical", "topographic"] as const) {
-      const svg = renderMap(w, { style, widthPx: 1200, legend: true });
+    for (const style of Object.keys(STYLES) as StyleName[]) {
+      const svg = drawInTwoParts(w, { style, widthPx: 1200, legend: true }).lines;
       for (const { formerName } of renamed(w)) {
         assert.ok(!svg.includes(formerName), `seed ${seed} ${style}: ${formerName} printed on the chart`);
       }

@@ -12,6 +12,13 @@ const single = generateWorld(defaultRecipe(3, { gridW: 160, gridH: 120 }));
 
 const count = (svg: string, needle: string): number => svg.split(needle).length - 1;
 const ALL_STYLES = Object.keys(STYLES) as StyleName[];
+const HALOED: Readonly<Record<StyleName, boolean>> = {
+  antique: true,
+  topographic: true,
+  ink: false,
+  nautical: false,
+  painted: true,
+};
 
 test("fixtures have the expected realm shape", () => {
   assert.ok(multi.realms.seats.length > 1, "seed 42 should be multi-realm");
@@ -37,8 +44,8 @@ test("every style tiers the seat glyph (decision B)", () => {
 });
 
 test("seats are haloed in their realm tint only under political-tint styles", () => {
-  for (const style of ["antique", "topographic"] as const) {
-    const svg = renderMap(multi, { style });
+  for (const style of ALL_STYLES.filter((s) => HALOED[s])) {
+    const svg = drawInTwoParts(multi, { style }).lines;
     assert.equal(
       count(svg, 'class="seat-halo"'),
       multi.realms.seats.length,
@@ -50,8 +57,8 @@ test("seats are haloed in their realm tint only under political-tint styles", ()
       assert.ok(STYLES[style].realmTints.includes(f!), `${style}: halo fill ${f} is a realm tint`);
     }
   }
-  for (const style of ["ink", "nautical"] as const) {
-    const svg = renderMap(multi, { style });
+  for (const style of ALL_STYLES.filter((s) => !HALOED[s])) {
+    const svg = drawInTwoParts(multi, { style }).lines;
     assert.equal(count(svg, 'class="seat-halo"'), 0, `${style}: no colored halo`);
     assert.equal(
       count(svg, 'class="settlement-seat"'),
@@ -62,8 +69,8 @@ test("seats are haloed in their realm tint only under political-tint styles", ()
 });
 
 test("a single-realm chart shows the grand capital with no seats or halos", () => {
-  for (const style of ["antique", "topographic"] as const) {
-    const svg = renderMap(single, { style });
+  for (const style of ALL_STYLES.filter((s) => HALOED[s])) {
+    const svg = drawInTwoParts(single, { style }).lines;
     assert.equal(count(svg, 'class="settlement-capital"'), 1, `${style}: the lone capital`);
     assert.equal(count(svg, 'class="settlement-seat"'), 0, `${style}: no seats`);
     assert.equal(count(svg, 'class="seat-halo"'), 0, `${style}: no halos`);

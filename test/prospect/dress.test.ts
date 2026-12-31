@@ -45,8 +45,8 @@ test("the ratified dresses are antique and ink, and only those render", () => {
   assert.deepEqual([...PROSPECT_DRESSES], ["antique", "ink"]);
   for (const dress of PROSPECT_DRESSES)
     assert.ok(plate("fieldsHamlet", STYLES[dress]).startsWith("<svg"), `${dress} renders`);
-  assert.throws(() => plate("fieldsHamlet", STYLES.topographic), RangeError);
-  assert.throws(() => plate("fieldsHamlet", STYLES.nautical), RangeError);
+  for (const style of Object.values(STYLES).filter((s) => !PROSPECT_DRESSES.some((dress) => dress === s.name)))
+    assert.throws(() => plate("fieldsHamlet", style), RangeError, style.name);
 });
 
 test("every ink in every plate is a style token, a limner's wash or a heraldic tincture, never a literal", () => {

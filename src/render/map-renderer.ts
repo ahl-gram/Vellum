@@ -316,7 +316,7 @@ export function layOut(world: World, opts: RenderOptions = {}): SheetLayout {
   return { ctx, plans, labelled: labelledLayers(ctx, plans, opts) };
 }
 
-/** The lines come first, with an empty frame where the picture goes, because the paint takes about two seconds (Issue #1616, ruling 17). A style with no paint has no picture. */
+/** The lines come first, with an empty frame where the picture goes, because the paint takes about two seconds (Issue #1616, ruling 17). */
 type TwoParts = { readonly lines: string; readonly picture: (() => string) | null };
 
 export function drawInTwoParts(world: World, opts: RenderOptions = {}): TwoParts {
