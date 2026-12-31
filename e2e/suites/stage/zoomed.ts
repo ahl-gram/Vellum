@@ -140,7 +140,7 @@ async function readRoom(ctx: SuiteContext, page: string, w: number, h: number, a
 const linesUnder = async (ctx: SuiteContext, style: string, label: string): Promise<Glyph[]> => {
   const read: Payload<{ lines: Glyph[]; styled: boolean }> =
     `({ lines: ${GLYPH_LINES}, styled: document.getElementById(${JSON.stringify(style)}) !== null })`;
-  return (await restyled(ctx, read, label, () => true)).lines;
+  return (await restyled(ctx, read, label, (d) => d.styled)).lines;
 };
 
 export async function readZoomed(ctx: SuiteContext, page: string, h: number, ask: Ask): Promise<Zoomed> {
