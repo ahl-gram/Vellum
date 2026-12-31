@@ -529,10 +529,11 @@ section points there rather than restating it.
   the check itself injects. A read that takes several elements after one waits until the page lists
   no `CSSTransition`, as `restyled` in `e2e/suites/stage/restyled.ts` does, and never until
   `document.getAnimations()` is empty: the Explorer's drawing animations stay in that list as
-  finished. And this harness is Chromium only (it drives the browser over the debug port,
-  `e2e/harness.ts`), whose computed style spells the blanket's `0.01ms` as `1e-05s`, so a check
-  reads the duration as a number (CD46) and never compares the string. Gate 2 item 6 carries the
-  typing-moment half.
+  finished. A page at rest lists no transition either, so that wait names its departure as well: the
+  focused mark matching `:focus-visible`, or the injected style standing in the page. And this
+  harness is Chromium only (it drives the browser over the debug port, `e2e/harness.ts`), whose
+  computed style spells the blanket's `0.01ms` as `1e-05s`, so a check reads the duration as a
+  number (CD46) and never compares the string. Gate 2 item 6 carries the typing-moment half.
 - **A fold's slide starts on the frame after its press and pends at the box it starts from.** The
   room lays a fold out at its press and starts the sheet's slide on the next animation frame
   (`createSheetSlide` in `src/site/shared/sheet-slide.ts`). So for one frame `#sheet` stands at its
