@@ -1,0 +1,242 @@
+{
+ "painted": {
+  "both": 111,
+  "one": 9,
+  "larger": 41,
+  "same": 26,
+  "smaller": 44,
+  "near": 24,
+  "nearLarger": 20,
+  "nearSame": 8
+ },
+ "today": {
+  "both": 111,
+  "one": 9,
+  "larger": 0,
+  "same": 0,
+  "smaller": 111,
+  "near": 30,
+  "nearLarger": 0,
+  "nearSame": 0
+ },
+ "painted small": {
+  "all": 5045,
+  "lost": 0,
+  "gained": 0,
+  "moved": 0,
+  "charts": 0,
+  "up": 7,
+  "down": 44,
+  "alike": 60,
+  "shrunk": 0
+ },
+ "painted sans": {
+  "all": 5045,
+  "lost": 0,
+  "gained": 0,
+  "moved": 0,
+  "charts": 0,
+  "up": 22,
+  "down": 0,
+  "alike": 89,
+  "shrunk": 0
+ },
+ "painted ink": {
+  "all": 5045,
+  "lost": 0,
+  "gained": 0,
+  "moved": 0,
+  "charts": 0,
+  "up": 22,
+  "down": 0,
+  "alike": 89,
+  "shrunk": 0
+ },
+ "painted size": {
+  "all": 5045,
+  "lost": 1,
+  "gained": 1,
+  "moved": 11,
+  "charts": 8,
+  "up": 10,
+  "down": 101,
+  "alike": 0,
+  "shrunk": 57
+ },
+ "antique small": {
+  "all": 4867,
+  "lost": 0,
+  "gained": 0,
+  "moved": 0,
+  "charts": 0,
+  "up": 0,
+  "down": 111,
+  "alike": 0,
+  "shrunk": 0
+ },
+ "antique sans": {
+  "all": 4867,
+  "lost": 0,
+  "gained": 0,
+  "moved": 0,
+  "charts": 0,
+  "up": 0,
+  "down": 0,
+  "alike": 111,
+  "shrunk": 0
+ },
+ "antique ink": {
+  "all": 4867,
+  "lost": 0,
+  "gained": 0,
+  "moved": 0,
+  "charts": 0,
+  "up": 0,
+  "down": 0,
+  "alike": 111,
+  "shrunk": 0
+ },
+ "antique size": {
+  "all": 4867,
+  "lost": 3,
+  "gained": 2,
+  "moved": 4,
+  "charts": 4,
+  "up": 0,
+  "down": 111,
+  "alike": 0,
+  "shrunk": 0
+ },
+ "topographic small": {
+  "all": 4748,
+  "lost": 0,
+  "gained": 0,
+  "moved": 0,
+  "charts": 0,
+  "up": 0,
+  "down": 111,
+  "alike": 0,
+  "shrunk": 0
+ },
+ "topographic sans": {
+  "all": 4748,
+  "lost": 0,
+  "gained": 0,
+  "moved": 0,
+  "charts": 0,
+  "up": 0,
+  "down": 0,
+  "alike": 111,
+  "shrunk": 0
+ },
+ "topographic ink": {
+  "all": 4748,
+  "lost": 0,
+  "gained": 0,
+  "moved": 0,
+  "charts": 0,
+  "up": 0,
+  "down": 0,
+  "alike": 111,
+  "shrunk": 0
+ },
+ "topographic size": {
+  "all": 4748,
+  "lost": 3,
+  "gained": 2,
+  "moved": 3,
+  "charts": 3,
+  "up": 0,
+  "down": 111,
+  "alike": 0,
+  "shrunk": 0
+ },
+ "ink small": {
+  "all": 4867,
+  "lost": 0,
+  "gained": 0,
+  "moved": 0,
+  "charts": 0,
+  "up": 0,
+  "down": 111,
+  "alike": 0,
+  "shrunk": 0
+ },
+ "ink sans": {
+  "all": 4867,
+  "lost": 0,
+  "gained": 0,
+  "moved": 0,
+  "charts": 0,
+  "up": 0,
+  "down": 0,
+  "alike": 111,
+  "shrunk": 0
+ },
+ "ink ink": {
+  "all": 4867,
+  "lost": 0,
+  "gained": 0,
+  "moved": 0,
+  "charts": 0,
+  "up": 0,
+  "down": 0,
+  "alike": 111,
+  "shrunk": 0
+ },
+ "ink size": {
+  "all": 4867,
+  "lost": 3,
+  "gained": 2,
+  "moved": 4,
+  "charts": 4,
+  "up": 0,
+  "down": 111,
+  "alike": 0,
+  "shrunk": 0
+ },
+ "nautical small": {
+  "all": 4867,
+  "lost": 0,
+  "gained": 0,
+  "moved": 0,
+  "charts": 0,
+  "up": 0,
+  "down": 111,
+  "alike": 0,
+  "shrunk": 0
+ },
+ "nautical sans": {
+  "all": 4867,
+  "lost": 0,
+  "gained": 0,
+  "moved": 0,
+  "charts": 0,
+  "up": 0,
+  "down": 0,
+  "alike": 111,
+  "shrunk": 0
+ },
+ "nautical ink": {
+  "all": 4867,
+  "lost": 0,
+  "gained": 0,
+  "moved": 0,
+  "charts": 0,
+  "up": 0,
+  "down": 0,
+  "alike": 111,
+  "shrunk": 0
+ },
+ "nautical size": {
+  "all": 4867,
+  "lost": 3,
+  "gained": 2,
+  "moved": 4,
+  "charts": 4,
+  "up": 0,
+  "down": 111,
+  "alike": 0,
+  "shrunk": 0
+ }
+}

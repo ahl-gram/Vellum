@@ -1,0 +1,47 @@
+{
+ "ask-01-painted": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611-capital-names/stills/ask-01-painted.png",
+  "width": 1170,
+  "laidOut": 1170
+ },
+ "ask-02-today": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611-capital-names/stills/ask-02-today.png",
+  "width": 1170,
+  "laidOut": 1170
+ },
+ "see-03-every-dress": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611-capital-names/stills/see-03-every-dress.png",
+  "width": 1170,
+  "laidOut": 1170
+ },
+ "see-04-also-tried": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611-capital-names/stills/see-04-also-tried.png",
+  "width": 1170,
+  "laidOut": 1170
+ },
+ "wide-42-painted": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611-capital-names/stills/wide-42-painted.png",
+  "width": 1732,
+  "laidOut": 1732
+ },
+ "wide-42-today": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611-capital-names/stills/wide-42-today.png",
+  "width": 1732,
+  "laidOut": 1732
+ },
+ "wide-59-painted": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611-capital-names/stills/wide-59-painted.png",
+  "width": 1732,
+  "laidOut": 1732
+ },
+ "wide-87-today": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611-capital-names/stills/wide-87-today.png",
+  "width": 1732,
+  "laidOut": 1732
+ },
+ "wide-42-close": {
+  "out": "/Users/ahl/CodeProjects/Vellum/out/1611-capital-names/stills/wide-42-close.png",
+  "width": 1732,
+  "laidOut": 1732
+ }
+}
