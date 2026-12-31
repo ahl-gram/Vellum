@@ -36,6 +36,8 @@ export const pictureView = (widthPx: number): PaintView => ({
   zoom: 1,
 });
 
+export const PICTURE_VIEW: PaintView = { scale: 1.5, zoom: 1 };
+
 export function paintPicture(ctx: RenderCtx, names: ReadonlyArray<Box>, look: PaintLook): string {
   const painting = paint(readSheet(pictureSource(ctx, names)), look, pictureView(ctx.proj.widthPx));
   return dataUri("image/jpeg", encodeJpeg(painting, QUALITY));

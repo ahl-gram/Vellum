@@ -1,12 +1,15 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { DOMParser } from "linkedom";
+import { insideRing } from "../../src/prospect/town-plan/geom.ts";
 import type { ThemeName } from "../../src/render/layers/field.ts";
 import { drawInTwoParts, layOut, renderMap, type RenderOptions } from "../../src/render/map-renderer.ts";
 import { encodeJpeg } from "../../src/render/paint/jpeg.ts";
 import { paint } from "../../src/render/paint/paint.ts";
+import { layPlanes } from "../../src/render/paint/planes.ts";
 import { readSheet } from "../../src/render/paint/reading.ts";
-import { joinPicture, pictureSource, pictureView } from "../../src/render/picture.ts";
+import { seatStamps } from "../../src/render/paint/seats.ts";
+import { joinPicture, PICTURE_VIEW, pictureSource } from "../../src/render/picture.ts";
 import { STYLES, type StyleName } from "../../src/render/style.ts";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
 import { generateRegionWorld } from "../../src/world/region.ts";
@@ -28,6 +31,14 @@ const all = (doc: Document, selector: string): Element[] => [...doc.querySelecto
 const attrs = (els: ReadonlyArray<Element>, name: string): string[] => [
   ...new Set(els.map((el) => String(el.getAttribute(name)))),
 ];
+
+const standsOn = (d: string, at: { readonly x: number; readonly y: number }): boolean =>
+  d
+    .split("Z")
+    .map((ring) => [...ring.matchAll(/([-\d.]+) ([-\d.]+)/g)].map(([, x, y]) => ({ x: Number(x), y: Number(y) })))
+    .filter((ring) => insideRing(at, ring)).length %
+    2 ===
+  1;
 
 const DRAWN_OVER_THE_LAND = ["layer-roads", "layer-realm-borders"];
 const DRAWN_LAST = ["layer-sea-decor", "layer-bestiary", "layer-settlements", "layer-feature-labels", "layer-heraldry"];
@@ -106,7 +117,7 @@ test("the coast of a painted sheet is one path in the land's layer, and it, the 
 
 test("a realm's colour lies along its own side of the borders and nowhere else (Issue #1611 comment 8257315520)", () => {
   const sheet = sheetOf(realms);
-  const { realmTint } = layOut(realms, FULL).ctx;
+  const { realmTint, proj } = layOut(realms, FULL).ctx;
   const borders = all(sheet, "#layer-realm-borders > path").map((p) => p.getAttribute("d")!);
   assert.ok(borders.length > 0, "chart 42 has borders");
   const seam = sheet.querySelector("#layer-realm-bands defs path");
@@ -132,6 +143,12 @@ test("a realm's colour lies along its own side of the borders and nowhere else (
     return sheet.querySelector(`#layer-realm-bands > clipPath[id="${clip}"] path`)!.getAttribute("d");
   });
   assert.equal(new Set(grounds).size, realms.realms.seats.length, "each held to a ground of its own");
+  realms.realms.seats.forEach((seat, realm) => {
+    const town = realms.settlements[seat]!;
+    const at = { x: proj.px(town.x), y: proj.py(town.y) };
+    const holding = grounds.flatMap((ground, side) => (standsOn(ground!, at) ? [side] : []));
+    assert.deepEqual(holding, [realm], `the seat of realm ${realm} stands on the ground its colour is held to`);
+  });
   for (const band of sides.flatMap((side) => [...side.children]))
     assert.equal(band.getAttribute("href"), `#${seam.id}`);
 });
@@ -167,7 +184,7 @@ test("each part of a painted sheet that lies off the land wears that ground's ow
           .filter((c): c is string => c !== null && c !== "none"),
       ),
     ].sort();
-  const { ink, inkSoft, paper } = STYLES.painted;
+  const { ink, inkSoft, paper, road, realmKeyStroke, realmTints } = STYLES.painted;
   assert.deepEqual(inksOf("#layer-sea-decor"), ["#16323b", "#9cc4bb"]);
   assert.deepEqual(inksOf("#layer-bestiary"), ["#16323b", "#9cc4bb"]);
   assert.deepEqual(inksOf("#layer-compass"), ["#060a08", "#fbf2d8"]);
@@ -175,6 +192,11 @@ test("each part of a painted sheet that lies off the land wears that ground's ow
   assert.deepEqual(inksOf("#layer-scalebar"), [ink, paper].sort());
   assert.deepEqual(inksOf("#layer-cartouche"), [ink, inkSoft, paper].sort());
   assert.deepEqual(attrs(all(sheet, "#layer-legend text"), "fill").sort(), [ink, inkSoft].sort());
+  assert.deepEqual(
+    inksOf("#layer-legend"),
+    [ink, inkSoft, paper, road, realmKeyStroke, realmTints[0]!, "#4f98a0"].sort(),
+    "the key's river is the panel's own, and its names are edged in the panel's paper",
+  );
 });
 
 test("the bottom margin names a painted sheet's sea, and every other style by its name alone (Issue #1616, rulings 3 and 9)", () => {
@@ -191,7 +213,7 @@ test("a sheet is drawn in two parts, and the two joined are the whole sheet byte
     assert.ok(picture !== null, "a painted sheet has a picture to come");
     const drawn = picture();
     assert.ok(!lines.includes("data:image"), "the lines carry no picture");
-    assert.match(lines, /<image id="layer-paint" x="0" y="0" /, "they carry an empty place for it");
+    assert.match(lines, /<image id="layer-paint" x=[^>]*\/>/, "they carry an empty place for it");
     assert.match(
       lines,
       /<rect x="0" y="0" width="400" height="[\d.]+" fill="#060d12"\/>/,
@@ -225,32 +247,59 @@ test("the picture is this sheet's own paint: its world, its names, the style's l
   const { ctx, labelled } = layOut(realms, opts);
   const { look } = STYLES.painted.paint!;
   const bytesFor = (names: typeof labelled.nameBoxes): string =>
-    Buffer.from(encodeJpeg(paint(readSheet(pictureSource(ctx, names)), look, pictureView(400)), 80)).toString("base64");
+    Buffer.from(encodeJpeg(paint(readSheet(pictureSource(ctx, names)), look, PICTURE_VIEW), 80)).toString("base64");
   const drawn = picture().split(",")[1]!;
   assert.ok(drawn === bytesFor(labelled.nameBoxes), "the painter's own bytes for this layout");
   assert.ok(drawn !== bytesFor([]), "and the names are among what it was handed");
 });
 
-test("the paint is one and a half dots to a sheet unit, and a sheet past 1500 is the same picture enlarged (Issue #1616, ruling 22)", () => {
-  assert.deepEqual(
-    [400, 1500, 3000, 6000].map((widthPx) => pictureView(widthPx).scale * 1500),
-    [600, 2250, 2250, 2250],
-    "dots across",
-  );
-  const readingAt = (widthPx: number) => {
+test("the paint is one and a half dots to a unit of a 1500 sheet, whatever the sheet's own width (Issue #1616, ruling 22)", () => {
+  assert.deepEqual(PICTURE_VIEW, { scale: 1.5, zoom: 1 });
+});
+
+test("at every width the picture lies true under its sheet's lines: the land under the towns and the coast, the clearings under the names (Issue #1641)", () => {
+  type Points = ReadonlyArray<readonly [number, number]>;
+  for (const widthPx of [900, 1500, 2000, 3000]) {
+    const opts: RenderOptions = { ...FULL, widthPx };
+    const { ctx, labelled } = layOut(realms, opts);
+    const source = pictureSource(ctx, labelled.nameBoxes);
+    const frame = sheetOf(realms, opts).querySelector("#layer-paint")!;
+    assert.equal(frame.getAttribute("preserveAspectRatio"), "none", "the picture fills its frame");
+    const [left, top, width, height] = ["x", "y", "width", "height"].map((name) => Number(frame.getAttribute(name)));
+    const across = width! / source.proj.widthPx;
+    const down = height! / source.proj.heightPx;
+    const towns = (proj: typeof ctx.proj): Points => realms.settlements.map((t) => [proj.px(t.x), proj.py(t.y)]);
+    const corners = (boxes: typeof labelled.nameBoxes): Points =>
+      boxes.flatMap(({ x, y, w, h }) => [[x, y] as const, [x + w, y + h] as const]);
+    const pairs: ReadonlyArray<readonly [what: string, painted: Points, drawn: Points]> = [
+      ["towns", towns(source.proj), towns(ctx.proj)],
+      ["coast", source.coast.flat(), ctx.coastRings.flat()],
+      ["names", corners(source.names), corners(labelled.nameBoxes)],
+    ];
+    for (const [what, painted, drawn] of pairs) {
+      assert.ok(
+        drawn.length > 0 && painted.length === drawn.length,
+        `${widthPx} wide, ${what}: as many as the sheet has`,
+      );
+      const off = painted.map(([x, y], i) =>
+        Math.hypot(left! + x * across - drawn[i]![0], top! + y * down - drawn[i]![1]),
+      );
+      assert.ok(Math.max(...off) < 1e-6, `${widthPx} wide, ${what}: ${Math.max(...off)} off`);
+    }
+  }
+});
+
+test("a sheet of any width has the mountains and hills of the 1500 one (Issue #1641)", () => {
+  const heights = (widthPx: number): string[] => {
     const { ctx, labelled } = layOut(realms, { ...FULL, widthPx });
-    return readSheet(pictureSource(ctx, labelled.nameBoxes));
+    const reading = readSheet(pictureSource(ctx, labelled.nameBoxes));
+    return seatStamps(reading, layPlanes(reading, PICTURE_VIEW))
+      .filter((stamp) => stamp.kind !== "tree")
+      .map((stamp) => `${stamp.kind} ${stamp.x.toFixed(2)} ${stamp.y.toFixed(2)} ${stamp.hh.toFixed(2)}`);
   };
-  const [plain, wide] = [readingAt(1500), readingAt(3000)];
-  assert.equal(wide.sheet.widthPx, 1500, "a wide sheet is read as a 1500 one");
-  assert.ok(plain.towns.length > 0 && plain.names.length > 0, "chart 42 has towns and names to read");
-  assert.equal(wide.towns.length, plain.towns.length);
-  plain.towns.forEach(([x, y], i) => {
-    const [wx, wy] = wide.towns[i]!;
-    assert.ok(Math.hypot(wx - x, wy - y) < 1, `town ${i} stands where it does at 1500`);
-  });
-  const heights = (reading: typeof plain): string[] => reading.names.map((b) => b.h.toFixed(1));
-  assert.deepEqual(heights(wide), heights(plain), "a name's room is read at the size it has at 1500");
+  const plain = heights(1500);
+  assert.ok(plain.length > 0, "chart 42 has mountains");
+  for (const widthPx of [900, 2000, 3000]) assert.deepEqual(heights(widthPx), plain, `${widthPx} wide`);
 });
 
 test("a close-up is refused in the painted style with a sentence, until one can be painted (Issue #1641)", () => {
