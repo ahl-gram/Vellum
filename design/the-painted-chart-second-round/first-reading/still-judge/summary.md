@@ -1,0 +1,1 @@
+Not owed, so nothing was drawn or sent. Base `5956fb85` (merge-base with `origin/main`, and HEAD). `git diff --stat 5956fb85 -- src` with the site directories left out prints no change, and the dispatch names no sheets as the arms of a comparison for the judge.

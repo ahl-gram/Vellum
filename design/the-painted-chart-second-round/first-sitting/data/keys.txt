@@ -1,0 +1,18 @@
+chart 42
+  the painted key 171 by 348 units; lies over no place
+  today's key     190 by 311 units; lies over no place
+chart 61
+  the painted key 171 by 370 units; lies over Nairza (village)
+  today's key     190 by 330 units; lies over Nairza (village)
+chart 47
+  the painted key 171 by 370 units; lies over no place
+  today's key     190 by 330 units; lies over no place
+chart 34
+  the painted key 171 by 348 units; lies over Duugbalik (village), Tengkebalik (village), Gangaibalik (village)
+  today's key     190 by 311 units; lies over Duugbalik (village), Tengkebalik (village), Gangaibalik (village)
+close-up 34-close
+  the painted key 171 by 271 units; lies over no place
+close-up 61-close
+  the painted key 171 by 240 units; lies over no place
+the deepest close-up of chart 42
+  the painted key 171 by 243 units; lies over no place

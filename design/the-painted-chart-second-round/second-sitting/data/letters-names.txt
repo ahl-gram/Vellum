@@ -1,0 +1,13 @@
+names: names on the map under 4.5 to 1, as round one read them / with each letter drawn once.
+42-deep-fall, 41 names on the map: 1500: 0 / 0, lowest 8.98
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: LAUKUWELUA 11 of 1072 (mark Wuwatau (village) 11), River Noa 30 of 170 (mark Lamahai (town) 30), The Roanono Falls 2 of 314 (mark Kehenainui (village) 2), The Waters of Lalo 73 of 300 (mark Laukuwelua (capital) 73), River Ren 1 of 167 (mark Naukoa (town) 1)
+119-deep, 45 names on the map: 1500: 0 / 0, lowest 7.93
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: The Qaafara Flow 26 of 326 (mark Naimnaa (village) 26)
+119-move, 45 names on the map: 1500: 0 / 0, lowest 7.93
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 1500: none
+   letters on a mark: The Qaafara Flow 26 of 326 (mark Naimnaa (village) 26)

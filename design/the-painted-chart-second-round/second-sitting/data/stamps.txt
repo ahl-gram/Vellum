@@ -1,0 +1,10 @@
+depth 1, step: 1.26 times as large as on the whole map; mountains 94, hills 421, trees 8593
+depth 1, round-one: 1.43 times as large as on the whole map; mountains 74, hills 286, trees 6587
+depth 2, step: 1.59 times as large as on the whole map; mountains 62, hills 341, trees 3746
+depth 2, round-one: 2.05 times as large as on the whole map; mountains 31, hills 157, trees 2254
+depth 3, step: 2.00 times as large as on the whole map; mountains 26, hills 171, trees 1120
+depth 3, round-one: 2.93 times as large as on the whole map; mountains 12, hills 46, trees 504
+depth 4, step: 2.52 times as large as on the whole map; mountains 26, hills 33, trees 194
+depth 4, round-one: 4.19 times as large as on the whole map; mountains 5, hills 9, trees 65
+depth 5, step: 3.17 times as large as on the whole map; mountains 7, hills 24, trees 249
+depth 5, round-one: 6.00 times as large as on the whole map; mountains 0, hills 6, trees 67

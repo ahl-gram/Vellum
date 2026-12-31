@@ -1,0 +1,62 @@
+whole maps, 120, panels where they stand
+  not printed, and today's prints them: 1: chart 46 KRO
+  printed wholly under a panel, every letter: 0
+  half their letters or more under a panel, and not on today's: 0
+  fewer than half, one or more, where today's has none: 0
+  of the 4725 names today's map prints with every letter clear, printed over by another name, one letter or more: 8: chart 29 GRAUND 1 of 6 by THE HJERGHJE TORRENT; chart 11 THE WATERS OF KALAI 2 of 16 by GREATER LALAU; chart 54 MARERAMAR 1 of 9 by THE MARIAWATER; chart 54 THIMOCOVE 1 of 9 by THE TALIALWATER; chart 66 MUATLIAXCO 1 of 10 by THE WATERS OF LACUA; chart 28 STENURGFELL 1 of 11 by THE HJAURKGA TORRENT; chart 57 THE NIODORVAWATER 1 of 16 by CIONONIA; chart 85 THE HASTSKO TORRENT 1 of 17 by GREATER GARKDREI
+    of those, half their letters or more: 0
+  printed over on today's map too, and worse here: 0
+  a panel would move, if it may not cover a place whose name today's map prints clear, half or more of its picture or of its name: on 2 sheets, for 2 places: chart 46 KRO (village, 100 in 100 of its picture, 0 under today's); chart 89 ELAELAS (seat, 66 in 100 of its picture, 28 under today's); 0 of those places lie half or more under today's panel already, their names clear of it
+whole maps, 120, panels moved off
+  not printed, and today's prints them: 0
+  printed wholly under a panel, every letter: 0
+  half their letters or more under a panel, and not on today's: 0
+  fewer than half, one or more, where today's has none: 0
+  of the 4725 names today's map prints with every letter clear, printed over by another name, one letter or more: 8: chart 29 GRAUND 1 of 6 by THE HJERGHJE TORRENT; chart 11 THE WATERS OF KALAI 2 of 16 by GREATER LALAU; chart 54 MARERAMAR 1 of 9 by THE MARIAWATER; chart 54 THIMOCOVE 1 of 9 by THE TALIALWATER; chart 66 MUATLIAXCO 1 of 10 by THE WATERS OF LACUA; chart 28 STENURGFELL 1 of 11 by THE HJAURKGA TORRENT; chart 57 THE NIODORVAWATER 1 of 16 by CIONONIA; chart 85 THE HASTSKO TORRENT 1 of 17 by GREATER GARKDREI
+    of those, half their letters or more: 0
+  printed over on today's map too, and worse here: 0
+whole maps, 120, no key
+  not printed, and today's prints them: 0
+  printed wholly under a panel, every letter: 0
+  half their letters or more under a panel, and not on today's: 0
+  fewer than half, one or more, where today's has none: 0
+  of the 4725 names today's map prints with every letter clear, printed over by another name, one letter or more: 8: chart 29 GRAUND 1 of 6 by THE HJERGHJE TORRENT; chart 11 THE WATERS OF KALAI 2 of 16 by GREATER LALAU; chart 54 MARERAMAR 1 of 9 by THE MARIAWATER; chart 54 THIMOCOVE 1 of 9 by THE TALIALWATER; chart 66 MUATLIAXCO 1 of 10 by THE WATERS OF LACUA; chart 28 STENURGFELL 1 of 11 by THE HJAURKGA TORRENT; chart 57 THE NIODORVAWATER 1 of 16 by CIONONIA; chart 85 THE HASTSKO TORRENT 1 of 17 by GREATER GARKDREI
+    of those, half their letters or more: 0
+  printed over on today's map too, and worse here: 0
+close-ups, 1121, panels where they stand
+  not printed, and today's prints them: 5: chart 1 depth 1 at 0.5 0.3125 LITLUANTLAN; chart 2 depth 1 at 0.5 0.5 BIL; chart 2 depth 1 at 0.5 0.6875 BIL; chart 9 depth 1 at 0.4375 0.6875 AZAZAR; chart 16 depth 1 at 0.5 0.4375 WERILHOLLOW
+  printed wholly under a panel, every letter: 6: chart 1 depth 2 at 0.6875 0.6875 PEN; chart 2 depth 1 at 0.3125 0.4375 SOSKIN; chart 5 depth 1 at 0.5 0.6875 ZVU; chart 14 depth 1 at 0.5625 0.75 LEN; chart 16 depth 1 at 0.3125 0.3125 GWEIGLADE; chart 20 depth 1 at 0.1875 0.4375 NAXA
+  half their letters or more under a panel, and not on today's: 0
+  fewer than half, one or more, where today's has none: 0
+  of the 11240 names today's map prints with every letter clear, printed over by another name, one letter or more: 3: chart 1 depth 2 at 0.5 0.34375 XAMUAL 6 of 6 by THE FIFTH SUN OF TZANIC; chart 20 depth 1 at 0.125 0.5 CHUANPEC 7 of 8 by THE EMPIRE OF PILEL; chart 6 depth 2 at 0.65625 0.34375 BREI 2 of 4 by THE THIEL COMPACT
+    of those, half their letters or more: 3: chart 1 depth 2 at 0.5 0.34375 XAMUAL; chart 20 depth 1 at 0.125 0.5 CHUANPEC; chart 6 depth 2 at 0.65625 0.34375 BREI
+  printed over on today's map too, and worse here: 0
+  a panel lies on the compass: 0
+  a panel would move, if it may not cover a place whose name today's map prints clear, half or more of its picture or of its name: on 50 sheets, for 50 places; 27 of those places lie half or more under today's panel already, their names clear of it
+close-ups, 1121, panels moved off
+  not printed, and today's prints them: 0
+  printed wholly under a panel, every letter: 0
+  half their letters or more under a panel, and not on today's: 0
+  fewer than half, one or more, where today's has none: 0
+  of the 11240 names today's map prints with every letter clear, printed over by another name, one letter or more: 1: chart 20 depth 1 at 0.125 0.5 CHUANPEC 7 of 8 by THE EMPIRE OF PILEL
+    of those, half their letters or more: 1: chart 20 depth 1 at 0.125 0.5 CHUANPEC
+  printed over on today's map too, and worse here: 0
+  a panel lies on the compass: 0
+today's own maps in the new pictures, 120, names that move
+  not printed, and today's prints them: 0
+  printed wholly under a panel, every letter: 0
+  half their letters or more under a panel, and not on today's: 0
+  fewer than half, one or more, where today's has none: 0
+  of the 4859 names today's map prints with every letter clear, printed over by another name, one letter or more: 5: chart 29 GRAUND 1 of 6 by THE HJERGHJE TORRENT; chart 54 MARERAMAR 1 of 9 by THE MARIAWATER; chart 66 MUATLIAXCO 1 of 10 by THE WATERS OF LACUA; chart 28 STENURGFELL 1 of 11 by THE HJAURKGA TORRENT; chart 59 THE RANA FALLS 1 of 12 by DEEP WAUTE
+    of those, half their letters or more: 0
+  printed over on today's map too, and worse here: 0
+today's own maps in the new pictures, 120, names where they fall
+  not printed, and today's prints them: 39: chart 2 VYD; chart 6 GWITHE; chart 8 TALIMAR; chart 8 THE ORIWATER; chart 15 RULBA; chart 15 THE BREKSTYD LIMAN; chart 16 ELIELAMERE; chart 27 THE LAIRVI RUN; chart 33 THE BRARBRU REKA; chart 33 THE PYR REKA; chart 36 GWAELGWI; chart 38 RIVER RERE; chart 42 WUWATAU; chart 44 MALED; chart 46 THE TRIDKRUD REKA; chart 47 BYNDAD; chart 48 CHECHOUSHIMA; chart 50 SITTEI; chart 52 SKAROGATE; chart 60 BAINGGETAI; chart 64 MALUSKARA; chart 64 ZOGATDATH; chart 64 THODDRYA; chart 67 OCHOL; chart 68 THE WATERS OF CHEGUNG; chart 73 THE BLACK GRADRYA; chart 78 ELIFE; chart 81 DORGHOLD; chart 81 LAKE GUKROK; chart 90 BYNMI; chart 91 THE CHIAPAN; chart 92 THE WANA POOL; chart 95 THE WATERS OF MAU; chart 96 WADI FARAI; chart 97 RIVER SELIDORSA; chart 100 DEDBARA; chart 107 SHEZEKAWA; chart 116 LEMIR; chart 116 RIVER AELABRAE
+  printed wholly under a panel, every letter: 0
+  half their letters or more under a panel, and not on today's: 0
+  fewer than half, one or more, where today's has none: 0
+  of the 4859 names today's map prints with every letter clear, printed over by another name, one letter or more: 4: chart 36 LORALASHOLLOW 2 of 13 by THE SILVER BRELWAE; chart 54 MARERAMAR 1 of 9 by THE MARIAWATER; chart 66 MUATLIAXCO 1 of 10 by THE WATERS OF LACUA; chart 28 STENURGFELL 1 of 11 by THE HJAURKGA TORRENT
+    of those, half their letters or more: 0
+  printed over on today's map too, and worse here: 0
+today's own whole maps: 8 printed over by another by a letter or more, 0 by half; 2 with a letter or more under a panel
+today's own close-ups: 1 printed over by another by a letter or more, 0 by half; 93 with a letter or more under a panel

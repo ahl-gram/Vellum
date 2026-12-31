@@ -1,0 +1,7 @@
+Node v26.15.1, on this Mac. Five fresh runs of each; the middle one, and all five in brackets.
+world, one painting: lines by 705 ms (701, 702, 705, 708, 719); painted by 2375 ms (2351, 2354, 2375, 2393, 2398)
+world, a rough painting first: lines by 714 ms (711, 711, 714, 721, 726); rough by 1323 ms (1315, 1322, 1323, 1325, 1326); painted by 3018 ms (2997, 3000, 3018, 3018, 3022)
+close, one painting: lines by 1099 ms (1089, 1099, 1099, 1108, 1111); painted by 3586 ms (3539, 3575, 3586, 3597, 3603)
+close, a rough painting first: lines by 1105 ms (1101, 1104, 1105, 1107, 1115); rough by 1890 ms (1882, 1889, 1890, 1894, 1897); painted by 4459 ms (4442, 4452, 4459, 4474, 4480)
+deepest, one painting: lines by 2026 ms (2020, 2023, 2026, 2028, 2032); painted by 4086 ms (4077, 4085, 4086, 4088, 4103)
+deepest, a rough painting first: lines by 2037 ms (2022, 2030, 2037, 2040, 2082); rough by 2692 ms (2675, 2689, 2692, 2705, 2737); painted by 4761 ms (4713, 4752, 4761, 4781, 4788)

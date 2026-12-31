@@ -1,0 +1,25 @@
+Chart 42. Of the land, how much reads as another colour of the key than the one the map gave it, and how far its colour moved (a difference of about 2 is the least an eye sees).
+bright, vegetation, the theme at 85% over the paint: 14% reads as another colour of the key; the middle cell moved 3.1
+bright, vegetation, the theme at 70% over the paint: 26% reads as another colour of the key; the middle cell moved 6.1
+bright, vegetation, the theme at 45% over the paint: 40% reads as another colour of the key; the middle cell moved 11.0
+bright, climate, the theme at 85% over the paint: 4% reads as another colour of the key; the middle cell moved 4.8
+bright, climate, the theme at 70% over the paint: 13% reads as another colour of the key; the middle cell moved 9.6
+bright, climate, the theme at 45% over the paint: 27% reads as another colour of the key; the middle cell moved 17.8
+bright, moisture, the theme at 85% over the paint: 15% reads as another colour of the key; the middle cell moved 4.4
+bright, moisture, the theme at 70% over the paint: 34% reads as another colour of the key; the middle cell moved 8.7
+bright, moisture, the theme at 45% over the paint: 60% reads as another colour of the key; the middle cell moved 16.0
+bright, population, the theme at 85% over the paint: 3% reads as another colour of the key; the middle cell moved 5.5
+bright, population, the theme at 70% over the paint: 48% reads as another colour of the key; the middle cell moved 11.1
+bright, population, the theme at 45% over the paint: 66% reads as another colour of the key; the middle cell moved 20.3
+deep, vegetation, the theme at 85% over the paint: 22% reads as another colour of the key; the middle cell moved 4.2
+deep, vegetation, the theme at 70% over the paint: 36% reads as another colour of the key; the middle cell moved 8.2
+deep, vegetation, the theme at 45% over the paint: 54% reads as another colour of the key; the middle cell moved 15.2
+deep, climate, the theme at 85% over the paint: 1% reads as another colour of the key; the middle cell moved 5.6
+deep, climate, the theme at 70% over the paint: 13% reads as another colour of the key; the middle cell moved 11.1
+deep, climate, the theme at 45% over the paint: 31% reads as another colour of the key; the middle cell moved 20.6
+deep, moisture, the theme at 85% over the paint: 16% reads as another colour of the key; the middle cell moved 5.1
+deep, moisture, the theme at 70% over the paint: 38% reads as another colour of the key; the middle cell moved 10.1
+deep, moisture, the theme at 45% over the paint: 66% reads as another colour of the key; the middle cell moved 18.7
+deep, population, the theme at 85% over the paint: 6% reads as another colour of the key; the middle cell moved 5.0
+deep, population, the theme at 70% over the paint: 45% reads as another colour of the key; the middle cell moved 10.0
+deep, population, the theme at 45% over the paint: 59% reads as another colour of the key; the middle cell moved 18.4

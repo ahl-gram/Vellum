@@ -1,0 +1,97 @@
+letters on TOWN marks at 1500 (round-one mask, body > 75): name n of ink dots (share) on whose mark
+34-antique-key: SHEIGAN 2/703 (0%) on ? 2; Road 18/91 (20%) on ? 7,  11
+34-antique-lit: SHEIGAN 2/703 (0%) on ? 2
+34-antique: SHEIGAN 2/703 (0%) on ? 2
+34-bright-key: none
+34-bright-names-fall: SHEIGAN 2/748 (0%) on ? 1, Loollo (village) 1
+34-bright-names-keep: none
+34-bright: none
+34-close-antique: none
+34-close-bright: none
+34-close-deep: none
+34-close-limned: none
+34-deep: none
+34-limned: none
+42-antique-climate: LAUKUWELUA 2/1002 (0%) on  2; River Noa 2/155 (1%) on  1, ? 1; The Roanono Falls 4/277 (1%) on  4; The Waters of Lalo 11/272 (4%) on ? 10,  1
+42-antique-inked: River Noa 34/155 (22%) on #tm-antique-town 34; The Roanono Falls 2/277 (1%) on #tm-antique-village 2; The Waters of Lalo 80/272 (29%) on ? 4, #tm-antique-capital 76; River Ren 5/156 (3%) on #tm-antique-town 5
+42-antique-key: LAUKUWELUA 2/1002 (0%) on  2; River Noa 2/155 (1%) on  1, ? 1; The Roanono Falls 4/277 (1%) on  4; The Waters of Lalo 11/272 (4%) on ? 10,  1
+42-antique-lit: LAUKUWELUA 2/1002 (0%) on  2; River Noa 2/155 (1%) on  1, ? 1; The Roanono Falls 4/277 (1%) on  4; The Waters of Lalo 11/272 (4%) on ? 10,  1
+42-antique-moisture: LAUKUWELUA 2/1002 (0%) on  2; River Noa 2/155 (1%) on  1, ? 1; The Roanono Falls 4/277 (1%) on  4; The Waters of Lalo 11/272 (4%) on ? 10,  1
+42-antique-population: LAUKUWELUA 2/1002 (0%) on  2; River Noa 2/155 (1%) on  1, ? 1; The Roanono Falls 4/277 (1%) on  4; The Waters of Lalo 11/272 (4%) on ? 10,  1
+42-antique-vegetation: LAUKUWELUA 2/1002 (0%) on  2; River Noa 2/155 (1%) on  1, ? 1; The Roanono Falls 4/277 (1%) on  4; The Waters of Lalo 11/272 (4%) on ? 10,  1
+42-antique: LAUKUWELUA 2/1002 (0%) on  2; River Noa 2/155 (1%) on  1, ? 1; The Roanono Falls 4/277 (1%) on  4; The Waters of Lalo 11/272 (4%) on ? 10,  1
+42-bright-climate-aside: none
+42-bright-climate-beneath: none
+42-bright-dots: none
+42-bright-edge-one: none
+42-bright-edge-strong: none
+42-bright-key-night: none
+42-bright-key: none
+42-bright-moisture-aside: none
+42-bright-moisture-beneath: none
+42-bright-names-fall: LAUKUWELUA 8/1078 (1%) on Wuwatau (village) 8; River Noa 35/170 (21%) on Lamahai (town) 35; The Roanono Falls 2/314 (1%) on Kehenainui (village) 2; The Waters of Lalo 88/300 (29%) on ? 4, Laukuwelua (capital) 84; River Ren 5/167 (3%) on Naukoa (town) 5
+42-bright-names-keep: none
+42-bright-no-reeds: none
+42-bright-population-aside: none
+42-bright-population-beneath: none
+42-bright-vegetation-aside: none
+42-bright-vegetation-beneath: none
+42-bright-winter: none
+42-bright-words-sea: none
+42-bright: none
+42-deep-climate-aside: none
+42-deep-climate-beneath: none
+42-deep-dots: none
+42-deep-edge-one: none
+42-deep-edge-strong: none
+42-deep-key-night: none
+42-deep-key: none
+42-deep-moisture-aside: none
+42-deep-moisture-beneath: none
+42-deep-population-aside: none
+42-deep-population-beneath: none
+42-deep-vegetation-aside: none
+42-deep-vegetation-beneath: none
+42-deep-winter: none
+42-deep-words-sea: none
+42-deep: none
+42-deepest-antique: The Environs of Noloatatani 23/2368 (1%) on Toatarautani 23
+42-deepest-bright-key: The Environs of Noloatatani 22/2336 (1%) on Toatarautani (farmstead) 22
+42-deepest-bright: The Environs of Noloatatani 22/2336 (1%) on Toatarautani (farmstead) 22
+42-deepest-deep: The Environs of Noloatatani 22/2336 (1%) on Toatarautani (farmstead) 22
+42-deepest-limned: The Environs of Noloatatani 22/2336 (1%) on Toatarautani (farmstead) 22
+42-limned-edge-one: none
+42-limned-edge-strong: none
+42-limned-key-night: none
+42-limned-key: none
+42-limned-winter: none
+42-limned-words-sea: none
+42-limned: none
+47-antique-key: Rusve 4/102 (4%) on ? 2,  2
+47-antique-lit: Rusve 4/102 (4%) on ? 2,  2
+47-antique: Rusve 4/102 (4%) on ? 2,  2
+47-bright-key: none
+47-bright-names-fall: Rusve 24/119 (20%) on ? 5, Byndad (village) 19; The Mer Reka 3/257 (1%) on ? 2, Rusve (village) 1
+47-bright-names-keep: none
+47-bright: none
+47-deep: none
+47-limned: none
+61-antique-key: The Waters of Azainai 10/327 (3%) on ? 4,  6
+61-antique-lit: The Waters of Azainai 10/327 (3%) on ? 4,  6
+61-antique: The Waters of Azainai 10/327 (3%) on ? 4,  6
+61-bright-key: none
+61-bright-names-fall: Mirsahesh 5/232 (2%) on Shaisharaqash (village) 5; The Waters of Ishu 6/302 (2%) on ? 2, Saha (town) 4; The Waters of Azainai 26/374 (7%) on Azilazu (village) 26
+61-bright-names-keep: none
+61-bright-winter: none
+61-bright: none
+61-close-antique: none
+61-close-bright: none
+61-close-deep: none
+61-close-limned: none
+61-deep-winter: none
+61-deep: none
+61-limned: none
+r1-42-bright: LAUKUWELUA 5/1066 (0%) on #pm-village 5; Lamahai 1/230 (0%) on #pm-town 1; Noloatatani 1/338 (0%) on #pm-town 1; River Noa 23/170 (14%) on ? 3, #pm-town 20; The Roanono Falls 4/314 (1%) on #pm-village 4; The Waters of Lalo 61/300 (20%) on #pm-capital 59, ? 2
+r1-42-deep: LAUKUWELUA 5/1066 (0%) on #pm-village 5; Lamahai 1/230 (0%) on #pm-town 1; Noloatatani 1/338 (0%) on #pm-town 1; River Noa 23/170 (14%) on ? 3, #pm-town 20; The Roanono Falls 4/314 (1%) on #pm-village 4; The Waters of Lalo 61/300 (20%) on #pm-capital 59, ? 2
+r1-42-limned: LAUKUWELUA 5/1066 (0%) on #pm-village 5; Lamahai 1/230 (0%) on #pm-town 1; Noloatatani 1/338 (0%) on #pm-town 1; River Noa 23/170 (14%) on ? 3, #pm-town 20; The Roanono Falls 4/314 (1%) on #pm-village 4; The Waters of Lalo 61/300 (20%) on #pm-capital 59, ? 2
+r1-today-42-antique: LAUKUWELUA 2/1002 (0%) on  2; River Noa 2/155 (1%) on  1, ? 1; The Roanono Falls 4/277 (1%) on  4; The Waters of Lalo 11/272 (4%) on ? 10,  1

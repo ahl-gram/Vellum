@@ -1,0 +1,23 @@
+charts 1 to 24 (24 charts), 1145 sheets; a place is hidden when half or more of its redrawn mark's box lies under one panel, and touched when any of it does
+whole maps: 24 sheets
+  today's seats: 1 of 24 (4%) hide a place, 0 of 24 (0%) a town or greater; places hidden by the title 0, the scale 0, the key 1; towns or greater by the title 0, the scale 0, the key 0; touched on 1 of 24 (4%)
+  moved off: 0 of 24 (0%) still hide a place, 0 of 24 (0%) a town or greater; touched on 0 of 24 (0%); a panel moved on 1 of 24 (4%): the title on 0, the scale on 0, the key on 1
+depth 1: 221 sheets
+  today's seats: 88 of 221 (40%) hide a place, 40 of 221 (18%) a town or greater; places hidden by the title 19, the scale 6, the key 92; towns or greater by the title 4, the scale 1, the key 42; touched on 91 of 221 (41%)
+  moved off: 0 of 221 (0%) still hide a place, 0 of 221 (0%) a town or greater; touched on 0 of 221 (0%); a panel moved on 92 of 221 (42%): the title on 18, the scale on 14, the key on 82
+depth 2: 225 sheets
+  today's seats: 29 of 225 (13%) hide a place, 16 of 225 (7%) a town or greater; places hidden by the title 15, the scale 2, the key 15; towns or greater by the title 7, the scale 2, the key 8; touched on 35 of 225 (16%)
+  moved off: 0 of 225 (0%) still hide a place, 0 of 225 (0%) a town or greater; touched on 0 of 225 (0%); a panel moved on 38 of 225 (17%): the title on 18, the scale on 10, the key on 25
+depth 3: 225 sheets
+  today's seats: 109 of 225 (48%) hide a place, 4 of 225 (2%) a town or greater; places hidden by the title 35, the scale 19, the key 101; towns or greater by the title 2, the scale 0, the key 2; touched on 114 of 225 (51%)
+  moved off: 0 of 225 (0%) still hide a place, 0 of 225 (0%) a town or greater; touched on 0 of 225 (0%); a panel moved on 115 of 225 (51%): the title on 31, the scale on 30, the key on 95
+depth 4: 225 sheets
+  today's seats: 29 of 225 (13%) hide a place, 1 of 225 (0%) a town or greater; places hidden by the title 9, the scale 2, the key 19; towns or greater by the title 1, the scale 0, the key 0; touched on 31 of 225 (14%)
+  moved off: 0 of 225 (0%) still hide a place, 0 of 225 (0%) a town or greater; touched on 0 of 225 (0%); a panel moved on 32 of 225 (14%): the title on 10, the scale on 3, the key on 27
+depth 5: 225 sheets
+  today's seats: 78 of 225 (35%) hide a place, 0 of 225 (0%) a town or greater; places hidden by the title 23, the scale 14, the key 60; towns or greater by the title 0, the scale 0, the key 0; touched on 82 of 225 (36%)
+  moved off: 0 of 225 (0%) still hide a place, 0 of 225 (0%) a town or greater; touched on 0 of 225 (0%); a panel moved on 83 of 225 (37%): the title on 23, the scale on 20, the key on 66
+all five depths: 1121 sheets
+  today's seats: 333 of 1121 (30%) hide a place, 61 of 1121 (5%) a town or greater; places hidden by the title 101, the scale 43, the key 287; towns or greater by the title 14, the scale 3, the key 52; touched on 353 of 1121 (31%)
+  moved off: 0 of 1121 (0%) still hide a place, 0 of 1121 (0%) a town or greater; touched on 0 of 1121 (0%); a panel moved on 360 of 1121 (32%): the title on 100, the scale on 77, the key on 295
+still under a moved panel, any part: none

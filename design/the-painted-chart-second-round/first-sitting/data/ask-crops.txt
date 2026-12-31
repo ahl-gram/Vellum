@@ -1,0 +1,66 @@
+Each crop on a decision page: where it is on its sheet, how many dots of a phone's screen to one sheet unit, its smallest name in those dots, and the names it holds whole, each with its contrast at full size and in the Explorer on a plain screen.
+ask-01-lettering 42-bright-edge-one [845,395,320,180] at 1.14 to 1; smallest name 12.0 dots; whole: Naukoa 7.72/4.33, Loatunui 7.4/5.4, Lokai 3.27/2.8, River Naikai 6.12/3.29, River Ren 5.29/3.21
+ask-01-lettering 42-bright [845,395,320,180] at 1.14 to 1; smallest name 12.0 dots; whole: Naukoa 13.14/6.15, Loatunui 12.48/8.64, Lokai 8.6/5.36, River Naikai 8.62/4.49, River Ren 8.13/4.36
+ask-01-lettering 42-bright-edge-strong [845,395,320,180] at 1.14 to 1; smallest name 12.0 dots; whole: Naukoa 14.5/8.2, Loatunui 14.25/11.07, Lokai 11.38/8.27, River Naikai 10.14/5.67, River Ren 10.23/5.74
+ask-01-lettering 42-bright-winter [845,395,320,180] at 1.14 to 1; smallest name 12.0 dots; whole: Naukoa 12.4/4.94, Loatunui 11.51/7.14, Lokai 8.43/5.22, River Naikai 7.51/3.39, River Ren 7.1/3.51
+ask-01-lettering 42-antique [845,395,320,180] at 1.14 to 1; smallest name 12.0 dots; whole: Naukoa 4.44/3.11, Loatunui 5.12/2.96, River Naikai 2.18/1.63, River Ren 2.22/1.8
+ask-02-limned 42-limned [1040,908,262,90] at 1.40 to 1; smallest name 17.5 dots; whole: Rauhoahai, the Eater of Anchors 4.74/2.84
+ask-02-limned 42-limned [845,395,320,180] at 1.14 to 1; smallest name 12.0 dots; whole: Naukoa 12.54/7.43, Loatunui 11.54/8.7, Lokai 10.82/8.71, River Naikai 6.28/3.48, River Ren 5.57/2.89
+ask-02-limned 47-limned [600,140,262,185] at 1.40 to 1; smallest name 14.7 dots; whole: Tro, the Eater of Anchors 4.79/2.87, The Mer Reka 6.11/3.38, The Trova 6.52/3.44
+ask-02-limned 47-limned [530,485,262,110] at 1.40 to 1; smallest name 14.7 dots; whole: Bruntre 13.29/8.28, River Stad 5.3/2.96, The Krisan Reka 6.47/3
+ask-02-limned 34-limned [560,140,262,115] at 1.40 to 1; smallest name 17.5 dots; whole: Nelchir 4.75/2.77
+ask-02-limned 34-limned [560,480,262,170] at 1.40 to 1; smallest name 14.7 dots; whole: Lutyei 11.41/6.2, Rig 14.54/9.25, Guutoor 11/5.71, Khilol 12.98/6.58, River Redu 4.89/2.36, The Der Gol 5.3/3.04, The Waters of Soongchun 5.13/2.31
+ask-02-limned 42-bright [845,395,320,180] at 1.14 to 1; smallest name 12.0 dots; whole: Naukoa 13.14/6.15, Loatunui 12.48/8.64, Lokai 8.6/5.36, River Naikai 8.62/4.49, River Ren 8.13/4.36
+ask-02-limned 42-deep [845,395,320,180] at 1.14 to 1; smallest name 12.0 dots; whole: Naukoa 14.25/7.46, Loatunui 13.86/10.13, Lokai 10.16/6.55, River Naikai 9.39/5.15, River Ren 9.24/5.43
+ask-02-limned 42-antique [845,395,320,180] at 1.14 to 1; smallest name 12.0 dots; whole: Naukoa 4.44/3.11, Loatunui 5.12/2.96, River Naikai 2.18/1.63, River Ren 2.22/1.8
+ask-03-which-sea 42-bright [845,395,320,180] at 1.14 to 1; smallest name 12.0 dots; whole: Naukoa 13.14/6.15, Loatunui 12.48/8.64, Lokai 8.6/5.36, River Naikai 8.62/4.49, River Ren 8.13/4.36
+ask-03-which-sea 42-deep [845,395,320,180] at 1.14 to 1; smallest name 12.0 dots; whole: Naukoa 14.25/7.46, Loatunui 13.86/10.13, Lokai 10.16/6.55, River Naikai 9.39/5.15, River Ren 9.24/5.43
+ask-03-which-sea 34-bright [560,485,262,165] at 1.40 to 1; smallest name 14.7 dots; whole: Lutyei 8.98/3.69, Rig 12.26/5.34, Guutoor 10.23/5.62, Khilol 10.5/4.3, River Redu 6.89/2.92, The Der Gol 6.89/3.85, The Waters of Soongchun 6.61/2.59
+ask-03-which-sea 34-deep [560,485,262,165] at 1.40 to 1; smallest name 14.7 dots; whole: Lutyei 11.63/5.68, Rig 13.89/6.63, Guutoor 10.93/6.13, Khilol 12.94/6.55, River Redu 8.21/3.54, The Der Gol 7.93/4.31, The Waters of Soongchun 7.75/3.13
+ask-03-which-sea 47-bright [530,485,262,110] at 1.40 to 1; smallest name 14.7 dots; whole: Bruntre 13.21/8.89, River Stad 7.76/4.14, The Krisan Reka 9.28/4.22
+ask-03-which-sea 47-deep [530,485,262,110] at 1.40 to 1; smallest name 14.7 dots; whole: Bruntre 14.25/10.64, River Stad 8.77/5.04, The Krisan Reka 10.4/4.93
+ask-03-which-sea 42-antique [845,395,320,180] at 1.14 to 1; smallest name 12.0 dots; whole: Naukoa 4.44/3.11, Loatunui 5.12/2.96, River Naikai 2.18/1.63, River Ren 2.22/1.8
+ask-04-marks 42-bright [680,400,240,125] at 1.52 to 1; smallest name 16.0 dots; whole: LAUKUWELUA 14.44/11.2, Loatunui 12.48/8.64, Lokai 8.6/5.36, Wuwatau 9.93/5.12
+ask-04-marks 42-bright-dots [680,400,240,125] at 1.52 to 1; smallest name 16.0 dots; whole: LAUKUWELUA 14.44/11.2, Loatunui 12.05/5.61, Lokai 12.01/7.88, Wuwatau 10.96/5.54
+ask-04-marks 42-deepest-bright [150,78,358,285] at 1.02 to 1; smallest name 13.3 dots; whole: Noloatatani 11.35/5.08, Pehoakoa 11.22/6.32, Wulo Mill 10.99/7.14, Hama 10.85/5.08
+ask-04-marks 42-antique [680,400,240,125] at 1.52 to 1; smallest name 16.0 dots; whole: Loatunui 5.12/2.96, Wuwatau 3.76/3.17, The Waters of Lalo 2.14/1.75
+ask-05-whom 42-antique [680,400,240,125] at 1.52 to 1; smallest name 16.0 dots; whole: Loatunui 5.12/2.96, Wuwatau 3.76/3.17, The Waters of Lalo 2.14/1.75
+ask-05-whom 42-antique-inked [680,400,240,125] at 1.52 to 1; smallest name 16.0 dots; whole: Wuwatau, Loatunui, The Waters of Lalo
+ask-06-names 42-bright-names-fall [684,416,200,98] at 1.83 to 1; smallest name 19.2 dots; whole: Wuwatau 9.5, The Waters of Lalo 8.74
+ask-06-names 42-bright-names-fall [780,736,200,84] at 1.83 to 1; smallest name 19.2 dots; whole: Lamahai 13.62, Noloatatani 11.03, River Noa 9.07
+ask-06-names 42-bright-names-keep [684,416,200,98] at 1.83 to 1; smallest name 19.2 dots; whole: LAUKUWELUA 14.44, Wuwatau 9.93
+ask-06-names 42-bright-names-keep [780,736,200,84] at 1.83 to 1; smallest name 23.8 dots; whole: Lamahai 13.62, Noloatatani 11.04
+ask-06-names 42-bright [684,416,200,98] at 1.83 to 1; smallest name 19.2 dots; whole: LAUKUWELUA 14.44/11.2, Wuwatau 9.93/5.12
+ask-06-names 42-bright [780,736,200,84] at 1.83 to 1; smallest name 19.2 dots; whole: Lamahai 13.62/8.01, Noloatatani 11.04/6.45, River Noa 8.07/4.53
+ask-06-names 42-antique [684,416,200,98] at 1.83 to 1; smallest name 19.2 dots; whole: Wuwatau 3.76/3.17, The Waters of Lalo 2.14/1.75
+ask-06-names 42-antique [780,736,200,84] at 1.83 to 1; smallest name 19.2 dots; whole: Lamahai 5.28/3.15, Noloatatani 4.74/3.03, River Noa 2.04/1.61
+ask-07-key 42-bright-key [1190,716,244,366] at 1.50 to 1; smallest name 13.5 dots; whole: KEY 8.49, Capital 8.17, Realm seat 7.93, Town 9.77, Village 8.02, Ruins 7.93, Mountains 9.39, Hills 9.25, Forest 7.8, Marsh 9.35, River 8.56, Road 8.53, Track 11.2, Realm & border 8.93, italic = water · SPACED CAPS = realm 7.33
+ask-07-key 42-deep-key [1190,716,244,135] at 1.50 to 1; smallest name 15.0 dots; whole: KEY 7.42, Capital 7.49, Realm seat 7.42, Town 8.96, Village 7.42
+ask-07-key 42-bright-key-night [1190,716,244,366] at 1.50 to 1; smallest name 13.5 dots; whole: KEY 10.47, Capital 13.53, Realm seat 13.53, Town 14.06, Village 13.5, Ruins 13.47, Mountains 14.02, Hills 13.93, Forest 13.41, Marsh 14.02, River 14.03, Road 13.75, Track 14.44, Realm & border 13.78, italic = water · SPACED CAPS = realm 10.1
+ask-07-key 42-deep-key-night [1190,716,244,135] at 1.50 to 1; smallest name 15.0 dots; whole: KEY 12.24, Capital 15.71, Realm seat 15.78, Town 16.43, Village 15.68
+ask-07-key 42-antique-key [1190,752,244,330] at 1.50 to 1; smallest name 12.8 dots; whole: KEY 2.6, Capital 5.36, Realm seat 5.53, Town 3.68, Village 5.03, Ruins 4.59, Mountains 4.84, Hills 4.6, Forest 4.46, Marsh 4.37, River 4.77, Road 4.57, Track 4.22, Realm & border 4.41, italic = water · SPACED CAPS = realm 2.28
+ask-08-reeds 42-bright [728,688,180,104] at 2.03 to 1; smallest name 21.3 dots; whole: Noloatatani 11.04/6.45, River Noa 8.07/4.53, River Potaule 8.95/5.05
+ask-08-reeds 42-bright-no-reeds [728,688,180,104] at 2.03 to 1; smallest name 21.3 dots; whole: Noloatatani, River Noa, River Potaule
+ask-08-reeds 42-antique [728,688,180,104] at 2.03 to 1; smallest name 21.3 dots; whole: Noloatatani 4.74/3.03, River Potaule 2.25/1.8
+ask-09-words 42-bright [567,1088,366,48] at 1.00 to 1
+ask-09-words 42-bright [694,1096,188,32] at 1.95 to 1
+ask-09-words 42-bright-words-sea [567,1088,366,48] at 1.00 to 1
+ask-09-words 42-bright-words-sea [750,1097,182,32] at 2.01 to 1
+ask-09-words 42-antique [567,1088,366,48] at 1.00 to 1
+ask-09-words 42-antique [694,1096,188,32] at 1.95 to 1
+ask-09-words 42-bright [1040,84,274,126] at 1.34 to 1
+ask-09-words 42-deep [1040,84,274,126] at 1.34 to 1
+ask-09-words 42-bright [70,1018,256,62] at 1.43 to 1
+ask-10-theme 42-bright-vegetation-aside [775,195,190,161] at 1.00 to 1; smallest name 10.5 dots; whole: Kai 9.08/5.04, Pale 10.22/5.06, The Roki Falls 8.86/4.62
+ask-10-theme 42-bright-vegetation-aside [1266,732,139,133] at 1.21 to 1; smallest name 12.1 dots; whole: KEY 6.32/3.69, Forest 9.24/5.03, Grass & steppe 8.44/5.01, Wetland & shore 9.39/5.43, Tundra & alpine 9.39/5.77, Snow & ice 8.83/5.97
+ask-10-theme 42-bright-vegetation-beneath [775,195,190,161] at 1.00 to 1; smallest name 10.5 dots; whole: Kai 9.08/5.22, Pale 10.2/4.93, The Roki Falls 9.22/5.04
+ask-10-theme 42-bright-vegetation-beneath [1266,732,139,133] at 1.21 to 1; smallest name 12.1 dots; whole: KEY 6.32/3.69, Forest 9.24/5.03, Grass & steppe 8.44/5.01, Wetland & shore 9.39/5.43, Tundra & alpine 9.39/5.77, Snow & ice 8.83/5.97
+ask-10-theme 42-bright-climate-aside [775,195,178,122] at 1.01 to 1; smallest name 10.6 dots; whole: Kai 9.39/5.45, Pale 10.22/5.18
+ask-10-theme 42-bright-climate-beneath [775,195,178,122] at 1.01 to 1; smallest name 10.6 dots; whole: Kai 9.48/5.55, Pale 10.2/4.93
+ask-10-theme 42-bright-moisture-aside [775,195,178,122] at 1.01 to 1; smallest name 10.6 dots; whole: Kai 9/5.25, Pale 10.22/5.16
+ask-10-theme 42-bright-moisture-beneath [775,195,178,122] at 1.01 to 1; smallest name 10.6 dots; whole: Kai 9.14/5.41, Pale 10.2/5.06
+ask-10-theme 42-bright-population-aside [775,195,178,122] at 1.01 to 1; smallest name 10.6 dots; whole: Kai 10.31/6.82, Pale 10.33/5.64
+ask-10-theme 42-bright-population-beneath [775,195,178,122] at 1.01 to 1; smallest name 10.6 dots; whole: Kai 10.03/6.56, Pale 10.21/5.04
+ask-10-theme 42-antique-vegetation [775,195,190,161] at 1.00 to 1; smallest name 10.5 dots; whole: Kai 3.63/2.69, Pale 3.85/2.46, The Roki Falls 1.25/1.23
+ask-10-theme 42-antique-vegetation [1276,770,130,125] at 1.29 to 1; smallest name 12.3 dots; whole: KEY 2.72/2.05, Forest 3.88/3.16, Grass & steppe 4.25/2.9, Wetland & shore 4.22/3.25, Tundra & alpine 3.82/3.18, Snow & ice 4.32/2.97
+ask-11-road-strip 42-bright [740,690,215,125] at 1.70 to 1; smallest name 17.9 dots; whole: Lamahai 13.62/8.01, Noloatatani 11.04/6.45, River Noa 8.07/4.53, River Potaule 8.95/5.05

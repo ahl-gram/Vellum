@@ -1,0 +1,128 @@
+[
+ {
+  "c": "c2 d1 @0.3125 0.4375",
+  "name": "SOSKIN",
+  "painted": 1,
+  "by": "legend"
+ },
+ {
+  "c": "c14 d1 @0.5625 0.75",
+  "name": "LEN",
+  "painted": 1,
+  "by": "legend"
+ },
+ {
+  "c": "c16 d1 @0.3125 0.3125",
+  "name": "GWEIGLADE",
+  "painted": 1,
+  "by": "legend"
+ },
+ {
+  "c": "c20 d1 @0.1875 0.4375",
+  "name": "NAXA",
+  "painted": 1,
+  "by": "legend"
+ },
+ {
+  "c": "c5 d1 @0.5 0.6875",
+  "name": "ZVU",
+  "painted": 0.75,
+  "by": "legend"
+ },
+ {
+  "c": "c7 d2 @0.34375 0.15625",
+  "name": "THE PAN ATOLLS",
+  "painted": 0.686,
+  "by": "scalebar"
+ },
+ {
+  "c": "c2 d2 @0.78125 0.28125",
+  "name": "THE ZID VOIVODESHIP",
+  "painted": 0.624,
+  "by": "scalebar"
+ },
+ {
+  "c": "c4 d3 @0.484375 0.4375",
+  "name": "RAUKI",
+  "painted": 0.5,
+  "by": "scalebar"
+ },
+ {
+  "c": "c15 d3 @0.375 0.578125",
+  "name": "MUDSTU",
+  "painted": 0.5,
+  "by": "scalebar"
+ },
+ {
+  "c": "c8 d3 @0.5 0.25",
+  "name": "VIARIOS",
+  "painted": 0.5,
+  "by": "scalebar"
+ },
+ {
+  "c": "c1 d2 @0.40625 0.4375",
+  "name": "THE TIAYI DOMINION",
+  "painted": 0.411,
+  "by": "scalebar"
+ },
+ {
+  "c": "c13 d4 @0.2578125 0.3984375",
+  "name": "WIETHGLADE",
+  "painted": 0.25,
+  "by": "scalebar"
+ },
+ {
+  "c": "c16 d5 @0.5 0.43359375",
+  "name": "ELEI",
+  "painted": 0.25,
+  "by": "scalebar"
+ },
+ {
+  "c": "c16 d5 @0.55078125 0.40625",
+  "name": "FENEIL",
+  "painted": 0.25,
+  "by": "scalebar"
+ },
+ {
+  "c": "c19 d3 @0.34375 0.40625",
+  "name": "BRAEL",
+  "painted": 0.25,
+  "by": "scalebar"
+ },
+ {
+  "c": "c21 d3 @0.578125 0.328125",
+  "name": "DRAURN",
+  "painted": 0.25,
+  "by": "scalebar"
+ },
+ {
+  "c": "c24 d5 @0.8671875 0.35546875",
+  "name": "SOUGOUMOTO",
+  "painted": 0.25,
+  "by": "scalebar"
+ },
+ {
+  "c": "c8 d5 @0.49609375 0.45703125",
+  "name": "SEANSELAI",
+  "painted": 0.25,
+  "by": "scalebar"
+ },
+ {
+  "c": "c12 d3 @0.421875 0.59375",
+  "name": "KANG",
+  "painted": 0.25,
+  "by": "scalebar"
+ },
+ {
+  "c": "c20 d1 @0.75 0.3125",
+  "name": "THE EMPIRE OF PILEL",
+  "painted": 0.179,
+  "by": "scalebar"
+ },
+ {
+  "c": "c14 d1 @0.5625 0.375",
+  "name": "SHODI",
+  "painted": 0.08,
+  "by": "scalebar"
+ }
+]

@@ -1,0 +1,57 @@
+closeups: names on the map under 4.5 to 1, as round one read them / with each letter drawn once.
+42-capital-2, 10 names on the map: 1500: 0 / 0, lowest 10.71   1612: 0 / 0, lowest 11.91   806: 0 / 0, lowest 5.8
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 2 2.51, Isle of Rahai 4.18, CHART № 42 4.32, KEY 3.88, italic = water · SPACED CAPS = realm 4.45
+   letters on a mark: none
+42-capital-2-pen, 10 names on the map: 1500: 0 / 0, lowest 10.71   1612: 0 / 0, lowest 11.91   806: 0 / 0, lowest 5.84
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 2 2.51, Isle of Rahai 4.18, CHART № 42 4.32, KEY 3.88, italic = water · SPACED CAPS = realm 4.45
+   letters on a mark: none
+42-capital-4, 4 names on the map: 1500: 0 / 0, lowest 11.36   1612: 0 / 0, lowest 14.06   806: 0 / 0, lowest 5.06
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, ½ 2.3, 1 3.13, A regional survey, drawn from the greater chart of The 4.27, Isle of Rahai 4.33, KEY 3.94, italic = water · SPACED CAPS = realm 4.45
+   letters on a mark: none
+42-capital-4-pen, 4 names on the map: 1500: 0 / 0, lowest 11.36   1612: 0 / 0, lowest 14.06   806: 0 / 0, lowest 5.1
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, ½ 2.3, 1 3.13, A regional survey, drawn from the greater chart of The 4.27, Isle of Rahai 4.33, KEY 3.94, italic = water · SPACED CAPS = realm 4.45
+   letters on a mark: none
+42-deepest, 18 names on the map: 1500: 0 / 0, lowest 10.53   1612: 0 / 0, lowest 14.1   806: 0 / 0, lowest 5.03
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.17, ¼ 2.24, ½ 2.61, Isle of Rahai 4.18, CHART № 42 4.28, KEY 3.94, italic = water · SPACED CAPS = realm 4.45
+   letters on a mark: none
+42-deepest-pen, 18 names on the map: 1500: 0 / 0, lowest 10.53   1612: 0 / 0, lowest 14.1   806: 0 / 0, lowest 5.03
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.17, ¼ 2.24, ½ 2.61, Isle of Rahai 4.18, CHART № 42 4.28, KEY 3.94, italic = water · SPACED CAPS = realm 4.45
+   letters on a mark: The Environs of Noloatatani 1 of 2336 (mark Toatarautani (farmstead) 1)
+42-deepest-first, 18 names on the map: 1500: 0 / 0, lowest 11.15   1612: 0 / 0, lowest 14.08   806: 0 / 0, lowest 6.16
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.17, ¼ 2.24, ½ 2.61, Isle of Rahai 4.18, CHART № 42 4.28, KEY 3.89, italic = water · SPACED CAPS = realm 4.45
+   letters on a mark: The Environs of Noloatatani 22 of 2336 (mark Toatarautani (farmstead) 22)
+42-deepest-bright, 18 names on the map: 1500: 0 / 0, lowest 9.07   1612: 0 / 0, lowest 13.03   806: 1 / 0, lowest 4.05
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: N 4.23, 0 3.27, ¼ 2.28, ½ 2.67, Isle of Rahai 4.19, CHART № 42 4.39, KEY 3.92, italic = water · SPACED CAPS = realm 4.47
+   letters on a mark: none
+42-deepest-limned, 18 names on the map: 1500: 0 / 0, lowest 12.28   1612: 0 / 0, lowest 13.66   806: 0 / 0, lowest 6.37
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.17, ¼ 2.24, ½ 2.59, Isle of Rahai 4.12, CHART № 42 4.26, KEY 3.84, italic = water · SPACED CAPS = realm 4.36, VELLUM · CHART № 42 · PAINTED, LIMNED SEA 4.23
+   letters on a mark: none
+42-deepest-antique, 18 names on the map: 1500: 1 / 1, lowest 3.7   1612: 0 / 0, lowest 4.89   806: 18 / 18, lowest 2.77
+   under at 1500: Pehoakoa 3.7
+   words in the panels and frame under at 1500: Leagues 3.76, 0 3.24, ¼ 2.14, ½ 2.45, A regional survey, drawn from the greater chart of The 2.61, Isle of Rahai 2.47, CHART № 42 2.64, VELLUM · CHART № 42 · ANTIQUE 2.56; at 806: N 3.9, Leagues 2.71, 0 1.76, ¼ 1.46, ½ 1.43, A regional survey, drawn from the greater chart of The 2.12, Isle of Rahai 2.04, CHART № 42 1.82, VELLUM · CHART № 42 · ANTIQUE 2.16
+   letters on a mark: The Environs of Noloatatani 23 of 2368 (mark Toatarautani 23)
+34-close-home, 6 names on the map: 1500: 0 / 0, lowest 9.46   1612: 0 / 0, lowest 10.15   806: 0 / 0, lowest 5.54
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.17, 2 2.75, 4 2.68, KEY 3.94, italic = water · SPACED CAPS = realm 4.45
+   letters on a mark: none
+34-close-move, 6 names on the map: 1500: 0 / 0, lowest 12.12   1612: 0 / 0, lowest 13.9   806: 0 / 0, lowest 6.59
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 2 4.05, 4 2.57, A regional survey, drawn from the greater chart of The 4.46, CHART № 34 4.31, KEY 4.38
+   letters on a mark: none
+34-close-through, 6 names on the map: 1500: 0 / 0, lowest 9.46   1612: 0 / 0, lowest 10.15   806: 0 / 0, lowest 5.54
+   under at 1500: none
+   words in the panels and frame under at 1500: 0 3.83, 2 3.97, A regional survey, drawn from the greater chart of The 3.88, Realm of Googdush 3.73, CHART № 34 3.62; at 806: Leagues 4.34, 0 2.32, 2 2.28, 4 2.36, A regional survey, drawn from the greater chart of The 2.97, Realm of Googdush 2.91, CHART № 34 2.95, KEY 3.94, italic = water · SPACED CAPS = realm 4.45
+   letters on a mark: none
+42-deepest-through, 19 names on the map: 1500: 1 / 1, lowest 2.17   1612: 1 / 1, lowest 2.37   806: 1 / 1, lowest 1.85
+   under at 1500: Toatarautani 2.17
+   words in the panels and frame under at 1500: KEY 4.27, Town 4.19, Hamlet 4.27, Mountains 4.21, River 4.46, Road 3.83, Realm & border 4.12, italic = water · SPACED CAPS = realm 3.78; at 806: 0 3.17, ¼ 2.24, ½ 2.61, A regional survey, drawn from the greater chart of The 3.76, Isle of Rahai 3.58, CHART № 42 3.59, KEY 2.94, Town 3.57, Hamlet 3.3, Farmstead 4.12, Mill 2.92, Mountains 3.1, Hills 3.34, River 3.36, Road 3.03, Realm & border 3.03, italic = water · SPACED CAPS = realm 2.89
+   letters on a mark: none

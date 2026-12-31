@@ -1,0 +1,79 @@
+265 images; seed mismatches: none
+ask-01-lettering 42-antique: "antique 40 of 41 names faint in the Explorer on a plain screen." | read: full 25, plain 40 of 41
+ask-01-lettering 42-bright-edge-one: "AAs round one drew it 10 names faint at full size, 26 in the Explorer on a plain screen." | read: full 10, plain 26 of 43
+ask-01-lettering 42-bright: "BFirm 0 names faint at full size, 3 in the Explorer on a plain screen." | read: full 0, plain 3 of 43
+ask-01-lettering 42-bright-edge-strong: "CStrong 0 names faint at full size, 0 in the Explorer on a plain screen." | read: full 0, plain 0 of 43
+ask-02-limned 42-limned: "Chart 42, a temperate island 0 names faint at full size; 12 in the Explorer on a plain screen, where today's antique has 40." | read: full 0, plain 12 of 43
+ask-02-limned 47-limned: "Chart 47, a tropical archipelago 0 names faint at full size; 9 in the Explorer on a plain screen, where today's antique has 35." | read: full 0, plain 9 of 39
+ask-02-limned 34-limned: "Chart 34, a polar mainland 0 names faint at full size; 12 in the Explorer on a plain screen, where today's antique has 38." | read: full 0, plain 12 of 43
+ask-10-theme 42-bright-vegetation-beneath: "BIt stays, faint 26 parts in 100 of the land read as the wrong colour of the key." | read: full 0, plain 7 of 43
+lettering 42-antique: "antique 25 of 41 names too faint at full size, 22 and 40 at the Explorer's size on a sharp and a plain screen." | read: full 25, plain 40 of 41
+lettering 42-bright-edge-one: "As round one drew it 10 of 43 names too faint at full size, 3 and 26 at the Explorer's size on a sharp and a plain screen." | read: full 10, plain 26 of 43
+lettering 42-bright: "Firm 0 of 43 names too faint at full size, 0 and 3 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 3 of 43
+lettering 42-bright-edge-strong: "Strong 0 of 43 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 0 of 43
+lettering 42-deep-edge-one: "As round one drew it 0 of 43 names too faint at full size, 0 and 12 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 12 of 43
+lettering 42-deep: "Firm 0 of 43 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 0 of 43
+lettering 42-deep-edge-strong: "Strong 0 of 43 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 0 of 43
+lettering 42-limned-edge-one: "As round one drew it 28 of 43 names too faint at full size, 20 and 41 at the Explorer's size on a sharp and a plain screen." | read: full 28, plain 41 of 43
+lettering 42-limned: "Firm 0 of 43 names too faint at full size, 0 and 12 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 12 of 43
+lettering 42-limned-edge-strong: "Strong 0 of 43 names too faint at full size, 0 and 6 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 6 of 43
+lettering-explorer-size 42-antique: "antique 40 names too faint." | read: full 25, plain 40 of 41
+lettering-explorer-size 42-bright-edge-one: "As round one drew it 26 names too faint." | read: full 10, plain 26 of 43
+lettering-explorer-size 42-bright: "Firm 3 names too faint." | read: full 0, plain 3 of 43
+lettering-explorer-size 42-bright-edge-strong: "Strong 0 names too faint." | read: full 0, plain 0 of 43
+lettering-explorer-size 42-deep-edge-one: "As round one drew it 12 names too faint." | read: full 0, plain 12 of 43
+lettering-explorer-size 42-deep: "Firm 0 names too faint." | read: full 0, plain 0 of 43
+lettering-explorer-size 42-deep-edge-strong: "Strong 0 names too faint." | read: full 0, plain 0 of 43
+lettering-explorer-size 42-limned-edge-one: "As round one drew it 41 names too faint." | read: full 28, plain 41 of 43
+lettering-explorer-size 42-limned: "Firm 12 names too faint." | read: full 0, plain 12 of 43
+lettering-explorer-size 42-limned-edge-strong: "Strong 6 names too faint." | read: full 0, plain 6 of 43
+limned 42-antique: "antique 25 of 41 names too faint at full size, 22 and 40 at the Explorer's size on a sharp and a plain screen." | read: full 25, plain 40 of 41
+limned 42-limned: "Limned sea 0 of 43 names too faint at full size, 0 and 12 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 12 of 43
+limned 47-antique: "antique 21 of 37 names too faint at full size, 19 and 35 at the Explorer's size on a sharp and a plain screen." | read: full 21, plain 35 of 37
+limned 47-limned: "Limned sea 0 of 39 names too faint at full size, 0 and 9 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 9 of 39
+limned 34-antique: "antique 27 of 41 names too faint at full size, 22 and 38 at the Explorer's size on a sharp and a plain screen." | read: full 27, plain 38 of 41
+limned 34-limned: "Limned sea 0 of 43 names too faint at full size, 0 and 12 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 12 of 43
+limned 61-antique: "antique 26 of 41 names too faint at full size, 23 and 39 at the Explorer's size on a sharp and a plain screen." | read: full 26, plain 39 of 41
+limned 61-limned: "Limned sea 0 of 43 names too faint at full size, 0 and 10 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 10 of 43
+midwinter 42-antique: "antique 25 of 41 names too faint at full size, 22 and 40 at the Explorer's size on a sharp and a plain screen." | read: full 25, plain 40 of 41
+midwinter 42-bright-winter: "Bright sea, midwinter 0 of 43 names too faint at full size, 0 and 8 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 8 of 43
+midwinter 42-deep-winter: "Deep sea, midwinter 0 of 43 names too faint at full size, 0 and 8 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 8 of 43
+midwinter 42-limned-winter: "Limned sea, midwinter 0 of 43 names too faint at full size, 0 and 12 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 12 of 43
+midwinter 61-bright-winter: "Bright sea, midwinter, chart 61 0 of 43 names too faint at full size, 0 and 11 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 11 of 43
+midwinter 61-deep-winter: "Deep sea, midwinter, chart 61 0 of 43 names too faint at full size, 0 and 7 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 7 of 43
+names-against-marks 42-bright-names-fall: "Names as they fall 11 waters and woods named; places named 25 of 26. Letters on a mark: LAUKUWELUA, River Noa, The Roanono Falls, The Waters of Lalo, River Ren." | read: LAUKUWELUA 1%, River Noa 21%, The Roanono Falls 1%, The Waters of Lalo 29%, River Ren 3%
+names-against-marks 42-bright-names-keep: "Names keep out, or go 6 waters and woods named; places named 26 of 26. Letters on a mark: none." | read: none
+names-against-marks 42-bright: "Names look harder 11 waters and woods named; places named 26 of 26. Letters on a mark: none." | read: none
+names-against-marks 61-bright-names-fall: "Names as they fall 9 waters and woods named; places named 26 of 26. Letters on a mark: Mirsahesh, The Waters of Ishu, The Waters of Azainai." | read: Mirsahesh 2%, The Waters of Ishu 2%, The Waters of Azainai 7%
+names-against-marks 61-bright-names-keep: "Names keep out, or go 7 waters and woods named; places named 26 of 26. Letters on a mark: none." | read: none
+names-against-marks 61-bright: "Names look harder 10 waters and woods named; places named 26 of 26. Letters on a mark: none." | read: none
+names-against-marks 47-bright-names-fall: "Names as they fall 7 waters and woods named; places named 25 of 26. Letters on a mark: Rusve, The Mer Reka." | read: Rusve 20%, The Mer Reka 1%
+names-against-marks 47-bright-names-keep: "Names keep out, or go 6 waters and woods named; places named 26 of 26. Letters on a mark: none." | read: none
+names-against-marks 47-bright: "Names look harder 8 waters and woods named; places named 26 of 26. Letters on a mark: none." | read: none
+names-against-marks 34-bright-names-fall: "Names as they fall 11 waters and woods named; places named 25 of 26. Letters on a mark: SHEIGAN." | read: SHEIGAN 0%
+names-against-marks 34-bright-names-keep: "Names keep out, or go 10 waters and woods named; places named 26 of 26. Letters on a mark: none." | read: none
+names-against-marks 34-bright: "Names look harder 11 waters and woods named; places named 26 of 26. Letters on a mark: none." | read: none
+world-34 34-antique: "antique 27 of 41 names too faint at full size, 22 and 38 at the Explorer's size on a sharp and a plain screen." | read: full 27, plain 38 of 41
+world-34 34-bright: "Bright sea 0 of 43 names too faint at full size, 0 and 12 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 12 of 43
+world-34 34-deep: "Deep sea 0 of 43 names too faint at full size, 0 and 3 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 3 of 43
+world-34 34-limned: "Limned sea 0 of 43 names too faint at full size, 0 and 12 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 12 of 43
+world-34-close 34-close-antique: "antique 1 of 6 names too faint at full size, 1 and 5 at the Explorer's size on a sharp and a plain screen." | read: full 1, plain 5 of 6
+world-34-close 34-close-bright: "Bright sea 0 of 6 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 0 of 6
+world-34-close 34-close-deep: "Deep sea 0 of 6 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 0 of 6
+world-34-close 34-close-limned: "Limned sea 0 of 6 names too faint at full size, 0 and 1 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 1 of 6
+world-42 42-antique: "antique 25 of 41 names too faint at full size, 22 and 40 at the Explorer's size on a sharp and a plain screen." | read: full 25, plain 40 of 41
+world-42 42-bright: "Bright sea 0 of 43 names too faint at full size, 0 and 3 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 3 of 43
+world-42 42-deep: "Deep sea 0 of 43 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 0 of 43
+world-42 42-limned: "Limned sea 0 of 43 names too faint at full size, 0 and 12 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 12 of 43
+world-47 47-antique: "antique 21 of 37 names too faint at full size, 19 and 35 at the Explorer's size on a sharp and a plain screen." | read: full 21, plain 35 of 37
+world-47 47-bright: "Bright sea 0 of 39 names too faint at full size, 0 and 9 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 9 of 39
+world-47 47-deep: "Deep sea 0 of 39 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 0 of 39
+world-47 47-limned: "Limned sea 0 of 39 names too faint at full size, 0 and 9 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 9 of 39
+world-61 61-antique: "antique 26 of 41 names too faint at full size, 23 and 39 at the Explorer's size on a sharp and a plain screen." | read: full 26, plain 39 of 41
+world-61 61-bright: "Bright sea 0 of 43 names too faint at full size, 0 and 5 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 5 of 43
+world-61 61-deep: "Deep sea 0 of 43 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 0 of 43
+world-61 61-limned: "Limned sea 0 of 43 names too faint at full size, 0 and 10 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 10 of 43
+world-61-close 61-close-antique: "antique 0 of 3 names too faint at full size, 0 and 2 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 2 of 3
+world-61-close 61-close-bright: "Bright sea 0 of 3 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 0 of 3
+world-61-close 61-close-deep: "Deep sea 0 of 3 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 0 of 3
+world-61-close 61-close-limned: "Limned sea 0 of 3 names too faint at full size, 0 and 0 at the Explorer's size on a sharp and a plain screen." | read: full 0, plain 0 of 3

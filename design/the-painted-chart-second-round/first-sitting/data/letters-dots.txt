@@ -1,0 +1,9 @@
+dots: names on the map under 4.5 to 1, as round one read them / with each letter drawn once.
+42-bright-dots, 43 names on the map: 1500: 0 / 0, lowest 8.04   1612: 0 / 0, lowest 8.91   806: 5 / 0, lowest 3.16
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.19, 10 3.22, 20 3.21
+   letters on a mark: none
+42-deep-dots, 43 names on the map: 1500: 0 / 0, lowest 8.78   1612: 0 / 0, lowest 9.62   806: 0 / 0, lowest 5
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08
+   letters on a mark: none

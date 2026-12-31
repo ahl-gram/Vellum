@@ -1,0 +1,48 @@
+vellum/prospect-libm-clock-free (src/prospect/)
+  solids.ts: ** x2
+  places.ts: clean
+  brush.ts: Float32Array x4
+  pen.ts: Math.pow x2
+  reeds.ts: Math.pow x1
+  png.ts: ? x1, Uint32Array.from x1, Buffer.concat x2, Buffer.from x2, Buffer.alloc x4
+  dress.ts: Uint8Array x1
+  antique.ts: clean
+  lettering.ts: clean
+  names.ts: clean
+  beasts.ts: clean
+  panels.ts: clean
+  growth.ts: Math.cbrt x1
+  depths.ts: ** x3
+  lone-trees.ts: clean
+  lines.ts: clean
+  key.ts: Float64Array x2, Int16Array x1, Uint8Array x1
+  looks.ts: clean
+  looks-round-one.ts: clean
+  picture.ts: Buffer.from x1
+  sheet.ts: clean
+  exact.ts: clean
+  encode.ts: Uint16Array x1, Uint8Array x3, Float32Array x3, Float64Array x1, Int32Array x1
+vellum/paint-libm-clock-free (src/render/paint/)
+  solids.ts: ** x2, undefined x2
+  places.ts: Map x1, Object.fromEntries x1
+  brush.ts: clean
+  pen.ts: Object.fromEntries x1, Math.pow x2, Map x1, undefined x1
+  reeds.ts: Math.pow x1
+  png.ts: ? x1, Uint32Array.from x1, Buffer.concat x2, Buffer.from x2, Buffer.alloc x4
+  dress.ts: parseInt x1, Map x1
+  antique.ts: undefined x5, String x1
+  lettering.ts: Number x1, String x1
+  names.ts: Set x5, Map x7, undefined x6, Number x11, String x3
+  beasts.ts: String x1
+  panels.ts: Set x1
+  growth.ts: Math.cbrt x1
+  depths.ts: ** x3, Error x1
+  lone-trees.ts: Set x1
+  lines.ts: Number x1, String x3
+  key.ts: undefined x2
+  looks.ts: clean
+  looks-round-one.ts: clean
+  picture.ts: undefined x1, Object.keys x1, Buffer.from x1
+  sheet.ts: String x3, Number x4, undefined x3, Set x1, Error x2, Map x1, JSON.stringify x1
+  exact.ts: parseInt x1
+  encode.ts: Number.parseInt x1, Uint16Array x1

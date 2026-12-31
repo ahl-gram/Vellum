@@ -1,0 +1,61 @@
+worlds: names on the map under 4.5 to 1, as round one read them / with each letter drawn once.
+42-deep, 44 names on the map: 1500: 0 / 0, lowest 8.77   1612: 0 / 0, lowest 9.62   806: 0 / 0, lowest 4.87
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08, KEY 3.91, italic = water · SPACED CAPS = realm 4.45
+   letters on a mark: The Waters of Lalo 73 of 300 (mark Laukuwelua (capital) 73)
+61-deep, 42 names on the map: 1500: 0 / 0, lowest 8.57   1612: 0 / 0, lowest 9.66   806: 1 / 0, lowest 4.32
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.21, 10 3.18, 20 3.2, by Ishu the Wayfarer in the year 972 of the Ember Age 4.46, CHART № 61 3.71, KEY 3.93, italic = water · SPACED CAPS = realm 4.45
+   letters on a mark: none
+47-deep, 39 names on the map: 1500: 0 / 0, lowest 8.77   1612: 0 / 0, lowest 9.6   806: 0 / 0, lowest 4.72
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08, by Gylmy the Wayfarer in the year 571 of the Cedar Age 4.46, CHART № 47 3.52, KEY 3.93, italic = water · SPACED CAPS = realm 4.45
+   letters on a mark: none
+34-deep, 43 names on the map: 1500: 0 / 0, lowest 7.65   1612: 0 / 0, lowest 8.72   806: 3 / 0, lowest 3.13
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.17, 10 3.26, 20 3.22, by Eirchul the Wayfarer in the year 1253 of the Pale Age 4.31, KEY 3.91, italic = water · SPACED CAPS = realm 4.45
+   letters on a mark: none
+42-bright-pen, 44 names on the map: 1500: 0 / 0, lowest 8.07   1612: 0 / 0, lowest 8.91   806: 5 / 1, lowest 3.53
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.19, 10 3.22, 20 3.21, KEY 3.93, italic = water · SPACED CAPS = realm 4.47
+   letters on a mark: The Waters of Lalo 70 of 300 (mark Laukuwelua (capital) 69)
+42-deep-pen, 44 names on the map: 1500: 0 / 0, lowest 8.77   1612: 0 / 0, lowest 9.62   806: 0 / 0, lowest 4.91
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08, KEY 3.91, italic = water · SPACED CAPS = realm 4.45
+   letters on a mark: The Waters of Lalo 70 of 300 (mark Laukuwelua (capital) 69)
+42-limned-pen, 44 names on the map: 1500: 0 / 0, lowest 4.93   1612: 0 / 0, lowest 5.47   806: 13 / 5, lowest 2.89
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.12, 20 3.13, KEY 3.83, italic = water · SPACED CAPS = realm 4.36, VELLUM · CHART № 42 · PAINTED, LIMNED SEA 4.23
+   letters on a mark: The Waters of Lalo 70 of 300 (mark Laukuwelua (capital) 69)
+42-bright, 44 names on the map: 1500: 0 / 0, lowest 8.07   1612: 0 / 0, lowest 8.88   806: 5 / 1, lowest 3.53
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.19, 10 3.22, 20 3.21, KEY 3.93, italic = water · SPACED CAPS = realm 4.47
+   letters on a mark: The Waters of Lalo 73 of 300 (mark Laukuwelua (capital) 73)
+42-limned, 44 names on the map: 1500: 0 / 0, lowest 4.93   1612: 0 / 0, lowest 5.47   806: 13 / 5, lowest 2.89
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.12, 20 3.13, KEY 3.83, italic = water · SPACED CAPS = realm 4.36, VELLUM · CHART № 42 · PAINTED, LIMNED SEA 4.23
+   letters on a mark: The Waters of Lalo 73 of 300 (mark Laukuwelua (capital) 73)
+42-limned-parchment, 44 names on the map: 1500: 0 / 0, lowest 4.93   1612: 0 / 0, lowest 5.47   806: 13 / 5, lowest 2.89
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.12, 20 3.13, KEY 3.83, italic = water · SPACED CAPS = realm 4.36, VELLUM · CHART № 42 · PAINTED, PARCHMENT SEA 4.21
+   letters on a mark: The Waters of Lalo 73 of 300 (mark Laukuwelua (capital) 73)
+42-limned-pale, 44 names on the map: 1500: 0 / 0, lowest 4.93   1612: 0 / 0, lowest 5.47   806: 13 / 5, lowest 2.89
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.12, 20 3.13, KEY 3.83, italic = water · SPACED CAPS = realm 4.36, VELLUM · CHART № 42 · PAINTED, PALE SEA 4.16
+   letters on a mark: The Waters of Lalo 73 of 300 (mark Laukuwelua (capital) 73)
+42-deep-first, 43 names on the map: 1500: 0 / 0, lowest 8.77   1612: 0 / 0, lowest 9.62   806: 0 / 0, lowest 5.15
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08, KEY 3.89, italic = water · SPACED CAPS = realm 4.45
+   letters on a mark: none
+34-move, 44 names on the map: 1500: 0 / 0, lowest 7.65   1612: 0 / 0, lowest 8.72   806: 3 / 0, lowest 3.13
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.17, 10 3.26, 20 3.22, by Eirchul the Wayfarer in the year 1253 of the Pale Age 4.31, KEY 4.31
+   letters on a mark: none
+47-move, 39 names on the map: 1500: 0 / 0, lowest 8.77   1612: 0 / 0, lowest 9.6   806: 0 / 0, lowest 4.72
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08, by Gylmy the Wayfarer in the year 571 of the Cedar Age 4.46, CHART № 47 3.52, KEY 3.93, italic = water · SPACED CAPS = realm 4.45
+   letters on a mark: none
+61-move, 43 names on the map: 1500: 0 / 0, lowest 8.57   1612: 0 / 0, lowest 9.66   806: 1 / 0, lowest 4.32
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.21, 10 3.18, 20 3.2, by Ishu the Wayfarer in the year 972 of the Ember Age 4.46, CHART № 61 3.71, KEY 4.31
+   letters on a mark: none

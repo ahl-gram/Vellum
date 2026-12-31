@@ -1,0 +1,19 @@
+ask-01-lettering 42-antique.svg: "antique 40 of 41 names faint in the Explorer on a plain screen." | read full 25, sharp 22, plain 40 of 41; antique-42 plain 42
+ask-01-lettering 42-bright-edge-one.svg: "AAs round one drew it 10 names faint at full size, 26 in the Explorer on a plain screen." | read full 10, sharp 3, plain 26 of 43; antique-42 plain 42
+ask-01-lettering 42-bright.svg: "BFirm 0 names faint at full size, 3 in the Explorer on a plain screen." | read full 0, sharp 0, plain 3 of 43; antique-42 plain 42
+ask-01-lettering 42-bright-edge-strong.svg: "CStrong 0 names faint at full size, 0 in the Explorer on a plain screen." | read full 0, sharp 0, plain 0 of 43; antique-42 plain 42
+ask-02-limned 42-limned.svg: "Chart 42, a temperate island 0 names faint at full size; 12 in the Explorer on a plain screen, where today's antique has 40." | read full 0, sharp 0, plain 12 of 43; antique-42 plain 42
+ask-02-limned 47-limned.svg: "Chart 47, a tropical archipelago 0 names faint at full size; 9 in the Explorer on a plain screen, where today's antique has 35." | read full 0, sharp 0, plain 9 of 39; antique-42 plain 47
+ask-02-limned 34-limned.svg: "Chart 34, a polar mainland 0 names faint at full size; 12 in the Explorer on a plain screen, where today's antique has 38." | read full 0, sharp 0, plain 12 of 43; antique-42 plain 34
+ask-10-theme 42-bright-vegetation-beneath.svg: "BIt stays, faint 26 parts in 100 of the land read as the wrong colour of the key." | read full 0, sharp 0, plain 7 of 43; antique-42 plain 42
+ask-01-lettering: mine 1148x4041, designer's 1148x4041, differing pixels 0
+ask-02-limned: mine 1148x4166, designer's 1148x4166, differing pixels 0
+ask-03-which-sea: mine 1148x3943, designer's 1148x3943, differing pixels 0
+ask-04-marks: mine 1148x4103, designer's 1148x4103, differing pixels 0
+ask-05-whom: mine 1148x2269, designer's 1148x2269, differing pixels 0
+ask-06-names: mine 1148x2349, designer's 1148x2349, differing pixels 0
+ask-07-key: mine 1148x2551, designer's 1148x2551, differing pixels 0
+ask-08-reeds: mine 1148x2373, designer's 1148x2373, differing pixels 0
+ask-09-words: mine 1148x2191, designer's 1148x2191, differing pixels 0
+ask-10-theme: mine 1148x4482, designer's 1148x4482, differing pixels 0
+ask-11-road-strip: mine 1148x2122, designer's 1148x2122, differing pixels 0

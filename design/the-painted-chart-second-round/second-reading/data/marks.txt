@@ -1,0 +1,86 @@
+806 brush  map capital                        n 1 size 13x16 dots>=1.5 53 (worst 53) >=3 8 light 3.99 dark 1.89
+806 brush  map seat                           n 2 size 10x12 dots>=1.5 47 (worst 40) >=3 9 light 3.06 dark 2.93
+806 brush  map town                           n 7 size 9x7 dots>=1.5 31 (worst 22) >=3 2 light 2.69 dark 1.86
+806 brush  map village                        n 14 size 8x4 dots>=1.5 13 (worst 9) >=3 0 light 1.92 dark 2.08
+806 brush  map ruin                           n 2 size 5x6 dots>=1.5 16 (worst 12) >=3 1 light 2.62 dark 2.33
+806 brush  deepest town                       n 1 size 30x26 dots>=1.5 276 (worst 276) >=3 35 light 2.6 dark 2.54
+806 brush  deepest hamlet                     n 1 size 14x8 dots>=1.5 40 (worst 40) >=3 15 light 4.76 dark 1.73
+806 brush  deepest farmstead                  n 13 size 11x6 dots>=1.5 27 (worst 5) >=3 1 light 2.25 dark 1.7
+806 brush  deepest mill                       n 1 size 11x10 dots>=1.5 69 (worst 69) >=3 23 light 1.46 dark 4
+806 brush  map capital [34,47,61]             n 3 size 15x16 dots>=1.5 85 (worst 78) >=3 31 light 5.37 dark 1.56
+806 brush  map seat [34,47,61]                n 6 size 11x12 dots>=1.5 47 (worst 39) >=3 8 light 3.48 dark 1.96
+806 brush  map town [34,47,61]                n 21 size 10x7 dots>=1.5 30 (worst 19) >=3 3 light 3.48 dark 1.99
+806 brush  map village [34,47,61]             n 40 size 5x4 dots>=1.5 13 (worst 0) >=3 0 light 2.41 dark 1.78
+806 brush  map ruin [34,47,61]                n 6 size 4x7 dots>=1.5 14 (worst 13) >=3 6 light 6.75 dark 1.61
+806 -pen   map capital                        n 1 size 14x16 dots>=1.5 43 (worst 43) >=3 7 light 3.19 dark 1.87
+806 -pen   map seat                           n 2 size 11x12 dots>=1.5 35 (worst 23) >=3 3 light 2.53 dark 2.16
+806 -pen   map town                           n 7 size 10x8 dots>=1.5 22 (worst 15) >=3 1 light 2.57 dark 1.93
+806 -pen   map village                        n 14 size 8x4 dots>=1.5 13 (worst 9) >=3 1 light 2.1 dark 2.26
+806 -pen   map ruin                           n 2 size 5x6 dots>=1.5 7 (worst 4) >=3 1 light 3.89 dark 1.9
+806 -pen   deepest town                       n 1 size 30x27 dots>=1.5 253 (worst 253) >=3 42 light 2.94 dark 2.96
+806 -pen   deepest hamlet                     n 1 size 15x8 dots>=1.5 42 (worst 42) >=3 11 light 4.45 dark 1.69
+806 -pen   deepest farmstead                  n 13 size 13x7 dots>=1.5 31 (worst 16) >=3 1 light 2.22 dark 1.75
+806 -pen   deepest mill                       n 1 size 13x11 dots>=1.5 72 (worst 72) >=3 9 light 2.65 dark 2.87
+806 -first map capital                        n 1 size 15x19 dots>=1.5 87 (worst 87) >=3 25 light 6.76 dark 2.52
+806 -first map seat                           n 2 size 9x15 dots>=1.5 59 (worst 41) >=3 6 light 3.02 dark 2.48
+806 -first map town                           n 7 size 10x8 dots>=1.5 32 (worst 19) >=3 5 light 4.57 dark 2.37
+806 -first map village                        n 14 size 7x5 dots>=1.5 17 (worst 12) >=3 2 light 3.19 dark 2.69
+806 -first map ruin                           n 2 size 7x7 dots>=1.5 12 (worst 10) >=3 0 light 1.83 dark 2.05
+806 -first deepest town                       n 1 size 31x27 dots>=1.5 406 (worst 406) >=3 175 light 3.37 dark 7.11
+806 -first deepest hamlet                     n 1 size 13x12 dots>=1.5 85 (worst 85) >=3 41 light 11.99 dark 2.48
+806 -first deepest farmstead                  n 13 size 11x7 dots>=1.5 36 (worst 32) >=3 11 light 3.76 dark 2.59
+806 -first deepest mill                       n 1 size 11x9 dots>=1.5 62 (worst 62) >=3 23 light 1.34 dark 3.9
+1612 brush  map capital                        n 1 size 27x32 dots>=1.5 189 (worst 189) >=3 45 light 4.59 dark 2.1
+1612 brush  map seat                           n 2 size 21x25 dots>=1.5 243 (worst 197) >=3 62 light 4.7 dark 3.14
+1612 brush  map town                           n 7 size 17x16 dots>=1.5 132 (worst 121) >=3 20 light 3.58 dark 2.11
+1612 brush  map village                        n 14 size 15x8 dots>=1.5 68 (worst 54) >=3 14 light 3.92 dark 2.73
+1612 brush  map ruin                           n 2 size 10x13 dots>=1.5 69 (worst 62) >=3 10 light 4.31 dark 2.69
+1612 brush  deepest town                       n 1 size 60x51 dots>=1.5 1131 (worst 1131) >=3 210 light 3.11 dark 2.74
+1612 brush  deepest hamlet                     n 1 size 27x15 dots>=1.5 143 (worst 143) >=3 68 light 6.53 dark 1.6
+1612 brush  deepest farmstead                  n 13 size 26x12 dots>=1.5 114 (worst 34) >=3 7 light 2.55 dark 1.91
+1612 brush  deepest mill                       n 1 size 23x21 dots>=1.5 269 (worst 269) >=3 92 light 1.67 dark 4.16
+1612 brush  map capital [34,47,61]             n 3 size 29x32 dots>=1.5 350 (worst 317) >=3 144 light 6.88 dark 1.67
+1612 brush  map seat [34,47,61]                n 6 size 22x25 dots>=1.5 221 (worst 188) >=3 41 light 4.32 dark 2.37
+1612 brush  map town [34,47,61]                n 21 size 18x16 dots>=1.5 129 (worst 92) >=3 29 light 4.55 dark 2.28
+1612 brush  map village [34,47,61]             n 40 size 16x8 dots>=1.5 64 (worst 6) >=3 18 light 4.19 dark 2.4
+1612 brush  map ruin [34,47,61]                n 6 size 10x13 dots>=1.5 67 (worst 60) >=3 32 light 9.61 dark 1.87
+1612 -pen   map capital                        n 1 size 26x32 dots>=1.5 169 (worst 169) >=3 42 light 5.62 dark 2.33
+1612 -pen   map seat                           n 2 size 25x24 dots>=1.5 197 (worst 158) >=3 26 light 4.31 dark 2.63
+1612 -pen   map town                           n 7 size 19x15 dots>=1.5 113 (worst 101) >=3 22 light 3.6 dark 2.48
+1612 -pen   map village                        n 14 size 18x9 dots>=1.5 64 (worst 53) >=3 12 light 3.87 dark 2.8
+1612 -pen   map ruin                           n 2 size 11x13 dots>=1.5 41 (worst 37) >=3 10 light 4.85 dark 2.8
+1612 -pen   deepest town                       n 1 size 60x52 dots>=1.5 1082 (worst 1082) >=3 301 light 3.86 dark 3.88
+1612 -pen   deepest hamlet                     n 1 size 28x16 dots>=1.5 134 (worst 134) >=3 50 light 7.51 dark 1.72
+1612 -pen   deepest farmstead                  n 13 size 29x13 dots>=1.5 140 (worst 104) >=3 22 light 2.47 dark 2.28
+1612 -pen   deepest mill                       n 1 size 24x21 dots>=1.5 297 (worst 297) >=3 79 light 2.68 dark 4.09
+1612 -first map capital                        n 1 size 29x38 dots>=1.5 398 (worst 398) >=3 181 light 9.24 dark 4.43
+1612 -first map seat                           n 2 size 20x30 dots>=1.5 231 (worst 200) >=3 83 light 4.9 dark 4.66
+1612 -first map town                           n 7 size 20x15 dots>=1.5 134 (worst 116) >=3 51 light 6.61 dark 4
+1612 -first map village                        n 14 size 15x9 dots>=1.5 74 (worst 57) >=3 26 light 6.54 dark 4.18
+1612 -first map ruin                           n 2 size 13x12 dots>=1.5 76 (worst 63) >=3 18 light 4.28 dark 3.71
+1612 -first deepest town                       n 1 size 61x54 dots>=1.5 1519 (worst 1519) >=3 787 light 3.56 dark 8.52
+1612 -first deepest hamlet                     n 1 size 25x22 dots>=1.5 317 (worst 317) >=3 177 light 12.32 dark 3.07
+1612 -first deepest farmstead                  n 13 size 21x15 dots>=1.5 183 (worst 126) >=3 86 light 3.98 dark 4.92
+1612 -first deepest mill                       n 1 size 22x17 dots>=1.5 229 (worst 229) >=3 111 light 2.34 dark 6.9
+pairs at 806 on real ground (median over instance pairs), parts in 100 that differ
+brush  village ruin map median 50 range 42 56 pairs 12
+brush  hamlet farmstead deepest median 67 range 65 85 pairs 6
+brush  hamlet mill deepest median 67 range 67 67 pairs 1
+brush  farmstead mill deepest median 65 range 53 85 pairs 6
+brush  seat town map median 47 range 37 58 pairs 12
+-pen   village ruin map median 58 range 50 65 pairs 12
+-pen   hamlet farmstead deepest median 70 range 65 73 pairs 6
+-pen   hamlet mill deepest median 63 range 63 63 pairs 1
+-pen   farmstead mill deepest median 63 range 51 66 pairs 6
+-pen   seat town map median 50 range 47 54 pairs 12
+-first village ruin map median 48 range 31 64 pairs 12
+-first hamlet farmstead deepest median 52 range 45 56 pairs 6
+-first hamlet mill deepest median 27 range 27 27 pairs 1
+-first farmstead mill deepest median 40 range 30 43 pairs 6
+-first seat town map median 56 range 45 63 pairs 12
+key 42-deep 15x16 12x14 9x8 9x6 6x7 18x11 18x10 18x11 18x11 18x11 18x11 18x10 18x10 rows KEY/Capital/Realm seat/Town/Village/Ruins/Mountains/Hills/Forest/Marsh rect {"fill":"rgb(0, 0, 0)","op":"1"}
+key 42-deep-pen 17x15 13x10 11x8 11x5 6x7 18x11 18x10 18x11 18x11 8x7 8x6 18x11 18x11 18x10 18x10 rows KEY/Capital/Realm seat/Town/Village/Ruins/Mountains/Hills/Forest/Marsh rect {"fill":"rgb(0, 0, 0)","op":"1"}
+key 42-deep-first 13x12 8x9 12x11 9x6 7x7 18x11 18x10 18x11 18x11 8x8 8x7 18x11 18x11 18x10 18x10 rows KEY/Capital/Realm seat/Town/Village/Ruins/Mountains/Hills/Forest/Marsh rect {"fill":"rgb(0, 0, 0)","op":"1"}
+key 42-deepest 9x9 6x4 6x3 7x6 18x11 18x11 18x11 18x10 18x10 rows KEY/Town/Hamlet/Farmstead/Mill/Mountains/Hills/River/Road/Realm & border rect {"fill":"rgb(0, 0, 0)","op":"1"}
+key 42-deepest-pen 11x8 7x4 8x3 7x5 18x11 18x11 18x11 18x10 18x10 rows KEY/Town/Hamlet/Farmstead/Mill/Mountains/Hills/River/Road/Realm & border rect {"fill":"rgb(0, 0, 0)","op":"1"}
+key 42-deepest-first 12x10 5x5 9x6 9x8 18x11 18x11 18x11 18x10 18x10 rows KEY/Town/Hamlet/Farmstead/Mill/Mountains/Hills/River/Road/Realm & border rect {"fill":"rgb(0, 0, 0)","op":"1"}

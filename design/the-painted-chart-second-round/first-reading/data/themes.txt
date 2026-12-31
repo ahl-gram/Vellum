@@ -1,0 +1,74 @@
+chart 42, pure-fill pixels (aside within 2 of a key swatch, 5 by 5 flat, panels excluded). de = CIEDE2000 from the pixel's own swatch: median / 90th percentile; wrong = nearer another swatch of the key
+bright vegetation: 18713 pixels, swatches 5 (#6f8d6c:7468 #b3c07c:5470 #9fae74:29 #cbcab9:5578 #eef0ec:168)
+   aside: de 0.0 / 0.5; wrong 0.0%
+   beneath: de 4.9 / 9.3; wrong 12.7%
+   antique: de 1.9 / 2.7; wrong 0.5%
+deep vegetation: 17842 pixels, swatches 5 (#6f8d6c:7008 #b3c07c:5291 #9fae74:29 #cbcab9:5346 #eef0ec:168)
+   aside: de 0.0 / 0.4; wrong 0.0%
+   beneath: de 7.2 / 11.9; wrong 19.8%
+   antique: de 1.9 / 2.7; wrong 0.5%
+bright climate: 9492 pixels, swatches 5 (#7d96b6:2870 #acc0ab:2627 #cfc489:3993 #cf9966:2 #bd6f53:0)
+   aside: de 0.0 / 0.5; wrong 0.0%
+   beneath: de 7.0 / 10.0; wrong 0.1%
+   antique: de 2.1 / 3.0; wrong 3.6%
+deep climate: 9139 pixels, swatches 5 (#7d96b6:2815 #acc0ab:2507 #cfc489:3815 #cf9966:2 #bd6f53:0)
+   aside: de 0.0 / 0.5; wrong 0.0%
+   beneath: de 8.0 / 11.9; wrong 0.0%
+   antique: de 2.1 / 3.0; wrong 3.8%
+bright moisture: 5010 pixels, swatches 5 (#d8c592:0 #bac387:3862 #95b786:463 #71a490:672 #5b8f9a:13)
+   aside: de 0.0 / 0.4; wrong 0.0%
+   beneath: de 7.1 / 10.4; wrong 38.9%
+   antique: de 1.9 / 2.6; wrong 0.2%
+deep moisture: 4740 pixels, swatches 5 (#d8c592:2 #bac387:3665 #95b786:436 #71a490:624 #5b8f9a:13)
+   aside: de 0.0 / 0.4; wrong 0.0%
+   beneath: de 9.1 / 12.7; wrong 46.1%
+   antique: de 1.9 / 2.6; wrong 0.2%
+bright population: 41478 pixels, swatches 5 (#e7ddc1:12927 #d4c198:0 #bfa375:0 #a58257:8733 #855f3e:19818)
+   aside: de 0.0 / 0.5; wrong 0.0%
+   beneath: de 8.9 / 12.4; wrong 44.3%
+   antique: de 1.5 / 2.8; wrong 0.0%
+deep population: 42040 pixels, swatches 5 (#e7ddc1:12666 #d4c198:0 #bfa375:0 #a58257:8669 #855f3e:20705)
+   aside: de 0.0 / 0.5; wrong 0.0%
+   beneath: de 7.8 / 12.1; wrong 43.3%
+   antique: de 1.5 / 2.8; wrong 0.0%
+
+UNGATED: every land cell of the grid outside the panels, CIE76 nearest swatch. 'on a swatch' = share of the aside sheet's land cells within 2 of any swatch
+bright vegetation: 26112 cells; on a swatch in aside 53%; reads as another swatch beneath 25%; median moved 5.8
+deep vegetation: 26112 cells; on a swatch in aside 53%; reads as another swatch beneath 34%; median moved 7.8
+bright climate: 26112 cells; on a swatch in aside 30%; reads as another swatch beneath 13%; median moved 9.3
+deep climate: 26112 cells; on a swatch in aside 30%; reads as another swatch beneath 13%; median moved 10.7
+bright moisture: 26112 cells; on a swatch in aside 29%; reads as another swatch beneath 32%; median moved 8.3
+deep moisture: 26112 cells; on a swatch in aside 29%; reads as another swatch beneath 37%; median moved 9.7
+bright population: 26112 cells; on a swatch in aside 92%; reads as another swatch beneath 45%; median moved 10.8
+deep population: 26112 cells; on a swatch in aside 92%; reads as another swatch beneath 43%; median moved 9.7
+
+ALL LAND CELLS, aside beside today antique
+bright vegetation: distance from the aside cell s nearest swatch, median/90th CIE76: aside 0.0/15.4; antique 4.0/14.8; antique reads as another swatch 5%
+deep vegetation: distance from the aside cell s nearest swatch, median/90th CIE76: aside 0.0/15.4; antique 4.0/14.8; antique reads as another swatch 5%
+bright climate: distance from the aside cell s nearest swatch, median/90th CIE76: aside 7.3/13.9; antique 8.1/13.7; antique reads as another swatch 6%
+deep climate: distance from the aside cell s nearest swatch, median/90th CIE76: aside 7.3/14.2; antique 8.1/13.8; antique reads as another swatch 7%
+bright moisture: distance from the aside cell s nearest swatch, median/90th CIE76: aside 5.0/14.3; antique 5.4/15.9; antique reads as another swatch 8%
+deep moisture: distance from the aside cell s nearest swatch, median/90th CIE76: aside 5.0/14.2; antique 5.4/16.1; antique reads as another swatch 9%
+bright population: distance from the aside cell s nearest swatch, median/90th CIE76: aside 0.0/0.0; antique 1.8/4.5; antique reads as another swatch 4%
+deep population: distance from the aside cell s nearest swatch, median/90th CIE76: aside 0.0/0.0; antique 1.8/4.5; antique reads as another swatch 4%
+
+
+KEY AGAINST FIELD: distinct fills in #layer-field of each aside sheet, and how many of them the key shows
+bright vegetation: field fills 11 (#e6d8ad #6f8d6c #cdbf86 #cbcab9 #9fae74 #bcb4a3 #eef0ec #b3c07c #56823f #7b9a5f #bcab6a); key swatches 5 (#6f8d6c #b3c07c #9fae74 #cbcab9 #eef0ec); field fills the key does not show: 6
+deep vegetation: field fills 11 (#e6d8ad #6f8d6c #cdbf86 #cbcab9 #9fae74 #bcb4a3 #eef0ec #b3c07c #56823f #7b9a5f #bcab6a); key swatches 5 (#6f8d6c #b3c07c #9fae74 #cbcab9 #eef0ec); field fills the key does not show: 6
+bright climate: field fills 10 (#b9c4a0 #acc0ab #9db4b0 #8da5b3 #7d96b6 #c6c895 #cfc489 #d2b87c #d5ac70 #cf9966); key swatches 5 (#7d96b6 #acc0ab #cfc489 #cf9966 #bd6f53); field fills the key does not show: 6
+deep climate: field fills 10 (#b9c4a0 #acc0ab #9db4b0 #8da5b3 #7d96b6 #c6c895 #cfc489 #d2b87c #d5ac70 #cf9966); key swatches 5 (#7d96b6 #acc0ab #cfc489 #cf9966 #bd6f53); field fills the key does not show: 6
+bright moisture: field fills 9 (#a8be85 #bac387 #c9c78a #95b786 #82ae8b #71a490 #669a95 #d0c68e #5b8f9a); key swatches 5 (#d8c592 #bac387 #95b786 #71a490 #5b8f9a); field fills the key does not show: 5
+deep moisture: field fills 9 (#a8be85 #bac387 #c9c78a #95b786 #82ae8b #71a490 #669a95 #d0c68e #5b8f9a); key swatches 5 (#d8c592 #bac387 #95b786 #71a490 #5b8f9a); field fills the key does not show: 5
+bright population: field fills 3 (#855f3e #e7ddc1 #a58257); key swatches 5 (#e7ddc1 #d4c198 #bfa375 #a58257 #855f3e); field fills the key does not show: 0
+deep population: field fills 3 (#855f3e #e7ddc1 #a58257); key swatches 5 (#e7ddc1 #d4c198 #bfa375 #a58257 #855f3e); field fills the key does not show: 0
+
+ONE TABLE, every land cell of the grid: distance from the truth swatch (median/90th CIE76) and share nearer another swatch
+bright vegetation | antique 4.0/14.8, 5% | aside 0.0/15.4, 0% | beneath 10.8/19.2, 25%
+deep vegetation | antique 4.0/14.8, 5% | aside 0.0/15.4, 0% | beneath 12.7/20.1, 34%
+bright climate | antique 8.1/13.7, 6% | aside 7.3/13.9, 0% | beneath 12.5/19.8, 13%
+deep climate | antique 8.1/13.8, 7% | aside 7.3/14.2, 0% | beneath 13.9/21.5, 13%
+bright moisture | antique 5.4/15.9, 8% | aside 5.0/14.3, 0% | beneath 10.8/18.4, 32%
+deep moisture | antique 5.4/16.1, 9% | aside 5.0/14.2, 0% | beneath 12.9/21.2, 37%
+bright population | antique 1.8/4.5, 4% | aside 0.0/0.0, 0% | beneath 11.3/16.2, 45%
+deep population | antique 1.8/4.5, 4% | aside 0.0/0.0, 0% | beneath 10.1/18.1, 43%

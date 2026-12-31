@@ -1,0 +1,25 @@
+strength: names on the map under 4.5 to 1, as round one read them / with each letter drawn once.
+42-bright-edge-one, 43 names on the map: 1500: 10 / 4, lowest 3.23   1612: 3 / 0, lowest 3.87   806: 26 / 15, lowest 2.29
+   under at 1500: Lokai 3.27, Kai 4.08, Nanawotani 3.49, Pelo 3.43, Won 3.23, Pale 3.65, Wuwatau 3.38, Tewetulua 4.01, The Mairoa Pool 4.26, THE RATOA ATOLLS 4.09
+   words in the panels and frame under at 1500: none; at 806: 0 3.19, 10 3.22, 20 3.21
+   letters on a mark: none
+42-bright-edge-strong, 43 names on the map: 1500: 0 / 0, lowest 9.57   1612: 0 / 0, lowest 10.16   806: 0 / 0, lowest 5.5
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.19, 10 3.22, 20 3.21
+   letters on a mark: none
+42-deep-edge-one, 43 names on the map: 1500: 0 / 0, lowest 4.58   1612: 0 / 0, lowest 5.71   806: 12 / 2, lowest 3.35
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08
+   letters on a mark: none
+42-deep-edge-strong, 43 names on the map: 1500: 0 / 0, lowest 9.8   1612: 0 / 0, lowest 10.38   806: 0 / 0, lowest 5.97
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.17, 20 3.08
+   letters on a mark: none
+42-limned-edge-one, 43 names on the map: 1500: 28 / 6, lowest 2.57   1612: 20 / 3, lowest 2.69   806: 41 / 39, lowest 1.82
+   under at 1500: Rauhoahai, the Eater of Anchors 2.57, THE GREAT WOAKU 3.22, Naukoa 4.1, Nailo 4.18, Loatunui 4.26, Lamahai 4.06, Noloatatani 2.95, Lokai 3.62, Rauhelunui 3.52, Kai 3.39, Pong 3.72, Nanawotani 3.5, Poalo 3.56, Pelo 3.64, Won 3.65, Laihoanui 2.98, Kehenainui 3.52, Pale 3.38, Homaitani 3.42, Wuwatau 3.07, Tewetulua 4.05, Haireno 3.92, The Mairoa Pool 2.66, The Ferns of Peroa 3.14, River Noa 4.01, River Naikai 4.37, The Roanono Falls 4.48, River Ren 3.47
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.12, 20 3.13, VELLUM · CHART № 42 · PAINTED 4.2
+   letters on a mark: none
+42-limned-edge-strong, 43 names on the map: 1500: 0 / 0, lowest 7.18   1612: 0 / 0, lowest 7.36   806: 6 / 0, lowest 3.94
+   under at 1500: none
+   words in the panels and frame under at 1500: none; at 806: 0 3.08, 10 3.12, 20 3.13, VELLUM · CHART № 42 · PAINTED 4.2
+   letters on a mark: none

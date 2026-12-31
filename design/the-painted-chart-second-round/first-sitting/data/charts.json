@@ -1,0 +1,471 @@
+{
+ "42-antique": {
+  "bytes": 748175
+ },
+ "42-bright": {
+  "bytes": 1738766,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "42-deep": {
+  "bytes": 1701805,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "42-limned": {
+  "bytes": 1757210,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "61-antique": {
+  "bytes": 729040
+ },
+ "61-bright": {
+  "bytes": 2015436,
+  "waters": 10,
+  "places": "26 of 26"
+ },
+ "61-deep": {
+  "bytes": 1956091,
+  "waters": 10,
+  "places": "26 of 26"
+ },
+ "61-limned": {
+  "bytes": 2004834,
+  "waters": 10,
+  "places": "26 of 26"
+ },
+ "47-antique": {
+  "bytes": 783311
+ },
+ "47-bright": {
+  "bytes": 1557784,
+  "waters": 8,
+  "places": "26 of 26"
+ },
+ "47-deep": {
+  "bytes": 1528143,
+  "waters": 8,
+  "places": "26 of 26"
+ },
+ "47-limned": {
+  "bytes": 1584401,
+  "waters": 8,
+  "places": "26 of 26"
+ },
+ "34-antique": {
+  "bytes": 714546
+ },
+ "34-bright": {
+  "bytes": 1717510,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "34-deep": {
+  "bytes": 1692601,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "34-limned": {
+  "bytes": 1723282,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "34-close-antique": {
+  "bytes": 338152
+ },
+ "34-close-bright": {
+  "bytes": 1566476,
+  "waters": 0,
+  "places": "3 of 3"
+ },
+ "34-close-deep": {
+  "bytes": 1504635,
+  "waters": 0,
+  "places": "3 of 3"
+ },
+ "34-close-limned": {
+  "bytes": 1497236,
+  "waters": 0,
+  "places": "3 of 3"
+ },
+ "61-close-antique": {
+  "bytes": 288472
+ },
+ "61-close-bright": {
+  "bytes": 1609265,
+  "waters": 0,
+  "places": "1 of 1"
+ },
+ "61-close-deep": {
+  "bytes": 1514304,
+  "waters": 0,
+  "places": "1 of 1"
+ },
+ "61-close-limned": {
+  "bytes": 1534402,
+  "waters": 0,
+  "places": "1 of 1"
+ },
+ "42-bright-winter": {
+  "bytes": 1707694,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "42-deep-winter": {
+  "bytes": 1730521,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "42-limned-winter": {
+  "bytes": 1778742,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "61-bright-winter": {
+  "bytes": 1996856,
+  "waters": 10,
+  "places": "26 of 26"
+ },
+ "61-deep-winter": {
+  "bytes": 2009963,
+  "waters": 10,
+  "places": "26 of 26"
+ },
+ "42-bright-edge-one": {
+  "bytes": 1738852,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "42-bright-edge-strong": {
+  "bytes": 1738856,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "42-deep-edge-one": {
+  "bytes": 1701891,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "42-deep-edge-strong": {
+  "bytes": 1701895,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "42-limned-edge-one": {
+  "bytes": 1748659,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "42-limned-edge-strong": {
+  "bytes": 1757300,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "42-bright-names-fall": {
+  "bytes": 1738730,
+  "waters": 11,
+  "places": "25 of 26"
+ },
+ "61-bright-names-fall": {
+  "bytes": 2016651,
+  "waters": 9,
+  "places": "26 of 26"
+ },
+ "47-bright-names-fall": {
+  "bytes": 1555733,
+  "waters": 7,
+  "places": "25 of 26"
+ },
+ "34-bright-names-fall": {
+  "bytes": 1717043,
+  "waters": 11,
+  "places": "25 of 26"
+ },
+ "42-bright-names-keep": {
+  "bytes": 1733749,
+  "waters": 6,
+  "places": "26 of 26"
+ },
+ "61-bright-names-keep": {
+  "bytes": 2011683,
+  "waters": 7,
+  "places": "26 of 26"
+ },
+ "47-bright-names-keep": {
+  "bytes": 1556284,
+  "waters": 6,
+  "places": "26 of 26"
+ },
+ "34-bright-names-keep": {
+  "bytes": 1716743,
+  "waters": 10,
+  "places": "26 of 26"
+ },
+ "42-antique-key": {
+  "bytes": 754355
+ },
+ "61-antique-key": {
+  "bytes": 735127
+ },
+ "47-antique-key": {
+  "bytes": 789666
+ },
+ "34-antique-key": {
+  "bytes": 719777
+ },
+ "42-bright-key": {
+  "bytes": 1781365,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "171 by 348"
+ },
+ "42-bright-key-night": {
+  "bytes": 1781359,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "171 by 348"
+ },
+ "42-deep-key": {
+  "bytes": 1742322,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "171 by 348"
+ },
+ "42-deep-key-night": {
+  "bytes": 1742315,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "171 by 348"
+ },
+ "42-limned-key": {
+  "bytes": 1795885,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "171 by 348"
+ },
+ "42-limned-key-night": {
+  "bytes": 1795882,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "171 by 348"
+ },
+ "61-bright-key": {
+  "bytes": 2063084,
+  "waters": 10,
+  "places": "25 of 26",
+  "under": [
+   "Nairza (village)"
+  ],
+  "key": "171 by 370"
+ },
+ "47-bright-key": {
+  "bytes": 1606799,
+  "waters": 8,
+  "places": "26 of 26",
+  "under": [],
+  "key": "171 by 370"
+ },
+ "34-bright-key": {
+  "bytes": 1764531,
+  "waters": 11,
+  "places": "25 of 26",
+  "under": [
+   "Duugbalik (village)",
+   "Tengkebalik (village)",
+   "Gangaibalik (village)"
+  ],
+  "key": "171 by 348"
+ },
+ "42-bright-no-reeds": {
+  "bytes": 1735049,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "42-deepest-antique": {
+  "bytes": 201263
+ },
+ "42-deepest-bright": {
+  "bytes": 1203319,
+  "waters": 0,
+  "places": "16 of 17"
+ },
+ "42-deepest-deep": {
+  "bytes": 1172094,
+  "waters": 0,
+  "places": "16 of 17"
+ },
+ "42-deepest-limned": {
+  "bytes": 1146317,
+  "waters": 0,
+  "places": "16 of 17"
+ },
+ "42-deepest-bright-key": {
+  "bytes": 1230516,
+  "waters": 0,
+  "places": "16 of 17",
+  "under": [],
+  "key": "171 by 243"
+ },
+ "42-antique-inked": {
+  "bytes": 754059
+ },
+ "42-antique-vegetation": {
+  "bytes": 918816
+ },
+ "42-bright-vegetation-aside": {
+  "bytes": 1894636,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "154 by 348"
+ },
+ "42-bright-vegetation-beneath": {
+  "bytes": 1808321,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "154 by 348"
+ },
+ "42-deep-vegetation-aside": {
+  "bytes": 1857675,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "154 by 348"
+ },
+ "42-deep-vegetation-beneath": {
+  "bytes": 1771360,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "154 by 348"
+ },
+ "42-antique-climate": {
+  "bytes": 1644552
+ },
+ "42-bright-climate-aside": {
+  "bytes": 2620439,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "163 by 370"
+ },
+ "42-bright-climate-beneath": {
+  "bytes": 2534124,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "163 by 370"
+ },
+ "42-deep-climate-aside": {
+  "bytes": 2583478,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "163 by 370"
+ },
+ "42-deep-climate-beneath": {
+  "bytes": 2497163,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "163 by 370"
+ },
+ "42-antique-moisture": {
+  "bytes": 2673329
+ },
+ "42-bright-moisture-aside": {
+  "bytes": 3649187,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "241 by 370"
+ },
+ "42-bright-moisture-beneath": {
+  "bytes": 3562872,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "241 by 370"
+ },
+ "42-deep-moisture-aside": {
+  "bytes": 3612226,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "241 by 370"
+ },
+ "42-deep-moisture-beneath": {
+  "bytes": 3525911,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "241 by 370"
+ },
+ "42-antique-population": {
+  "bytes": 595029
+ },
+ "42-bright-population-aside": {
+  "bytes": 1570853,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "167 by 348"
+ },
+ "42-bright-population-beneath": {
+  "bytes": 1484538,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "167 by 348"
+ },
+ "42-deep-population-aside": {
+  "bytes": 1533892,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "167 by 348"
+ },
+ "42-deep-population-beneath": {
+  "bytes": 1447577,
+  "waters": 11,
+  "places": "26 of 26",
+  "under": [],
+  "key": "167 by 348"
+ },
+ "42-bright-words-sea": {
+  "bytes": 1738778,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "42-deep-words-sea": {
+  "bytes": 1701815,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "42-limned-words-sea": {
+  "bytes": 1757222,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "42-ribbon": {
+  "bytes": 137981
+ },
+ "42-bright-dots": {
+  "bytes": 1739335,
+  "waters": 11,
+  "places": "26 of 26"
+ },
+ "42-deep-dots": {
+  "bytes": 1702414,
+  "waters": 11,
+  "places": "26 of 26"
+ }
+}

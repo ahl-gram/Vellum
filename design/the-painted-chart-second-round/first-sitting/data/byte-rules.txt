@@ -1,0 +1,24 @@
+vellum/prospect-libm-clock-free (src/prospect/)
+  marks.ts: clean
+  lettering.ts: clean
+  names.ts: clean
+  lines.ts: clean
+  key.ts: Float64Array x2, Int16Array x1, Uint8Array x1
+  looks.ts: clean
+  looks-round-one.ts: clean
+  seasons.ts: clean
+  picture.ts: Buffer.from x1
+  sheet.ts: clean
+  exact.ts: clean
+vellum/paint-libm-clock-free (src/render/paint/)
+  marks.ts: clean
+  lettering.ts: Number x1, String x1
+  names.ts: Set x1, Map x2, undefined x5
+  lines.ts: Number x1, String x3
+  key.ts: undefined x2
+  looks.ts: clean
+  looks-round-one.ts: clean
+  seasons.ts: clean
+  picture.ts: Buffer.from x1
+  sheet.ts: String x2, Number x4, undefined x3, Set x1, Map x1, JSON.stringify x1
+  exact.ts: parseInt x1

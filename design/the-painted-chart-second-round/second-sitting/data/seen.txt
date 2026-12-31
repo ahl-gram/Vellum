@@ -1,0 +1,36 @@
+Dots of the middling mark seen at 806 across, chart 42 whole
+  capital: painterly 53 (of 1, the least 53, Laukuwelua); inked 43 (of 1, the least 43, Laukuwelua); first sitting's 87 (of 1, the least 87, Laukuwelua)
+  seat: painterly 47 (of 2, the least 40, Toatauhe); inked 35 (of 2, the least 23, Toatauhe); first sitting's 59 (of 2, the least 41, Toatauhe)
+  town: painterly 31 (of 7, the least 22, Lamahai); inked 22 (of 7, the least 15, Lamahai); first sitting's 32 (of 7, the least 19, Lamahai)
+  village: painterly 13 (of 14, the least 9, Pong); inked 13 (of 14, the least 9, Kai); first sitting's 17 (of 14, the least 12, Rauhelunui)
+  ruin: painterly 16 (of 2, the least 12, Laihoanui); inked 7 (of 2, the least 4, Laihoanui); first sitting's 12 (of 2, the least 10, Laihoanui)
+The same on its deepest close-up
+  capital: painterly none; inked none; first sitting's none
+  seat: painterly none; inked none; first sitting's none
+  town: painterly 276 (of 1, the least 276, Noloatatani); inked 253 (of 1, the least 253, Noloatatani); first sitting's 406 (of 1, the least 406, Noloatatani)
+  village: painterly none; inked none; first sitting's none
+  hamlet: painterly 40 (of 1, the least 40, Nelo); inked 42 (of 1, the least 42, Nelo); first sitting's 85 (of 1, the least 85, Nelo)
+  farmstead: painterly 27 (of 14, the least 5, Pehoakoa); inked 31 (of 14, the least 16, Poapoa); first sitting's 36 (of 14, the least 32, Naupuru)
+  mill: painterly 69 (of 1, the least 69, Wulo); inked 72 (of 1, the least 72, Wulo); first sitting's 62 (of 1, the least 62, Wulo)
+  ruin: painterly none; inked none; first sitting's none
+villages, painterly: chart 34, 14 of them, middling 12 dots, 0 with no dot at 1.5 to 1, the least 4; chart 47, 14 of them, middling 15 dots, 0 with no dot at 1.5 to 1, the least 7; chart 61, 14 of them, middling 14 dots, 0 with no dot at 1.5 to 1, the least 5
+villages, inked: chart 34, 14 of them, middling 13 dots, 0 with no dot at 1.5 to 1, the least 8; chart 47, 14 of them, middling 13 dots, 0 with no dot at 1.5 to 1, the least 6; chart 61, 14 of them, middling 14 dots, 0 with no dot at 1.5 to 1, the least 7
+panels where they stand, chart 34, painterly: Duugbalik 0 dots, 100 in 100 of it under a panel; Tengkebalik 0 dots, 74 in 100 of it under a panel
+panels where they stand, chart 34, inked: Duugbalik 0 dots, 100 in 100 of it under a panel; Tengkebalik 1 dots, 74 in 100 of it under a panel
+panels where they stand, chart 47, painterly: no village under four dots
+panels where they stand, chart 47, inked: no village under four dots
+panels where they stand, chart 61, painterly: Nairza 0 dots, 100 in 100 of it under a panel
+panels where they stand, chart 61, inked: Nairza 0 dots, 100 in 100 of it under a panel
+seat and town, chart 42 on its painted ground at 806 across, parts in 100 of their outlines that differ: painterly 47; inked 49; first sitting's 54
+village and ruin, chart 42 on its painted ground at 806 across, parts in 100 of their outlines that differ: painterly 48; inked 62; first sitting's 50
+hamlet and farmstead, chart 42 on its painted ground at 806 across, parts in 100 of their outlines that differ: painterly 67; inked 68; first sitting's 52
+hamlet and mill, chart 42 on its painted ground at 806 across, parts in 100 of their outlines that differ: painterly 67; inked 63; first sitting's 27
+farmstead and mill, chart 42 on its painted ground at 806 across, parts in 100 of their outlines that differ: painterly 60; inked 61; first sitting's 40
+reeds, dots seen per tuft, chart 42: painterly 13.2 over 45 tufts; inked 17.9 over 45 tufts; first sitting's 10.5 over 45 tufts
+under a thinned panel, 34-close, Gor, 55 in 100 of it covered: in that part 51 dots seen of the 222 seen with the panel off it (23 in 100), the strongest at 2.37 to 1, at 1500 across
+under a thinned panel, 34-close, Tatgan, 54 in 100 of it covered: in that part 2 dots seen of the 60 seen with the panel off it (3 in 100), the strongest at 1.88 to 1, at 1500 across
+under a thinned panel, 61, Nairza, 100 in 100 of it covered: in that part 4 dots seen of the 70 seen with the panel off it (6 in 100), the strongest at 1.79 to 1, at 1500 across
+under a thinned panel, 34, Duugbalik, 100 in 100 of it covered: in that part 0 dots seen of the 58 seen with the panel off it (0 in 100), the strongest at 1 to 1, at 1500 across
+under a thinned panel, 34, Tengkebalik, 74 in 100 of it covered: in that part 22 dots seen of the 48 seen with the panel off it (46 in 100), the strongest at 1.84 to 1, at 1500 across
+under a thinned panel, 42-deepest, Toatarautani, 100 in 100 of it covered: in that part 7 dots seen of the 93 seen with the panel off it (8 in 100), the strongest at 1.84 to 1, at 1500 across
+the picture of Naimnaa, chart 119: 57 of its 84 dots lie under a name's letters or their edge (68 in 100), at 1500 across
