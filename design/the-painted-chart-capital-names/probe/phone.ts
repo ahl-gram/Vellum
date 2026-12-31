@@ -1,0 +1,6 @@
+// Issue #1611, after the independent read: the two decision pages at a phone's own width. node out/1611-capital-names/probe/phone.ts : 390 wide, reads how wide and tall each lays out, whether a picture is missing, and what its captions say.
+import { shootAll } from "../../../scripts/design/shoot.ts";
+import { HERE, PX, SITE } from "../mock/out-root.ts";
+const PAGES = ["ask-01-painted", "ask-02-today"];
+const res = await shootAll(PAGES.map((p) => ({ url: `/out/${HERE}/sheets/${p}.html`, width: 390, height: 844, mobile: true, waitMs: 1500, full: true, probe: `JSON.stringify({wide:document.documentElement.scrollWidth,tall:document.documentElement.scrollHeight,over:[...document.querySelectorAll("p,h1,h2,.row")].filter(e=>e.getBoundingClientRect().right>390).length,missing:[...document.images].filter(i=>!i.naturalWidth).length,face:document.fonts.check("15px 'EB Garamond'"),said:[...document.querySelectorAll("main>p,.under")].map(e=>e.textContent)})`, out: `${PX}/phone-${p}.png` })), { site: SITE });
+res.forEach((r, i) => { if (r.http4xx.length || r.consoleErrors.length) throw new Error(JSON.stringify(r)); console.log(PAGES[i], JSON.stringify(JSON.parse(String(r.probe)), null, 1)); });

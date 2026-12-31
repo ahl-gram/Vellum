@@ -1,0 +1,55 @@
+Charts 1 to 120. Sizes are in sheet units, 1500 to a sheet's width; on a plain screen a sheet is 806 dots across, so 19 is 10.2 dots and 16.5 is 8.9.
+
+PAINTED (as ruled): 111 charts print a capital and its realm's name; the other 9 have one realm, which no sheet names.
+  the realm's name larger than the capital's 41, the same size 26, smaller 44; so as large or larger on 67; within a quarter of its size either way 89
+  sizes: 16.5 on 44, 19 on 26, 21.5 on 19, 24 on 12, 27 on 3, 30 on 1, 36 on 6; the capital's is 19 on every one
+  near enough to be read together, which here means as near as chart 42's own pair (26.5 units, 14 dots) or nearer: 24; of those as large or larger 20, the same size 8
+  the same at other distances: within 20: 10, as large or larger 6, same size 3; within 30: 28, as large or larger 22, same size 9; within 44: 39, as large or larger 27, same size 11; within 60: 45, as large or larger 31, same size 13; within 80: 58, as large or larger 39, same size 16; within 110: 77, as large or larger 50, same size 20
+  alike in size and nearest: chart 59 LEHOAWAU and THE KARO ATOLLS, 13.2; chart 52 VOREDKEEP and THE EMPIRE OF DOKSKARED, 15.1; chart 119 SHAAMARA and GREATER ZAIMARA, 17.8; chart 73 ZETHGRO and THE VORYAD DOMINION, 21.2; chart 77 COA and THE EMPIRE OF TIYIA, 23.0; chart 82 WIWIMERE and THE GWIETH COMPACT, 23.7; chart 60 YOOLRO and THE KHANATE OF TOOR, 24.2; chart 42 LAUKUWELUA and THE CHIEFDOM OF REKEKOA, 26.5
+
+TODAY (read off the antique; the other three set the same sizes): 111 charts print a capital and its realm's name; the other 9 have one realm, which no sheet names.
+  the realm's name larger than the capital's 0, the same size 0, smaller 111; so as large or larger on 0; within a quarter of its size either way 111
+  sizes: 16.5 on 111; the capital's is 19 on every one
+  near enough to be read together, which here means as near as chart 42's own pair (36.2 units, 19 dots) or nearer: 30; of those as large or larger 0, the same size 0
+  the same at other distances: within 20: 15, as large or larger 0, same size 0; within 30: 25, as large or larger 0, same size 0; within 44: 33, as large or larger 0, same size 0; within 60: 44, as large or larger 0, same size 0; within 80: 59, as large or larger 0, same size 0; within 110: 76, as large or larger 0, same size 0
+  nearest: chart 87 DODAI and THE SHOGUNATE OF SHOTETSAI, 11.7; chart 37 LAIKOA and THE CHIEFDOM OF PEKI, 13.3; chart 52 VOREDKEEP and THE EMPIRE OF DOKSKARED, 14.0; chart 93 UREINGTAI and THE CHOONG HORDE, 14.1; chart 25 GULDKORG and THE STENAKGRO MARCH, 14.2; chart 20 LIPO and THE FIFTH SUN OF HUE, 14.3; chart 72 AELAEHOLLOW and THE AELIELORA COMPACT, 14.3; chart 66 TLIAPAN and THE FIFTH SUN OF TZIAYE, 15.4
+
+painted, small: of 5045 names printed, lost 0; gained 0; other names that stand somewhere else 0 on 0 charts
+
+painted, sans: of 5045 names printed, lost 0; gained 0; other names that stand somewhere else 0 on 0 charts
+
+painted, ink: of 5045 names printed, lost 0; gained 0; other names that stand somewhere else 0 on 0 charts
+
+painted, size: of 5045 names printed, lost 1 (chart 40 THE WATERS OF CHOSHNO); gained 1 (chart 12 THE WATERS OF MUTOA); other names that stand somewhere else 11 on 8 charts; the realm's name at least a quarter larger on 10, the capital's at least a quarter larger on 101, neither on 0; smaller than as ruled on 57
+
+antique, small: of 4867 names printed, lost 0; gained 0; other names that stand somewhere else 0 on 0 charts
+
+antique, sans: of 4867 names printed, lost 0; gained 0; other names that stand somewhere else 0 on 0 charts
+
+antique, ink: of 4867 names printed, lost 0; gained 0; other names that stand somewhere else 0 on 0 charts
+
+antique, size: of 4867 names printed, lost 3 (chart 68 THE WATERS OF DUGNOT; chart 68 THE WATERS OF CHEGUNG; chart 96 WADI FARAI); gained 2 (chart 40 THE WATERS OF CHOSHNO; chart 40 THE DAINLOO NOR); other names that stand somewhere else 4 on 4 charts; the realm's name at least a quarter larger on 0, the capital's at least a quarter larger on 111, neither on 0; smaller than as ruled on 0
+
+topographic, small: of 4748 names printed, lost 0; gained 0; other names that stand somewhere else 0 on 0 charts
+
+topographic, sans: of 4748 names printed, lost 0; gained 0; other names that stand somewhere else 0 on 0 charts
+
+topographic, ink: of 4748 names printed, lost 0; gained 0; other names that stand somewhere else 0 on 0 charts
+
+topographic, size: of 4748 names printed, lost 3 (chart 68 THE WATERS OF DUGNOT; chart 68 THE WATERS OF CHEGUNG; chart 96 WADI FARAI); gained 2 (chart 40 THE WATERS OF CHOSHNO; chart 40 THE DAINLOO NOR); other names that stand somewhere else 3 on 3 charts; the realm's name at least a quarter larger on 0, the capital's at least a quarter larger on 111, neither on 0; smaller than as ruled on 0
+
+ink, small: of 4867 names printed, lost 0; gained 0; other names that stand somewhere else 0 on 0 charts
+
+ink, sans: of 4867 names printed, lost 0; gained 0; other names that stand somewhere else 0 on 0 charts
+
+ink, ink: of 4867 names printed, lost 0; gained 0; other names that stand somewhere else 0 on 0 charts
+
+ink, size: of 4867 names printed, lost 3 (chart 68 THE WATERS OF DUGNOT; chart 68 THE WATERS OF CHEGUNG; chart 96 WADI FARAI); gained 2 (chart 40 THE WATERS OF CHOSHNO; chart 40 THE DAINLOO NOR); other names that stand somewhere else 4 on 4 charts; the realm's name at least a quarter larger on 0, the capital's at least a quarter larger on 111, neither on 0; smaller than as ruled on 0
+
+nautical, small: of 4867 names printed, lost 0; gained 0; other names that stand somewhere else 0 on 0 charts
+
+nautical, sans: of 4867 names printed, lost 0; gained 0; other names that stand somewhere else 0 on 0 charts
+
+nautical, ink: of 4867 names printed, lost 0; gained 0; other names that stand somewhere else 0 on 0 charts
+
+nautical, size: of 4867 names printed, lost 3 (chart 68 THE WATERS OF DUGNOT; chart 68 THE WATERS OF CHEGUNG; chart 96 WADI FARAI); gained 2 (chart 40 THE WATERS OF CHOSHNO; chart 40 THE DAINLOO NOR); other names that stand somewhere else 4 on 4 charts; the realm's name at least a quarter larger on 0, the capital's at least a quarter larger on 111, neither on 0; smaller than as ruled on 0

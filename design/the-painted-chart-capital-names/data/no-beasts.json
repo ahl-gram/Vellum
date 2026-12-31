@@ -1,0 +1,174 @@
+{
+ "antique small": {
+  "all": 4748,
+  "withBeast": 4867,
+  "beasts": 119,
+  "lost": [],
+  "gained": [],
+  "moved": []
+ },
+ "antique sans": {
+  "all": 4748,
+  "withBeast": 4867,
+  "beasts": 119,
+  "lost": [],
+  "gained": [],
+  "moved": []
+ },
+ "antique ink": {
+  "all": 4748,
+  "withBeast": 4867,
+  "beasts": 119,
+  "lost": [],
+  "gained": [],
+  "moved": []
+ },
+ "antique size": {
+  "all": 4748,
+  "withBeast": 4867,
+  "beasts": 119,
+  "lost": [
+   "68 THE WATERS OF DUGNOT",
+   "68 THE WATERS OF CHEGUNG",
+   "96 WADI FARAI"
+  ],
+  "gained": [
+   "40 THE WATERS OF CHOSHNO",
+   "40 THE DAINLOO NOR"
+  ],
+  "moved": [
+   "28 STENUST",
+   "40 DASHBALIK",
+   "80 THE BRELNUDVA"
+  ]
+ },
+ "topographic small": {
+  "all": 4748,
+  "withBeast": 4748,
+  "beasts": 0,
+  "lost": [],
+  "gained": [],
+  "moved": []
+ },
+ "topographic sans": {
+  "all": 4748,
+  "withBeast": 4748,
+  "beasts": 0,
+  "lost": [],
+  "gained": [],
+  "moved": []
+ },
+ "topographic ink": {
+  "all": 4748,
+  "withBeast": 4748,
+  "beasts": 0,
+  "lost": [],
+  "gained": [],
+  "moved": []
+ },
+ "topographic size": {
+  "all": 4748,
+  "withBeast": 4748,
+  "beasts": 0,
+  "lost": [
+   "68 THE WATERS OF DUGNOT",
+   "68 THE WATERS OF CHEGUNG",
+   "96 WADI FARAI"
+  ],
+  "gained": [
+   "40 THE WATERS OF CHOSHNO",
+   "40 THE DAINLOO NOR"
+  ],
+  "moved": [
+   "28 STENUST",
+   "40 DASHBALIK",
+   "80 THE BRELNUDVA"
+  ]
+ },
+ "ink small": {
+  "all": 4748,
+  "withBeast": 4867,
+  "beasts": 119,
+  "lost": [],
+  "gained": [],
+  "moved": []
+ },
+ "ink sans": {
+  "all": 4748,
+  "withBeast": 4867,
+  "beasts": 119,
+  "lost": [],
+  "gained": [],
+  "moved": []
+ },
+ "ink ink": {
+  "all": 4748,
+  "withBeast": 4867,
+  "beasts": 119,
+  "lost": [],
+  "gained": [],
+  "moved": []
+ },
+ "ink size": {
+  "all": 4748,
+  "withBeast": 4867,
+  "beasts": 119,
+  "lost": [
+   "68 THE WATERS OF DUGNOT",
+   "68 THE WATERS OF CHEGUNG",
+   "96 WADI FARAI"
+  ],
+  "gained": [
+   "40 THE WATERS OF CHOSHNO",
+   "40 THE DAINLOO NOR"
+  ],
+  "moved": [
+   "28 STENUST",
+   "40 DASHBALIK",
+   "80 THE BRELNUDVA"
+  ]
+ },
+ "nautical small": {
+  "all": 4748,
+  "withBeast": 4867,
+  "beasts": 119,
+  "lost": [],
+  "gained": [],
+  "moved": []
+ },
+ "nautical sans": {
+  "all": 4748,
+  "withBeast": 4867,
+  "beasts": 119,
+  "lost": [],
+  "gained": [],
+  "moved": []
+ },
+ "nautical ink": {
+  "all": 4748,
+  "withBeast": 4867,
+  "beasts": 119,
+  "lost": [],
+  "gained": [],
+  "moved": []
+ },
+ "nautical size": {
+  "all": 4748,
+  "withBeast": 4867,
+  "beasts": 119,
+  "lost": [
+   "68 THE WATERS OF DUGNOT",
+   "68 THE WATERS OF CHEGUNG",
+   "96 WADI FARAI"
+  ],
+  "gained": [
+   "40 THE WATERS OF CHOSHNO",
+   "40 THE DAINLOO NOR"
+  ],
+  "moved": [
+   "28 STENUST",
+   "40 DASHBALIK",
+   "80 THE BRELNUDVA"
+  ]
+ }
+}

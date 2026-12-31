@@ -1,0 +1,16 @@
+antique, small: 4748 names with no beast drawn; 4867 in sweeps/arms.ts, 119 of them a sea beast's; lost 0; gained 0; other names moved 0
+antique, sans: 4748 names with no beast drawn; 4867 in sweeps/arms.ts, 119 of them a sea beast's; lost 0; gained 0; other names moved 0
+antique, ink: 4748 names with no beast drawn; 4867 in sweeps/arms.ts, 119 of them a sea beast's; lost 0; gained 0; other names moved 0
+antique, size: 4748 names with no beast drawn; 4867 in sweeps/arms.ts, 119 of them a sea beast's; lost 3 (68 THE WATERS OF DUGNOT; 68 THE WATERS OF CHEGUNG; 96 WADI FARAI); gained 2 (40 THE WATERS OF CHOSHNO; 40 THE DAINLOO NOR); other names moved 3 (28 STENUST; 40 DASHBALIK; 80 THE BRELNUDVA)
+topographic, small: 4748 names with no beast drawn; 4748 in sweeps/arms.ts, 0 of them a sea beast's; lost 0; gained 0; other names moved 0
+topographic, sans: 4748 names with no beast drawn; 4748 in sweeps/arms.ts, 0 of them a sea beast's; lost 0; gained 0; other names moved 0
+topographic, ink: 4748 names with no beast drawn; 4748 in sweeps/arms.ts, 0 of them a sea beast's; lost 0; gained 0; other names moved 0
+topographic, size: 4748 names with no beast drawn; 4748 in sweeps/arms.ts, 0 of them a sea beast's; lost 3 (68 THE WATERS OF DUGNOT; 68 THE WATERS OF CHEGUNG; 96 WADI FARAI); gained 2 (40 THE WATERS OF CHOSHNO; 40 THE DAINLOO NOR); other names moved 3 (28 STENUST; 40 DASHBALIK; 80 THE BRELNUDVA)
+ink, small: 4748 names with no beast drawn; 4867 in sweeps/arms.ts, 119 of them a sea beast's; lost 0; gained 0; other names moved 0
+ink, sans: 4748 names with no beast drawn; 4867 in sweeps/arms.ts, 119 of them a sea beast's; lost 0; gained 0; other names moved 0
+ink, ink: 4748 names with no beast drawn; 4867 in sweeps/arms.ts, 119 of them a sea beast's; lost 0; gained 0; other names moved 0
+ink, size: 4748 names with no beast drawn; 4867 in sweeps/arms.ts, 119 of them a sea beast's; lost 3 (68 THE WATERS OF DUGNOT; 68 THE WATERS OF CHEGUNG; 96 WADI FARAI); gained 2 (40 THE WATERS OF CHOSHNO; 40 THE DAINLOO NOR); other names moved 3 (28 STENUST; 40 DASHBALIK; 80 THE BRELNUDVA)
+nautical, small: 4748 names with no beast drawn; 4867 in sweeps/arms.ts, 119 of them a sea beast's; lost 0; gained 0; other names moved 0
+nautical, sans: 4748 names with no beast drawn; 4867 in sweeps/arms.ts, 119 of them a sea beast's; lost 0; gained 0; other names moved 0
+nautical, ink: 4748 names with no beast drawn; 4867 in sweeps/arms.ts, 119 of them a sea beast's; lost 0; gained 0; other names moved 0
+nautical, size: 4748 names with no beast drawn; 4867 in sweeps/arms.ts, 119 of them a sea beast's; lost 3 (68 THE WATERS OF DUGNOT; 68 THE WATERS OF CHEGUNG; 96 WADI FARAI); gained 2 (40 THE WATERS OF CHOSHNO; 40 THE DAINLOO NOR); other names moved 3 (28 STENUST; 40 DASHBALIK; 80 THE BRELNUDVA)

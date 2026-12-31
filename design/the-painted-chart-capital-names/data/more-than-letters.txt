@@ -1,0 +1,50 @@
+42-antique small: nothing but words differs
+42-antique sans: nothing but words differs
+42-antique ink: nothing but words differs
+42-antique size: nothing but words differs
+42-bright small: nothing but words differs; pictures inside 40, different 0
+42-bright sans: nothing but words differs; pictures inside 40, different 0
+42-bright ink: nothing but words differs; pictures inside 40, different 0
+42-bright size: differs beyond its words in before the layers; pictures inside 40, different 1
+42-deep small: nothing but words differs; pictures inside 40, different 0
+42-deep sans: nothing but words differs; pictures inside 40, different 0
+42-deep ink: nothing but words differs; pictures inside 40, different 0
+42-deep size: differs beyond its words in before the layers; pictures inside 40, different 1
+42-depth-2-antique small: nothing but words differs
+42-depth-2-antique sans: nothing but words differs
+42-depth-2-antique ink: nothing but words differs
+42-depth-2-antique size: nothing but words differs
+42-depth-2-deep small: nothing but words differs; pictures inside 17, different 0
+42-depth-2-deep sans: nothing but words differs; pictures inside 17, different 0
+42-depth-2-deep ink: nothing but words differs; pictures inside 17, different 0
+42-depth-2-deep size: nothing but words differs; pictures inside 17, different 0
+42-ink small: nothing but words differs
+42-ink sans: nothing but words differs
+42-ink ink: nothing but words differs
+42-ink size: nothing but words differs
+42-limned small: nothing but words differs; pictures inside 40, different 0
+42-limned sans: nothing but words differs; pictures inside 40, different 0
+42-limned ink: nothing but words differs; pictures inside 40, different 0
+42-limned size: differs beyond its words in before the layers; pictures inside 40, different 1
+42-nautical small: nothing but words differs
+42-nautical sans: nothing but words differs
+42-nautical ink: nothing but words differs
+42-nautical size: nothing but words differs
+42-topographic small: nothing but words differs
+42-topographic sans: nothing but words differs
+42-topographic ink: nothing but words differs
+42-topographic size: nothing but words differs
+59-deep small: nothing but words differs; pictures inside 41, different 0
+59-deep sans: nothing but words differs; pictures inside 41, different 0
+59-deep ink: nothing but words differs; pictures inside 41, different 0
+59-deep size: differs beyond its words in before the layers, layer-heraldry; pictures inside 41, different 1
+87-antique small: nothing but words differs
+87-antique sans: nothing but words differs
+87-antique ink: nothing but words differs
+87-antique size: nothing but words differs
+42-deep as-ruled shields: class="vellum-arms" | class="vellum-arms" | class="vellum-arms" | <g class="vellum-arms"> | <g class="vellum-arms"> | <g class="vellum-arms">
+42-deep size shields: class="vellum-arms" | class="vellum-arms" | class="vellum-arms" | <g class="vellum-arms"> | <g class="vellum-arms"> | <g class="vellum-arms">
+59-deep as-ruled shields: class="vellum-arms" | class="vellum-arms" | <g class="vellum-arms"> | <g class="vellum-arms">
+59-deep size shields: class="vellum-arms" | class="vellum-arms" | <g class="vellum-arms"> | <g class="vellum-arms">
+87-antique as-ruled shields: none found
+87-antique size shields: none found
