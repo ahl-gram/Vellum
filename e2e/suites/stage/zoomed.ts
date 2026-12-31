@@ -7,6 +7,7 @@ import { LENS, lensRest, ZOOM_IN } from "../print-room/print.ts";
 import { fillPressOf } from "../slide-away/kit.ts";
 import { RR_LENS } from "../reading-room/kit.ts";
 import { GLYPH_LINES } from "./glyphs.ts";
+import { restyled } from "./restyled.ts";
 import { fillOf, PIECES_READ } from "./slide-kit.ts";
 import { THIN_LINES, thinFootFaults, thinTopFaults, thinTopFoot } from "./thin-lines.ts";
 import type { ThinLines } from "./thin-lines.ts";
@@ -64,19 +65,14 @@ type Ring = {
   font: number;
 } | null;
 
-const RING = (selector: string): Payload<Ring> =>
+const RING = (selector: string): Payload<NonNullable<Ring>> =>
   `(() => { const a = document.querySelector(${JSON.stringify(selector)}); const cs = getComputedStyle(a), b = a.getBoundingClientRect(), rg = new Range(); rg.selectNodeContents(a); const t = rg.getBoundingClientRect(), prev = a.previousElementSibling; return { visible: a.matches(":focus-visible"), colour: (${PAGE_RGBA})(cs.outlineColor), box: [b.left, b.top, b.right, b.bottom], text: [t.left, t.top, t.right, t.bottom], prevRight: prev ? prev.getBoundingClientRect().right : null, reach: parseFloat(cs.outlineWidth) + parseFloat(cs.outlineOffset), font: parseFloat(cs.fontSize) }; })()`;
 
-// The colour is read on a later task than the focus: in the focus's own task the ring still reads the colour it started from (measured 2026-10-22, 1024x768 zoomed Explorer, [1,0,1,0] for the mark), so the read polls until two reads agree.
-async function ringOf(ctx: SuiteContext, selector: string): Promise<Ring> {
+export async function ringOf(ctx: SuiteContext, selector: string): Promise<Ring> {
   const focus: Payload<boolean> = `(() => { const a = document.querySelector(${JSON.stringify(selector)}); if (!a) return false; a.focus(); return true; })()`;
   if (!(await ctx.evaluate(focus))) return null;
   try {
-    return await makeSettle(ctx)(
-      RING(selector),
-      (d, last) => d.visible && !!last && JSON.stringify(d.colour) === JSON.stringify(last.colour),
-      `EZ ring ${selector}`,
-    );
+    return await restyled(ctx, RING(selector), `EZ ring ${selector}`, (d) => d.visible);
   } finally {
     await ctx.evaluate("document.activeElement instanceof HTMLElement && document.activeElement.blur()");
   }
@@ -141,27 +137,27 @@ async function readRoom(ctx: SuiteContext, page: string, w: number, h: number, a
   return { page, at, s, zoomed, presses, ...zoomedRead };
 }
 
-async function readZoomed(ctx: SuiteContext, page: string, h: number, ask: Ask): Promise<Zoomed> {
+const linesUnder = async (ctx: SuiteContext, style: string, label: string): Promise<Glyph[]> => {
+  const read: Payload<{ lines: Glyph[]; styled: boolean }> =
+    `({ lines: ${GLYPH_LINES}, styled: document.getElementById(${JSON.stringify(style)}) !== null })`;
+  return (await restyled(ctx, read, label, (d) => d.styled)).lines;
+};
+
+export async function readZoomed(ctx: SuiteContext, page: string, h: number, ask: Ask): Promise<Zoomed> {
   const panels = await ctx.evaluate(PANELS);
-  const seen = ask.held
-    ? await makeSettle(ctx)(GLYPH_LINES, sameJson, `EZ ${page} held home`)
-    : await ctx.evaluate(GLYPH_LINES);
+  const seen = ask.held ? await linesUnder(ctx, "ez-held", `EZ ${page} held home`) : await ctx.evaluate(GLYPH_LINES);
   const lines = seen.filter(
     (g) =>
       (ask.pieces.includes(g.piece as Piece) || (ask.mark && g.t.startsWith("the section mark"))) &&
       (!ask.onScreen || (g.row >= 0 && g.row < h)),
   );
-  // Every ink is read before the first ground read: under the suite's reduced motion a hide style's removal leaves the next ink read at transparent for a frame (measured 2026-10-22, every chart folio line read 1.8 to 2.3 behind the panel), so an ink read inside a style polls until two reads agree.
+  // Every ink is read before the first ground read: under the suite's reduced motion a hide style's removal leaves the next ink read at transparent for a frame (measured 2026-10-22, every chart folio line read 1.8 to 2.3 behind the panel).
   const tanInk: Record<Sub, Glyph[]> = { sub: [], coords: [] };
   for (const k of ask.lineTan)
     tanInk[k] = await withStyle(ctx, `ez-line-tan-${k}`, LINE_TAN[k], async () =>
-      (
-        await makeSettle(ctx)(
-          GLYPH_LINES,
-          (d, last) => !!last && JSON.stringify(d) === JSON.stringify(last),
-          `EZ ${page} ${k} in line-tan`,
-        )
-      ).filter((g) => g.piece === "chart folio"),
+      (await linesUnder(ctx, `ez-line-tan-${k}`, `EZ ${page} ${k} in line-tan`)).filter(
+        (g) => g.piece === "chart folio",
+      ),
     );
   const read = await grounds(ctx, lines);
   const lineTan: Record<Sub, Reads | null> = { sub: null, coords: null };
@@ -294,6 +290,7 @@ export async function ez1Zoomed(ctx: SuiteContext): Promise<void> {
       "the Ribbon's folio does not read under 4.5:1 with its coordinates in line-tan, so the read cannot see the parchment fail",
     );
   ctx.check(
+    // 2026-12-31: rewritten for a red on CI: EZ1, run 52981067389, Issue #1637: the focus ring's read, and the two reads taken just after a style of the check's own, took two equal reads while the change's 0.01 ms transition still stood at its start value, so each now waits until the page lists no transition
     "EZ1 zoomed by two presses of the Glass at 1024x768, on the Explorer, in the Reading Room and in the Ribbon the head cluster and the chart folio stand on the legend row's crisp panel (chart ink 0.85 to 0.72, no blur), and every line of the cluster and the chart folio, the Explorer's section mark beside the Press among them, reads at 4.5:1 or better against the ground under it; in the same run the cluster and the chart folio read under 4.5:1 with the panels taken away on the Explorer and in the Reading Room, and the Ribbon's chart folio reads under 4.5:1 with its coordinates in line-tan, so the read can see each fail; and on the Explorer the section mark's keyboard focus ring is parchment-bright while a note mark on the Broadside's paper keeps the house's ink-dark, read in the same run, and that ring encloses the mark's glyph and stands a pixel clear of the neighbouring chip's border (Alex, 2026-10-22, Issue #988; each room's part, Issue #1273 ruling 6; the cluster and chart folio are read held home, as a resting mouse, keyboard focus or a link that opens zoomed holds them, whichever side of its fill depth two presses land, Issue #996 and Issue #1034)",
     faults.length === 0,
     rows.map(({ r, ask }) => detail(r, ask)).join("; ") +
