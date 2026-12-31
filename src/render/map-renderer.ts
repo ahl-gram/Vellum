@@ -286,7 +286,7 @@ function chartRoot(ctx: RenderCtx, opts: RenderOptions, body: ChartBody): SvgNod
         height: proj.heightPx,
         fill: style.paint?.margin ?? style.paper,
       }),
-      ...(style.paint === null ? [] : [pictureFrame(proj)]),
+      ...(style.paint === null ? [] : [pictureFrame(ctx)]),
       el(
         "g",
         { id: "map", "clip-path": "url(#map-clip)" },

@@ -40,8 +40,13 @@ and leaves it on the sea, and the rivers are drawn as lines. The coast stays one
 once and the paint takes seconds (`drawInTwoParts` in `src/render/map-renderer.ts`). The names are
 settled once, before both, and the painter is handed their boxes, so its trees keep off them. The two
 parts joined are the whole sheet to the byte, which is what `renderMap` returns. The picture is one and
-a half dots to a unit of a 1500 sheet, and a wider sheet wears the same picture enlarged
-(`pictureView` in `src/render/picture.ts`).
+a half dots to a unit of a 1500 sheet (`PICTURE_VIEW` in `src/render/picture.ts`).
+
+**A painted sheet of any width has the 1500 sheet's mountains and hills**, each in its place and at its
+size for that sheet; only its trees differ, by the few that keep off names standing elsewhere. The
+picture is painted at 1500, with all its dots, and laid by the map inside the margin, not by the
+sheet's edges, because a margin is a whole number of units and two widths are not quite one scale apart
+(`pictureFrame` in `src/render/picture.ts`).
 
 **A part of a painted sheet that lies off the land wears inks of its own**: the open water, the panels,
 the compass, the margin and a theme's rivers, each a row of `inks` in the `paint` group.
