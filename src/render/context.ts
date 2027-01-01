@@ -25,6 +25,7 @@ export type LabelArena = {
   tryClaimAll(boxes: ReadonlyArray<Box>, pad?: number): boolean;
   tryClaimPoly(poly: ReadonlyArray<Pt>, footprint: ReadonlyArray<Box>, maxFrac: number): boolean;
   claim(box: Box): void;
+  claimed(): ReadonlyArray<Box>;
 };
 
 export function createLabelArena(): LabelArena {
@@ -56,5 +57,6 @@ export function createLabelArena(): LabelArena {
     claim(box: Box): void {
       placed.push(box);
     },
+    claimed: () => placed,
   };
 }

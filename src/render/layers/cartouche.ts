@@ -3,6 +3,7 @@ import type { Box } from "../geometry.ts";
 import type { RenderCtx } from "../context.ts";
 import type { MapStyle } from "../style.ts";
 import { engravedLines, foundingNodes, foundingRise } from "./cartouche-founding.ts";
+import { smallPrint } from "./lettering.ts";
 import { cornerSeats, seatOnSea, type CartoucheScale } from "./cartouche-seat.ts";
 
 export type CartouchePlan = {
@@ -177,7 +178,7 @@ function cartoucheText(ctx: RenderCtx, plan: CartouchePlan, k: number): SvgNode[
           "font-family": style.fontFamily,
           "font-size": (10.5 * k).toFixed(1),
           "font-style": "italic",
-          fill: style.inkSoft,
+          ...smallPrint(style, style.inkSoft, k),
         },
         [line],
       ),
@@ -198,7 +199,7 @@ function chartNumber(style: MapStyle, rect: Box, seed: number, k: number): SvgNo
       "font-family": style.fontFamily,
       "font-size": (9 * k).toFixed(1),
       "letter-spacing": (1.8 * k).toFixed(1),
-      fill: style.inkSoft,
+      ...smallPrint(style, style.inkSoft, k),
     },
     [`CHART № ${seed}`],
   );

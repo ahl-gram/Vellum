@@ -52,6 +52,31 @@ wide (`marshTufts` in `src/render/layers/glyphs.ts`), and a sheet under a theme 
 **A part of a painted sheet that lies off the land wears inks of its own**: the open water, the panels,
 the compass, the margin and a theme's rivers, each a row of `inks` in the `paint` group.
 
+**Every name on a painted sheet is written twice in one place**: a wide faint edge, and over it the name
+on a narrow strong one, so it reads on forest, snow and sea alike with no plate behind it, which would
+hide the paint (`nameNodes` in `src/render/layers/lettering.ts`). The edge copy is `aria-hidden`, so a
+name is read aloud once. A name's ink says what it names: a place, a range and a wood wear the land's
+letter, a realm its gold, water and the sea their own, all at full strength, each a row of `lettering`
+in the `paint` group. A capital and a castle town are in capitals and small letters, each at a size of
+its own, and stand where their capitals would. A small word on a panel or in the margin is thickened in
+its own colour (`smallPrint` in the same file); the map's title is not. A theme changes none of it.
+
+**A painted sheet changes how a name is drawn, never the room it claims.** Every name claims the box it
+claims on an engraved sheet, so no name, mark or tree moves for the lettering, and a new rule for a
+painted name keeps to that unless it means to move names (`test/render/painted-lettering.test.ts` holds
+it).
+
+**The sea's name and the great compass of a painted sheet take the open water that is left**, once every
+other box is claimed (`seatOpenWater` in `src/render/layers/open-water.ts`). The name goes first, in
+capitals on a rising curve, at the largest of its sizes that has a clear place and at the clear place
+furthest from land. The compass is then as wide as the water allows between the boxes, the slanted
+name's room among them even where the name stands on its curve, lies under the land and is cut by
+the shore. Where no curve has room the name stands slanted in the spot every other style gives it, and
+where no great compass has room the small one is drawn. Both read the boxes the other names claim, so a
+change that moves a name may move them. A sheet of any other width keeps both where the 1500 sheet has
+them (Alex, 2026-12-31, Issue #1641), and one looks again only where something of that sheet's own stands
+in its place, which for the compass means inside its outer ring.
+
 **A painted sheet's roads and borders lie on a casing each**, wider than the line, whose colour, width
 and strength are that group's too. A road's is pale on the painted land, where it is easiest to find,
 and dark under a theme, where a pale one is lost on the theme's pale ground (Alex, 2026-12-31,
@@ -138,7 +163,9 @@ how a border is drawn and not only what colour it is. A realm name takes its ink
 tokens too, but its type size, tracking, weight, opacity and halo width sit inline in
 `featureLabelsLayer` (`src/render/layers/feature-labels.ts`): that treatment is what keeps the name
 legible over any dress, so it is one decision rather than a handful. Do not promote such a literal to a
-token to look tidy, and do not add a style-varying value to a layer.
+token to look tidy, and do not add a style-varying value to a layer. Over paint that one decision is
+made again and whole, for every name at once: the edges and the strength come from `lettering` in the
+`paint` group, and a realm name keeps its size, its tracking and its weight.
 
 **A founded world engraves its founding text in the cartouche**, under the subtitle and above the chart number, from the recipe's `foundingText` (`src/render/layers/cartouche-founding.ts`). It is set upright in the style's `fontFamily` and `ink`, inside curly quotation marks; the opening mark and the first letter, uppercased, are set together in the style's `fontFamilyTitle` at a larger size, so the mark's top lines up with the capital's, and the closing mark ends the last line at the body size. The sizes, pitch and gaps are literals at the layer. `foundingLines` there wraps the text at `FOUNDING_LINE_UNITS` width units, a wide character (Han, kana, Hangul, an emoji, a fullwidth form) counting two and a mark or joiner none, and breaks a word longer than a line between two characters rather than let it run past the frame. A character is a grapheme cluster, what a reader sees as one, as `Intl.Segmenter` gives it: a flag, an emoji with its skin tone or selector, a letter with its marks; neither a break nor the opening capital parts one. `CHARACTER_UNITS` is the width of the widest emoji sequence Unicode had named when it was set (its dated line gives the version), so a joined cluster wider than that, which no font draws as one glyph, is broken after each joiner, and a part still wider between code points; the opening capital is the first character, so a wider chain lends it only its first emoji. The clusters follow the platform's Unicode version, so two platforms may break a cluster Unicode has since revised (an Indic conjunct) differently: that moves a line on the sheet, never the world. The box grows by the block, so the chart number keeps its place below it, and a chart without the field draws the cartouche it always drew. A close-up letters no founding text, though its stamp carries it. **Provisional until the post-use review:** the opening capital inside quotation marks, built as ruled without a still of the pairing (Issue #392, Alex, 2026-10-28); a close-up lettering none; the block's upright full ink, its sizes, pitch and gaps, and the 48-unit line.
 

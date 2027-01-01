@@ -5,6 +5,7 @@ import type { SeaBeast } from "../../society/bestiary.ts";
 import type { CartouchePlan } from "./cartouche.ts";
 import type { CompassPlan } from "./compass.ts";
 import { beastExtents, beastGlyph } from "./beast-glyphs.ts";
+import { nameNodes } from "./lettering.ts";
 
 type Spot = { readonly x: number; readonly y: number; readonly d: number };
 type Extents = ReturnType<typeof beastExtents>;
@@ -56,7 +57,7 @@ function beastCandidates(
   return { near, viable: world.region === undefined ? viable : withinReach };
 }
 
-function overWater(ctx: RenderCtx, box: Box, minD: number): boolean {
+export function overWater(ctx: RenderCtx, box: Box, minD: number): boolean {
   const { world, proj } = ctx;
   const { w, h } = world.elev;
   const cellPx = proj.px(1) - proj.px(0);
@@ -125,30 +126,30 @@ function beastNode(ctx: RenderCtx, beast: SeaBeast, ext: Extents, placed: BeastP
   const fs = 12.5 * k;
   const ls = fs * 0.19;
   const { spot, text } = placed;
-  const children: SvgNode[] = [
-    el("title", {}, [`${beast.name}, ${beast.epithet}. ${beast.tale}`]),
-    ...beastGlyph(beast.kind, spot.x, spot.y, k, style),
-  ];
-  if (text !== null) {
-    children.push(
-      el(
-        "text",
-        {
-          x: spot.x,
-          y: spot.y + ext.down + 15 * k,
-          "text-anchor": "middle",
-          "font-family": style.fontFamilyTitle,
-          "font-size": fs.toFixed(1),
-          "font-style": "italic",
-          "letter-spacing": ls.toFixed(1),
-          fill: style.inkSoft,
-          "fill-opacity": 0.85,
-        },
-        [text],
-      ),
-    );
-  }
-  return el("g", { id: `beast-${i}`, opacity: 0.88 }, children);
+  const title = el("title", {}, [`${beast.name}, ${beast.epithet}. ${beast.tale}`]);
+  const drawing = beastGlyph(beast.kind, spot.x, spot.y, k, style);
+  const name =
+    text === null
+      ? []
+      : nameNodes(
+          ctx,
+          "beast",
+          {
+            x: spot.x,
+            y: spot.y + ext.down + 15 * k,
+            "text-anchor": "middle",
+            "font-family": style.fontFamilyTitle,
+            "font-size": fs.toFixed(1),
+            "font-style": "italic",
+            "letter-spacing": ls.toFixed(1),
+          },
+          { fill: style.inkSoft, "fill-opacity": 0.85 },
+          [text],
+        );
+  const faint = { opacity: 0.88 };
+  return style.paint === null
+    ? el("g", { id: `beast-${i}`, ...faint }, [title, ...drawing, ...name])
+    : el("g", { id: `beast-${i}` }, [title, el("g", faint, drawing), ...name]);
 }
 
 function placeBeast(

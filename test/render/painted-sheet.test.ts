@@ -1,6 +1,5 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { DOMParser } from "linkedom";
 import { insideRing } from "../../src/prospect/town-plan/geom.ts";
 import { THEMES as FIELDS, type ThemeName } from "../../src/render/layers/field.ts";
 import { drawInTwoParts, layOut, renderMap, type RenderOptions } from "../../src/render/map-renderer.ts";
@@ -13,21 +12,14 @@ import { joinPicture, PICTURE_VIEW, pictureSource } from "../../src/render/pictu
 import { STYLES, type StyleName } from "../../src/render/style.ts";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
 import { generateRegionWorld } from "../../src/world/region.ts";
-import type { World } from "../../src/world/types.ts";
+import { all, FULL, sheetOf } from "../../test-support/painted-dom.ts";
 
 const realms = generateWorld(defaultRecipe(42, { gridW: 160, gridH: 120 }));
 const lone = generateWorld(defaultRecipe(3, { gridW: 160, gridH: 120 }));
-const FULL: RenderOptions = { style: "painted", legend: true, arms: true, beasts: true };
 const THEMES = Object.keys(FIELDS) as ThemeName[];
 
-const sheetOf = (world: World, opts: RenderOptions = {}): Document =>
-  new DOMParser().parseFromString(
-    drawInTwoParts(world, { ...FULL, ...opts }).lines,
-    "image/svg+xml",
-  ) as unknown as Document;
 const naming = (el: Element): string => el.id || `an unnamed <${el.localName}> of ${el.children.length}`;
 const laidIn = (doc: Document, parent: string): string[] => [...doc.querySelector(parent)!.children].map(naming);
-const all = (doc: Document, selector: string): Element[] => [...doc.querySelectorAll(selector)];
 const attrs = (els: ReadonlyArray<Element>, name: string): string[] => [
   ...new Set(els.map((el) => String(el.getAttribute(name)))),
 ];
@@ -41,16 +33,37 @@ const standsOn = (d: string, at: { readonly x: number; readonly y: number }): bo
   1;
 
 const DRAWN_OVER_THE_LAND = ["layer-roads", "layer-realm-borders"];
-const DRAWN_LAST = ["layer-sea-decor", "layer-bestiary", "layer-settlements", "layer-feature-labels", "layer-heraldry"];
+const DRAWN_LAST = [
+  "layer-sea-decor",
+  "layer-bestiary",
+  "layer-sea-name",
+  "layer-settlements",
+  "layer-feature-labels",
+  "layer-heraldry",
+];
 
 test("a painted sheet draws the ruled layers over its paint and no other, so nothing hides the picture (Issue #1641)", () => {
   assert.ok(realms.realms.seats.length > 1, "chart 42 has several realms");
   assert.equal(lone.realms.seats.length, 1, "chart 3 has one");
   const sheet = sheetOf(realms);
-  assert.deepEqual(laidIn(sheet, "#map"), ["layer-land", "layer-realm-bands", ...DRAWN_OVER_THE_LAND, ...DRAWN_LAST]);
+  assert.deepEqual(laidIn(sheet, "#map"), [
+    "layer-sea-rose",
+    "layer-land",
+    "layer-realm-bands",
+    ...DRAWN_OVER_THE_LAND,
+    ...DRAWN_LAST,
+  ]);
   assert.deepEqual(
     laidIn(sheetOf(lone, { arms: false, beasts: false }), "#map"),
-    ["layer-land", "layer-roads", "layer-sea-decor", "layer-settlements", "layer-feature-labels"],
+    [
+      "layer-sea-rose",
+      "layer-land",
+      "layer-roads",
+      "layer-sea-decor",
+      "layer-sea-name",
+      "layer-settlements",
+      "layer-feature-labels",
+    ],
     "one realm has no border and no colour along it",
   );
   assert.deepEqual(laidIn(sheet, "svg"), [
@@ -78,7 +91,7 @@ test("under a theme the painted land is covered and the theme lies on plain grou
     const sheet = sheetOf(realms, { theme });
     assert.deepEqual(
       laidIn(sheet, "#map"),
-      ["layer-land", ...themeLayers[theme]!, "layer-rivers", ...DRAWN_OVER_THE_LAND, ...DRAWN_LAST],
+      ["layer-sea-rose", "layer-land", ...themeLayers[theme]!, "layer-rivers", ...DRAWN_OVER_THE_LAND, ...DRAWN_LAST],
       theme,
     );
     assert.deepEqual(attrs(all(sheet, "#layer-land path"), "fill"), [STYLES.painted.land], `${theme}: plain ground`);
@@ -186,8 +199,8 @@ test("each part of a painted sheet that lies off the land wears that ground's ow
     ].sort();
   const { ink, inkSoft, paper, road, realmKeyStroke, realmTints } = STYLES.painted;
   assert.deepEqual(inksOf("#layer-sea-decor"), ["#16323b", "#9cc4bb"]);
-  assert.deepEqual(inksOf("#layer-bestiary"), ["#16323b", "#9cc4bb"]);
-  assert.deepEqual(inksOf("#layer-compass"), ["#060a08", "#fbf2d8"]);
+  assert.deepEqual(inksOf("#layer-bestiary"), ["#03141b", "#16323b", "#9cc4bb", "#dcefe8"]);
+  assert.deepEqual(inksOf("#layer-sea-rose > g"), ["#02070b"]);
   assert.deepEqual(inksOf("#layer-frame"), ["#a88a54", "#dcc286"]);
   assert.deepEqual(inksOf("#layer-scalebar"), [ink, paper].sort());
   assert.deepEqual(inksOf("#layer-cartouche"), [ink, inkSoft, paper].sort());

@@ -42,6 +42,19 @@ test("pressSpacingFaults faults the round's first seat, the press flush under th
   assert.equal(pressSpacingFaults("/x/", read(PLANNED, [])).length, 1);
 });
 
+test("spacingOf measures to the near edge of a target on each side of the press, and to its corner (Issue #1641)", () => {
+  const press = box(100, 100, 110, 110);
+  const sides = {
+    above: box(90, 60, 120, 90),
+    below: box(90, 121, 120, 151),
+    left: box(58, 90, 88, 120),
+    right: box(123, 90, 153, 120),
+    corner: box(63, 59, 93, 89),
+  };
+  const full = Object.fromEntries(Object.entries(sides).map(([side, target]) => [side, spacingOf(press, target).full]));
+  assert.deepEqual(full, { above: 3, below: 4, left: 5, right: 6, corner: 8 });
+});
+
 const MEASURED = JSON.stringify({ press: PLANNED, others: [VELLUM] });
 const GONE = new Error("eval exception: TypeError: Cannot read properties of null (reading 'getBoundingClientRect')");
 

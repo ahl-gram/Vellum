@@ -2,6 +2,7 @@ import { el, type SvgNode } from "../svg.ts";
 import type { RenderCtx } from "../context.ts";
 import type { MapStyle } from "../style.ts";
 import type { Projection } from "../transform.ts";
+import { smallPrint } from "./lettering.ts";
 
 function frameTicks(proj: Projection, ink: string): SvgNode[] {
   const m = proj.margin;
@@ -80,7 +81,7 @@ export function frameLayer(ctx: RenderCtx): SvgNode {
         "font-family": style.fontFamily,
         "font-size": 11,
         "letter-spacing": "2.5",
-        fill: style.inkSoft,
+        ...smallPrint(style, style.inkSoft, 1),
       },
       [`VELLUM · CHART № ${ctx.world.recipe.seed} · ${styleWords(style).toUpperCase()}`],
     ),

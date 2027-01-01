@@ -1,10 +1,6 @@
 import { BIOMES } from "../../climate/biomes.ts";
+import { hexToRgb } from "../cvd.ts";
 import type { StyleName } from "../style.ts";
-
-function hexToRgb(hex: string): [number, number, number] {
-  const h = hex.replace("#", "");
-  return [parseInt(h.slice(0, 2), 16), parseInt(h.slice(2, 4), 16), parseInt(h.slice(4, 6), 16)];
-}
 
 function toHex(n: number): string {
   return Math.round(Math.max(0, Math.min(255, n)))

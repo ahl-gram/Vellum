@@ -1,6 +1,12 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { rotatedSpanBoxes, spacedTextBox, WIDTH_FACTOR, type Box } from "../../src/render/geometry.ts";
+import {
+  pointBoxDistance,
+  rotatedSpanBoxes,
+  spacedTextBox,
+  WIDTH_FACTOR,
+  type Box,
+} from "../../src/render/geometry.ts";
 import { createLabelArena } from "../../src/render/context.ts";
 
 test("the caps factor is wider than mixed case, and lives in exactly one place", () => {
@@ -15,6 +21,40 @@ test("spacedTextBox defaults to mixed case and widens on request", () => {
   assert.equal(caps.w, 10 * 10 * WIDTH_FACTOR.caps);
   assert.ok(caps.w > mixed.w, "an all-caps run reserves more than a mixed-case one");
   assert.equal(caps.y, mixed.y, "vertical convention is untouched");
+});
+
+test("a point's distance from a box is nothing inside it, straight out from a side and on the slant from a corner (Issue #1641)", () => {
+  const box: Box = { x: 10, y: 20, w: 30, h: 40 };
+  const far = (points: ReadonlyArray<readonly [number, number]>) => points.map(([x, y]) => pointBoxDistance(x, y, box));
+  assert.deepEqual(
+    far([
+      [20, 30],
+      [10, 20],
+      [40, 60],
+    ]),
+    [0, 0, 0],
+    "inside, and on two of its corners",
+  );
+  assert.deepEqual(
+    far([
+      [4, 30],
+      [47, 30],
+      [20, 12],
+      [20, 69],
+    ]),
+    [6, 7, 8, 9],
+    "left, right, above and below",
+  );
+  assert.deepEqual(
+    far([
+      [7, 16],
+      [46, 12],
+      [43, 64],
+      [4, 68],
+    ]),
+    [5, 10, 5, 10],
+    "off each corner",
+  );
 });
 
 test("an unrotated span is just the box back, sliced", () => {

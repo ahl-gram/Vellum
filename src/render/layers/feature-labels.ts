@@ -19,6 +19,8 @@ import { namedForestBlob } from "../named-forest.ts";
 import type { RenderCtx } from "../context.ts";
 import { reachPlacements } from "./river-label-placement.ts";
 import { placeRealmLabel, type CloseUpRoom } from "./realm-label-placement.ts";
+import { nameNodes } from "./lettering.ts";
+import { claimSeaSpot, slantedSeaName, type SeaSpot } from "./sea-name.ts";
 import type { World } from "../../world/types.ts";
 
 // Ink may graze another label by under this fraction of the smaller box; terrain glyphs reserve nothing, so this yields only to TEXT.
@@ -35,58 +37,6 @@ export type RealmAnchor = {
   readonly halfW: number;
   readonly halfH: number;
 };
-
-type DeepSpot = { px: number; py: number; d: number };
-
-function deepSeaSpots(ctx: RenderCtx): DeepSpot[] {
-  const { world, proj } = ctx;
-  const { w, h } = world.elev;
-  const seaGate = world.region?.seaGate;
-  const deep: DeepSpot[] = [];
-  for (let gy = 3; gy < h - 3; gy += 2) {
-    for (let gx = 3; gx < w - 3; gx += 2) {
-      if (seaGate && seaGate[gx + gy * w] === 0) continue;
-      const d = world.oceanDist[gx + gy * w] as number;
-      if (d >= 5) deep.push({ px: proj.px(gx), py: proj.py(gy), d });
-    }
-  }
-  deep.sort((a, b) => b.d - a.d);
-  return deep;
-}
-
-function seaLabelNodes(ctx: RenderCtx): SvgNode[] {
-  const { world, proj, style, labels } = ctx;
-  const k = proj.widthPx / 1500;
-  const deep = deepSeaSpots(ctx);
-  for (const fsBase of [26, 21, 17]) {
-    const fs = fsBase * k;
-    const ls = fsBase * 0.19 * k;
-    for (const cand of deep) {
-      const box = spacedTextBox(cand.px, cand.py, world.names.sea, fs, ls);
-      if (box.x < proj.margin + 8 || box.x + box.w > proj.widthPx - proj.margin - 8) continue;
-      if (box.y < proj.margin + 8 || box.y + box.h > proj.heightPx - proj.margin - 8) continue;
-      if (!labels.tryClaim(box, 8)) continue;
-      return [
-        el(
-          "text",
-          {
-            x: cand.px,
-            y: cand.py,
-            "text-anchor": "middle",
-            "font-family": style.fontFamilyTitle,
-            "font-size": fs.toFixed(1),
-            "font-style": "italic",
-            "letter-spacing": ls.toFixed(1),
-            fill: style.inkSoft,
-            "fill-opacity": 0.85,
-          },
-          [world.names.sea],
-        ),
-      ];
-    }
-  }
-  return [];
-}
 
 type RangeFit = {
   readonly angle: number;
@@ -155,36 +105,33 @@ function rangeLabelNodes(ctx: RenderCtx): SvgNode[] {
   } = fit;
   const box = spacedTextBox(placedX, placedY, range, fs, 3 * k, WIDTH_FACTOR.caps);
   const spin = `rotate(${angle.toFixed(1)} ${placedX.toFixed(1)} ${placedY.toFixed(1)})`;
-  return [
-    el("rect", {
-      class: "range-casing",
-      x: (box.x - padX).toFixed(1),
-      y: (box.y - padY).toFixed(1),
-      width: (box.w + 2 * padX).toFixed(1),
-      height: (box.h + 2 * padY).toFixed(1),
-      rx: (5 * k).toFixed(1),
+  const slab = el("rect", {
+    class: "range-casing",
+    x: (box.x - padX).toFixed(1),
+    y: (box.y - padY).toFixed(1),
+    width: (box.w + 2 * padX).toFixed(1),
+    height: (box.h + 2 * padY).toFixed(1),
+    rx: (5 * k).toFixed(1),
+    transform: spin,
+    fill: style.paper,
+    "fill-opacity": 0.72,
+  });
+  const lettered = nameNodes(
+    ctx,
+    "range",
+    {
+      x: placedX,
+      y: placedY,
+      "text-anchor": "middle",
       transform: spin,
-      fill: style.paper,
-      "fill-opacity": 0.72,
-    }),
-    el(
-      "text",
-      {
-        x: placedX,
-        y: placedY,
-        "text-anchor": "middle",
-        transform: spin,
-        "font-family": style.fontFamily,
-        "font-size": fs.toFixed(1),
-        "letter-spacing": (3 * k).toFixed(1),
-        fill: style.labelColor,
-        stroke: style.labelHalo,
-        "stroke-width": 3 * k,
-        "paint-order": "stroke",
-      },
-      [range.toUpperCase()],
-    ),
-  ];
+      "font-family": style.fontFamily,
+      "font-size": fs.toFixed(1),
+      "letter-spacing": (3 * k).toFixed(1),
+    },
+    { fill: style.labelColor, stroke: style.labelHalo, "stroke-width": 3 * k, "paint-order": "stroke" },
+    [range.toUpperCase()],
+  );
+  return style.paint === null ? [slab, ...lettered] : lettered;
 }
 
 type PlacedRealm = { readonly name: string; readonly x: number; readonly y: number; readonly anchor: RealmAnchor };
@@ -244,8 +191,9 @@ function riverLabelNodes(ctx: RenderCtx): SvgNode[] {
     });
     if (!place) continue;
     nodes.push(
-      el(
-        "text",
+      ...nameNodes(
+        ctx,
+        "water",
         {
           x: place.x.toFixed(1),
           y: place.y.toFixed(1),
@@ -254,6 +202,8 @@ function riverLabelNodes(ctx: RenderCtx): SvgNode[] {
           "font-family": style.fontFamily,
           "font-size": fs.toFixed(1),
           "font-style": "italic",
+        },
+        {
           fill: style.river,
           stroke: style.labelHalo,
           "stroke-width": (2.4 * k).toFixed(1),
@@ -280,8 +230,9 @@ function lakeLabelNodes(ctx: RenderCtx): SvgNode[] {
     );
     if (placedY === undefined) continue;
     nodes.push(
-      el(
-        "text",
+      ...nameNodes(
+        ctx,
+        "water",
         {
           x: lx,
           y: placedY,
@@ -289,9 +240,8 @@ function lakeLabelNodes(ctx: RenderCtx): SvgNode[] {
           "font-family": style.fontFamily,
           "font-size": fs.toFixed(1),
           "font-style": "italic",
-          fill: style.river,
-          "fill-opacity": 0.9,
         },
+        { fill: style.river, "fill-opacity": 0.9 },
         [lake.name],
       ),
     );
@@ -318,25 +268,26 @@ function forestLabelNodes(ctx: RenderCtx): SvgNode[] {
   ];
   const placed = candidates.find((p) => labels.tryClaim(textBox(p.x, p.y, forest, fs, "middle"), 4));
   if (placed === undefined) return [];
-  return [
-    el(
-      "text",
-      {
-        x: placed.x,
-        y: placed.y,
-        "text-anchor": "middle",
-        "font-family": style.fontFamily,
-        "font-size": fs.toFixed(1),
-        "font-style": "italic",
-        fill: style.labelColor,
-        "fill-opacity": 0.75,
-        stroke: style.labelHalo,
-        "stroke-width": 2.2 * k,
-        "paint-order": "stroke",
-      },
-      [forest],
-    ),
-  ];
+  return nameNodes(
+    ctx,
+    "wood",
+    {
+      x: placed.x,
+      y: placed.y,
+      "text-anchor": "middle",
+      "font-family": style.fontFamily,
+      "font-size": fs.toFixed(1),
+      "font-style": "italic",
+    },
+    {
+      fill: style.labelColor,
+      "fill-opacity": 0.75,
+      stroke: style.labelHalo,
+      "stroke-width": 2.2 * k,
+      "paint-order": "stroke",
+    },
+    [forest],
+  );
 }
 
 export function featureLabelsLayer(
@@ -345,11 +296,12 @@ export function featureLabelsLayer(
 ): {
   node: SvgNode;
   realmAnchors: RealmAnchor[];
+  sea: SeaSpot | null;
 } {
   const { world, proj, style } = ctx;
   const k = proj.widthPx / 1500;
 
-  const seaNodes = seaLabelNodes(ctx);
+  const sea = claimSeaSpot(ctx);
   // Claim order is load-bearing: the range name claims FIRST because it cannot move, while realm names roam and force-place; painting in this order also keeps realm names on top of the range casing.
   const rangeNodes = rangeLabelNodes(ctx);
 
@@ -360,11 +312,12 @@ export function featureLabelsLayer(
     .filter((p): p is PlacedRealm => p !== null);
 
   const nodes: SvgNode[] = [
-    ...seaNodes,
+    ...(sea === null || style.paint !== null ? [] : slantedSeaName(ctx, sea)),
     ...rangeNodes,
-    ...placedRealms.map(({ name, x: placedX, y: placedY }) =>
-      el(
-        "text",
+    ...placedRealms.flatMap(({ name, x: placedX, y: placedY }) =>
+      nameNodes(
+        ctx,
+        "realm",
         {
           x: placedX,
           y: placedY,
@@ -374,6 +327,8 @@ export function featureLabelsLayer(
           // Only the font size feeds tryClaim, so changing it could unplace a label.
           "font-weight": 700,
           "letter-spacing": ls.toFixed(1),
+        },
+        {
           fill: style.labelColor,
           "fill-opacity": 0.9,
           stroke: style.labelHalo,
@@ -391,5 +346,6 @@ export function featureLabelsLayer(
   return {
     node: el("g", { id: "layer-feature-labels" }, nodes),
     realmAnchors: placedRealms.map((p) => p.anchor),
+    sea,
   };
 }

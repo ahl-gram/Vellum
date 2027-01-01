@@ -1,4 +1,4 @@
-// The contrast ratio the chrome's ink reads share: WCAG's relative luminance of two sRGB colours (the Broadside's, Landfall's and the Specimen slip's ink checks import it).
+// WCAG's contrast ratio of two sRGB colours, the one the ink checks share.
 type Rgb = readonly [number, number, number];
 const channel = (c: number) => {
   const s = c / 255;

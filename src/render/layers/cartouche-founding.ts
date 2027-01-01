@@ -1,6 +1,7 @@
 import { el, type SvgNode } from "../svg.ts";
 import type { MapStyle } from "../style.ts";
 import type { World } from "../../world/types.ts";
+import { smallPrint } from "./lettering.ts";
 
 export const FOUNDING_LINE_UNITS = 48;
 // 2026-10-30: the widest of the 2915 sequences in Unicode 18.0's emoji-sequences.txt and emoji-zwj-sequences.txt, a kiss between two people with skin tones, counts 10 width units.
@@ -118,7 +119,7 @@ export function foundingNodes(
             "text-anchor": "middle",
             "font-family": style.fontFamily,
             "font-size": (FONT * k).toFixed(1),
-            fill: style.ink,
+            ...smallPrint(style, style.ink, k),
           },
           i === 0 ? openingCapital(style, line, k) : [line],
         ),

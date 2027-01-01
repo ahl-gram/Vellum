@@ -8,6 +8,21 @@ export type InkedPart = "openWater" | "panel" | "compass" | "margin" | "themeRiv
 type Weight = { readonly width: number; readonly opacity: number };
 export type Casing = { readonly color: string; readonly extra: number; readonly opacity: number };
 
+/** What a name on a painted sheet names, which decides its ink. */
+export type NameKind = "place" | "realm" | "range" | "wood" | "water" | "sea" | "beast" | "compass";
+/** `weight` widens or narrows both of a name's edges. */
+type NameInk = { readonly fill: string; readonly edge: string; readonly weight: number };
+type PlaceLetter = { readonly size: number; readonly spacing: number };
+
+export type Lettering = {
+  /** Both lie round every letter, half of each outside it. */
+  readonly edge: Readonly<Record<"narrow" | "wide", Weight>>;
+  readonly names: Readonly<Record<NameKind, NameInk>>;
+  /** Capitals and small letters, on the room that `FONT_SIZE` gives the name in capitals alone. */
+  readonly places: Readonly<Record<"capital" | "seat", PlaceLetter>>;
+  readonly smallPrint: number;
+};
+
 /** A painted sheet's own dress: the look its paint wears, and what the drawn layers over it are inked with. Widths are in units of a 1500 sheet. */
 export type PaintDress = {
   readonly look: PaintLook;
@@ -18,6 +33,8 @@ export type PaintDress = {
   readonly borderCasing: Casing;
   readonly realmBands: ReadonlyArray<Weight>;
   readonly inks: Readonly<Record<InkedPart, Inks>>;
+  readonly lettering: Lettering;
+  readonly rose: { readonly color: string; readonly opacity: number };
 };
 
 const DEEP_SEA: PaintLook = {
@@ -139,5 +156,21 @@ export const PAINTED: MapStyle = {
       margin: { ink: "#a88a54", inkSoft: "#dcc286" },
       themeRiver: { river: "#4f98a0" },
     },
+    lettering: {
+      edge: { narrow: { width: 3.8, opacity: 0.9 }, wide: { width: 7.4, opacity: 0.3 } },
+      names: {
+        place: { fill: "#fbf2d8", edge: "#060a08", weight: 1 },
+        realm: { fill: "#f0c35a", edge: "#060a08", weight: 1.2 },
+        range: { fill: "#fbf2d8", edge: "#060a08", weight: 1.15 },
+        wood: { fill: "#fbf2d8", edge: "#060a08", weight: 0.96 },
+        water: { fill: "#d4f2ee", edge: "#041318", weight: 0.96 },
+        sea: { fill: "#dcefe8", edge: "#03141b", weight: 1.2 },
+        beast: { fill: "#dcefe8", edge: "#03141b", weight: 1 },
+        compass: { fill: "#fbf2d8", edge: "#060a08", weight: 1 },
+      },
+      places: { capital: { size: 22, spacing: 0.3 }, seat: { size: 16, spacing: 0.2 } },
+      smallPrint: 0.35,
+    },
+    rose: { color: "#02070b", opacity: 0.66 },
   },
 };

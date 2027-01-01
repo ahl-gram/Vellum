@@ -3,6 +3,7 @@ import { boxesOverlap, textBox, WIDTH_FACTOR, type Box } from "../geometry.ts";
 import type { RenderCtx } from "../context.ts";
 import type { SeatMark } from "../seat-marks.ts";
 import type { Projection } from "../transform.ts";
+import { nameNodes } from "./lettering.ts";
 import { boxMeetsRiver } from "./river-clearance.ts";
 import { insideSheet } from "./sheet-room.ts";
 import type { NamedSettlement, World } from "../../world/types.ts";
@@ -61,35 +62,39 @@ export function labelCandidates(px: number, py: number, fs: number, gap: number)
 }
 
 function labelNode(
-  display: string,
-  tier: SettlementTier,
-  x: number,
-  y: number,
-  anchor: LabelAnchor,
-  fs: number,
-  ruined: boolean,
   ctx: RenderCtx,
-): SvgNode {
+  s: NamedSettlement,
+  tier: SettlementTier,
+  { display, fs }: NameSetting,
+  { x, y, anchor }: LabelCandidate,
+): SvgNode[] {
   const { style, proj } = ctx;
   const k = proj.widthPx / 1500;
-  return el(
-    "text",
+  const great = tier === "capital" || tier === "seat" ? tier : null;
+  const own = great === null ? undefined : style.paint?.lettering.places[great];
+  const spacing = own === undefined ? (great === "capital" ? "0.8" : "0.5") : (own.spacing * k).toFixed(2);
+  return nameNodes(
+    ctx,
+    "place",
     {
       x,
       y,
       "text-anchor": anchor,
       "font-family": style.fontFamily,
-      "font-size": fs.toFixed(1),
-      ...(tier === "capital" ? { "font-weight": "bold", "letter-spacing": "0.8" } : {}),
-      ...(tier === "seat" ? { "letter-spacing": "0.5" } : {}),
-      ...(ruined ? { "font-style": "italic", "fill-opacity": "0.7" } : {}),
+      "font-size": (own === undefined ? fs : own.size * k).toFixed(1),
+      ...(great === "capital" ? { "font-weight": "bold" } : {}),
+      ...(great === null ? {} : { "letter-spacing": spacing }),
+      ...(s.ruined ? { "font-style": "italic" } : {}),
+    },
+    {
+      ...(s.ruined ? { "fill-opacity": "0.7" } : {}),
       fill: style.labelColor,
       stroke: style.labelHalo,
       "stroke-width": 2.8 * k,
       "paint-order": "stroke",
       "stroke-linejoin": "round",
     },
-    [display],
+    [own === undefined ? display : s.name],
   );
 }
 
@@ -146,7 +151,7 @@ export function nameSetting(
   return { display: upper ? text.toUpperCase() : text, fs, tries };
 }
 
-type PlacedName = { readonly node: SvgNode; readonly box: Box };
+type PlacedName = { readonly nodes: ReadonlyArray<SvgNode>; readonly box: Box };
 
 export function forcedSpot(
   closeUp: boolean,
@@ -160,7 +165,8 @@ export function forcedSpot(
 
 function placeSettlementLabel(ctx: RenderCtx, s: NamedSettlement, tier: SettlementTier): PlacedName | null {
   const { world, proj, labels } = ctx;
-  const { display, fs, tries } = nameSetting(world, proj, s, tier, ctx.style.seatMark);
+  const setting = nameSetting(world, proj, s, tier, ctx.style.seatMark);
+  const { tries } = setting;
   const inFrame = (b: Box): boolean => insideSheet(b, proj);
   const rivers = world.region === undefined ? null : { cells: world.riverCells, w: world.elev.w, h: world.elev.h };
   const dry = (b: Box): boolean => rivers === null || !boxMeetsRiver(b, rivers, proj);
@@ -175,8 +181,7 @@ function placeSettlementLabel(ctx: RenderCtx, s: NamedSettlement, tier: Settleme
   const forced = forcedSpot(world.region !== undefined, tier, tries, (b) => off(b) && inFrame(b));
   const placed = claimed ?? forced;
   if (placed === undefined) return null;
-  const { at, box } = placed;
-  return { node: labelNode(display, tier, at.x, at.y, at.anchor, fs, !!s.ruined, ctx), box };
+  return { nodes: labelNode(ctx, s, tier, setting, placed.at), box: placed.box };
 }
 
 function settlementGroup(
@@ -199,7 +204,7 @@ function settlementGroup(
   }
   group.push(s.ruined ? ruinGlyph(px, py, ctx) : settlementGlyph(tier, px, py, ctx, markScale(tier, world)));
   const label = placeSettlementLabel(ctx, s, tier);
-  if (label) group.push(label.node);
+  if (label) group.push(...label.nodes);
 
   const node = el(
     "g",

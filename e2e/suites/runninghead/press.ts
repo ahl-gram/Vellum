@@ -1,4 +1,5 @@
 import type { Payload, SuiteContext } from "../../types.ts";
+import { pointBoxDistance } from "../../../src/render/geometry.ts";
 import { LADDERS } from "../../../src/site/shared/primer/ladders.ts";
 import type { RunningHeadKit } from "./kit.ts";
 import { makeSettle } from "../../support/settle.ts";
@@ -18,7 +19,7 @@ export const PRESS_TRIES = 200;
 const centreOf = (b: Box): readonly [number, number] => [(b.l + b.r) / 2, (b.t + b.b) / 2];
 const undersized = (b: Box): boolean => b.r - b.l < THUMB || b.b - b.t < THUMB;
 const reach = (x: number, y: number, b: Box): number =>
-  Math.hypot(Math.max(0, b.l - x, x - b.r), Math.max(0, b.t - y, y - b.b));
+  pointBoxDistance(x, y, { x: b.l, y: b.t, w: b.r - b.l, h: b.b - b.t });
 
 export function spacingOf(press: Box, other: Box): { centre: number; full: number } {
   const [px, py] = centreOf(press);

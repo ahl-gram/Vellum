@@ -29,6 +29,9 @@ import type { CloseUpRoom } from "./layers/realm-label-placement.ts";
 import { boxMeetsRiver } from "./layers/river-clearance.ts";
 import { heraldryLayer } from "./layers/heraldry.ts";
 import { seaDecorLayer } from "./layers/sea-decor.ts";
+import { seatOpenWater, type OpenWater } from "./layers/open-water.ts";
+import { seaNameLayer, type SeaSpot } from "./layers/sea-name.ts";
+import { seaRoseLayer } from "./layers/sea-rose.ts";
 import { beastsLayer } from "./layers/beasts.ts";
 import { textureDefs, textureOverlay } from "./layers/texture.ts";
 import { roadsLayer } from "./layers/roads.ts";
@@ -155,10 +158,18 @@ type LabelledLayers = {
   readonly seaDecor: SvgNode | null;
   readonly heraldry: SvgNode | null;
   readonly nameBoxes: ReadonlyArray<Box>;
+  readonly seaSpot: SeaSpot | null;
+  readonly openWater: OpenWater;
 };
 
 const inkedFor = (part: InkedPart, ctx: RenderCtx): RenderCtx =>
   ctx.style.paint === null ? ctx : { ...ctx, style: { ...ctx.style, ...ctx.style.paint.inks[part] } };
+
+function openWaterFor(ctx: RenderCtx, { compass }: ChartPlans, sea: SeaSpot | null, opts: RenderOptions): OpenWater {
+  if (ctx.style.paint === null) return { name: null, rose: null };
+  const home = ctx.proj.widthPx === 1500 ? null : layOut(ctx.world, { ...opts, widthPx: 1500 }).labelled.openWater;
+  return seatOpenWater(ctx, sea, compass, home);
+}
 
 function labelledLayers(ctx: RenderCtx, plans: ChartPlans, opts: RenderOptions): LabelledLayers {
   // Evaluation order IS label priority: settlements claim before feature labels, the finer tier's names after them, then decorative art.
@@ -170,7 +181,16 @@ function labelledLayers(ctx: RenderCtx, plans: ChartPlans, opts: RenderOptions):
   const seaDecor = seaDecorLayer(seaCtx, plans.cartouche, plans.compass, { serpent: bestiary === null });
   const heraldry = opts.arms ? heraldryLayer(ctx, featureLabels.realmAnchors) : null;
   const nameBoxes = [...placed.nameBoxes, ...featureLabels.realmAnchors.map(realmNameBox)];
-  return { settlements: placed.node, featureLabels, bestiary, seaDecor, heraldry, nameBoxes };
+  return {
+    settlements: placed.node,
+    featureLabels,
+    bestiary,
+    seaDecor,
+    heraldry,
+    nameBoxes,
+    seaSpot: featureLabels.sea,
+    openWater: openWaterFor(ctx, plans, featureLabels.sea, opts),
+  };
 }
 
 function clipRegionLand(landClip: string | null, node: SvgNode): SvgNode {
@@ -190,9 +210,11 @@ function mapLayersFor(
   const { cartouche: cartouchePlan, compass: compassPlan } = plans;
   const themed = ctx.theme !== undefined;
   const painted = ctx.style.paint !== null;
+  const { name: seaName, rose } = labelled.openWater;
   return [
     painted ? null : oceanLayer(ctx),
     compassPlan ? rhumbLayer(ctx, compassPlan) : null,
+    rose === null ? null : seaRoseLayer(ctx, rose),
     painted ? null : waterlinesLayer(ctx),
     landLayer(ctx),
     themed ? fieldLayer(ctx) : null,
@@ -211,16 +233,17 @@ function mapLayersFor(
     windsLayer(ctx, cartouchePlan, compassPlan),
     labelled.seaDecor,
     labelled.bestiary,
+    painted ? seaNameLayer(ctx, seaName, labelled.seaSpot) : null,
     labelled.settlements,
     labelled.featureLabels.node,
     labelled.heraldry,
   ];
 }
 
-function furnitureFor(ctx: RenderCtx, plans: ChartPlans): Array<SvgNode | null> {
+function furnitureFor(ctx: RenderCtx, plans: ChartPlans, { openWater }: LabelledLayers): Array<SvgNode | null> {
   const panelCtx = inkedFor("panel", ctx);
   return [
-    plans.compass ? compassLayer(inkedFor("compass", ctx), plans.compass) : null,
+    plans.compass && openWater.rose === null ? compassLayer(inkedFor("compass", ctx), plans.compass) : null,
     scalebarLayer(panelCtx, plans.scalebar),
     cartoucheLayer(panelCtx, plans.cartouche),
     plans.legend ? legendLayer(panelCtx, plans.legend) : null,
@@ -325,7 +348,7 @@ export function drawInTwoParts(world: World, opts: RenderOptions = {}): TwoParts
   const coastD = ctx.coastRings.map((r) => pathFrom(r, true)).join("");
   const landClip = world.region ? coastId(coastD, "region-land-clip") : null;
   const mapLayers = mapLayersFor(ctx, plans, labelled, landClip);
-  const furniture = furnitureFor(ctx, plans);
+  const furniture = furnitureFor(ctx, plans, labelled);
   const defs = chartDefs(ctx, coastD, landClip);
 
   const { paint } = ctx.style;
