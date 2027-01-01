@@ -13,8 +13,25 @@ export type ReaderReads = {
 export type ReaderRun = { readonly stdout: string; readonly stderr: string; readonly code: number };
 
 const TIMEOUT_MS = 120_000;
-const gh = (args: readonly string[]): string =>
-  execFileSync("gh", [...args], { encoding: "utf8", timeout: TIMEOUT_MS, stdio: ["ignore", "pipe", "pipe"] });
+// 2027-01-01, Issue #1648: Node's default 1 MiB refused Issue #1641's comment listing (1,065,172 bytes, 30 comments); nothing bounds a thread, so this keeps 63 times that listing.
+const GH_MAX_MIB = 64;
+
+export const gh = (args: readonly string[]): string => {
+  try {
+    return execFileSync("gh", [...args], {
+      encoding: "utf8",
+      timeout: TIMEOUT_MS,
+      maxBuffer: GH_MAX_MIB * 1024 * 1024,
+      stdio: ["ignore", "pipe", "pipe"],
+    });
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code !== "ENOBUFS") throw error;
+    throw new Error(
+      `the thread is too large to read: gh printed more than ${GH_MAX_MIB} MiB (GH_MAX_MIB in scripts/agent-infra/issue-reader/main.ts)`,
+      { cause: error },
+    );
+  }
+};
 
 export const LIVE_READS: ReaderReads = {
   issue: (n) => gh(["api", `repos/${REPO}/issues/${n}`]),

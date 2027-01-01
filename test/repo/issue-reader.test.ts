@@ -1,6 +1,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readIssue, USAGE, type ReaderReads } from "../../scripts/agent-infra/issue-reader/main.ts";
+import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { delimiter, join } from "node:path";
+import { LIVE_GH } from "../../scripts/agent-infra/handoff/snapshot.ts";
+import { LIVE_READS, readIssue, USAGE, type ReaderReads } from "../../scripts/agent-infra/issue-reader/main.ts";
 import { parseLines, threadOf } from "../../scripts/agent-infra/issue-reader/thread.ts";
 
 const NO_NAME = "an account whose name is not shown";
@@ -191,4 +195,54 @@ test("the reader takes one issue number and prints no thread when a read fails (
     listingFailed.stderr.startsWith("issue reader: reading issues/9/comments failed: boom"),
     listingFailed.stderr,
   );
+});
+
+const withFakeGh = <T>(onComments: string, files: Record<string, string>, run: () => T): T => {
+  const dir = mkdtempSync(join(tmpdir(), "issue-reader-gh-"));
+  const path = process.env.PATH;
+  try {
+    for (const [name, content] of Object.entries(files)) writeFileSync(join(dir, name), content);
+    const script = `#!/bin/sh
+case "$*" in
+  *comments*) ${onComments} ;;
+  *) exec cat "$(dirname "$0")/issue.json" ;;
+esac
+`;
+    writeFileSync(join(dir, "gh"), script, { mode: 0o755 });
+    process.env.PATH = `${dir}${delimiter}${path}`;
+    return run();
+  } finally {
+    process.env.PATH = path;
+    rmSync(dir, { recursive: true, force: true });
+  }
+};
+
+test("the reader and the handoff read a comment listing past Node's 1 MiB buffer whole (Issue #1648)", () => {
+  const big = "x".repeat(65_536);
+  const listing = lines(Array.from({ length: 64 }, (_, i) => comment(i + 1, "OWNER", big)));
+  assert.ok(listing.length > 1024 * 1024);
+  const files = { "issue.json": JSON.stringify(issueOf("OWNER")), "comments.jsonl": `${listing}\n` };
+  const print = 'exec cat "$(dirname "$0")/comments.jsonl"';
+  const run = withFakeGh(print, files, () => readIssue(["9", "--json"], LIVE_READS));
+  assert.equal(run.stderr, "");
+  assert.equal(run.code, 0);
+  const json = JSON.parse(run.stdout) as { comments: { body: string }[] };
+  assert.equal(json.comments.length, 64);
+  assert.ok(json.comments.every((entry) => entry.body === big));
+  const handed = withFakeGh(print, files, () => LIVE_GH.commentsJsonl(9));
+  assert.ok(handed === files["comments.jsonl"]);
+});
+
+test("a thread past the reader's limit fails saying it is too large, not in Node's word (Issue #1648)", () => {
+  const files = { "issue.json": JSON.stringify(issueOf("OWNER")) };
+  const run = withFakeGh("exec yes", files, () => readIssue(["9"], LIVE_READS));
+  assert.equal(run.code, 1);
+  assert.equal(run.stdout, "");
+  assert.ok(
+    run.stderr.startsWith("issue reader: reading issues/9/comments failed: the thread is too large"),
+    run.stderr,
+  );
+  assert.doesNotMatch(run.stderr, /ENOBUFS/);
+  const other = withFakeGh("echo 'HTTP 404' >&2; exit 1", files, () => readIssue(["9"], LIVE_READS));
+  assert.equal(other.stderr, "issue reader: reading issues/9/comments failed: HTTP 404\n");
 });
