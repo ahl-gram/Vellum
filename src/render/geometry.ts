@@ -75,6 +75,20 @@ export type Box = {
   readonly h: number;
 };
 
+type Edges = { readonly left: number; readonly top: number; readonly right: number; readonly bottom: number };
+
+export const edgesOf = (points: ReadonlyArray<Pt>): Edges => ({
+  left: Math.min(...points.map((p) => p.x)),
+  top: Math.min(...points.map((p) => p.y)),
+  right: Math.max(...points.map((p) => p.x)),
+  bottom: Math.max(...points.map((p) => p.y)),
+});
+
+export const boxOf = (points: ReadonlyArray<Pt>): Box => {
+  const { left, top, right, bottom } = edgesOf(points);
+  return { x: left, y: top, w: right - left, h: bottom - top };
+};
+
 export function boxesOverlap(a: Box, b: Box, pad = 0): boolean {
   return a.x - pad < b.x + b.w && a.x + a.w + pad > b.x && a.y - pad < b.y + b.h && a.y + a.h + pad > b.y;
 }

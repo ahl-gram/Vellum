@@ -1,12 +1,12 @@
 import { distanceToPolyline, insideRing } from "../../prospect/town-plan/geom.ts";
-import type { Pt } from "../geometry.ts";
+import { boxOf, type Pt } from "../geometry.ts";
 import type { Rgb } from "./arithmetic.ts";
 import { makeCanvas, type Canvas } from "./canvas.ts";
 import type { Crown, PaintLook } from "./look.ts";
 import { flagRamp, rampOf } from "./mark-colours.ts";
 import type { Face, LoneTree, Material, Part } from "./mark-faces.ts";
 import { layMarkGround, type Stand } from "./mark-ground.ts";
-import { boxOf, markParts } from "./mark-parts.ts";
+import { markParts } from "./mark-parts.ts";
 import { fbm, type Noise } from "./noise.ts";
 import { drawTree, rampTone } from "./tree.ts";
 

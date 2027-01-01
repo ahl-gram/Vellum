@@ -1,11 +1,11 @@
 import { smoothstep } from "../../core/math.ts";
-import type { Box, Pt } from "../geometry.ts";
+import { boxOf, type Box, type Pt } from "../geometry.ts";
 import { len } from "./arithmetic.ts";
 import { castShadow, type Canvas } from "./canvas.ts";
 import type { PaintLook } from "./look.ts";
 import { rampOf } from "./mark-colours.ts";
 import type { MarkKind } from "./mark-kinds.ts";
-import { boxOf, MARK_BOX, markParts } from "./mark-parts.ts";
+import { MARK_BOX, markParts } from "./mark-parts.ts";
 import type { Noise } from "./noise.ts";
 import { rampTone } from "./tree.ts";
 

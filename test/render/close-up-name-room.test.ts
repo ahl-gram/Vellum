@@ -8,14 +8,14 @@ import { createRng } from "../../src/core/rng.ts";
 import { minMax } from "../../src/core/grid.ts";
 import { largestBlob } from "../../src/render/blobs.ts";
 import { createLabelArena, type RenderCtx } from "../../src/render/context.ts";
-import { boxesOverlap, centroidOf, spacedTextBox, WIDTH_FACTOR, type Box } from "../../src/render/geometry.ts";
+import { boxesOverlap, boxOf, centroidOf, spacedTextBox, WIDTH_FACTOR, type Box } from "../../src/render/geometry.ts";
 import { renderSvg } from "../../src/render/svg.ts";
 import { STYLES } from "../../src/render/style.ts";
 import type { Projection } from "../../src/render/transform.ts";
 import { boxMeetsRiver } from "../../src/render/layers/river-clearance.ts";
 import { insideSheet } from "../../src/render/layers/sheet-room.ts";
 import { nameSetting, settlementsLayer } from "../../src/render/layers/settlements.ts";
-import { glyphPoly, textNodes, type Poly } from "../../test-support/label-geometry.ts";
+import { glyphPoly, textNodes } from "../../test-support/label-geometry.ts";
 import { projOf, sheetOf } from "../../test-support/antique-sheet.ts";
 
 const win = (u0: number, v0: number, size: number): UvWindow => ({ u0, v0, u1: u0 + size, v1: v0 + size });
@@ -31,23 +31,12 @@ function closeUp(seed: number, window: UvWindow): World {
   });
 }
 
-function boundsOf(poly: Poly): Box {
-  const xs = poly.map((p) => p.x);
-  const ys = poly.map((p) => p.y);
-  return {
-    x: Math.min(...xs),
-    y: Math.min(...ys),
-    w: Math.max(...xs) - Math.min(...xs),
-    h: Math.max(...ys) - Math.min(...ys),
-  };
-}
-
 function drawnRealm(svg: string, name: string): Box {
   const at = svg.indexOf('<g id="layer-feature-labels"');
   assert.notEqual(at, -1, "the feature-labels layer is drawn");
   const nodes = textNodes(svg.slice(at)).filter((n) => n.text === name.toUpperCase());
   assert.equal(nodes.length, 1, `${name} is drawn once`);
-  return boundsOf(glyphPoly(nodes[0]!));
+  return boxOf(glyphPoly(nodes[0]!));
 }
 
 function drawnPlace(svg: string, name: string): Box {
@@ -59,7 +48,7 @@ function drawnPlace(svg: string, name: string): Box {
   const end = nextGroup !== -1 && nextGroup < labels ? nextGroup : labels;
   const nodes = textNodes(svg.slice(at, end));
   assert.equal(nodes.length, 1, `${name}'s name is drawn once`);
-  return boundsOf(glyphPoly(nodes[0]!));
+  return boxOf(glyphPoly(nodes[0]!));
 }
 
 function centreRung(region: World, name: string): Box {

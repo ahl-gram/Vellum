@@ -24,7 +24,7 @@ const crcOf = (bytes: ReadonlyArray<number>): number => {
 
 const four = (v: number): number[] => [(v >>> 24) & 255, (v >>> 16) & 255, (v >>> 8) & 255, v & 255];
 
-const chunk = (name: ReadonlyArray<number>, data: ArrayLike<number>): number[] => {
+export const chunk = (name: ReadonlyArray<number>, data: ArrayLike<number>): number[] => {
   const body = [...name, ...Array.from(data)];
   return [...four(data.length), ...body, ...four(crcOf(body))];
 };

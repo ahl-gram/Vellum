@@ -1,4 +1,4 @@
-import type { Box, Pt } from "../geometry.ts";
+import { edgesOf, type Box } from "../geometry.ts";
 import { roundTo } from "./arithmetic.ts";
 import type { Part } from "./mark-faces.ts";
 import { FAR_VIEW } from "./mark-far-view.ts";
@@ -15,20 +15,6 @@ export const markParts = (kind: MarkKind, growth: number): ReadonlyArray<Part> =
   const near = growth >= NEAR_FROM;
   const parts = near ? NEAR_VIEW[kind](true) : (FAR_VIEW[kind] ?? NEAR_VIEW[kind](false));
   return parts.toSorted((a, b) => b.near - a.near);
-};
-
-type Edges = { readonly left: number; readonly top: number; readonly right: number; readonly bottom: number };
-
-const edgesOf = (points: ReadonlyArray<Pt>): Edges => ({
-  left: Math.min(...points.map((p) => p.x)),
-  top: Math.min(...points.map((p) => p.y)),
-  right: Math.max(...points.map((p) => p.x)),
-  bottom: Math.max(...points.map((p) => p.y)),
-});
-
-export const boxOf = (points: ReadonlyArray<Pt>): Box => {
-  const { left, top, right, bottom } = edgesOf(points);
-  return { x: left, y: top, w: right - left, h: bottom - top };
 };
 
 const markBox = (kind: MarkKind): Box => {

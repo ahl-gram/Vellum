@@ -360,8 +360,10 @@ comment. This is a convenience index, not their home.
   no other. **A picture leaves the paint by one of two doors:** `encodeJpeg` in
   `src/render/paint/jpeg.ts` for the land and the sea, and `markPicture` in
   `src/render/paint/mark-picture.ts` for one settlement's mark on a clear ground, which is a PNG.
-  Nothing outside those two knows how a picture is packed. jpeg-js judges the first in
-  `test/render/paint/jpeg.test.ts`, which holds its size and its closeness to the paint, and is a
+  The rest of the painter knows nothing of how a picture is packed. Outside it, `stampPng` in
+  `src/render/og-stamp.ts` writes the preview card's stamp with the second's own `chunk`
+  (`src/render/paint/clear-png.ts`), so a part of a PNG is put together in one place. jpeg-js judges the
+  first in `test/render/paint/jpeg.test.ts`, which holds its size and its closeness to the paint, and is a
   development dependency for that alone (Alex, 2026-12-26, Issue #1615 comment 8109121953). Node's own
   unpacker judges the second in `test/render/paint/clear-png.test.ts`, where every byte that goes in
   comes out. **A small picture takes no chart number and no position**, so one is the same bytes on
