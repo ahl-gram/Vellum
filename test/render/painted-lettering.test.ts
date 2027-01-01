@@ -155,6 +155,22 @@ test("a painted sheet claims every room an antique one does and no other, so no 
   }
 });
 
+test("a painted sheet writes every name an antique one does, and each of them once, its sea's curved or slanted (Issue #1641)", () => {
+  /** Water too near to land for the curve, and not for the plain name. */
+  const shallow: World = { ...world, oceanDist: world.oceanDist.map((d) => Math.min(d, 5)) };
+  const named = (doc: Document): string[] =>
+    all(doc, NAMED)
+      .filter((el) => el.getAttribute("aria-hidden") === null && el.closest("#layer-compass") === null)
+      .map((el) => el.textContent.toUpperCase())
+      .sort();
+  const curves = [world, shallow].map((of) => {
+    const painted = sheetOf(of);
+    assert.deepEqual(named(painted), named(sheetOf(of, { style: "antique" })));
+    return all(painted, "#layer-sea-name textPath").length;
+  });
+  assert.deepEqual(curves, [2, 0], "one sea's name is on its curve and the other's is not");
+});
+
 test("a realm's name on a painted sheet keeps its place, its size and its spacing (Issue #1611 comment 8260566596)", () => {
   const realms = world.names.realms.map((name) => name.toUpperCase());
   const settings = (els: ReadonlyArray<Element>): string[] =>
@@ -188,5 +204,21 @@ test("a small word on a painted sheet's panel or in its margin is thickened in i
       all(sheetOf(world, { style }), panels).filter((word) => word.getAttribute("stroke") !== null),
       [],
       style,
+    );
+});
+
+test("the words a painted world was founded on are thickened in their own colour, as its chart number under them is (Issue #1616)", () => {
+  const foundingText = "A cold green sea, and one town that will not say its name.";
+  const founded: World = { ...world, recipe: { ...world.recipe, foundingText } };
+  const words = all(sheetOf(founded), "#layer-cartouche text");
+  const number = words.find((word) => word.textContent === `CHART № ${world.recipe.seed}`)!;
+  const lines = words.filter((word) => word.closest("#cartouche-founding") !== null);
+  assert.ok(lines.length > 1, "they run over a line");
+  const [width, join] = attrsOf(number, ["stroke-width", "stroke-linejoin"]);
+  for (const line of lines)
+    assert.deepEqual(
+      attrsOf(line, ["stroke", "stroke-width", "stroke-linejoin"]),
+      [line.getAttribute("fill"), width, join],
+      line.textContent,
     );
 });

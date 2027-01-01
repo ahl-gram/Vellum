@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { boxesOverlap, pointBoxDistance } from "../../src/render/geometry.ts";
+import { boxesOverlap, pointBoxDistance, type Box } from "../../src/render/geometry.ts";
+import { seatOpenWater, type OpenWater } from "../../src/render/layers/open-water.ts";
 import { arcBox, seatSeaName } from "../../src/render/layers/sea-name.ts";
 import { seatRose } from "../../src/render/layers/sea-rose.ts";
 import { layOut } from "../../src/render/map-renderer.ts";
@@ -217,6 +218,129 @@ test("a sheet of any width has its sea name and its rose where the 1500 one has 
     const ring = (rose!.reach * 0.86 * widthPx) / 1500;
     assert.ok(near > ring, `chart ${seed}, ${widthPx} wide: its rose keeps off its sea's name`);
   }
+});
+
+test("no other width looks for a curved name or a great rose where the 1500 sheet has none (Issue #1641 comment 8271112010)", () => {
+  const { ctx, plans, labelled } = layOut(chart42, { ...FULL, widthPx: 3000 });
+  const after = (home: OpenWater | null) => seatOpenWater(ctx, labelled.seaSpot, plans.compass, home);
+  const found = after(null);
+  assert.ok(found.name !== null && found.rose !== null, "chart 42 has room for both at 3000");
+  const none: OpenWater = { name: null, rose: null };
+  assert.deepEqual(after(none), none);
+});
+
+test("the room kept for the sea's plain name does not move the curved one at another width (Issue #1641 comment 8271112010)", () => {
+  const world = worldFor(36);
+  const { ctx, labelled } = layOut(world, { ...FULL, widthPx: 3000 });
+  const { name } = layOut(world, FULL).labelled.openWater;
+  assert.ok(boxesOverlap(labelled.seaSpot!.box, arcBox(ctx, name!)), "on chart 36 the one lies over the other");
+  assert.deepEqual(labelled.openWater.name, name);
+});
+
+test("the sea's name and the great rose keep inside the frame on every side, but for the tip of a long petal (Issue #1641)", () => {
+  const { w, h } = chart42.elev;
+  const deepest = {
+    left: (gx: number) => w - gx,
+    right: (gx: number) => gx,
+    top: (_gx: number, gy: number) => ((h - gy) * w) / h,
+    bottom: (_gx: number, gy: number) => (gy * w) / h,
+  };
+  for (const side of ["left", "right", "top", "bottom"] as const) {
+    const sea = overSea((gx, gy) => deepest[side](gx, gy) / 10);
+    const { proj } = sea;
+    const inside = (b: Box) => ({
+      left: b.x - proj.margin,
+      right: proj.widthPx - proj.margin - b.x - b.w,
+      top: b.y - proj.margin,
+      bottom: proj.heightPx - proj.margin - b.y - b.h,
+    });
+    const room = inside(arcBox(sea, seatSeaName(sea, [])!))[side];
+    assert.ok(room >= 20, `${side}: the name ends ${room} units inside the frame`);
+    assert.ok(room < 22 + 3 * proj.scale, `${side}: and goes as near as it may, ${room} units`);
+    const { gx, gy, reach } = seatRose(sea, [])!;
+    const round = inside({ x: proj.px(gx), y: proj.py(gy), w: 0, h: 0 });
+    assert.ok(reach <= round[side] * 1.04, `${side}: a reach of ${reach}, ${round[side]} units inside the frame`);
+    assert.ok(reach > (round[side] - 3 * proj.scale) * 1.04, `${side}: and one step of the search nearer is too near`);
+  }
+});
+
+test("a painted sheet's sea name is set out from the middle of a curve as wide as the room found for it, and spaced as that room was reckoned (Issue #1641)", () => {
+  const sheet = sheetOf(chart42);
+  const { ctx, labelled } = layOut(chart42, FULL);
+  const seat = labelled.openWater.name!;
+  const room = arcBox(ctx, seat);
+  for (const words of all(sheet, "#layer-sea-name text")) {
+    assert.deepEqual(attrsOf(words, ["text-anchor", "letter-spacing"]), ["middle", (seat.size * 0.34).toFixed(1)]);
+    assert.equal(words.querySelector("textPath")!.getAttribute("startOffset"), "50%");
+    const spots = spotsOf(sheet, words);
+    assert.deepEqual(
+      [spots[0]![0], spots.at(-1)![0]],
+      [room.x, room.x + room.w].map((v) => Number(v.toFixed(1))),
+      "the curve's two ends",
+    );
+  }
+});
+
+test("a painted sheet's great rose has the round's four rings about its own middle, and its mask holds the whole of it (Issue #1641)", () => {
+  const sheet = sheetOf(chart42);
+  const { ctx, labelled } = layOut(chart42, FULL);
+  const { gx, gy, reach } = labelled.openWater.rose!;
+  const [x, y] = [ctx.proj.px(gx), ctx.proj.py(gy)];
+  const rings = [
+    { share: 0.63, line: ["1.4", "0.8"] },
+    { share: 0.59, line: ["0.8", "0.6"] },
+    { share: 0.3, line: ["1", "0.6"] },
+    { share: 0.86, line: ["0.9", "0.5"] },
+  ];
+  assert.deepEqual(
+    all(sheet, "#layer-sea-rose circle").map((ring) =>
+      attrsOf(ring, ["cx", "cy", "r", "stroke-width", "stroke-opacity"]),
+    ),
+    rings.map(({ share, line }) => [x.toFixed(1), y.toFixed(1), (reach * share).toFixed(1), ...line]),
+  );
+  const mask = sheet.querySelector("#layer-sea-rose mask")!;
+  assert.equal(mask.getAttribute("maskUnits"), "userSpaceOnUse", "the mask is measured in the sheet's own units");
+  for (const square of [mask, mask.querySelector("rect")!]) {
+    const [left, top, width, height] = attrsOf(square, ["x", "y", "width", "height"]).map(Number) as [
+      number,
+      number,
+      number,
+      number,
+    ];
+    const held = Math.min(x - left, y - top, left + width - x, top + height - y);
+    assert.ok(held >= reach, `the ${square.localName} holds ${held} of a reach of ${reach}`);
+  }
+});
+
+// 2027-01-01: each number is written to a tenth, so one is off by 0.05 and the other, taken twice, by 0.1. At 1000 and 2000 the margins are 45 and 90 to the unit, so every place doubles as well.
+test("a sheet twice as wide draws its sea's name and its great rose twice as large, every line and letter of them (Issue #1641)", () => {
+  const measures = ["x", "y", "width", "height", "cx", "cy", "r", "d", "font-size", "letter-spacing", "stroke-width"];
+  const [small, large] = [1000, 2000].map((widthPx) =>
+    all(sheetOf(chart42, { widthPx }), "#layer-sea-name *, #layer-sea-rose *").flatMap((el) =>
+      attrsOf(el, measures).flatMap((said, i) =>
+        (said?.match(/-?[\d.]+/g) ?? []).map((v) => ({ what: `${el.localName} ${measures[i]}`, v: Number(v) })),
+      ),
+    ),
+  ) as [Array<{ what: string; v: number }>, Array<{ what: string; v: number }>];
+  assert.ok(small.length > 200, `${small.length} numbers to read`);
+  assert.deepEqual(
+    large.map(({ what }) => what),
+    small.map(({ what }) => what),
+  );
+  const off = large.filter(({ v }, i) => Math.abs(v - 2 * small[i]!.v) > 0.15 + 1e-6);
+  assert.deepEqual([...new Set(off.map(({ what }) => what))], [], "what is not twice as large");
+});
+
+test("a sheet twice as wide that looks for itself finds its sea's name and its great rose in the same places, at the same sizes (Issue #1641)", () => {
+  const { world } = overSea((gx, gy) => (gx + gy) / 12);
+  const [small, large] = [1000, 2000].map((widthPx) => {
+    const { ctx } = layOut(world, { ...FULL, widthPx });
+    const corner = { x: ctx.proj.px(150), y: ctx.proj.py(184), w: widthPx, h: widthPx };
+    return { name: seatSeaName(ctx, []), moved: seatSeaName(ctx, [corner]), rose: seatRose(ctx, []) };
+  });
+  assert.ok(small!.moved!.gy < small!.name!.gy, "the corner is in the name's way");
+  assert.equal(small!.rose!.reach.toFixed(1), "158.0", "the widest there is");
+  assert.deepEqual(large, small);
 });
 
 test("two painted sheets on one page share no id that draws a different thing in each (Issue #1482)", () => {
