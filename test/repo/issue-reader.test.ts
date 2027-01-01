@@ -218,8 +218,8 @@ esac
 };
 
 test("the reader and the handoff read a comment listing past Node's 1 MiB buffer whole (Issue #1648)", () => {
-  const longest = "x".repeat(65_536);
-  const listing = lines(Array.from({ length: 64 }, (_, i) => comment(i + 1, "OWNER", longest)));
+  const big = "x".repeat(65_536);
+  const listing = lines(Array.from({ length: 64 }, (_, i) => comment(i + 1, "OWNER", big)));
   assert.ok(listing.length > 1024 * 1024);
   const files = { "issue.json": JSON.stringify(issueOf("OWNER")), "comments.jsonl": `${listing}\n` };
   const print = 'exec cat "$(dirname "$0")/comments.jsonl"';
@@ -228,7 +228,7 @@ test("the reader and the handoff read a comment listing past Node's 1 MiB buffer
   assert.equal(run.code, 0);
   const json = JSON.parse(run.stdout) as { comments: { body: string }[] };
   assert.equal(json.comments.length, 64);
-  assert.ok(json.comments.every((entry) => entry.body === longest));
+  assert.ok(json.comments.every((entry) => entry.body === big));
   const handed = withFakeGh(print, files, () => LIVE_GH.commentsJsonl(9));
   assert.ok(handed === files["comments.jsonl"]);
 });
