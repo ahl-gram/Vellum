@@ -88,6 +88,12 @@ test("each mark's box is the ruled one, and its picture laid by its own box puts
     const { growth, fineness } = VIEWS[view];
     const { read, box } = pictured(kind, view);
     const own = MARK_BOX[kind];
+    const size = [read.width / fineness, read.height / fineness];
+    assert.deepEqual([box.w, box.h], size, `${kind} ${view} is laid at another size than its dots make`);
+    /** Rounding a picture's size to whole dots moves its middle by a quarter of a dot at most. */
+    const off = [box.x + box.w / 2 - (own.x + own.w / 2) * growth, box.y + box.h / 2 - (own.y + own.h / 2) * growth];
+    const middle = `${kind} ${view} is laid ${off.map((v) => v.toFixed(3)).join(" ")} off its box's middle`;
+    assert.ok(Math.max(...off.map(Math.abs)) <= 0.25 / fineness, middle);
     let solid = 0;
     const strays: string[] = [];
     for (let i = 0; i < read.width * read.height; i++) {

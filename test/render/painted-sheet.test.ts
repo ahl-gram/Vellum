@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { DOMParser } from "linkedom";
 import { insideRing } from "../../src/prospect/town-plan/geom.ts";
-import type { ThemeName } from "../../src/render/layers/field.ts";
+import { THEMES as FIELDS, type ThemeName } from "../../src/render/layers/field.ts";
 import { drawInTwoParts, layOut, renderMap, type RenderOptions } from "../../src/render/map-renderer.ts";
 import { encodeJpeg } from "../../src/render/paint/jpeg.ts";
 import { paint } from "../../src/render/paint/paint.ts";
@@ -18,7 +18,7 @@ import type { World } from "../../src/world/types.ts";
 const realms = generateWorld(defaultRecipe(42, { gridW: 160, gridH: 120 }));
 const lone = generateWorld(defaultRecipe(3, { gridW: 160, gridH: 120 }));
 const FULL: RenderOptions = { style: "painted", legend: true, arms: true, beasts: true };
-const THEMES: ReadonlyArray<ThemeName> = ["vegetation", "climate", "moisture", "population"];
+const THEMES = Object.keys(FIELDS) as ThemeName[];
 
 const sheetOf = (world: World, opts: RenderOptions = {}): Document =>
   new DOMParser().parseFromString(
@@ -339,5 +339,5 @@ test("a sheet of any width has the reeds of the 1500 one, which are an engraved 
     );
     assert.deepEqual(handed({ widthPx }), plain, `${widthPx} wide`);
   }
-  assert.deepEqual(handed({ theme: "climate" }), [], "a theme lies on plain ground");
+  for (const theme of THEMES) assert.deepEqual(handed({ theme }), [], `${theme} lies on plain ground`);
 });
