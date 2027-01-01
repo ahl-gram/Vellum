@@ -36,8 +36,8 @@ const count = (svg: string, needle: string): number => svg.split(needle).length 
 test("the ribbon dresses in antique and ink alone, and only the antique is painted", () => {
   assert.notEqual(ribbonDress(STYLES.antique).paint, null, "the antique carries the limner's paint");
   assert.equal(ribbonDress(STYLES.ink).paint, null, "the ink dress is the plain impression");
-  assert.throws(() => ribbonDress(STYLES.topographic), RangeError);
-  assert.throws(() => ribbonDress(STYLES.nautical), RangeError);
+  for (const style of Object.values(STYLES).filter((s) => !DRESSES.some((dress) => dress === s.name)))
+    assert.throws(() => ribbonDress(style), RangeError, style.name);
 });
 
 test("every colour on every ribbon is a ribbon token, and the antique carries every pigment", () => {

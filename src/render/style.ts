@@ -1,6 +1,7 @@
+import { PAINTED, type PaintDress } from "./painted-style.ts";
 import { SEAT_MARKS, type SeatMark } from "./seat-marks.ts";
 
-export type StyleName = "antique" | "topographic" | "ink" | "nautical";
+export type StyleName = "antique" | "topographic" | "ink" | "nautical" | "painted";
 
 export type HypsoStop = { readonly t: number; readonly color: string };
 
@@ -44,6 +45,7 @@ export type MapStyle = {
   readonly seatMark: SeatMark;
   readonly limner: Limner | null;
   readonly ribbonLimner: RibbonLimner | null;
+  readonly paint: PaintDress | null;
 };
 
 export type RibbonLimner = {
@@ -127,6 +129,7 @@ const ANTIQUE: MapStyle = {
     azuriteWash: "#9fbdcc",
     landWash: "#e6e7c6",
   },
+  paint: null,
 };
 
 const TOPOGRAPHIC: MapStyle = {
@@ -177,6 +180,7 @@ const TOPOGRAPHIC: MapStyle = {
   seatMark: SEAT_MARKS.star,
   limner: null,
   ribbonLimner: null,
+  paint: null,
 };
 
 const INK: MapStyle = {
@@ -218,6 +222,7 @@ const INK: MapStyle = {
   seatMark: SEAT_MARKS.castle,
   limner: null,
   ribbonLimner: null,
+  paint: null,
 };
 
 const NAUTICAL: MapStyle = {
@@ -259,6 +264,7 @@ const NAUTICAL: MapStyle = {
   seatMark: SEAT_MARKS.star,
   limner: null,
   ribbonLimner: null,
+  paint: null,
 };
 
 export const STYLES: Record<StyleName, MapStyle> = {
@@ -266,4 +272,5 @@ export const STYLES: Record<StyleName, MapStyle> = {
   topographic: TOPOGRAPHIC,
   ink: INK,
   nautical: NAUTICAL,
+  painted: PAINTED,
 };

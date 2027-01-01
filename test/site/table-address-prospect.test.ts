@@ -18,7 +18,7 @@ test("TP1 prospectItemFrom normalises the dress through plateDressFor, so the pl
   const at = { seed: 42, overrides: {}, index: 3, hamlet: null, year: 814, view: "rise" } as const;
   assert.equal(prospectItemFrom({ ...at, style: "ink" })?.style, "ink");
   assert.equal(prospectItemFrom({ ...at, style: "antique" })?.style, "antique");
-  // The two styles that have no plate of their own: plateDressFor sends both to the antique plate, so the address says antique too.
+  // Neither has a plate of its own: plateDressFor sends both to the antique plate, so the address says antique too.
   assert.equal(prospectItemFrom({ ...at, style: "topographic" })?.style, "antique");
   assert.equal(prospectItemFrom({ ...at, style: "nautical" })?.style, "antique");
 });

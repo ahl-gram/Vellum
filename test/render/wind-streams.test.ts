@@ -1,16 +1,16 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { renderMap } from "../../src/render/map-renderer.ts";
+import { drawInTwoParts, renderMap } from "../../src/render/map-renderer.ts";
 import type { ThemeName } from "../../src/render/layers/field.ts";
-import type { StyleName } from "../../src/render/style.ts";
+import { STYLES, type StyleName } from "../../src/render/style.ts";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
 
-const STYLE_NAMES: StyleName[] = ["antique", "topographic", "ink", "nautical"];
+const STYLE_NAMES = Object.keys(STYLES) as StyleName[];
 
 test("the rainfall plate carries land-clipped wind streaks in every style", () => {
   const world = generateWorld(defaultRecipe(42));
   for (const style of STYLE_NAMES) {
-    const svg = renderMap(world, { style, theme: "moisture" });
+    const svg = drawInTwoParts(world, { style, theme: "moisture" }).lines;
     const layer = svg.match(/<g id="layer-wind-streams">[\s\S]*?<\/g><\/g>/)?.[0];
     assert.ok(layer, `${style}: wind-streams layer present`);
     assert.match(

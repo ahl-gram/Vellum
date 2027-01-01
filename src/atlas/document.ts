@@ -1,4 +1,5 @@
 // The atlas document: the standalone wrapper plus the shared inner CSS, the one source the CLI deploy path and the Print Room's bound atlas draw from; browser-safe by construction (no node: imports, no disk, no DOM).
+import { dataUri } from "../render/data-uri.ts";
 import { escapeXml } from "../render/svg.ts";
 import { paletteRootCss } from "./palette.ts";
 import type { AtlasPlate } from "./compose.ts";
@@ -128,16 +129,8 @@ export function atlasPlateFilename(plate: { key: string }, section: PlateSection
   return section === "hero" || section === "draughting" ? `world-${plate.key}.svg` : `${plate.key}.svg`;
 }
 
-// Base64 over a UTF-8 byte view (not btoa(svg)) so a non-ASCII world title survives, chunked so a multi-megabyte plate never overflows the argument stack.
-export function svgToDataUri(svg: string): string {
-  const bytes = new TextEncoder().encode(svg);
-  let binary = "";
-  const CHUNK = 0x8000;
-  for (let i = 0; i < bytes.length; i += CHUNK) {
-    binary += String.fromCharCode(...bytes.subarray(i, i + CHUNK));
-  }
-  return `data:image/svg+xml;base64,${btoa(binary)}`;
-}
+// Base64 over a UTF-8 byte view (not btoa(svg)) so a non-ASCII world title survives.
+export const svgToDataUri = (svg: string): string => dataUri("image/svg+xml", new TextEncoder().encode(svg));
 
 /** The download's plates are linked at load through blob URLs: a plain `<a href="data:...">` is refused (measured in Brave 151 from a file:// origin: "Not allowed to navigate top frame to data URL"), wrapping server-side would double a ~20MB file (why `anchor:false` exists), and a real anchor over a click handler keeps focus, middle-click and new-tab honest, at ~16MB of blobs held for the page's life. */
 const PLATE_LINK_SCRIPT = `<script>

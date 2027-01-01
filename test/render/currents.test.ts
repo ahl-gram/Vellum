@@ -1,8 +1,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
-import { renderMap } from "../../src/render/map-renderer.ts";
+import { drawInTwoParts, renderMap } from "../../src/render/map-renderer.ts";
 import { traceStreamline } from "../../src/render/layers/currents.ts";
+import { STYLES, type StyleName } from "../../src/render/style.ts";
 
 const world = generateWorld(defaultRecipe(7, { gridW: 160, gridH: 120 }));
 const { w, h } = world.elev;
@@ -50,8 +51,8 @@ test("currents render on nautical and only nautical", () => {
   const naut = renderMap(world, { style: "nautical", legend: true });
   assert.ok(naut.includes("layer-currents"), "nautical should carry currents");
   assert.ok(naut.includes("Ocean current"), "legend lists the current symbol");
-  for (const style of ["antique", "topographic", "ink"] as const) {
-    const svg = renderMap(world, { style, legend: true });
+  for (const style of (Object.keys(STYLES) as StyleName[]).filter((s) => s !== "nautical")) {
+    const svg = drawInTwoParts(world, { style, legend: true }).lines;
     assert.ok(!svg.includes("layer-currents"), `${style} must not carry currents`);
   }
 });

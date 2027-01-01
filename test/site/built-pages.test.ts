@@ -318,7 +318,7 @@ test("the Reading Room as authored in the built page: the folio's one h1 and its
   assert.deepEqual(rr38Faults(documentOf(page("/reading-room/"))), []);
 });
 
-test("the Print Room as authored in the built page: the folio's one h1 and its tagline with no retired furniture, the control row in order, the Bound Atlas slip before the chart folio, the legend row (the head's own dropdown before Pressed-as, the caveat, four plates ascending and closed, the gold road last), the stage's gesture box, the pill, the warning and the notice, the Glass, the folio's lines, the hidden document and the measure box (from e2e PR36, less the dropdowns' resolved 16px size, which no built page carries), and its style picker offers every style the engine draws (Issue #1617)", () => {
+test("the Print Room as authored in the built page: the folio's one h1 and its tagline with no retired furniture, the control row in order, the Bound Atlas slip before the chart folio, the legend row (the head's own dropdown before Pressed-as, the caveat, four plates ascending and closed, the gold road last), the stage's gesture box, the pill, the warning and the notice, the Glass, the folio's lines, the hidden document and the measure box (from e2e PR36, less the dropdowns' resolved 16px size, which no built page carries), and its style picker offers every style the engine draws but Painted, not offered yet (Issue #1617, Issue #1641)", () => {
   assert.deepEqual(pr36Faults(documentOf(page("/print-room/"))), []);
 });
 
@@ -342,7 +342,7 @@ test("the Explorer as authored in the built page: the folio's one h1 and tagline
   assert.deepEqual(br9Faults(documentOf(page("/explorer/"))), []);
 });
 
-test("every value the Explorer's style, type, climate and theme pickers offer is one the Chart Table's grammar files, so no link the Explorer writes is dropped on arrival, and its style picker offers every style the engine draws (from e2e BR11; Issue #1617)", () => {
+test("every value the Explorer's style, type, climate and theme pickers offer is one the Chart Table's grammar files, so no link the Explorer writes is dropped on arrival, and its style picker offers every style the engine draws but Painted, not offered yet (from e2e BR11; Issue #1617, Issue #1641)", () => {
   assert.deepEqual(br11Faults(documentOf(page("/explorer/"))), []);
 });
 

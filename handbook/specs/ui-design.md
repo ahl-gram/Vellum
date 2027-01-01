@@ -28,10 +28,10 @@ ruling: there are no `prefers-color-scheme` blocks in the authored sheets. The t
 inverted roles and
 `color-scheme: light` still stands, so a reader on an OS dark setting keeps light form controls and
 scrollbars. Do not offer a theme swap as though it were tractable: the page chrome is tokens and
-would swap, but the chart cannot, because the renderer writes literal hex into the SVG it emits. A
-dark plate would be a fifth chart *style* beside antique, topographic, ink and nautical, meaning new
-palettes plus new committed artifacts plus a regen. (Separately: the Explorer's "theme" control
-picks a map tint, not a colour scheme.)
+would swap, but the chart cannot, because the renderer writes literal hex into the SVG it emits. The
+painted chart is dark because its *style* is, not because the page is; a dark twin of any other style
+would be a style of its own, meaning new palettes plus new committed artifacts plus a regen.
+(Separately: the Explorer's "theme" control picks a map tint, not a colour scheme.)
 
 ## The case
 

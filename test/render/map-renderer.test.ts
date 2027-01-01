@@ -3,7 +3,8 @@ import assert from "node:assert/strict";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
 import { generateRegionWorld, windowAround } from "../../src/world/region.ts";
 import { THEMES, type ThemeName } from "../../src/render/layers/field.ts";
-import { renderMap } from "../../src/render/map-renderer.ts";
+import { drawInTwoParts, renderMap } from "../../src/render/map-renderer.ts";
+import { STYLES, type StyleName } from "../../src/render/style.ts";
 
 // Structural tests, not red-green: aesthetics are not unit-assertable, so these pin the contract instead.
 
@@ -58,8 +59,8 @@ test("renderMap emits a complete SVG document with all core layers", () => {
 });
 
 test("no NaN coordinates leak into the document", () => {
-  for (const style of ["antique", "topographic", "ink", "nautical"] as const) {
-    const svg = renderMap(world, { style });
+  for (const style of Object.keys(STYLES) as StyleName[]) {
+    const svg = drawInTwoParts(world, { style }).lines;
     assert.ok(!svg.includes("NaN"), `NaN in ${style} output`);
     assert.ok(!svg.includes("undefined"), `undefined in ${style} output`);
   }

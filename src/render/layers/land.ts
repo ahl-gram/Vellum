@@ -3,17 +3,19 @@ import { el, pathFrom, type SvgNode } from "../svg.ts";
 import type { RenderCtx } from "../context.ts";
 
 export function landLayer(ctx: RenderCtx): SvgNode {
-  const { style, coastRings } = ctx;
+  const { style, proj, coastRings, theme } = ctx;
+  const { paint } = style;
   const d = coastRings.map((r) => pathFrom(r, true)).join("");
   const baseFill = style.hypsometric ? (style.hypsometric[0]?.color ?? style.land) : style.land;
   return el("g", { id: "layer-land" }, [
     el("path", {
       d,
-      fill: baseFill,
+      fill: paint !== null && theme === undefined ? "none" : baseFill,
       "fill-rule": "evenodd",
       stroke: style.coastStroke,
-      "stroke-width": 1.3,
+      "stroke-width": paint === null ? 1.3 : (paint.coast.width * proj.widthPx) / 1500,
       "stroke-linejoin": "round",
+      ...(paint === null ? {} : { "stroke-opacity": paint.coast.opacity }),
     }),
   ]);
 }

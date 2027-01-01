@@ -2,6 +2,7 @@ import type { Road } from "../../society/roads.ts";
 import { chaikinSmooth } from "../../terrain/contours.ts";
 import { el, pathFrom, type SvgNode } from "../svg.ts";
 import type { RenderCtx } from "../context.ts";
+import { casingLayer, type CasedLine } from "./casing.ts";
 
 export function roadDress(
   rank: Road["rank"],
@@ -21,6 +22,7 @@ export function roadsLayer(ctx: RenderCtx): SvgNode | null {
   const k = proj.widthPx / 1500;
   const region = world.region !== undefined;
   const nodes: SvgNode[] = [];
+  const cased: CasedLine[] = [];
 
   for (const road of world.roads) {
     const pts = road.points.map((p) => [proj.px(p.x), proj.py(p.y)] as const);
@@ -47,6 +49,7 @@ export function roadsLayer(ctx: RenderCtx): SvgNode | null {
       );
     } else {
       const dress = roadDress(road.rank, region);
+      cased.push({ d, width: dress.width * k });
       nodes.push(
         el("path", {
           d,
@@ -61,5 +64,6 @@ export function roadsLayer(ctx: RenderCtx): SvgNode | null {
     }
   }
 
-  return el("g", { id: "layer-roads" }, nodes);
+  const casing = style.paint?.roadCasing[ctx.theme === undefined ? "paint" : "theme"];
+  return el("g", { id: "layer-roads" }, casing === undefined ? nodes : [casingLayer(cased, casing, k), ...nodes]);
 }
