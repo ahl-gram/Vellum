@@ -6,7 +6,7 @@ import { TEST_LOOK } from "../../../test-support/paint-look.ts";
 import { readingOf } from "../../../test-support/paint-sheets.ts";
 
 const SCALE = 0.75;
-/** Two dots, in sheet units: a dab is never under two thirds of a dot across, so a small picture's paint runs that far past the drawing. */
+/** Two dots, in sheet units: even the smallest dab reaches 1.12 dots from its middle, so a small picture's paint runs past the drawing. */
 const EDGE = 2 / SCALE;
 /** The furthest a clump of size 1 is drawn from its foot, out of its own numbers: wet ground 1.5 * 5.4 + 1.9 to a side, a head 9 above, wet ground 3 below. 2026-12-31, 4,067 clumps of charts 1 to 61: 8.9, 8.4 and 1.3 at most. */
 const REACH = { side: 10, above: 9, below: 3 };

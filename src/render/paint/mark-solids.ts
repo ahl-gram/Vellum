@@ -1,6 +1,7 @@
 import {
   between,
   DOWN,
+  DOWN_THE_SHEET,
   face,
   onSheet,
   partOf,
@@ -11,7 +12,6 @@ import {
   type Spot,
 } from "./mark-faces.ts";
 
-const STRAIGHT_DOWN = { x: 0, y: 1 };
 const FACING = [1, -1] as const;
 type Facing = (typeof FACING)[number];
 
@@ -154,7 +154,7 @@ export const tower = (t: Tower, fine: boolean): Part => {
     outline: Array.from({ length: SIDES }, (_, i) => onSheet(ringOf(t.r * 1.14 * 0.94)(i, t.high + 0.1))),
     material: "stone",
     light: 0.34,
-    run: STRAIGHT_DOWN,
+    run: DOWN_THE_SHEET,
     even: true,
   };
   const teeth = roundWall(ringOf(t.r * 1.14), 0, SIDES, t.high, (i) => t.high + (i % 2 === 0 ? 0.75 : 0.2));
@@ -189,7 +189,7 @@ export const curtain = ({ from, to, high, near, gate = -1 }: Curtain, fine: bool
     outline: spots.map(onSheet),
     material,
     light,
-    run: STRAIGHT_DOWN,
+    run: DOWN_THE_SHEET,
     even: true,
   });
   const walk = [at(0, high * 0.94), at(1, high * 0.94), at(1, high * 0.86), at(0, high * 0.86)];
@@ -229,7 +229,6 @@ const KEEP_SLITS = [
   [0.5, 0.72],
 ] as const;
 
-/** A square keep with a toothed top. */
 export const keep = (k: Keep, fine: boolean): Part => {
   const [c, s] = turned(k.turn);
   const a = k.wide / 2;

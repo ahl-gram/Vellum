@@ -25,7 +25,7 @@ const NORTH = 0.46;
 const UP = 0.92;
 const SUN: Spot = [-0.735, -0.33, 0.592];
 export const DOWN: Spot = [0, 0, -1];
-const DOWN_THE_SHEET: Pt = { x: 0, y: 1 };
+export const DOWN_THE_SHEET: Pt = { x: 0, y: 1 };
 
 const EIGHTH = 0.707107;
 const NEAR_AXIS = 0.92388;

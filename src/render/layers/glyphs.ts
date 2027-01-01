@@ -225,7 +225,6 @@ function markGround(ctx: RenderCtx, spread: number): MarkGround {
   };
 }
 
-/** Every mark of the land the engine sets on a sheet, whether or not its style draws them, from the furthest north to the nearest. */
 function glyphMarks(ctx: RenderCtx, names: ReadonlyArray<Box>): Mark[] {
   const { world, proj, rng } = ctx;
   const k = proj.widthPx / 1500;
@@ -245,7 +244,6 @@ export function glyphsLayer(ctx: RenderCtx, names: ReadonlyArray<Box>): SvgNode 
   return ctx.style.glyphs ? glyphUses(glyphMarks(ctx, names)) : null;
 }
 
-/** Where a painted sheet has reeds: where an engraved one has its marsh tufts. */
 export function marshTufts(ctx: RenderCtx, names: ReadonlyArray<Box>): Reeds[] {
   return glyphMarks(ctx, names)
     .filter((m) => m.kind === "marsh")

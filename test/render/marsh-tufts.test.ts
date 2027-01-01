@@ -2,6 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { glyphsLayer, marshTufts } from "../../src/render/layers/glyphs.ts";
 import { layOut } from "../../src/render/map-renderer.ts";
+import { pictureSource } from "../../src/render/picture.ts";
 import type { StyleName } from "../../src/render/style.ts";
 import { renderSvg } from "../../src/render/svg.ts";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
@@ -44,4 +45,14 @@ test("the painter is handed every marsh tuft the engraved sheet draws, in its pl
 test("a style that draws no glyphs of its own hands over the same tufts (Issue #1641)", () => {
   assert.equal(glyphsLayer(sheetOf(whole, "nautical").ctx, []), null, "nautical draws glyphs, so this reads nothing");
   assert.deepEqual(handedOver(whole, "nautical"), engraved(whole));
+});
+
+test("the names the painter's tufts keep off are brought to the 1500 sheet's units, on a sheet of any width (Issue #1641)", () => {
+  const reedsAt = (widthPx: number, named = true) => {
+    const { ctx, labelled } = layOut(closeUp, { style: "antique", widthPx });
+    return pictureSource(ctx, named ? labelled.nameBoxes : []).reeds;
+  };
+  const ruled = reedsAt(1500);
+  assert.ok(ruled.length < reedsAt(1500, false).length, "no name keeps a tuft away, so their units go unread");
+  for (const widthPx of [900, 2000, 3000]) assert.deepEqual(reedsAt(widthPx), ruled, `${widthPx} wide`);
 });

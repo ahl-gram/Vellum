@@ -1,4 +1,4 @@
-// A minimal PNG reader for pixel assertions on committed rasters (8-bit RGB or RGBA, non-interlaced); lives outside test/ so node --test does not collect it as a test file.
+// A minimal PNG reader for the tests, of committed rasters and of the painter's small pictures (8-bit RGB or RGBA, non-interlaced); lives outside test/ so node --test does not collect it as a test file.
 
 import { crc32, inflateSync } from "node:zlib";
 

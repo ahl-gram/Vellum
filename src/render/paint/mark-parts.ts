@@ -5,12 +5,10 @@ import { FAR_VIEW } from "./mark-far-view.ts";
 import type { MarkKind } from "./mark-kinds.ts";
 import { NEAR_VIEW } from "./mark-near-view.ts";
 
-/** From this growth on a place is drawn house by house. It falls between the second depth and the third. */
 const NEAR_FROM = 1.8;
 
 const TENTHS = 10;
 
-/** The parts of a place, from the furthest to the nearest. */
 export const markParts = (kind: MarkKind, growth: number): ReadonlyArray<Part> => {
   const near = growth >= NEAR_FROM;
   const parts = near ? NEAR_VIEW[kind](true) : (FAR_VIEW[kind] ?? NEAR_VIEW[kind](false));

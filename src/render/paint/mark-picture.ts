@@ -15,12 +15,11 @@ export type Mark = { readonly growth: number; readonly fineness: number } & (
 /** `box` is where the picture lies, from the settlement's point and in units of a sheet 1500 wide. */
 export type MarkPicture = { readonly png: Uint8Array; readonly box: Box };
 
-/** Room round the mark's own box for its shade. */
+/** The round's own room round a mark's box. The shade a capital, a realm seat or a town throws to the east runs past it and is cut there. */
 const ROOM = 3.2;
 const NOISE = 7;
 const SEED = 3;
 
-/** One place on a clear ground. It takes no chart number and no position, so the same mark is the same bytes on every chart, painted once and laid wherever it stands. */
 export const markPicture = (look: PaintLook, mark: Mark): MarkPicture => {
   const { kind, growth, fineness } = mark;
   const own = MARK_BOX[kind];
