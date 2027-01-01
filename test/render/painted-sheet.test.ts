@@ -1,6 +1,5 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { DOMParser } from "linkedom";
 import { insideRing } from "../../src/prospect/town-plan/geom.ts";
 import { THEMES as FIELDS, type ThemeName } from "../../src/render/layers/field.ts";
 import { drawInTwoParts, layOut, renderMap, type RenderOptions } from "../../src/render/map-renderer.ts";
@@ -13,21 +12,14 @@ import { joinPicture, PICTURE_VIEW, pictureSource } from "../../src/render/pictu
 import { STYLES, type StyleName } from "../../src/render/style.ts";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
 import { generateRegionWorld } from "../../src/world/region.ts";
-import type { World } from "../../src/world/types.ts";
+import { all, FULL, sheetOf } from "../../test-support/painted-dom.ts";
 
 const realms = generateWorld(defaultRecipe(42, { gridW: 160, gridH: 120 }));
 const lone = generateWorld(defaultRecipe(3, { gridW: 160, gridH: 120 }));
-const FULL: RenderOptions = { style: "painted", legend: true, arms: true, beasts: true };
 const THEMES = Object.keys(FIELDS) as ThemeName[];
 
-const sheetOf = (world: World, opts: RenderOptions = {}): Document =>
-  new DOMParser().parseFromString(
-    drawInTwoParts(world, { ...FULL, ...opts }).lines,
-    "image/svg+xml",
-  ) as unknown as Document;
 const naming = (el: Element): string => el.id || `an unnamed <${el.localName}> of ${el.children.length}`;
 const laidIn = (doc: Document, parent: string): string[] => [...doc.querySelector(parent)!.children].map(naming);
-const all = (doc: Document, selector: string): Element[] => [...doc.querySelectorAll(selector)];
 const attrs = (els: ReadonlyArray<Element>, name: string): string[] => [
   ...new Set(els.map((el) => String(el.getAttribute(name)))),
 ];
@@ -186,7 +178,7 @@ test("each part of a painted sheet that lies off the land wears that ground's ow
     ].sort();
   const { ink, inkSoft, paper, road, realmKeyStroke, realmTints } = STYLES.painted;
   assert.deepEqual(inksOf("#layer-sea-decor"), ["#16323b", "#9cc4bb"]);
-  assert.deepEqual(inksOf("#layer-bestiary"), ["#16323b", "#9cc4bb"]);
+  assert.deepEqual(inksOf("#layer-bestiary"), ["#03141b", "#16323b", "#9cc4bb", "#dcefe8"]);
   assert.deepEqual(inksOf("#layer-compass"), ["#060a08", "#fbf2d8"]);
   assert.deepEqual(inksOf("#layer-frame"), ["#a88a54", "#dcc286"]);
   assert.deepEqual(inksOf("#layer-scalebar"), [ink, paper].sort());
