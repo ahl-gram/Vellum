@@ -344,7 +344,8 @@ comment. This is a convenience index, not their home.
   rounds the town in plan's the same way, for the pins in `test/prospect/plan-view.test.ts`.
 - **Painter byte pins:** everything in `src/render/paint/` stays **libm-free, clock-free and free of
   the house noise**, since what it makes is pinned to the byte on the Mac and on Linux
-  (`test/render/paint/bytes.test.ts`). `vellum/paint-libm-clock-free` and `vellum/paint-no-house-noise`
+  (`test/render/paint/bytes.test.ts`, and `test/render/paint/mark-pictures.test.ts` for the small
+  pictures). `vellum/paint-libm-clock-free` and `vellum/paint-no-house-noise`
   (`scripts/lint/paint-bounds.ts`) refuse the rest at lint time. `EXACT_MATH` is shared with the
   prospect rule; `PAINT_GLOBALS` is the painter's own list, and a built-in joins it only with its
   reason, in the pull request that needs it. Both rules read that folder alone, never a module it
@@ -353,12 +354,20 @@ comment. This is a convenience index, not their home.
   in the folder takes a world or a projection. The pins stand in stages, so a red says which it was:
   stage one is the reading, stage two the planes, the seats and the colours, stage three the JPEG made
   of those colours. A change to the painter re-pins stages two and three on purpose, a change to the
-  encoder stage three alone, and its pull request says so; a red at stage one in a pull request that
-  meant to change no world is a defect. A pin proves the worlds it pins and no other. **`encodeJpeg`
-  in `src/render/paint/jpeg.ts` is the one door from the paint to a picture:** the rest of the painter
-  knows that function and nothing behind it. jpeg-js judges it in `test/render/paint/jpeg.test.ts`,
-  which holds its size and its closeness to the paint, and is a development dependency for that alone
-  (Alex, 2026-12-26, Issue #1615 comment 8109121953).
+  encoder stage three alone, a change to where the engine sets a marsh tuft (`marshTufts` in
+  `src/render/layers/glyphs.ts`) all three, and its pull request says so; a red at stage one in a pull
+  request that meant to change no world and no tuft is a defect. A pin proves the worlds it pins and
+  no other. **A picture leaves the paint by one of two doors:** `encodeJpeg` in
+  `src/render/paint/jpeg.ts` for the land and the sea, and `markPicture` in
+  `src/render/paint/mark-picture.ts` for one settlement's mark on a clear ground, which is a PNG.
+  Nothing outside those two knows how a picture is packed. jpeg-js judges the first in
+  `test/render/paint/jpeg.test.ts`, which holds its size and its closeness to the paint, and is a
+  development dependency for that alone (Alex, 2026-12-26, Issue #1615 comment 8109121953). Node's own
+  unpacker judges the second in `test/render/paint/clear-png.test.ts`, where every byte that goes in
+  comes out. **A small picture takes no chart number and no position**, so one is the same bytes on
+  every chart that wears it. A change to a mark or to its packing re-pins
+  `test/render/paint/mark-pictures.test.ts` alone, whose two columns say whether the dots moved or
+  only the packing.
 - **Borders (#158):** the border attribute-order invariant is commented at its line; keep it.
 - **The comment citation convention** is `handbook/specs/conventions.md`'s, under how code is cited.
 - **A parameter property is refused by the type check, not by Node.** Node's type stripping accepts
