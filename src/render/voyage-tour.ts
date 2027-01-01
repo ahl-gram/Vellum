@@ -14,7 +14,8 @@ export function orderTour(points: ReadonlyArray<TourPoint>, startIdx: number): n
     const other = points.find((p) => p.idx !== start!.idx)!;
     return [start!.idx, other.idx];
   }
-  const cycle = rotateToStart(insertInterior(convexHull(points), points), startIdx);
+  const numbered = [...points].sort((a, b) => a.idx - b.idx);
+  const cycle = rotateToStart(insertInterior(convexHull(numbered), points), startIdx);
   return orientCycle(twoOpt(cycle), (p) => p.idx, dist).map((p) => p.idx);
 }
 
