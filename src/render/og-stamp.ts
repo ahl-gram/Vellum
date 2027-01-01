@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
 import { crc32 } from "node:zlib";
+import { chunk } from "./paint/clear-png.ts";
 
 export const OG_STAMP_KEYWORD = "vellum-card";
 const CHART_MARKER = "<chart/>";
@@ -56,15 +57,6 @@ function* chunks(png: Buffer): Generator<Chunk> {
   }
 }
 
-function chunk(type: string, data: Buffer): Buffer {
-  const len = Buffer.alloc(4);
-  len.writeUInt32BE(data.length);
-  const body = Buffer.concat([Buffer.from(type, "latin1"), data]);
-  const crc = Buffer.alloc(4);
-  crc.writeUInt32BE(crc32(body));
-  return Buffer.concat([len, body, crc]);
-}
-
 function isStamp(c: Chunk): boolean {
   return c.type === "tEXt" && c.data.subarray(0, c.data.indexOf(0)).toString("latin1") === OG_STAMP_KEYWORD;
 }
@@ -90,9 +82,6 @@ export function stampPng(png: Uint8Array, stamp: string): Buffer {
   const bare = stripStamps(png);
   const [ihdr] = chunks(bare);
   if (ihdr?.type !== "IHDR") throw new Error("PNG does not open with IHDR");
-  const text = chunk(
-    "tEXt",
-    Buffer.concat([Buffer.from(OG_STAMP_KEYWORD, "latin1"), Buffer.from([0]), Buffer.from(stamp, "latin1")]),
-  );
-  return Buffer.concat([bare.subarray(0, ihdr.end), text, bare.subarray(ihdr.end)]);
+  const text = chunk([...Buffer.from("tEXt", "latin1")], Buffer.from(`${OG_STAMP_KEYWORD}\0${stamp}`, "latin1"));
+  return Buffer.concat([bare.subarray(0, ihdr.end), Buffer.from(text), bare.subarray(ihdr.end)]);
 }

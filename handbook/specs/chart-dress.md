@@ -28,8 +28,8 @@ Issue #1611).
 town in antique or the Ribbon in antique, is hand-coloured.
 
 **A painted sheet is one picture with lines over it.** A style that carries the `paint` group
-(`PaintDress` in `src/render/painted-style.ts`) has its land, relief, woods, rivers and sea made by
-the painter in `src/render/paint/`, as one picture under everything else and out to the sheet's edge;
+(`PaintDress` in `src/render/painted-style.ts`) has its land, relief, woods, reeds, rivers and sea made
+by the painter in `src/render/paint/`, as one picture under everything else and out to the sheet's edge;
 every other style carries `paint: null`. **No layer may hide the picture.** `mapLayersFor` in
 `src/render/map-renderer.ts` gives every layer its answer on a painted sheet, with a theme and with
 none, and `test/render/painted-sheet.test.ts` holds the list, so a new layer turns it red until it has
@@ -42,11 +42,12 @@ settled once, before both, and the painter is handed their boxes, so its trees k
 parts joined are the whole sheet to the byte, which is what `renderMap` returns. The picture is one and
 a half dots to a unit of a 1500 sheet (`PICTURE_VIEW` in `src/render/picture.ts`).
 
-**A painted sheet of any width has the 1500 sheet's mountains and hills**, each in its place and at its
-size for that sheet; only its trees differ, by the few that keep off names standing elsewhere. The
+**A painted sheet of any width has the 1500 sheet's mountains, hills and reeds**, each in its place and
+at its size for that sheet; only its trees differ, by the few that keep off names standing elsewhere. The
 picture is painted at 1500, with all its dots, and laid by the map inside the margin, not by the
 sheet's edges, because a margin is a whole number of units and two widths are not quite one scale apart
-(`pictureFrame` in `src/render/picture.ts`).
+(`pictureFrame` in `src/render/picture.ts`). Its reeds are the marsh tufts of an engraved sheet 1500
+wide (`marshTufts` in `src/render/layers/glyphs.ts`), and a sheet under a theme has none.
 
 **A part of a painted sheet that lies off the land wears inks of its own**: the open water, the panels,
 the compass, the margin and a theme's rivers, each a row of `inks` in the `paint` group.

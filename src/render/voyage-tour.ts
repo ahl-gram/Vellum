@@ -1,11 +1,11 @@
 /** Client-runtime only, no baked SVG: the Euclidean float math faces the same-input-same-output bar, not the cross-engine drift guard. */
 
+import { convexHull } from "./geometry.ts";
+
 export type TourPoint = { readonly idx: number; readonly x: number; readonly y: number };
 
 const EPS = 1e-9;
 const dist = (a: TourPoint, b: TourPoint): number => Math.hypot(a.x - b.x, a.y - b.y);
-const cross = (o: TourPoint, a: TourPoint, b: TourPoint): number =>
-  (a.x - o.x) * (b.y - o.y) - (a.y - o.y) * (b.x - o.x);
 
 export function orderTour(points: ReadonlyArray<TourPoint>, startIdx: number): number[] {
   if (points.length <= 1) return points.map((p) => p.idx);
@@ -14,22 +14,9 @@ export function orderTour(points: ReadonlyArray<TourPoint>, startIdx: number): n
     const other = points.find((p) => p.idx !== start!.idx)!;
     return [start!.idx, other.idx];
   }
-  const cycle = rotateToStart(insertInterior(convexHull(points), points), startIdx);
+  const numbered = [...points].sort((a, b) => a.idx - b.idx);
+  const cycle = rotateToStart(insertInterior(convexHull(numbered), points), startIdx);
   return orientCycle(twoOpt(cycle), (p) => p.idx, dist).map((p) => p.idx);
-}
-
-function convexHull(points: ReadonlyArray<TourPoint>): TourPoint[] {
-  const pts = [...points].sort((a, b) => a.x - b.x || a.y - b.y || a.idx - b.idx);
-  const half = (src: TourPoint[]): TourPoint[] => {
-    const h: TourPoint[] = [];
-    for (const p of src) {
-      while (h.length >= 2 && cross(h[h.length - 2]!, h[h.length - 1]!, p) <= 0) h.pop();
-      h.push(p);
-    }
-    h.pop(); // drop the endpoint; it opens the other half
-    return h;
-  };
-  return [...half(pts), ...half([...pts].reverse())];
 }
 
 function insertInterior(hull: TourPoint[], all: ReadonlyArray<TourPoint>): TourPoint[] {

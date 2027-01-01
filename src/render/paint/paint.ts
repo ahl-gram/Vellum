@@ -8,6 +8,7 @@ import { noisesFor, type Noise } from "./noise.ts";
 import { drawPeak } from "./peak.ts";
 import { layPlanes } from "./planes.ts";
 import type { PaintReading } from "./reading.ts";
+import { drawReeds } from "./reeds.ts";
 import { risePlane } from "./rise.ts";
 import { seaColour } from "./sea.ts";
 import type { Seat } from "./seat.ts";
@@ -41,5 +42,6 @@ export const paint = (reading: PaintReading, look: PaintLook, view: PaintView): 
   const seats = seatStamps(reading, planes);
   const grounds = seats.map((seat) => canvas.at(pixelAt(raster, seat.x, seat.y)));
   seats.forEach((seat, i) => stamp(canvas, look, noises.a, seat, grounds[i]!));
+  for (const reeds of reading.reeds) drawReeds(canvas, look, noises.a, reeds);
   return { w, h, rgb: finish(canvas, reading.sheet, shore, look, noises) };
 };

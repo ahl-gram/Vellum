@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { DOMParser } from "linkedom";
 import { insideRing } from "../../src/prospect/town-plan/geom.ts";
-import type { ThemeName } from "../../src/render/layers/field.ts";
+import { THEMES as FIELDS, type ThemeName } from "../../src/render/layers/field.ts";
 import { drawInTwoParts, layOut, renderMap, type RenderOptions } from "../../src/render/map-renderer.ts";
 import { encodeJpeg } from "../../src/render/paint/jpeg.ts";
 import { paint } from "../../src/render/paint/paint.ts";
@@ -18,7 +18,7 @@ import type { World } from "../../src/world/types.ts";
 const realms = generateWorld(defaultRecipe(42, { gridW: 160, gridH: 120 }));
 const lone = generateWorld(defaultRecipe(3, { gridW: 160, gridH: 120 }));
 const FULL: RenderOptions = { style: "painted", legend: true, arms: true, beasts: true };
-const THEMES: ReadonlyArray<ThemeName> = ["vegetation", "climate", "moisture", "population"];
+const THEMES = Object.keys(FIELDS) as ThemeName[];
 
 const sheetOf = (world: World, opts: RenderOptions = {}): Document =>
   new DOMParser().parseFromString(
@@ -313,4 +313,31 @@ test("a close-up is refused in the painted style with a sentence, until one can 
     message: "a close-up cannot be painted yet: draw the whole map, or draw the close-up in another style",
   });
   assert.match(renderMap(closeUp, { style: "antique" }), /^<svg/, "another style still draws it");
+});
+
+test("a sheet of any width has the reeds of the 1500 one, which are an engraved sheet's marsh tufts, and none under a theme (Issue #1641)", () => {
+  const marshy = generateWorld(defaultRecipe(19, { gridW: 160, gridH: 120 }));
+  const engraved = (widthPx: number): string[] => {
+    const tufts = all(sheetOf(marshy, { style: "antique", widthPx }), '#layer-glyphs use[href="#gl-marsh"]');
+    return tufts.map((tuft) => tuft.getAttribute("transform")!);
+  };
+  const handed = (opts: RenderOptions): string[] => {
+    const { ctx, labelled } = layOut(marshy, { ...FULL, ...opts });
+    return pictureSource(ctx, labelled.nameBoxes).reeds.map(
+      ({ x, y, size }) => `translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${size.toFixed(2)})`,
+    );
+  };
+  const sizeOf = (tuft: string): number => Number(/scale\((.+)\)/.exec(tuft)![1]);
+  const plain = engraved(1500);
+  assert.ok(plain.length > 0, "chart 19 has a marsh");
+  assert.deepEqual(handed({ widthPx: 1500 }), plain, "1500 wide");
+  for (const widthPx of [900, 2000, 3000]) {
+    const k = widthPx / 1500;
+    assert.ok(
+      engraved(widthPx).some((tuft, i) => Math.abs(sizeOf(tuft) / k / sizeOf(plain[i]!) - 1) > 0.1),
+      `${widthPx} wide, the engraved sheet has a tuft a tenth larger or smaller, which the painted one must not follow`,
+    );
+    assert.deepEqual(handed({ widthPx }), plain, `${widthPx} wide`);
+  }
+  for (const theme of THEMES) assert.deepEqual(handed({ theme }), [], `${theme} lies on plain ground`);
 });

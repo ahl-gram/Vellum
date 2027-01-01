@@ -1,3 +1,4 @@
+import { marshTufts } from "../src/render/layers/glyphs.ts";
 import { layOut } from "../src/render/map-renderer.ts";
 import { paint, type Painting } from "../src/render/paint/paint.ts";
 import {
@@ -35,7 +36,13 @@ const closeUpWorld = (): World => {
 export const sourceOf = (sheet: string): PaintSource => {
   const world = sheet === CLOSE_UP ? closeUpWorld() : generateWorld(defaultRecipe(Number(sheet)));
   const { ctx, labelled } = layOut(world, { style: "antique", widthPx: 1500 });
-  return { world, proj: ctx.proj, coast: ctx.coastRings, names: labelled.nameBoxes };
+  return {
+    world,
+    proj: ctx.proj,
+    coast: ctx.coastRings,
+    names: labelled.nameBoxes,
+    reeds: marshTufts(ctx, labelled.nameBoxes),
+  };
 };
 
 export type Nearest = {
@@ -51,7 +58,16 @@ export type SheetReading = {
 };
 
 const read = (sheet: string): SheetReading => {
-  const raw: Record<RoundedPart, number[]> = { land: [], temperature: [], rivers: [], coast: [], towns: [], names: [] };
+  const raw: Record<RoundedPart, number[]> = {
+    land: [],
+    temperature: [],
+    rivers: [],
+    coast: [],
+    towns: [],
+    names: [],
+    reeds: [],
+    reedSizes: [],
+  };
   const nearest = new Map<RoundedPart, Nearest>();
   const reading = readSheet(sourceOf(sheet), (part, value) => {
     const index = raw[part].push(value) - 1;

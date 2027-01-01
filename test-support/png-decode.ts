@@ -1,6 +1,6 @@
-// A minimal PNG reader for pixel assertions on committed rasters (8-bit RGB or RGBA, non-interlaced); lives outside test/ so node --test does not collect it as a test file.
+// A minimal PNG reader for the tests, of committed rasters and of the painter's small pictures (8-bit RGB or RGBA, non-interlaced); lives outside test/ so node --test does not collect it as a test file.
 
-import { inflateSync } from "node:zlib";
+import { crc32, inflateSync } from "node:zlib";
 
 export type Rgb = readonly [number, number, number];
 
@@ -8,6 +8,9 @@ export type DecodedPng = {
   readonly width: number;
   readonly height: number;
   readonly pixel: (x: number, y: number) => Rgb;
+  /** Row by row, `channels` bytes a dot: red, green, blue and, where there are four, clearness. */
+  readonly bytes: Uint8Array;
+  readonly channels: number;
 };
 
 const SIGNATURE = "89504e470d0a1a0a";
@@ -21,6 +24,8 @@ function chunks(bytes: Buffer): ReadonlyArray<Chunk> {
   while (offset + 12 <= bytes.length) {
     const length = bytes.readUInt32BE(offset);
     const type = bytes.subarray(offset + 4, offset + 8).toString("latin1");
+    const sum = bytes.readUInt32BE(offset + 8 + length);
+    if (crc32(bytes.subarray(offset + 4, offset + 8 + length)) !== sum) throw new Error(`the PNG's ${type} is damaged`);
     out.push({ type, data: bytes.subarray(offset + 8, offset + 8 + length) });
     offset += 12 + length;
     if (type === "IEND") break;
@@ -92,7 +97,7 @@ export function decodePng(bytes: Buffer): DecodedPng {
     const i = (y * width + x) * bpp;
     return [pixels[i] ?? 0, pixels[i + 1] ?? 0, pixels[i + 2] ?? 0];
   };
-  return { width, height, pixel };
+  return { width, height, pixel, bytes: pixels, channels: bpp };
 }
 
 export function hexOf([r, g, b]: Rgb): string {

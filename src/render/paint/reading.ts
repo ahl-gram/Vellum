@@ -3,8 +3,18 @@ import type { World } from "../../world/types.ts";
 import type { Box } from "../geometry.ts";
 import type { Projection } from "../transform.ts";
 import { roundTo } from "./arithmetic.ts";
+import type { Reeds } from "./reeds.ts";
 
-export const READING_STEPS = { land: 1e6, temperature: 1e6, rivers: 1000, coast: 100, towns: 64, names: 64 } as const;
+export const READING_STEPS = {
+  land: 1e6,
+  temperature: 1e6,
+  rivers: 1000,
+  coast: 100,
+  towns: 64,
+  names: 64,
+  reeds: 10,
+  reedSizes: 100,
+} as const;
 export type RoundedPart = keyof typeof READING_STEPS;
 export type Rounding = (part: RoundedPart, value: number) => number;
 export type PaintSource = {
@@ -12,10 +22,11 @@ export type PaintSource = {
   readonly proj: Projection;
   readonly coast: ReadonlyArray<ReadonlyArray<readonly [number, number]>>;
   readonly names: ReadonlyArray<Box>;
+  readonly reeds: ReadonlyArray<Reeds>;
 };
 export const toStep: Rounding = (part, value) => roundTo(value, READING_STEPS[part]);
 
-export function readSheet({ world, proj, coast, names }: PaintSource, round: Rounding = toStep) {
+export function readSheet({ world, proj, coast, names, reeds }: PaintSource, round: Rounding = toStep) {
   const { elev, seaLevel: sea } = world;
   const { min, max } = minMax(elev);
   return {
@@ -46,6 +57,11 @@ export function readSheet({ world, proj, coast, names }: PaintSource, round: Rou
       y: round("names", b.y),
       w: round("names", b.w),
       h: round("names", b.h),
+    })),
+    reeds: reeds.map(({ x, y, size }) => ({
+      x: round("reeds", x),
+      y: round("reeds", y),
+      size: round("reedSizes", size),
     })),
   };
 }

@@ -97,6 +97,12 @@ test("deterministic and stable under a shuffled input (idx tiebreaks, not array 
   assert.deepEqual(orderTour(shuffled, 0), orderTour(diamond, 0));
 });
 
+test("two places on one spot are visited lower number first, whatever order the input comes in (Issue #1641)", () => {
+  const twins = [...diamond, { ...diamond[1]!, idx: 5 }];
+  assert.deepEqual(orderTour(twins, 0), [0, 1, 5, 4, 3, 2], "in number order");
+  assert.deepEqual(orderTour(twins.toReversed(), 0), [0, 1, 5, 4, 3, 2], "in reverse");
+});
+
 test("collinear ports order along the line without a detour", () => {
   const line = [p(0, 0, 0), p(1, 0.1, 0), p(2, 0.3, 0), p(3, 0.2, 0)];
   assert.deepEqual(orderTour(line, 0), [0, 1, 3, 2]);
