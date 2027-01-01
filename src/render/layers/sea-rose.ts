@@ -3,18 +3,17 @@ import type { RenderCtx } from "../context.ts";
 import { pointBoxDistance, type Box } from "../geometry.ts";
 import { el, pathFrom, type SvgNode } from "../svg.ts";
 
-/** A cell of the world and a reach in units of a 1500 sheet, so it can be found on one sheet and drawn on another. */
+/** `reach` is in units of a 1500 sheet, as an `ArcSeat`'s size is. */
 export type RoseSeat = { readonly gx: number; readonly gy: number; readonly reach: number };
 type Rose = { readonly x: number; readonly y: number; readonly r: number };
 
 const LARGEST = 158;
 const SMALLEST = 40;
 
-/** How far the nearest of the boxes lies. */
 export const roomRound = (boxes: ReadonlyArray<Box>, x: number, y: number): number =>
   Math.min(...boxes.map((b) => pointBoxDistance(x, y, b)));
 
-/** The widest open water that the boxes leave. A reach past the nearest land is the shore's to cut. */
+/** A reach past the nearest land is the shore's to cut. */
 export function seatRose(ctx: RenderCtx, taken: ReadonlyArray<Box>): RoseSeat | null {
   const { world, proj } = ctx;
   const { w, h } = world.elev;
@@ -56,7 +55,6 @@ function petalSides({ x, y, r }: Rose, side: 1 | -1): string {
   }).join("");
 }
 
-/** A painted sheet's great rose, lying in the water: no N, one half of each petal pale. */
 export function seaRoseLayer(ctx: RenderCtx, { gx, gy, reach }: RoseSeat): SvgNode | null {
   const { style, proj, coastRings } = ctx;
   if (style.paint === null) return null;

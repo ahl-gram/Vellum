@@ -86,7 +86,6 @@ export function arcBox(ctx: RenderCtx, { gx, gy, size }: ArcSeat): Box {
   return { x: flat.x - 6 * k, y: flat.y - bow, w: flat.w + 12 * k, h: flat.h + bow };
 }
 
-/** The largest size that has a clear place, and of its places the one furthest from land. */
 export function seatSeaName(ctx: RenderCtx, taken: ReadonlyArray<Box>): ArcSeat | null {
   const { world, proj } = ctx;
   const k = proj.widthPx / 1500;
@@ -132,7 +131,6 @@ function arcNodes(ctx: RenderCtx, seat: ArcSeat): SvgNode[] {
   return [el("defs", {}, [el("path", { id, d })]), ...nameNodes(ctx, "sea", set, {}, words)];
 }
 
-/** A painted sheet's sea name: on its arc, or where no arc is clear of the land and the other names, as every other style writes it. */
 export function seaNameLayer(ctx: RenderCtx, seat: ArcSeat | null, spot: SeaSpot | null): SvgNode | null {
   if (seat !== null) return el("g", { id: "layer-sea-name" }, arcNodes(ctx, seat));
   return spot === null ? null : el("g", { id: "layer-sea-name" }, slantedSeaName(ctx, spot));

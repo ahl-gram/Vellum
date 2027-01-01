@@ -12,6 +12,5 @@ export const sheetOf = (world: World, opts: RenderOptions = {}): Document =>
 
 export const all = (doc: Document, selector: string): Element[] => [...doc.querySelectorAll(selector)];
 
-/** What an element says under each of the names, in their order. */
 export const attrsOf = (el: Element, names: ReadonlyArray<string>): Array<string | null> =>
   names.map((name) => el.getAttribute(name));

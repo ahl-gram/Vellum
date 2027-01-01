@@ -69,12 +69,13 @@ it).
 **The sea's name and the great compass of a painted sheet take the open water that is left**, once every
 other box is claimed (`seatOpenWater` in `src/render/layers/open-water.ts`). The name goes first, in
 capitals on a rising curve, at the largest of its sizes that has a clear place and at the clear place
-furthest from land. The compass is then as wide as the water allows, lies under the land and is cut by
+furthest from land. The compass is then as wide as the water allows between the boxes, the slanted
+name's room among them even where the name stands on its curve, lies under the land and is cut by
 the shore. Where no curve has room the name stands slanted in the spot every other style gives it, and
 where no great compass has room the small one is drawn. Both read the boxes the other names claim, so a
 change that moves a name may move them. A sheet of any other width keeps both where the 1500 sheet has
 them (Alex, 2026-12-31, Issue #1641), and one looks again only where something of that sheet's own stands
-in its place.
+in its place, which for the compass means inside its outer ring.
 
 **A painted sheet's roads and borders lie on a casing each**, wider than the line, whose colour, width
 and strength are that group's too. A road's is pale on the painted land, where it is easiest to find,
