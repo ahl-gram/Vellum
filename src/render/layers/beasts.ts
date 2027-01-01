@@ -57,7 +57,7 @@ function beastCandidates(
   return { near, viable: world.region === undefined ? viable : withinReach };
 }
 
-function overWater(ctx: RenderCtx, box: Box, minD: number): boolean {
+export function overWater(ctx: RenderCtx, box: Box, minD: number): boolean {
   const { world, proj } = ctx;
   const { w, h } = world.elev;
   const cellPx = proj.px(1) - proj.px(0);
