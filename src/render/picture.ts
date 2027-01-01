@@ -1,6 +1,7 @@
 import type { RenderCtx } from "./context.ts";
 import { dataUri } from "./data-uri.ts";
 import type { Box } from "./geometry.ts";
+import { marshTufts } from "./layers/glyphs.ts";
 import { encodeJpeg } from "./paint/jpeg.ts";
 import type { PaintLook } from "./paint/look.ts";
 import { paint } from "./paint/paint.ts";
@@ -39,12 +40,13 @@ export const joinPicture = (lines: string, picture: string): string =>
 export function pictureSource(ctx: RenderCtx, names: ReadonlyArray<Box>): PaintSource {
   const { painted, k, corner } = seatOf(ctx);
   const at = (v: number): number => (v - corner) / k;
+  const clearings = names.map((b) => ({ x: at(b.x), y: at(b.y), w: b.w / k, h: b.h / k }));
   return {
     world: ctx.world,
     proj: painted,
     coast: ctx.coastRings.map((ring) => ring.map(([x, y]) => [at(x), at(y)] as const)),
-    names: names.map((b) => ({ x: at(b.x), y: at(b.y), w: b.w / k, h: b.h / k })),
-    reeds: [],
+    names: clearings,
+    reeds: ctx.theme === undefined ? marshTufts({ ...ctx, proj: painted }, clearings) : [],
   };
 }
 
