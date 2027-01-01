@@ -20,7 +20,7 @@ import type { RenderCtx } from "../context.ts";
 import { reachPlacements } from "./river-label-placement.ts";
 import { placeRealmLabel, type CloseUpRoom } from "./realm-label-placement.ts";
 import { nameNodes } from "./lettering.ts";
-import { claimSeaSpot, slantedSeaName } from "./sea-name.ts";
+import { claimSeaSpot, slantedSeaName, type SeaSpot } from "./sea-name.ts";
 import type { World } from "../../world/types.ts";
 
 // Ink may graze another label by under this fraction of the smaller box; terrain glyphs reserve nothing, so this yields only to TEXT.
@@ -296,6 +296,7 @@ export function featureLabelsLayer(
 ): {
   node: SvgNode;
   realmAnchors: RealmAnchor[];
+  sea: SeaSpot | null;
 } {
   const { world, proj, style } = ctx;
   const k = proj.widthPx / 1500;
@@ -311,7 +312,7 @@ export function featureLabelsLayer(
     .filter((p): p is PlacedRealm => p !== null);
 
   const nodes: SvgNode[] = [
-    ...(sea === null ? [] : slantedSeaName(ctx, sea)),
+    ...(sea === null || style.paint !== null ? [] : slantedSeaName(ctx, sea)),
     ...rangeNodes,
     ...placedRealms.flatMap(({ name, x: placedX, y: placedY }) =>
       nameNodes(
@@ -345,5 +346,6 @@ export function featureLabelsLayer(
   return {
     node: el("g", { id: "layer-feature-labels" }, nodes),
     realmAnchors: placedRealms.map((p) => p.anchor),
+    sea,
   };
 }

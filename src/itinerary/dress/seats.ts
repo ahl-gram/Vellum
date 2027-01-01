@@ -1,5 +1,5 @@
 import { r1 } from "../../prospect/dress/context.ts";
-import { boxesOverlap, textBox, WIDTH_FACTOR, type Box } from "../../render/geometry.ts";
+import { boxesOverlap, pointBoxDistance, textBox, WIDTH_FACTOR, type Box } from "../../render/geometry.ts";
 
 export type SeatLine = { readonly text: string; readonly caps: boolean; readonly size: number };
 export type SeatAnchor = "start" | "end" | "middle";
@@ -90,10 +90,6 @@ function meetsDisc(b: Box, d: SeatDisc): boolean {
   const nx = Math.max(b.x, Math.min(d.x, b.x + b.w));
   const ny = Math.max(b.y, Math.min(d.y, b.y + b.h));
   return (nx - d.x) ** 2 + (ny - d.y) ** 2 < d.r * d.r;
-}
-
-function pointBoxDistance(x: number, y: number, b: Box): number {
-  return Math.hypot(Math.max(b.x - x, 0, x - (b.x + b.w)), Math.max(b.y - y, 0, y - (b.y + b.h)));
 }
 
 function segmentBoxDistance(a: SeatPoint, c: SeatPoint, b: Box): number {

@@ -34,6 +34,7 @@ export type PaintDress = {
   readonly realmBands: ReadonlyArray<Weight>;
   readonly inks: Readonly<Record<InkedPart, Inks>>;
   readonly lettering: Lettering;
+  readonly rose: { readonly color: string; readonly opacity: number };
 };
 
 const DEEP_SEA: PaintLook = {
@@ -170,5 +171,6 @@ export const PAINTED: MapStyle = {
       places: { capital: { size: 22, spacing: 0.3 }, seat: { size: 16, spacing: 0.2 } },
       smallPrint: 0.35,
     },
+    rose: { color: "#02070b", opacity: 0.66 },
   },
 };

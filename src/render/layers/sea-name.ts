@@ -1,6 +1,6 @@
 import type { RenderCtx } from "../context.ts";
-import { spacedTextBox, type Box } from "../geometry.ts";
-import type { SvgNode } from "../svg.ts";
+import { spacedTextBox, WIDTH_FACTOR, type Box } from "../geometry.ts";
+import { el, type SvgNode } from "../svg.ts";
 import { nameNodes } from "./lettering.ts";
 
 type DeepSpot = { px: number; py: number; d: number };
@@ -65,3 +65,25 @@ export function slantedSeaName(ctx: RenderCtx, { x, y, fs, ls }: SeaSpot): SvgNo
     [world.names.sea],
   );
 }
+
+/** How far the curve rises at its middle, in the widths of its name. */
+const BOW = 0.05;
+
+/** A cell of the world and a size in units of a 1500 sheet, so it can be found on one sheet and drawn on another. */
+export type ArcSeat = { readonly gx: number; readonly gy: number; readonly size: number };
+
+const inCapitals = ({ world }: RenderCtx): string => world.names.sea.toUpperCase();
+
+export function arcBox(ctx: RenderCtx, { gx, gy, size }: ArcSeat): Box {
+  const { proj } = ctx;
+  const k = proj.widthPx / 1500;
+  const fs = size * k;
+  const flat = spacedTextBox(proj.px(gx), proj.py(gy), inCapitals(ctx), fs, fs * 0.34, WIDTH_FACTOR.caps);
+  const bow = flat.w * BOW;
+  return { x: flat.x - 6 * k, y: flat.y - bow, w: flat.w + 12 * k, h: flat.h + bow };
+}
+
+export const seatSeaName: (ctx: RenderCtx, taken: ReadonlyArray<Box>) => ArcSeat | null = () => null;
+
+export const seaNameLayer = (ctx: RenderCtx, _seat: ArcSeat | null, spot: SeaSpot | null): SvgNode | null =>
+  spot === null ? null : el("g", { id: "layer-sea-name" }, slantedSeaName(ctx, spot));

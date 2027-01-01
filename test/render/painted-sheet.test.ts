@@ -33,16 +33,37 @@ const standsOn = (d: string, at: { readonly x: number; readonly y: number }): bo
   1;
 
 const DRAWN_OVER_THE_LAND = ["layer-roads", "layer-realm-borders"];
-const DRAWN_LAST = ["layer-sea-decor", "layer-bestiary", "layer-settlements", "layer-feature-labels", "layer-heraldry"];
+const DRAWN_LAST = [
+  "layer-sea-decor",
+  "layer-bestiary",
+  "layer-sea-name",
+  "layer-settlements",
+  "layer-feature-labels",
+  "layer-heraldry",
+];
 
 test("a painted sheet draws the ruled layers over its paint and no other, so nothing hides the picture (Issue #1641)", () => {
   assert.ok(realms.realms.seats.length > 1, "chart 42 has several realms");
   assert.equal(lone.realms.seats.length, 1, "chart 3 has one");
   const sheet = sheetOf(realms);
-  assert.deepEqual(laidIn(sheet, "#map"), ["layer-land", "layer-realm-bands", ...DRAWN_OVER_THE_LAND, ...DRAWN_LAST]);
+  assert.deepEqual(laidIn(sheet, "#map"), [
+    "layer-sea-rose",
+    "layer-land",
+    "layer-realm-bands",
+    ...DRAWN_OVER_THE_LAND,
+    ...DRAWN_LAST,
+  ]);
   assert.deepEqual(
     laidIn(sheetOf(lone, { arms: false, beasts: false }), "#map"),
-    ["layer-land", "layer-roads", "layer-sea-decor", "layer-settlements", "layer-feature-labels"],
+    [
+      "layer-sea-rose",
+      "layer-land",
+      "layer-roads",
+      "layer-sea-decor",
+      "layer-sea-name",
+      "layer-settlements",
+      "layer-feature-labels",
+    ],
     "one realm has no border and no colour along it",
   );
   assert.deepEqual(laidIn(sheet, "svg"), [
@@ -70,7 +91,7 @@ test("under a theme the painted land is covered and the theme lies on plain grou
     const sheet = sheetOf(realms, { theme });
     assert.deepEqual(
       laidIn(sheet, "#map"),
-      ["layer-land", ...themeLayers[theme]!, "layer-rivers", ...DRAWN_OVER_THE_LAND, ...DRAWN_LAST],
+      ["layer-sea-rose", "layer-land", ...themeLayers[theme]!, "layer-rivers", ...DRAWN_OVER_THE_LAND, ...DRAWN_LAST],
       theme,
     );
     assert.deepEqual(attrs(all(sheet, "#layer-land path"), "fill"), [STYLES.painted.land], `${theme}: plain ground`);
@@ -179,7 +200,7 @@ test("each part of a painted sheet that lies off the land wears that ground's ow
   const { ink, inkSoft, paper, road, realmKeyStroke, realmTints } = STYLES.painted;
   assert.deepEqual(inksOf("#layer-sea-decor"), ["#16323b", "#9cc4bb"]);
   assert.deepEqual(inksOf("#layer-bestiary"), ["#03141b", "#16323b", "#9cc4bb", "#dcefe8"]);
-  assert.deepEqual(inksOf("#layer-compass"), ["#060a08", "#fbf2d8"]);
+  assert.deepEqual(inksOf("#layer-sea-rose > g"), ["#02070b"]);
   assert.deepEqual(inksOf("#layer-frame"), ["#a88a54", "#dcc286"]);
   assert.deepEqual(inksOf("#layer-scalebar"), [ink, paper].sort());
   assert.deepEqual(inksOf("#layer-cartouche"), [ink, inkSoft, paper].sort());

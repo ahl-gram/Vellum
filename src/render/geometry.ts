@@ -93,6 +93,10 @@ export function boxesOverlap(a: Box, b: Box, pad = 0): boolean {
   return a.x - pad < b.x + b.w && a.x + a.w + pad > b.x && a.y - pad < b.y + b.h && a.y + a.h + pad > b.y;
 }
 
+export function pointBoxDistance(x: number, y: number, b: Box): number {
+  return Math.hypot(Math.max(b.x - x, 0, x - (b.x + b.w)), Math.max(b.y - y, 0, y - (b.y + b.h)));
+}
+
 export function textBox(
   x: number,
   y: number,
