@@ -1,7 +1,7 @@
-import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { git } from "../agent-sandbox.ts";
+import { gh } from "../issue-reader/main.ts";
 import { isTrusted } from "../issue-reader/thread.ts";
 import { outcomeOf } from "./launch.ts";
 import type { PullRequest, Snapshot } from "./next.ts";
@@ -16,10 +16,6 @@ export type GhReads = {
   readonly issueJson: (issue: number) => string;
   readonly commentsJsonl: (issue: number) => string;
 };
-
-const TIMEOUT_MS = 120_000;
-const gh = (args: readonly string[]): string =>
-  execFileSync("gh", [...args], { encoding: "utf8", timeout: TIMEOUT_MS });
 
 export const LIVE_GH: GhReads = {
   labels: (issue) => JSON.parse(gh(["api", `repos/${REPO}/issues/${issue}`, "--jq", "[.labels[].name]"])) as string[],
