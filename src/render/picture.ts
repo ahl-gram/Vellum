@@ -44,6 +44,7 @@ export function pictureSource(ctx: RenderCtx, names: ReadonlyArray<Box>): PaintS
     proj: painted,
     coast: ctx.coastRings.map((ring) => ring.map(([x, y]) => [at(x), at(y)] as const)),
     names: names.map((b) => ({ x: at(b.x), y: at(b.y), w: b.w / k, h: b.h / k })),
+    reeds: [],
   };
 }
 

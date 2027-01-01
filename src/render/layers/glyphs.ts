@@ -6,6 +6,7 @@ import type { Projection } from "../transform.ts";
 import type { Rng } from "../../core/rng.ts";
 import type { UvWindow } from "../../terrain/heightfield.ts";
 import type { World } from "../../world/types.ts";
+import type { Reeds } from "../paint/reeds.ts";
 import {
   MARK_NAME_PAD,
   marksClearOf,
@@ -242,4 +243,11 @@ function glyphMarks(ctx: RenderCtx, names: ReadonlyArray<Box>): Mark[] {
 
 export function glyphsLayer(ctx: RenderCtx, names: ReadonlyArray<Box>): SvgNode | null {
   return ctx.style.glyphs ? glyphUses(glyphMarks(ctx, names)) : null;
+}
+
+/** Where a painted sheet has reeds: where an engraved one has its marsh tufts. */
+export function marshTufts(ctx: RenderCtx, names: ReadonlyArray<Box>): Reeds[] {
+  return glyphMarks(ctx, names)
+    .filter((m) => m.kind === "hill")
+    .map(({ x, y, scale }) => ({ x, y, size: scale }));
 }
