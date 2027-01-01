@@ -248,6 +248,6 @@ export function glyphsLayer(ctx: RenderCtx, names: ReadonlyArray<Box>): SvgNode 
 /** Where a painted sheet has reeds: where an engraved one has its marsh tufts. */
 export function marshTufts(ctx: RenderCtx, names: ReadonlyArray<Box>): Reeds[] {
   return glyphMarks(ctx, names)
-    .filter((m) => m.kind === "hill")
+    .filter((m) => m.kind === "marsh")
     .map(({ x, y, scale }) => ({ x, y, size: scale }));
 }
