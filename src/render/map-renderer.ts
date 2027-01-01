@@ -165,8 +165,10 @@ type LabelledLayers = {
 const inkedFor = (part: InkedPart, ctx: RenderCtx): RenderCtx =>
   ctx.style.paint === null ? ctx : { ...ctx, style: { ...ctx.style, ...ctx.style.paint.inks[part] } };
 
-function openWaterFor(ctx: RenderCtx, { compass }: ChartPlans, sea: SeaSpot | null): OpenWater {
-  return ctx.style.paint === null ? { name: null, rose: null } : seatOpenWater(ctx, sea, compass);
+function openWaterFor(ctx: RenderCtx, { compass }: ChartPlans, sea: SeaSpot | null, opts: RenderOptions): OpenWater {
+  if (ctx.style.paint === null) return { name: null, rose: null };
+  const home = ctx.proj.widthPx === 1500 ? null : layOut(ctx.world, { ...opts, widthPx: 1500 }).labelled.openWater;
+  return seatOpenWater(ctx, sea, compass, home);
 }
 
 function labelledLayers(ctx: RenderCtx, plans: ChartPlans, opts: RenderOptions): LabelledLayers {
@@ -187,7 +189,7 @@ function labelledLayers(ctx: RenderCtx, plans: ChartPlans, opts: RenderOptions):
     heraldry,
     nameBoxes,
     seaSpot: featureLabels.sea,
-    openWater: openWaterFor(ctx, plans, featureLabels.sea),
+    openWater: openWaterFor(ctx, plans, featureLabels.sea, opts),
   };
 }
 

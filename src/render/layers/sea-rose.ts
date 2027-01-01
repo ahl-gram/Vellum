@@ -11,7 +11,7 @@ const LARGEST = 158;
 const SMALLEST = 40;
 
 /** How far the nearest of the boxes lies. */
-const roomRound = (boxes: ReadonlyArray<Box>, x: number, y: number): number =>
+export const roomRound = (boxes: ReadonlyArray<Box>, x: number, y: number): number =>
   Math.min(...boxes.map((b) => pointBoxDistance(x, y, b)));
 
 /** The widest open water that the boxes leave. A reach past the nearest land is the shore's to cut. */
@@ -39,11 +39,12 @@ type Petal = { readonly reach: number; readonly half: number };
 const PETALS: ReadonlyArray<Petal> = Array.from({ length: 16 }, (_, i) =>
   i % 4 === 0 ? { reach: 1, half: 0.105 } : i % 2 === 0 ? { reach: 0.74, half: 0.085 } : { reach: 0.5, half: 0.05 },
 );
+export const OUTER_RING = 0.86;
 const RINGS = [
   { at: 0.63, width: 1.4, opacity: 0.8 },
   { at: 0.59, width: 0.8, opacity: 0.6 },
   { at: 0.3, width: 1, opacity: 0.6 },
-  { at: 0.86, width: 0.9, opacity: 0.5 },
+  { at: OUTER_RING, width: 0.9, opacity: 0.5 },
 ];
 
 function petalSides({ x, y, r }: Rose, side: 1 | -1): string {
