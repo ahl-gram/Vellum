@@ -3,6 +3,7 @@ import { boxesOverlap, type Box } from "../geometry.ts";
 import type { RenderCtx } from "../context.ts";
 import type { MapStyle } from "../style.ts";
 import { landCellsUnder } from "./cartouche-seat.ts";
+import { smallPrint } from "./lettering.ts";
 
 export const CELLS_PER_LEAGUE = 2.2;
 const NICE_TOTALS = [20, 30, 40, 50, 60, 80, 100, 120, 150, 200];
@@ -97,7 +98,7 @@ function scalebarLabel(style: MapStyle, bar: Bar, lx: number, value: number): Sv
       "text-anchor": "middle",
       "font-family": style.fontFamily,
       "font-size": (9.5 * k).toFixed(1),
-      fill: style.ink,
+      ...smallPrint(style, style.ink, k),
     },
     [Number.isInteger(value) ? String(value) : (FRACTIONS[String(value)] ?? String(value))],
   );
@@ -145,7 +146,7 @@ export function scalebarLayer(ctx: RenderCtx, plan: ScalebarPlan): SvgNode {
         "font-family": style.fontFamily,
         "font-size": (10.5 * k).toFixed(1),
         "font-style": "italic",
-        fill: style.ink,
+        ...smallPrint(style, style.ink, k),
       },
       ["Leagues"],
     ),

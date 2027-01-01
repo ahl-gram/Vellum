@@ -6,6 +6,7 @@ import type { RenderCtx } from "../context.ts";
 import type { MapStyle } from "../style.ts";
 import type { World } from "../../world/types.ts";
 import type { CartouchePlan } from "./cartouche.ts";
+import { nameNodes } from "./lettering.ts";
 
 export type CompassPlan = {
   readonly cx: number;
@@ -189,16 +190,17 @@ export function compassLayer(ctx: RenderCtx, plan: CompassPlan): SvgNode {
     }),
     ...petals,
     el("circle", { cx, cy, r: 2.6 * k, fill: style.ink }),
-    el(
-      "text",
+    ...nameNodes(
+      ctx,
+      "compass",
       {
         x: cx,
         y: cy - r - 7 * k,
         "text-anchor": "middle",
         "font-family": style.fontFamilyTitle,
         "font-size": (17 * k).toFixed(1),
-        fill: style.ink,
       },
+      { fill: style.ink },
       ["N"],
     ),
   ]);

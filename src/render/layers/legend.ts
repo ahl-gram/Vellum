@@ -7,6 +7,7 @@ import { terrainGlyphsPresent } from "./glyphs.ts";
 import { THEMES } from "./field.ts";
 import { iconNode, type Icon } from "./legend-icons.ts";
 import type { MapStyle } from "../style.ts";
+import { smallPrint } from "./lettering.ts";
 
 type Row = { icon: Icon; label: string };
 
@@ -199,7 +200,7 @@ function legendPanel(style: MapStyle, box: Box, m: ReturnType<typeof metrics>, k
         "font-family": style.fontFamily,
         "font-size": m.titleFs.toFixed(1),
         "letter-spacing": (2 * k).toFixed(1),
-        fill: style.inkSoft,
+        ...smallPrint(style, style.inkSoft, k),
       },
       ["KEY"],
     ),
@@ -230,7 +231,7 @@ export function legendLayer(ctx: RenderCtx, plan: LegendPlan): SvgNode {
           "text-anchor": "start",
           "font-family": style.fontFamily,
           "font-size": m.labelFs.toFixed(1),
-          fill: style.labelColor,
+          ...smallPrint(style, style.labelColor, k),
         },
         [row.label],
       ),
@@ -247,7 +248,7 @@ export function legendLayer(ctx: RenderCtx, plan: LegendPlan): SvgNode {
         "font-family": style.fontFamily,
         "font-size": m.noteFs.toFixed(1),
         "font-style": "italic",
-        fill: style.inkSoft,
+        ...smallPrint(style, style.inkSoft, k),
       },
       [note],
     ),
