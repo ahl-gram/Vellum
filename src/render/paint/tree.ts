@@ -6,7 +6,7 @@ import type { Tree } from "./seat.ts";
 
 type Leaf = { readonly cov: number; readonly k: number };
 
-const crownTone = (crown: Crown, k: number, tone: number): Rgb => {
+export const rampTone = (crown: Crown, k: number, tone: number): Rgb => {
   const t = clamp01(k + tone);
   return t > 0.5 ? mixRgb(crown.mid, crown.lit, t * 2 - 1) : mixRgb(crown.dark, crown.mid, t * 2);
 };
@@ -47,7 +47,7 @@ export const drawTree = (canvas: Canvas, look: PaintLook, n: Noise, tree: Tree):
           ? pineLeaf(u, (y - py / s) / (rad * up), rad, s)
           : roundLeaf(n, u, (py / s - (y - rad * 0.82)) / (rad * 0.9), seed, rad, s);
       if (leaf === null || leaf.cov <= 0) continue;
-      canvas.lay(px + py * w, crownTone(crown, leaf.k, tone), leaf.cov);
+      canvas.lay(px + py * w, rampTone(crown, leaf.k, tone), leaf.cov);
     }
   }
 };

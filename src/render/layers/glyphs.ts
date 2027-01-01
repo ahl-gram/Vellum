@@ -194,16 +194,14 @@ function glyphUses(glyphs: ReadonlyArray<Mark>): SvgNode {
   return el(
     "g",
     { id: "layer-glyphs" },
-    [...glyphs]
-      .sort((a, b) => a.y - b.y)
-      .map((g) =>
-        el("use", {
-          href: `#${g.symbol}`,
-          x: 0,
-          y: 0,
-          transform: `translate(${g.x.toFixed(1)} ${g.y.toFixed(1)}) scale(${g.scale.toFixed(2)})`,
-        }),
-      ),
+    glyphs.map((g) =>
+      el("use", {
+        href: `#${g.symbol}`,
+        x: 0,
+        y: 0,
+        transform: `translate(${g.x.toFixed(1)} ${g.y.toFixed(1)}) scale(${g.scale.toFixed(2)})`,
+      }),
+    ),
   );
 }
 
@@ -226,10 +224,9 @@ function markGround(ctx: RenderCtx, spread: number): MarkGround {
   };
 }
 
-export function glyphsLayer(ctx: RenderCtx, names: ReadonlyArray<Box>): SvgNode | null {
-  const { style, world, proj, rng } = ctx;
-  if (!style.glyphs) return null;
-
+/** Every mark of the land the engine sets on a sheet, whether or not its style draws them, from the furthest north to the nearest. */
+function glyphMarks(ctx: RenderCtx, names: ReadonlyArray<Box>): Mark[] {
+  const { world, proj, rng } = ctx;
   const k = proj.widthPx / 1500;
   const { zoom, capScale } = glyphDensity(world.elev.w, world.region);
   const spread = k * zoom;
@@ -239,5 +236,10 @@ export function glyphsLayer(ctx: RenderCtx, names: ReadonlyArray<Box>): SvgNode 
   const picked = pickGlyphSpots(proj, jrng, glyphCandidates(ctx), spread, capScale);
   const grng = jrng.fork("variants");
   const marks = glyphVariants(world, grng, picked, size);
-  return glyphUses(world.region === undefined ? marks : marksClearOf(marks, names, markGround(ctx, spread)));
+  const clear = world.region === undefined ? marks : marksClearOf(marks, names, markGround(ctx, spread));
+  return [...clear].sort((a, b) => a.y - b.y);
+}
+
+export function glyphsLayer(ctx: RenderCtx, names: ReadonlyArray<Box>): SvgNode | null {
+  return ctx.style.glyphs ? glyphUses(glyphMarks(ctx, names)) : null;
 }

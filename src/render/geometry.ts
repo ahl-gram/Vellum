@@ -25,6 +25,21 @@ export function clearOfCircles(
   return (px, py, extra) => avoid.every((a) => Math.hypot(px - a.x, py - a.y) > a.r + extra);
 }
 
+const turn = (o: Pt, a: Pt, b: Pt): number => (a.x - o.x) * (b.y - o.y) - (a.y - o.y) * (b.x - o.x);
+
+export function convexHull<T extends Pt>(points: ReadonlyArray<T>): T[] {
+  const pts = [...points].sort((a, b) => a.x - b.x || a.y - b.y);
+  const half = (src: ReadonlyArray<T>): T[] => {
+    const h: T[] = [];
+    for (const p of src) {
+      while (h.length >= 2 && turn(h[h.length - 2]!, h[h.length - 1]!, p) <= 0) h.pop();
+      h.push(p);
+    }
+    return h.slice(0, -1);
+  };
+  return [...half(pts), ...half([...pts].reverse())];
+}
+
 export function centroidOf(points: ReadonlyArray<Pt>): Pt {
   let sx = 0;
   let sy = 0;
