@@ -4,6 +4,7 @@ import { boxesOverlap, pointBoxDistance } from "../../src/render/geometry.ts";
 import { arcBox, seatSeaName } from "../../src/render/layers/sea-name.ts";
 import { seatRose } from "../../src/render/layers/sea-rose.ts";
 import { layOut } from "../../src/render/map-renderer.ts";
+import type { World } from "../../src/world/types.ts";
 import { spotsOf } from "../../test-support/name-contrast.ts";
 import { all, attrsOf, FULL, sheetOf } from "../../test-support/painted-dom.ts";
 import { worldFor } from "../../test-support/seed-worlds.ts";
@@ -157,6 +158,65 @@ test("where the great rose has no room the small compass stands as today, and wh
     return all(sheetOf({ ...chart42, oceanDist }), "#layer-sea-rose, #layer-compass").map((el) => el.id);
   };
   assert.deepEqual([99, 7, 6].map(within), [["layer-sea-rose"], ["layer-compass"], []]);
+});
+
+test("a sheet of any width has its sea name and its rose where the 1500 one has them, unless something of its own stands there (Issue #1641)", () => {
+  const laid = (world: World, widthPx: number) => {
+    const { ctx, plans, labelled } = layOut(world, { ...FULL, widthPx });
+    const own = [labelled.seaSpot?.box, plans.compass?.box];
+    const marks = ctx.labels.claimed().filter((box) => !own.includes(box));
+    return { ctx, marks, water: labelled.openWater };
+  };
+  for (const [seed, widthPx] of [
+    [36, 2400],
+    [72, 2400],
+    [103, 900],
+  ] as const) {
+    const world = worldFor(seed);
+    assert.deepEqual(laid(world, widthPx).water, laid(world, 1500).water, `chart ${seed}, ${widthPx} wide`);
+  }
+
+  const crowded = worldFor(80);
+  const wide = laid(crowded, 2400);
+  const [there, moved] = [laid(crowded, 1500), wide].map(({ water }) => arcBox(wide.ctx, water.name!));
+  assert.ok(
+    wide.marks.some((b) => boxesOverlap(b, there!)),
+    "chart 80 at 2400 has a mark where the 1500 sheet has the name",
+  );
+  assert.deepEqual(
+    wide.marks.filter((b) => boxesOverlap(b, moved!)),
+    [],
+    "so its name looks again",
+  );
+
+  const shifted = worldFor(71);
+  const narrow = laid(shifted, 900);
+  const { proj } = narrow.ctx;
+  const [stood, stands] = [laid(shifted, 1500), narrow].map(({ water }) => {
+    const { gx, gy, reach } = water.rose!;
+    return { x: proj.px(gx), y: proj.py(gy), reach: reach * 0.6 };
+  });
+  assert.ok(
+    narrow.marks.some((b) => pointBoxDistance(stood!.x, stood!.y, b) < stood!.reach / 2),
+    "chart 71 at 900 has a mark inside the 1500 sheet's rose",
+  );
+  assert.deepEqual(
+    narrow.marks.filter((b) => pointBoxDistance(stands!.x, stands!.y, b) < stands!.reach * 0.95),
+    [],
+    "so its rose looks again",
+  );
+
+  for (const [seed, widthPx] of [
+    [10, 900],
+    [77, 4200],
+  ] as const) {
+    const { ctx, labelled } = layOut(worldFor(seed), { ...FULL, widthPx });
+    const { name, rose } = labelled.openWater;
+    const sea = name === null ? labelled.seaSpot!.box : arcBox(ctx, name);
+    const near = pointBoxDistance(ctx.proj.px(rose!.gx), ctx.proj.py(rose!.gy), sea);
+    const ring = (rose!.reach * 0.86 * widthPx) / 1500;
+    assert.ok(near > ring, `chart ${seed}, ${widthPx} wide: its rose keeps off its sea's name`);
+  }
 });
 
 test("two painted sheets on one page share no id that draws a different thing in each (Issue #1482)", () => {
