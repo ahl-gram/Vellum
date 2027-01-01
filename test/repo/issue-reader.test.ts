@@ -243,4 +243,6 @@ test("a thread past the reader's limit fails saying it is too large, not in Node
     run.stderr,
   );
   assert.doesNotMatch(run.stderr, /ENOBUFS/);
+  const other = withFakeGh("echo 'HTTP 404' >&2; exit 1", files, () => readIssue(["9"], LIVE_READS));
+  assert.equal(other.stderr, "issue reader: reading issues/9/comments failed: HTTP 404\n");
 });
