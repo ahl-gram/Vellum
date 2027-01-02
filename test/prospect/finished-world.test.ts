@@ -6,6 +6,8 @@ import { STYLES } from "../../src/render/style.ts";
 import { generateWorld, defaultRecipe } from "../../src/world/generate.ts";
 import { buildProspectInput } from "../../src/prospect/input.ts";
 import { prospectPlate } from "../../src/prospect/finished.ts";
+import { planPlate } from "../../src/prospect/plan-view/plate.ts";
+import { birdseyePlate } from "../../src/prospect/birdseye/plate.ts";
 
 const w42 = generateWorld(defaultRecipe(42));
 
@@ -40,4 +42,15 @@ test("the viewing year turns a real ruin on and off", () => {
   assert.ok(fallen.includes(`An. ${year}`), "the fallen plate names the year of ruin");
   assert.ok(!standing.includes(`An. ${year}`), "the standing plate does not");
   assert.notEqual(fallen, standing, "the year changes the plate");
+});
+
+test("every town view gives the web address in its bottom line, before the founding as after it (Issue #1657)", () => {
+  const { founded } = w42.settlements[0]!;
+  const address = "VELLUMWORLDS.COM · CHART № 42";
+  for (const [view, plate] of Object.entries({ prospectPlate, planPlate, birdseyePlate })) {
+    const after = plate(w42, 0, STYLES.ink, w42.title.year);
+    assert.ok(after.includes(`aria-label="FOUNDED AN. ${founded} · ${address}"`), `${view}: after`);
+    const before = plate(w42, 0, STYLES.ink, founded - 1);
+    assert.ok(before.includes(`aria-label="${address}"`), `${view}: before`);
+  }
 });
