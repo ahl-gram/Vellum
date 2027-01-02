@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { generateWorld, defaultRecipe } from "../../src/world/generate.ts";
 import { ribbonSvgFor } from "../../src/itinerary/finished.ts";
 import { ribbonDress } from "../../src/itinerary/dress/context.ts";
-import { layoutRibbon } from "../../src/itinerary/dress/layout.ts";
+import { layoutRibbon, RIBBON_MARGIN, RIBBON_W } from "../../src/itinerary/dress/layout.ts";
 import { STYLES, type MapStyle } from "../../src/render/style.ts";
 import { capitalJourneys, namedJourney } from "../../test-support/ribbon-fixtures.ts";
 
@@ -77,4 +77,18 @@ test("the ink dress keeps the uncoloured impression", () => {
   assert.ok(count(antique, 'font-size="5.2"') > 0, "and the numbered leagues");
   assert.equal(count(antique, ">N</text>"), 0, "and no plain compass");
   assert.equal(count(antique, 'r="1.4"'), 0, "and no league dots");
+});
+
+test("the ribbon's bottom line gives the web address, and at its longest stays inside the frame (Issue #1657)", () => {
+  const longest = { ...road42, seed: 4294967295, worldName: "W".repeat(45) };
+  for (const dress of DRESSES) {
+    const words = `VELLUMWORLDS.COM · CHART № 42 · ${road42.worldName.toUpperCase()}`;
+    assert.equal(count(ribbonSvgFor(road42, dress), `>${words}</text>`), 1, `${dress}: ${words}`);
+    const line = /<text ([^>]*)>([^<]*CHART № 4294967295[^<]*)<\/text>/.exec(ribbonSvgFor(longest, dress))!;
+    const [size, spacing] = ["font-size", "letter-spacing"].map((n) =>
+      Number(new RegExp(`${n}="([^"]*)"`).exec(line[1]!)![1]),
+    );
+    const atWholeEms = line[2]!.length * (size! + spacing!);
+    assert.ok(atWholeEms < RIBBON_W - 2 * RIBBON_MARGIN, `${dress}: the line could draw ${atWholeEms.toFixed(0)} wide`);
+  }
 });

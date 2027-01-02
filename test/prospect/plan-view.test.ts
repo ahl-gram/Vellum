@@ -77,11 +77,11 @@ const PLATE_PINS: ReadonlyArray<{
   year: number | null;
   sum: number;
 }> = [
-  { seed: 42, index: 0, dress: "antique", year: null, sum: 316064688 },
-  { seed: 42, index: 0, dress: "ink", year: null, sum: 1918365154 },
-  { seed: 42, index: 10, dress: "antique", year: null, sum: 915461994 },
-  { seed: 3, index: 19, dress: "ink", year: null, sum: 699218101 },
-  { seed: 42, index: 0, dress: "antique", year: 400, sum: 3643885837 },
+  { seed: 42, index: 0, dress: "antique", year: null, sum: 1232276033 },
+  { seed: 42, index: 0, dress: "ink", year: null, sum: 1585230302 },
+  { seed: 42, index: 10, dress: "antique", year: null, sum: 327944436 },
+  { seed: 3, index: 19, dress: "ink", year: null, sum: 2078128282 },
+  { seed: 42, index: 0, dress: "antique", year: 400, sum: 4055039980 },
 ];
 
 test("pinned armless plan checksums freeze the dress", () => {

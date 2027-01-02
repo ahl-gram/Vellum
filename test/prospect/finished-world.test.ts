@@ -15,7 +15,7 @@ test("seed 42's capital plate arrives finished, armed, and pure", () => {
   assert.ok(svg.includes('aria-label="LAUKUWELUA"'), "the cartouche holds the world's own name");
   assert.ok(svg.includes("FOUNDED AN. "), "year line");
   assert.ok(svg.includes("chief port of "), "capital epithet");
-  assert.ok(svg.includes("VELLUM · CHART № 42"), "the chart number is the seed");
+  assert.ok(svg.includes("VELLUMWORLDS.COM · CHART № 42"), "the web address, and the seed as the chart number");
   assert.ok(svg.includes('class="vellum-arms"'), "the capital hangs its realm's arms");
   assert.equal(svg, prospectPlate(w42, 0, STYLES.antique, w42.title.year), "pure");
 });

@@ -181,7 +181,7 @@ function colophon(c: DressContext, input: RibbonInput): SvgNode {
       "letter-spacing": 1.6,
       fill: c.soft,
     },
-    [`CHART № ${input.seed} · ${input.worldName.toUpperCase()}`],
+    [`VELLUMWORLDS.COM · CHART № ${input.seed} · ${input.worldName.toUpperCase()}`],
   );
 }
 

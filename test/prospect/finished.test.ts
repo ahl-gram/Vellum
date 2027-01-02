@@ -45,7 +45,7 @@ test("the caption stacks title, founded line, epithet, and footer", () => {
   assert.equal(c.title, "THE PROSPECT OF TESTHOLM");
   assert.equal(c.yearLine, "FOUNDED AN. 1100");
   assert.equal(c.epithet, "a harbour town upon the Great Woaku");
-  assert.equal(c.footer, "VELLUM · CHART № 4242");
+  assert.equal(c.footer, "VELLUMWORLDS.COM · CHART № 4242");
 });
 
 test("the epithet register keys on tier, realm, and drawn features", () => {
@@ -241,7 +241,7 @@ test("the plate wears its named furniture: the name alone in the cartouche, the 
     capital.includes('aria-label="chief port of Testrealm, founded An. 1100"'),
     "the banderole carries the epithet and the founding",
   );
-  assert.ok(capital.includes('aria-label="FOUNDED AN. 1100 · VELLUM · CHART № 4242"'), "the footer");
+  assert.ok(capital.includes('aria-label="FOUNDED AN. 1100 · VELLUMWORLDS.COM · CHART № 4242"'), "the footer");
   assert.ok(capital.includes('width="500"') && capital.includes('width="492"'), "the double-rule frame");
   assert.ok(!/<text\b/.test(capital), "every run is engraved, none left as device text");
 });
@@ -312,23 +312,23 @@ const SURROUNDED: Surroundings = {
   realmProclaimed: true,
 };
 
-// Re-pinned 2026-10-06 for E (Issue #754), and the river village's two on 2026-11-10 when its door took the townscape's path (Issue #1314), the hamlet's two on 2026-11-29 when it was drawn as a hamlet, the sea and river hamlets' added beside them (Issue #1200): armless synthetic fixtures only (the arms spend render/layers/heraldry, whose charges carry libm ancestry), so these bytes cannot drift across platforms. A deliberate plate change re-pins these with the cause named in the commit.
+// Re-pinned 2026-10-06 for E (Issue #754), and the river village's two on 2026-11-10 when its door took the townscape's path (Issue #1314), the hamlet's two on 2026-11-29 when it was drawn as a hamlet, the sea and river hamlets' added beside them (Issue #1200), and all of them on 2027-01-02 for the web address in the bottom line (Issue #1657): armless synthetic fixtures only (the arms spend render/layers/heraldry, whose charges carry libm ancestry), so these bytes cannot drift across platforms. A deliberate plate change re-pins these with the cause named in the commit.
 const PINNED: ReadonlyArray<{ name: string; year: number; style: "antique" | "ink"; sum: number }> = [
-  { name: "harborCapital", year: 1300, style: "antique", sum: 1782288422 },
-  { name: "harborCapital", year: 1300, style: "ink", sum: 1277032137 },
-  { name: "harborCapital", year: 1040, style: "ink", sum: 1669871168 },
-  { name: "ruinedTown", year: 1200, style: "antique", sum: 4087823426 },
-  { name: "ruinedTown", year: 1120, style: "ink", sum: 699834108 },
-  { name: "riverVillage", year: 1300, style: "antique", sum: 1677082508 },
-  { name: "riverVillage", year: 1300, style: "ink", sum: 763815528 },
-  { name: "fieldsHamlet", year: 1300, style: "antique", sum: 1553998372 },
-  { name: "fieldsHamlet", year: 1300, style: "ink", sum: 4116109862 },
-  { name: "seaHamlet", year: 1300, style: "antique", sum: 1595532950 },
-  { name: "seaHamlet", year: 1300, style: "ink", sum: 2044449017 },
-  { name: "riverHamlet", year: 1300, style: "antique", sum: 784568204 },
-  { name: "riverHamlet", year: 1300, style: "ink", sum: 3574159613 },
-  { name: "drownedVillage", year: 1300, style: "antique", sum: 3771020040 },
-  { name: "drownedVillage", year: 1300, style: "ink", sum: 2915606114 },
+  { name: "harborCapital", year: 1300, style: "antique", sum: 955203591 },
+  { name: "harborCapital", year: 1300, style: "ink", sum: 3363980891 },
+  { name: "harborCapital", year: 1040, style: "ink", sum: 3147390109 },
+  { name: "ruinedTown", year: 1200, style: "antique", sum: 1438064323 },
+  { name: "ruinedTown", year: 1120, style: "ink", sum: 2346459552 },
+  { name: "riverVillage", year: 1300, style: "antique", sum: 2142568673 },
+  { name: "riverVillage", year: 1300, style: "ink", sum: 452128042 },
+  { name: "fieldsHamlet", year: 1300, style: "antique", sum: 2484416545 },
+  { name: "fieldsHamlet", year: 1300, style: "ink", sum: 71650366 },
+  { name: "seaHamlet", year: 1300, style: "antique", sum: 308229160 },
+  { name: "seaHamlet", year: 1300, style: "ink", sum: 564893846 },
+  { name: "riverHamlet", year: 1300, style: "antique", sum: 1289004112 },
+  { name: "riverHamlet", year: 1300, style: "ink", sum: 2958593572 },
+  { name: "drownedVillage", year: 1300, style: "antique", sum: 1169573565 },
+  { name: "drownedVillage", year: 1300, style: "ink", sum: 4200729450 },
 ];
 
 test("finished plates are byte-pinned across the eras and the dresses", () => {

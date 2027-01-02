@@ -62,10 +62,7 @@ function fixedFurniture(p: PlateParts, e: Engraver, letters: Lettering, standing
     chartRoundel(e, letters, p.input.seed, p.year),
   ];
   const key = [keyPanel(e, letters, p.key, RISE_BOTTOM), keyTags(e, letters, tags)];
-  const margin = [
-    cardinalWords(e, letters, cardinalsFor(p.input.view)),
-    footerLine(e, letters, p.caption.yearLine, p.input.seed),
-  ];
+  const margin = [cardinalWords(e, letters, cardinalsFor(p.input.view)), footerLine(e, letters, p.caption)];
   const tagClear = tags.map((t) => {
     const b = runBox(tagSpec(e, t));
     return { x0: b.x0 - 2, x1: b.x1 + 2, y0: b.top - 2, y1: b.bottom + 2 };

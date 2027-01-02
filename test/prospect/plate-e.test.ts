@@ -140,7 +140,7 @@ test("the plate's words survive the engraving as labels on their runs", () => {
     "CHART",
     "№ 4242",
     "An. 1300",
-    "FOUNDED AN. 1100 · VELLUM · CHART № 4242",
+    "FOUNDED AN. 1100 · VELLUMWORLDS.COM · CHART № 4242",
     "Septentrio",
     "Meridies",
   ]) {

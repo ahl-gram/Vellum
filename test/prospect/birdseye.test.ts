@@ -77,11 +77,11 @@ const PLATE_PINS: ReadonlyArray<{
   year: number | null;
   sum: number;
 }> = [
-  { seed: 42, index: 0, dress: "antique", year: null, sum: 3684902772 },
-  { seed: 42, index: 0, dress: "ink", year: null, sum: 1450457885 },
-  { seed: 42, index: 10, dress: "antique", year: null, sum: 1059921148 },
-  { seed: 3, index: 19, dress: "ink", year: null, sum: 2784587357 },
-  { seed: 42, index: 0, dress: "antique", year: 400, sum: 2459495887 },
+  { seed: 42, index: 0, dress: "antique", year: null, sum: 2856689901 },
+  { seed: 42, index: 0, dress: "ink", year: null, sum: 1947034939 },
+  { seed: 42, index: 10, dress: "antique", year: null, sum: 1508852330 },
+  { seed: 3, index: 19, dress: "ink", year: null, sum: 2415709666 },
+  { seed: 42, index: 0, dress: "antique", year: 400, sum: 2288307798 },
 ];
 
 test("pinned armless plate checksums freeze the dress", () => {
