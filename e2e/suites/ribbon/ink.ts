@@ -57,7 +57,7 @@ const INK_NOISE = 8;
 const NEAR_ZERO_S = 0.01;
 // the painted banner's middle line, RIBBON_MARGIN + 24 in bannerCloth in src/itinerary/dress/plate.ts
 const TITLE_ROW = 50;
-// the colophon's glyph band, its baseline RIBBON_H - RIBBON_MARGIN + 9 in colophon in src/itinerary/dress/plate.ts
+// the colophon's glyph band below the ink-in's mask, which may cut the letters' tops (Alex, Issue #1657); its baseline is RIBBON_H - RIBBON_MARGIN + 7.8 in colophon in src/itinerary/dress/plate.ts
 const COLOPHON = [717, 725] as const;
 const COLOPHON_HALF_WIDTH = 130;
 const LAST_SEEK = 0.999;
