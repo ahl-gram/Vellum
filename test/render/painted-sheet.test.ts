@@ -225,18 +225,24 @@ test("the bottom margin names a painted sheet's sea, and every other style by it
 const PAINTED_LINE_WIDTH = 440.1;
 
 test("the bottom margin's line stays within the map's width on the narrowest sheet, and keeps its full size where it fits (Issue #1654)", () => {
-  const lineAt = (widthPx: number): { readonly size: number; readonly spacing: number } => {
+  const lineAt = (widthPx: number) => {
     const line = sheetOf(realms, { style: "painted", widthPx }).querySelector("#layer-frame text")!;
-    return { size: Number(line.getAttribute("font-size")), spacing: Number(line.getAttribute("letter-spacing")) };
+    const read = (name: string): number => Number(line.getAttribute(name));
+    return { size: read("font-size"), spacing: read("letter-spacing"), thickening: read("stroke-width") };
   };
-  const full = { size: 11, spacing: 2.5 };
+  const full = { size: 11, spacing: 2.5, thickening: 0.35 };
   assert.deepEqual(lineAt(1500), full);
   assert.deepEqual(lineAt(900), full);
   const room = 400 - 2 * marginFor(400);
   assert.ok(PAINTED_LINE_WIDTH > room, "the full line fits the narrowest sheet, so this reads nothing");
-  const { size, spacing } = lineAt(400);
+  const { size, spacing, thickening } = lineAt(400);
   const drawn = PAINTED_LINE_WIDTH * Math.max(size / full.size, spacing / full.spacing);
   assert.ok(drawn <= room, `the line draws ${drawn.toFixed(1)} wide in ${room}`);
+  assert.equal(
+    thickening,
+    Number(((full.thickening * size) / full.size).toFixed(2)),
+    "the letters thin as they shrink",
+  );
 });
 
 test("a sheet is drawn in two parts, and the two joined are the whole sheet byte for byte (Issue #1616, ruling 17)", () => {
