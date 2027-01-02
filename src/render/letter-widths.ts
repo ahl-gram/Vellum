@@ -3,7 +3,7 @@ export type LetterWeight = "regular" | "bold";
 export const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz ',-";
 const FULL_EM = 100;
 
-// 2027-01-01, in hundredths of the letter size, each rounded up: read in Brave and, with fontkit, from the font files, which agree to 0.001; a regular letter is its upright or its slanted form, whichever is wider. Drawn in all six faces, no place, lake or wood name of charts 1 to 120, nor of 1121 close-ups of charts 1 to 24, is wider than the room these give it; the closest is Aza on chart 119 in Palatino, 0.02 inside.
+// 2027-01-01, in hundredths of the letter size: Brave's width to the nearest thousandth of that size, then rounded up, so a number can be under the font file's own, by 0.05 at most, as 9 are; fontkit, by the same rule, reads all 672 the same from the font files; a regular letter is its upright or its slanted form, whichever is wider. Drawn in all six faces, no place, lake or wood name of charts 1 to 120, nor of 1121 close-ups of charts 1 to 24, is wider than the room these give it; the closest is Aza on chart 119 in Palatino, 0.02 inside.
 export const LETTER_WIDTHS: Readonly<Record<string, Readonly<Record<LetterWeight, ReadonlyArray<number>>>>> = {
   "Iowan Old Style": {
     regular: [
@@ -67,7 +67,6 @@ export const LETTER_WIDTHS: Readonly<Record<string, Readonly<Record<LetterWeight
   },
 };
 
-/** The share of the letter size each letter of `text` is given: the widest listed face's own, and never less than `least`. */
 export function letterShare(text: string, weight: LetterWeight, least: number): number {
   const letters = Array.from(text, (letter) => LETTERS.indexOf(letter));
   const widest = Math.max(
