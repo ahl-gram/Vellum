@@ -1,5 +1,6 @@
 import { el, type SvgNode } from "../svg.ts";
 import type { RenderCtx } from "../context.ts";
+import { spacedTextBox, WIDTH_FACTOR } from "../geometry.ts";
 import type { MapStyle } from "../style.ts";
 import type { Projection } from "../transform.ts";
 import { smallPrint } from "./lettering.ts";
@@ -39,9 +40,17 @@ function frameMetrics(proj: Projection) {
 
 const styleWords = ({ name, paint }: MapStyle): string => (paint === null ? name : `${name}, ${paint.sea}`);
 
+const LINE_SIZE = 11;
+const LINE_SPACING = 2.5;
+
+const fitOf = (words: string, room: number): number =>
+  Math.min(1, room / spacedTextBox(0, 0, words, LINE_SIZE, LINE_SPACING, WIDTH_FACTOR.caps).w);
+
 export function frameLayer(ctx: RenderCtx): SvgNode {
   const { proj, style } = ctx;
   const { m, w, h, outerInset, innerW, innerH } = frameMetrics(proj);
+  const words = `VELLUMWORLDS.COM · CHART № ${ctx.world.recipe.seed} · ${styleWords(style).toUpperCase()}`;
+  const fit = fitOf(words, innerW);
 
   return el("g", { id: "layer-frame" }, [
     el("rect", {
@@ -79,11 +88,11 @@ export function frameLayer(ctx: RenderCtx): SvgNode {
         y: h - outerInset - (m - outerInset) / 2 + 8,
         "text-anchor": "middle",
         "font-family": style.fontFamily,
-        "font-size": 11,
-        "letter-spacing": "2.5",
-        ...smallPrint(style, style.inkSoft, 1),
+        "font-size": LINE_SIZE * fit,
+        "letter-spacing": LINE_SPACING * fit,
+        ...smallPrint(style, style.inkSoft, fit),
       },
-      [`VELLUM · CHART № ${ctx.world.recipe.seed} · ${styleWords(style).toUpperCase()}`],
+      [words],
     ),
   ]);
 }

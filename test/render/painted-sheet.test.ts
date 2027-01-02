@@ -10,6 +10,7 @@ import { readSheet, type PaintSource } from "../../src/render/paint/reading.ts";
 import { seatStamps } from "../../src/render/paint/seats.ts";
 import { joinPicture, PICTURE_VIEW, pictureSource } from "../../src/render/picture.ts";
 import { STYLES, type StyleName } from "../../src/render/style.ts";
+import { marginFor } from "../../src/render/transform.ts";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
 import { generateRegionWorld } from "../../src/world/region.ts";
 import { all, FULL, sheetOf } from "../../test-support/painted-dom.ts";
@@ -216,8 +217,26 @@ test("the bottom margin names a painted sheet's sea, and every other style by it
   for (const style of Object.keys(STYLES) as StyleName[]) {
     const words = sheetOf(realms, { style }).querySelector("#layer-frame text")!.textContent;
     const named = style === "painted" ? "PAINTED, DEEP SEA" : style.toUpperCase();
-    assert.equal(words, `VELLUM · CHART № 42 · ${named}`);
+    assert.equal(words, `VELLUMWORLDS.COM · CHART № 42 · ${named}`);
   }
+});
+
+// 2027-01-01: the painted line of chart 42 at its full size, as Brave draws it in Iowan Old Style, the widest of the seven faces the styles can fall to.
+const PAINTED_LINE_WIDTH = 440.1;
+
+test("the bottom margin's line stays within the map's width on the narrowest sheet, and keeps its full size where it fits (Issue #1654)", () => {
+  const lineAt = (widthPx: number): { readonly size: number; readonly spacing: number } => {
+    const line = sheetOf(realms, { style: "painted", widthPx }).querySelector("#layer-frame text")!;
+    return { size: Number(line.getAttribute("font-size")), spacing: Number(line.getAttribute("letter-spacing")) };
+  };
+  const full = { size: 11, spacing: 2.5 };
+  assert.deepEqual(lineAt(1500), full);
+  assert.deepEqual(lineAt(900), full);
+  const room = 400 - 2 * marginFor(400);
+  assert.ok(PAINTED_LINE_WIDTH > room, "the full line fits the narrowest sheet, so this reads nothing");
+  const { size, spacing } = lineAt(400);
+  const drawn = PAINTED_LINE_WIDTH * Math.max(size / full.size, spacing / full.spacing);
+  assert.ok(drawn <= room, `the line draws ${drawn.toFixed(1)} wide in ${room}`);
 });
 
 test("a sheet is drawn in two parts, and the two joined are the whole sheet byte for byte (Issue #1616, ruling 17)", () => {
