@@ -195,6 +195,14 @@ and `realmTintIndices` in `src/render/realm-tints.ts`), and `pickTint` gives way
 the colour-vision constraint first, and falls back to the colour farthest away only when the
 neighbours between them hold every tint.
 
+**A name is given the room its letters take, in the widest face it may be drawn in.** A place's, a
+river's, a lake's and a wood's name claims a box as wide as its letters in the widest of the faces the
+styles list (`letterShare` in `src/render/letter-widths.ts`), and never narrower than the share of its
+length that `WIDTH_FACTOR` in `src/render/geometry.ts` gives. A realm's, a range's, the sea's and a
+beast's name, and the ribbon plate's captions, claim that share alone. One table of widths serves every
+style, since a style is a palette over one geometry, so a face added to a style's `fontFamily` is
+measured into it, and may move a name on every style's sheet.
+
 **A river keeps its name over a graze.** A river yields only where it would truly bury a neighbour, never where it merely touches
 one. The bar is `RIVER_MAX_OVERLAP` in `src/render/layers/feature-labels.ts`, tested against the river's true rotated ink rather than an upright box. **What it yields to is
 everything already claimed in the arena**, which is more than the labels: the cartouche and the
@@ -214,7 +222,7 @@ row asks today, and no other settlement mark reserves room. Terrain glyphs are t
 reserve nothing, so grazing a
 stand of trees costs a river nothing at all. A residual graze just under the bar is correct behaviour, not a defect.
 
-**On a close-up, a terrain mark gives way to a place or realm name.** Once every name on a region sheet is placed, each mark of the glyph layer (a mountain, hill, tree, marsh or dune) whose box, its symbol's extent (`SYMBOL_EXTENT` in `src/render/layers/glyph-symbols.ts`) times its scale, comes within `MARK_NAME_PAD` of a place name's or a realm name's box is slid the shortest straight way clear of it, no farther than `NUDGE_REACH` of its kind's spacing (`MARK_SPACING` in `src/render/layers/glyphs.ts`), onto a cell its own kind stands on (`markStandsOn` there), and is dropped where no such spot is free (`marksClearOf` in `src/render/layers/glyph-clearance.ts`). The yield runs after every draw the layer makes, so a mark that meets no name stands exactly where it was drawn. A name's box is the one its placement claimed, or was forced into, the house's estimate of its width rather than the drawn letters, so the end of a long name can still graze a mark. The marks still reserve nothing in the arena: a mark gives way to a name and never a name to a mark, and a river's, a lake's or the sea's name is not one a mark gives way to. A world sheet does none of this.
+**On a close-up, a terrain mark gives way to a place or realm name.** Once every name on a region sheet is placed, each mark of the glyph layer (a mountain, hill, tree, marsh or dune) whose box, its symbol's extent (`SYMBOL_EXTENT` in `src/render/layers/glyph-symbols.ts`) times its scale, comes within `MARK_NAME_PAD` of a place name's or a realm name's box is slid the shortest straight way clear of it, no farther than `NUDGE_REACH` of its kind's spacing (`MARK_SPACING` in `src/render/layers/glyphs.ts`), onto a cell its own kind stands on (`markStandsOn` there), and is dropped where no such spot is free (`marksClearOf` in `src/render/layers/glyph-clearance.ts`). The yield runs after every draw the layer makes, so a mark that meets no name stands exactly where it was drawn. A name's box is the one its placement claimed, or was forced into. A place's name is given the room its letters take, so none of its letters stands on a mark; a realm's keeps the share of its length, so on a device that draws it in a wider face than the first its style lists, the end of a long one can still graze a mark. The marks still reserve nothing in the arena: a mark gives way to a name and never a name to a mark, and a river's, a lake's or the sea's name is not one a mark gives way to. A world sheet does none of this.
 
 **On a close-up, a place name steps off its river.** A settlement's name takes the first of its candidates that covers no cell a river of the close-up is drawn through (`boxMeetsRiver` in `src/render/layers/river-clearance.ts`) and that it can claim, before any candidate on a river; only where every dry candidate is taken does it take the first it can claim, and a capital's, seat's or town's name forced into place keeps its forced spot, so no name is lost to its river (`placeSettlementLabel` in `src/render/layers/settlements.ts`). A world sheet does not do this, so the committed charts stand still.
 

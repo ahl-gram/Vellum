@@ -73,5 +73,5 @@ export function letterShare(text: string, weight: LetterWeight, least: number): 
   const widest = Math.max(
     ...Object.values(LETTER_WIDTHS).map((face) => letters.reduce((sum, at) => sum + (face[weight][at] ?? FULL_EM), 0)),
   );
-  return Math.min(least, widest / FULL_EM);
+  return Math.max(least, widest / FULL_EM / text.length);
 }
