@@ -234,10 +234,13 @@ test("the bottom margin's line stands clear of the ticks, the inner rule and the
         const sheet = sheetOf({ ...realms, recipe: { ...realms.recipe, seed } }, { style, widthPx });
         const line = sheet.querySelector("#layer-frame text")!;
         const [size, spacing, y] = [num(line, "font-size"), num(line, "letter-spacing"), num(line, "y")];
-        const inner = all(sheet, "#layer-frame > rect")[1]!;
+        const [, inner, map] = all(sheet, "#layer-frame > rect") as [Element, Element, Element];
         const rule = num(inner, "y") + num(inner, "height") - num(inner, "stroke-width") / 2;
-        const ticks = Math.max(...all(sheet, "#layer-frame line").map((tick) => num(tick, "y2")));
-        assert.ok(ticks < rule, `${named}: no strip was read`);
+        const ticks = Math.max(
+          ...all(sheet, "#layer-frame line").flatMap((tick) => [num(tick, "y1"), num(tick, "y2")]),
+        );
+        const panel = num(map, "y") + num(map, "height");
+        assert.ok(panel < ticks && ticks < rule, `${named}: no strip was read`);
         const thick = style === "painted" ? num(line, "stroke-width") / 2 : 0;
         const [top, foot] = [y - LETTER.rise * size - thick, y + LETTER.fall * size + thick];
         assert.ok(top > ticks, `${named}: the line's top at ${top.toFixed(2)} meets the ticks at ${ticks.toFixed(2)}`);
