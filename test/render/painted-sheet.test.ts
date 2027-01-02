@@ -10,6 +10,7 @@ import { readSheet, type PaintSource } from "../../src/render/paint/reading.ts";
 import { seatStamps } from "../../src/render/paint/seats.ts";
 import { joinPicture, PICTURE_VIEW, pictureSource } from "../../src/render/picture.ts";
 import { STYLES, type StyleName } from "../../src/render/style.ts";
+import { marginFor } from "../../src/render/transform.ts";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
 import { generateRegionWorld } from "../../src/world/region.ts";
 import { all, FULL, sheetOf } from "../../test-support/painted-dom.ts";
@@ -216,8 +217,46 @@ test("the bottom margin names a painted sheet's sea, and every other style by it
   for (const style of Object.keys(STYLES) as StyleName[]) {
     const words = sheetOf(realms, { style }).querySelector("#layer-frame text")!.textContent;
     const named = style === "painted" ? "PAINTED, DEEP SEA" : style.toUpperCase();
-    assert.equal(words, `VELLUM · CHART № 42 · ${named}`);
+    assert.equal(words, `VELLUMWORLDS.COM · CHART № 42 · ${named}`);
   }
+});
+
+// 2027-01-02: the widest share of its size a letter of this line takes, averaged over the line, as Brave draws it; what was swept is at LINE_LETTER in src/render/layers/frame.ts.
+const WIDEST_LETTER = 0.614;
+
+test("the bottom margin's line stays within the map's width on the narrowest sheet, in every style and at the longest chart number, and shrinks only where it must (Issue #1654)", () => {
+  const full = { size: 11, spacing: 2.5 };
+  const lineOf = (style: StyleName, seed: number, widthPx: number) => {
+    const world = { ...realms, recipe: { ...realms.recipe, seed } };
+    const line = sheetOf(world, { style, widthPx }).querySelector("#layer-frame text")!;
+    const read = (name: string): number => Number(line.getAttribute(name));
+    const [size, spacing] = [read("font-size"), read("letter-spacing")];
+    const letters = line.textContent.length;
+    return {
+      size,
+      spacing,
+      thickening: read("stroke-width"),
+      wide: letters * (size * WIDEST_LETTER + spacing),
+      letters,
+    };
+  };
+  const room = 400 - 2 * marginFor(400);
+  for (const style of Object.keys(STYLES) as StyleName[]) {
+    for (const seed of [42, 4294967295]) {
+      for (const widthPx of [900, 1500]) {
+        const { size, spacing } = lineOf(style, seed, widthPx);
+        assert.deepEqual({ size, spacing }, full, `${style}, chart ${seed}, at ${widthPx}`);
+      }
+      const { size, spacing, thickening, wide, letters } = lineOf(style, seed, 400);
+      const named = `${style}, chart ${seed}: the line draws ${wide.toFixed(1)} wide in ${room}`;
+      assert.ok(wide <= room, named);
+      const fits = letters * (full.size * WIDEST_LETTER + full.spacing) <= 0.95 * room;
+      if (fits) assert.deepEqual({ size, spacing }, full, named);
+      else assert.ok(wide >= 0.95 * room, named);
+      if (style === "painted") assert.equal(thickening, Number(((0.35 * size) / full.size).toFixed(2)), named);
+    }
+  }
+  assert.ok(lineOf("painted", 42, 400).size < full.size, "no line here has to shrink, so this reads nothing");
 });
 
 test("a sheet is drawn in two parts, and the two joined are the whole sheet byte for byte (Issue #1616, ruling 17)", () => {
