@@ -221,42 +221,41 @@ test("the bottom margin names a painted sheet's sea, and every other style by it
   }
 });
 
-// 2027-01-02: the widest share of its size a letter of this line takes, averaged over the line, as Brave draws it; what was swept is at LINE_LETTER in src/render/layers/frame.ts.
-const WIDEST_LETTER = 0.614;
+// 2027-01-02: the most a letter of this line rises, falls and, averaged over the line, widens, in shares of its size, as Brave draws it over the five styles, the seven faces they name or fall to on a Mac and chart numbers up to 4294967295.
+const LETTER = { rise: 0.731, fall: 0.196, width: 0.614 };
 
-test("the bottom margin's line stays within the map's width on the narrowest sheet, in every style and at the longest chart number, and shrinks only where it must (Issue #1654)", () => {
-  const full = { size: 11, spacing: 2.5 };
-  const lineOf = (style: StyleName, seed: number, widthPx: number) => {
-    const world = { ...realms, recipe: { ...realms.recipe, seed } };
-    const line = sheetOf(world, { style, widthPx }).querySelector("#layer-frame text")!;
-    const read = (name: string): number => Number(line.getAttribute(name));
-    const [size, spacing] = [read("font-size"), read("letter-spacing")];
-    const letters = line.textContent.length;
-    return {
-      size,
-      spacing,
-      thickening: read("stroke-width"),
-      wide: letters * (size * WIDEST_LETTER + spacing),
-      letters,
-    };
-  };
-  const room = 400 - 2 * marginFor(400);
+test("the bottom margin's line stands clear of the ticks, the inner rule and the panel's sides at every width, and shrinks only where it must (Issues #1654 and #1655)", () => {
+  const num = (el: Element, name: string): number => Number(el.getAttribute(name));
+  const shrunk: number[] = [];
   for (const style of Object.keys(STYLES) as StyleName[]) {
     for (const seed of [42, 4294967295]) {
-      for (const widthPx of [900, 1500]) {
-        const { size, spacing } = lineOf(style, seed, widthPx);
-        assert.deepEqual({ size, spacing }, full, `${style}, chart ${seed}, at ${widthPx}`);
+      for (const widthPx of [400, 600, 900, 1100, 1500]) {
+        const named = `${style}, chart ${seed}, at ${widthPx}`;
+        const sheet = sheetOf({ ...realms, recipe: { ...realms.recipe, seed } }, { style, widthPx });
+        const line = sheet.querySelector("#layer-frame text")!;
+        const [size, spacing, y] = [num(line, "font-size"), num(line, "letter-spacing"), num(line, "y")];
+        const inner = all(sheet, "#layer-frame > rect")[1]!;
+        const rule = num(inner, "y") + num(inner, "height") - num(inner, "stroke-width") / 2;
+        const ticks = Math.max(...all(sheet, "#layer-frame line").map((tick) => num(tick, "y2")));
+        assert.ok(ticks < rule, `${named}: no strip was read`);
+        const thick = style === "painted" ? num(line, "stroke-width") / 2 : 0;
+        const [top, foot] = [y - LETTER.rise * size - thick, y + LETTER.fall * size + thick];
+        assert.ok(top > ticks, `${named}: the line's top at ${top.toFixed(2)} meets the ticks at ${ticks.toFixed(2)}`);
+        assert.ok(foot < rule, `${named}: the line's foot at ${foot.toFixed(2)} meets the rule at ${rule.toFixed(2)}`);
+        const wide = line.textContent.length * (size * LETTER.width + spacing);
+        assert.ok(wide < widthPx - 2 * marginFor(widthPx), `${named}: the line draws ${wide.toFixed(1)} wide`);
+        assert.ok(Math.abs(spacing / size - 2.5 / 11) < 1e-9, `${named}: the spacing keeps to the size`);
+        if (style === "painted")
+          assert.equal(num(line, "stroke-width"), Number(((0.35 * size) / 11).toFixed(2)), named);
+        if (widthPx >= 900) assert.equal(size, 11, named);
+        else {
+          shrunk.push(size);
+          assert.ok(foot - top > 0.9 * (rule - ticks), `${named}: the line is ${size.toFixed(2)} where more would fit`);
+        }
       }
-      const { size, spacing, thickening, wide, letters } = lineOf(style, seed, 400);
-      const named = `${style}, chart ${seed}: the line draws ${wide.toFixed(1)} wide in ${room}`;
-      assert.ok(wide <= room, named);
-      const fits = letters * (full.size * WIDEST_LETTER + full.spacing) <= 0.95 * room;
-      if (fits) assert.deepEqual({ size, spacing }, full, named);
-      else assert.ok(wide >= 0.95 * room, named);
-      if (style === "painted") assert.equal(thickening, Number(((0.35 * size) / full.size).toFixed(2)), named);
     }
   }
-  assert.ok(lineOf("painted", 42, 400).size < full.size, "no line here has to shrink, so this reads nothing");
+  assert.ok(Math.max(...shrunk) < 11, "no line here has to shrink, so this reads nothing");
 });
 
 test("a sheet is drawn in two parts, and the two joined are the whole sheet byte for byte (Issue #1616, ruling 17)", () => {
