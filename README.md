@@ -54,9 +54,16 @@ browser.
 
 Vellum's source code is released under the [MIT License](LICENSE).
 
-Maps you generate with Vellum are dedicated to the public domain (CC0): use
-them for anything, including commercial work, with no restrictions and no
-attribution required.
+Maps you generate with Vellum are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use them for
+anything, including commercial work, and give credit when you share one, with
+this line:
+
+> Map made with Vellum, vellumworlds.com (CC BY 4.0)
+
+Where links work, link vellumworlds.com and the license. If you changed the map,
+say so. [MAPS.md](MAPS.md) has the terms in full, including the maps made under
+the earlier ones, which stay in the public domain.
 
 ---
 
