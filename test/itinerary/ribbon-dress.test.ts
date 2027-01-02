@@ -92,3 +92,26 @@ test("the ribbon's bottom line gives the web address, and at its longest stays i
     assert.ok(atWholeEms < RIBBON_W - 2 * RIBBON_MARGIN, `${dress}: the line could draw ${atWholeEms.toFixed(0)} wide`);
   }
 });
+
+// 2027-01-02: the most a letter of a chart's margin line rises and falls in shares of its size, as Brave draws the same faces; what was swept is at LINE_RISE in src/render/layers/frame.ts.
+const LETTER = { rise: 0.731, fall: 0.196 };
+
+test("the ribbon's bottom line stands clear of the strips above it and the frame's inner rule below (Issue #1657)", () => {
+  for (const dress of DRESSES) {
+    const svg = ribbonSvgFor(road42, dress);
+    const [, y, size] = / y="([\d.]+)"[^>]*font-size="([\d.]+)"[^>]*>VELLUMWORLDS/.exec(svg)!.map(Number);
+    const rules = [
+      ...svg.matchAll(/<rect x="(\d+)" y="\1" width="\d+" height="(\d+)" fill="none"[^>]*stroke-width="([\d.]+)"/g),
+    ];
+    assert.equal(rules.length, 2, `${dress}: the frame's two rules were read`);
+    const rule = Math.min(...rules.map(([, at, height, width]) => Number(at) + Number(height) - Number(width) / 2));
+    const strips = Math.max(...layoutRibbon(road42).strips.map((s) => s.y0 + s.h));
+    assert.ok(strips < rule, `${dress}: a strip's foot was read`);
+    const [top, foot] = [y! - LETTER.rise * size!, y! + LETTER.fall * size!];
+    assert.ok(
+      top > strips + 1,
+      `${dress}: the line's top at ${top.toFixed(2)}, the strips' foot at ${strips.toFixed(2)}`,
+    );
+    assert.ok(foot < rule, `${dress}: the line's foot at ${foot.toFixed(2)}, the rule at ${rule.toFixed(2)}`);
+  }
+});
