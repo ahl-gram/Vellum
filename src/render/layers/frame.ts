@@ -1,6 +1,6 @@
 import { el, type SvgNode } from "../svg.ts";
 import type { RenderCtx } from "../context.ts";
-import { spacedTextBox, WIDTH_FACTOR } from "../geometry.ts";
+import { spacedTextBox } from "../geometry.ts";
 import type { MapStyle } from "../style.ts";
 import type { Projection } from "../transform.ts";
 import { smallPrint } from "./lettering.ts";
@@ -42,9 +42,11 @@ const styleWords = ({ name, paint }: MapStyle): string => (paint === null ? name
 
 const LINE_SIZE = 11;
 const LINE_SPACING = 2.5;
+// 2027-01-02: a letter's share of its size, averaged over the line. The widest Brave draws is 0.614 (nautical, chart 0, Palatino), over the five styles, the seven faces they name or fall to on a Mac and 14 chart numbers from 0 to 4294967295; faces elsewhere are not measured.
+const LINE_LETTER = 0.65;
 
 const fitOf = (words: string, room: number): number =>
-  Math.min(1, room / spacedTextBox(0, 0, words, LINE_SIZE, LINE_SPACING, WIDTH_FACTOR.caps).w);
+  Math.min(1, room / spacedTextBox(0, 0, words, LINE_SIZE, LINE_SPACING, LINE_LETTER).w);
 
 export function frameLayer(ctx: RenderCtx): SvgNode {
   const { proj, style } = ctx;
