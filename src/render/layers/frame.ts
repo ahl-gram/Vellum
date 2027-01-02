@@ -1,9 +1,11 @@
 import { el, type SvgNode } from "../svg.ts";
 import type { RenderCtx } from "../context.ts";
-import { spacedTextBox } from "../geometry.ts";
 import type { MapStyle } from "../style.ts";
 import type { Projection } from "../transform.ts";
 import { smallPrint } from "./lettering.ts";
+
+const TICK_SHARE = 0.16;
+const INNER_RULE = { inset: 4, width: 0.8 };
 
 function frameTicks(proj: Projection, ink: string): SvgNode[] {
   const m = proj.margin;
@@ -12,7 +14,7 @@ function frameTicks(proj: Projection, ink: string): SvgNode[] {
   const innerW = w - 2 * m;
   const ticks: SvgNode[] = [];
   const step = innerW / 24;
-  const tickLen = m * 0.16;
+  const tickLen = m * TICK_SHARE;
   for (let x = m + step; x < w - m - 1; x += step) {
     ticks.push(
       el("line", { x1: x, y1: m, x2: x, y2: m - tickLen, stroke: ink, "stroke-width": 0.8 }),
@@ -42,17 +44,23 @@ const styleWords = ({ name, paint }: MapStyle): string => (paint === null ? name
 
 const LINE_SIZE = 11;
 const LINE_SPACING = 2.5;
-// 2027-01-02: a letter's share of its size, averaged over the line. The widest Brave draws is 0.614 (nautical, chart 0, Palatino), over the five styles, the seven faces they name or fall to on a Mac and 14 chart numbers from 0 to 4294967295; faces elsewhere are not measured.
-const LINE_LETTER = 0.65;
+// 2027-01-02: what a letter rises and falls, in shares of its size, with a little room over the most Brave draws, 0.731 and 0.196, over the five styles and the seven faces they name or fall to on a Mac; faces elsewhere are not measured.
+const LINE_RISE = 0.78;
+const LINE_FALL = 0.24;
 
-const fitOf = (words: string, room: number): number =>
-  Math.min(1, room / spacedTextBox(0, 0, words, LINE_SIZE, LINE_SPACING, LINE_LETTER).w);
+function seatLine(h: number, m: number, outerInset: number) {
+  const ticks = h - m + m * TICK_SHARE;
+  const rule = h - outerInset - INNER_RULE.inset - INNER_RULE.width / 2;
+  const fit = Math.min(1, (rule - ticks) / ((LINE_RISE + LINE_FALL) * LINE_SIZE));
+  const middle = h - outerInset - (m - outerInset) / 2 + 8;
+  return { fit, y: Math.min(middle, rule - LINE_FALL * LINE_SIZE * fit) };
+}
 
 export function frameLayer(ctx: RenderCtx): SvgNode {
   const { proj, style } = ctx;
   const { m, w, h, outerInset, innerW, innerH } = frameMetrics(proj);
   const words = `VELLUMWORLDS.COM · CHART № ${ctx.world.recipe.seed} · ${styleWords(style).toUpperCase()}`;
-  const fit = fitOf(words, innerW);
+  const { fit, y } = seatLine(h, m, outerInset);
 
   return el("g", { id: "layer-frame" }, [
     el("rect", {
@@ -65,13 +73,13 @@ export function frameLayer(ctx: RenderCtx): SvgNode {
       "stroke-width": 2.4,
     }),
     el("rect", {
-      x: outerInset + 4,
-      y: outerInset + 4,
-      width: w - 2 * outerInset - 8,
-      height: h - 2 * outerInset - 8,
+      x: outerInset + INNER_RULE.inset,
+      y: outerInset + INNER_RULE.inset,
+      width: w - 2 * (outerInset + INNER_RULE.inset),
+      height: h - 2 * (outerInset + INNER_RULE.inset),
       fill: "none",
       stroke: style.ink,
-      "stroke-width": 0.8,
+      "stroke-width": INNER_RULE.width,
     }),
     el("rect", {
       x: m,
@@ -87,7 +95,7 @@ export function frameLayer(ctx: RenderCtx): SvgNode {
       "text",
       {
         x: w / 2,
-        y: h - outerInset - (m - outerInset) / 2 + 8,
+        y,
         "text-anchor": "middle",
         "font-family": style.fontFamily,
         "font-size": LINE_SIZE * fit,
