@@ -244,7 +244,7 @@ export function engravePlan(
   const sea = seaNameAt(e, letters, g, [...townMarks, ...ships, ...names.boxes, ...boxesOf(held)]);
   const seat = visibleSeat(e, g, tags, names.boxes, sea === null ? null : sea.box);
   const key = [keyPanel(e, letters, g.key, seat.at.bottom, seat.at.right), keyTags(e, letters, tags)];
-  const margin = [cardinalWords(e, letters, NORTH_UP), footerLine(e, letters, caption.yearLine, input.seed)];
+  const margin = [cardinalWords(e, letters, NORTH_UP), footerLine(e, letters, caption)];
   const picture = planPicture(e, g, fork);
   const furniture = [
     el("g", { class: `pt-${suffix}` }, [...names.nodes, ...(sea === null ? [] : [sea.node])]),

@@ -3,9 +3,10 @@ import assert from "node:assert/strict";
 import { generateWorld, defaultRecipe } from "../../src/world/generate.ts";
 import { ribbonSvgFor } from "../../src/itinerary/finished.ts";
 import { ribbonDress } from "../../src/itinerary/dress/context.ts";
-import { layoutRibbon } from "../../src/itinerary/dress/layout.ts";
+import { layoutRibbon, RIBBON_MARGIN, RIBBON_W } from "../../src/itinerary/dress/layout.ts";
 import { STYLES, type MapStyle } from "../../src/render/style.ts";
 import { capitalJourneys, namedJourney } from "../../test-support/ribbon-fixtures.ts";
+import { MARGIN_LETTER } from "../../test-support/margin-letter.ts";
 
 const SWEEP_SEEDS = [99, 15, 42];
 const DRESSES = ["antique", "ink"] as const;
@@ -77,4 +78,54 @@ test("the ink dress keeps the uncoloured impression", () => {
   assert.ok(count(antique, 'font-size="5.2"') > 0, "and the numbered leagues");
   assert.equal(count(antique, ">N</text>"), 0, "and no plain compass");
   assert.equal(count(antique, 'r="1.4"'), 0, "and no league dots");
+});
+
+test("the ribbon's bottom line gives the web address, and at its longest stays inside the frame (Issue #1657)", () => {
+  const longest = { ...road42, seed: 4294967295, worldName: "W".repeat(45) };
+  for (const dress of DRESSES) {
+    const words = `VELLUMWORLDS.COM · CHART № 42 · ${road42.worldName.toUpperCase()}`;
+    assert.equal(count(ribbonSvgFor(road42, dress), `>${words}</text>`), 1, `${dress}: ${words}`);
+    const line = /<text ([^>]*)>([^<]*CHART № 4294967295[^<]*)<\/text>/.exec(ribbonSvgFor(longest, dress))!;
+    const [x, size, spacing] = ["x", "font-size", "letter-spacing"].map((n) =>
+      Number(new RegExp(`(?:^| )${n}="([^"]*)"`).exec(line[1]!)![1]),
+    );
+    const atWholeEms = line[2]!.length * (size! + spacing!);
+    assert.ok(line[1]!.includes('text-anchor="middle"'), `${dress}: the line is set from its middle`);
+    const [left, right] = [x! - atWholeEms / 2, x! + atWholeEms / 2];
+    assert.ok(
+      left > RIBBON_MARGIN && right < RIBBON_W - RIBBON_MARGIN,
+      `${dress}: the line could run ${left.toFixed(0)} to ${right.toFixed(0)}`,
+    );
+  }
+});
+
+// How far a strip's ink reaches past its outline at its ends; what was measured is at PAD_BOTTOM in src/site/ribbon/ink.ts.
+const STRIP_INK = 1.35;
+const INK_STRIP = new RegExp(
+  `<rect x="[\\d.]+" y="([\\d.]+)" width="[\\d.]+" height="([\\d.]+)" fill="none" stroke="${STYLES.ink.ink}" stroke-width="1.1"`,
+  "g",
+);
+const PAINTED_STRIP = new RegExp(`<path d="([^"]*Z)" fill="none" stroke="${STYLES.antique.ink}" stroke-width="1"`, "g");
+
+test("the ribbon's bottom line stands clear of the strips above it and the frame's inner rule below (Issue #1657)", () => {
+  for (const dress of DRESSES) {
+    const svg = ribbonSvgFor(road42, dress);
+    const [, y, size] = / y="([\d.]+)"[^>]*font-size="([\d.]+)"[^>]*>VELLUMWORLDS/.exec(svg)!.map(Number);
+    const rules = [
+      ...svg.matchAll(/<rect x="(\d+)" y="\1" width="\d+" height="(\d+)" fill="none"[^>]*stroke-width="([\d.]+)"/g),
+    ];
+    assert.equal(rules.length, 2, `${dress}: the frame's two rules were read`);
+    const rule = Math.min(...rules.map(([, at, height, width]) => Number(at) + Number(height) - Number(width) / 2));
+    const outlines =
+      dress === "ink"
+        ? [...svg.matchAll(INK_STRIP)].map(([, y0, h]) => Number(y0) + Number(h))
+        : [...svg.matchAll(PAINTED_STRIP)].map(([, d]) =>
+            Math.max(...[...d!.matchAll(/[ML]\S+ ([\d.]+)/g)].map(([, at]) => Number(at))),
+          );
+    assert.equal(outlines.length, layoutRibbon(road42).strips.length, `${dress}: every strip's outline was read`);
+    const strips = Math.max(...outlines) + STRIP_INK;
+    const [top, foot] = [y! - MARGIN_LETTER.rise * size!, y! + MARGIN_LETTER.fall * size!];
+    assert.ok(top > strips, `${dress}: the line's top at ${top.toFixed(2)}, the strips' foot at ${strips.toFixed(2)}`);
+    assert.ok(foot < rule, `${dress}: the line's foot at ${foot.toFixed(2)}, the rule at ${rule.toFixed(2)}`);
+  }
 });

@@ -137,10 +137,7 @@ export function engraveC(style: MapStyle, p: PlateCParts): EngravedC {
     chartRoundel(e, letters, p.input.seed, p.year),
   ];
   const key = [keyPanel(e, letters, g.key, VIEW_BOTTOM + 4, VIEW_X1), keyTags(e, letters, tags)];
-  const margin = [
-    cardinalWords(e, letters, cardinalsFor(p.input.view)),
-    footerLine(e, letters, p.caption.yearLine, p.input.seed),
-  ];
+  const margin = [cardinalWords(e, letters, cardinalsFor(p.input.view)), footerLine(e, letters, p.caption)];
   const bank = bankOf(
     e,
     { kind: p.input.kind, harbor: p.input.harbor, roads: p.surroundings.roadCount, era, arms: p.input.arms },

@@ -2,6 +2,7 @@ import { el, type SvgNode } from "../../render/svg.ts";
 import type { Arms } from "../../society/heraldry.ts";
 import { armsNode, paletteForStyle } from "../../render/layers/heraldry.ts";
 import { PLATE_H, PLATE_W, VIEW_X0, VIEW_X1 } from "../geometry.ts";
+import type { PlateCaption } from "../caption.ts";
 import type { PlateKeyEntry } from "../key.ts";
 import type { RoadTown } from "../surroundings.ts";
 import { runBox, type Lettering, type RunSpec } from "../letter/letter.ts";
@@ -223,8 +224,8 @@ export function cardinalWords(e: Engraver, letters: Lettering, c: Cardinals): In
   ]);
 }
 
-export function footerLine(e: Engraver, letters: Lettering, yearLine: string | null, seed: number): Inked {
-  const text = yearLine === null ? `VELLUM · CHART № ${seed}` : `${yearLine} · VELLUM · CHART № ${seed}`;
+export function footerLine(e: Engraver, letters: Lettering, { yearLine, footer }: PlateCaption): Inked {
+  const text = yearLine === null ? footer : `${yearLine} · ${footer}`;
   return lettered(letters, [
     { text, x: CX, y: BOTTOM_LINE, size: 7.4, anchor: "middle", spacing: 2, fill: quietInk(e) },
   ]);

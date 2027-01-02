@@ -17,6 +17,9 @@ import {
   wallNodesEngraved,
 } from "../../src/prospect/dress/townscape.ts";
 import { flockBox, LIFT, massReach, shipRig, wallReach, type Box } from "../../src/prospect/dress/rise.ts";
+import { cardinalWords, footerLine, INNER } from "../../src/prospect/dress/furniture.ts";
+import { plateCaption } from "../../src/prospect/caption.ts";
+import { createLettering } from "../../src/prospect/letter/letter.ts";
 import { finishedPlateSvg } from "../../src/prospect/finished.ts";
 import { bandOf, makeInput } from "../../test-support/prospect-fixtures.ts";
 import { inkExtent, outlinedSolids, tokenColors } from "../../test-support/dress-svg.ts";
@@ -356,4 +359,18 @@ test("hatching is clipped by its own scanlines and names no clip path, so many p
     ),
   );
   assert.ok(svg.includes("<path") && !/clip/i.test(svg), svg.slice(0, 120));
+});
+
+test("the plate's bottom line, at its longest, stands clear of the word at its left and inside the frame (Issue #1657)", () => {
+  const e = engraver(STYLES.antique);
+  const letters = createLettering("t");
+  const input = makeInput({ seed: 4294967295, founded: 9999 });
+  const caption = plateCaption(input, composeProspect(input), "standing", 9999, null);
+  const line = footerLine(e, letters, caption).boxes[0]!;
+  assert.ok(line.x0 > INNER.x0 && line.x1 < INNER.x1, `the line runs ${line.x0.toFixed(1)} to ${line.x1.toFixed(1)}`);
+  for (const near of ["Septentrio", "Meridies", "Occidens", "Oriens"]) {
+    const word = cardinalWords(e, letters, { left: "", right: "", far: "", near }).boxes[3]!;
+    assert.ok(word.x1 > word.x0, `${near} was read`);
+    assert.ok(word.x1 < line.x0, `${near} ends at ${word.x1.toFixed(1)}, the line begins at ${line.x0.toFixed(1)}`);
+  }
 });

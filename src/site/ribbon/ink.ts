@@ -4,7 +4,7 @@ import type { StripBox } from "../explorer/ribbon-job.ts";
 
 const INKING = "rb-inking";
 const INK = "rb-ink";
-// 2026-11-03, every capital journey of seeds 99, 15 and 42 in both dresses: a strip's ink runs at most 1.59 past its box sideways and 1.35 at its ends, the title band stands 8 above the strips and the colophon's box 1 below (Issue #432 plan, finding 2).
+// 2026-11-03, every capital journey of seeds 99, 15 and 42 in both dresses: a strip's ink runs at most 1.59 past its box sideways and 1.35 at its ends, and the title band stands 8 above the strips (Issue #432 plan, finding 2). The colophon's letters start 1.95 below since 2027-01-02, so PAD_BOTTOM may cut their tops while the strips wait, which Alex allowed (Issue #1657).
 const PAD_X = 7;
 const PAD_TOP = 4;
 const PAD_BOTTOM = 2;

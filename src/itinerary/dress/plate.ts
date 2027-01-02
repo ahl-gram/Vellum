@@ -174,14 +174,14 @@ function colophon(c: DressContext, input: RibbonInput): SvgNode {
     "text",
     {
       x: RIBBON_W / 2,
-      y: RIBBON_H - RIBBON_MARGIN + 9,
+      y: RIBBON_H - RIBBON_MARGIN + 7.8,
       "text-anchor": "middle",
       "font-family": c.style.fontFamily,
       "font-size": 8,
       "letter-spacing": 1.6,
       fill: c.soft,
     },
-    [`CHART № ${input.seed} · ${input.worldName.toUpperCase()}`],
+    [`VELLUMWORLDS.COM · CHART № ${input.seed} · ${input.worldName.toUpperCase()}`],
   );
 }
 

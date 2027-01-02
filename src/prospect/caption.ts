@@ -77,7 +77,7 @@ export function plateCaption(
   seaName: string | null,
 ): PlateCaption {
   const title = `THE PROSPECT OF ${input.name.toUpperCase()}`;
-  const footer = `VELLUM · CHART № ${input.seed}`;
+  const footer = `VELLUMWORLDS.COM · CHART № ${input.seed}`;
   if (era === "before-founding") {
     return {
       title,
