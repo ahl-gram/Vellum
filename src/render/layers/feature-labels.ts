@@ -13,6 +13,7 @@ import {
   type Box,
   type Pt,
 } from "../geometry.ts";
+import { letterShare } from "../letter-widths.ts";
 import { interiorProbes } from "./label-probes.ts";
 import { largestBlob } from "../blobs.ts";
 import { namedForestBlob } from "../named-forest.ts";
@@ -25,6 +26,8 @@ import type { World } from "../../world/types.ts";
 
 // Ink may graze another label by under this fraction of the smaller box; terrain glyphs reserve nothing, so this yields only to TEXT.
 const RIVER_MAX_OVERLAP = 0.15;
+
+const shareOf = (name: string): number => letterShare(name, "regular", WIDTH_FACTOR.mixed);
 
 function offsetCandidates(y: number, k: number): number[] {
   return [y, y - 26 * k, y + 26 * k, y - 52 * k, y + 52 * k];
@@ -184,7 +187,7 @@ function riverLabelNodes(ctx: RenderCtx): SvgNode[] {
     const pts = chaikinSmooth(raw, false, 2);
     const fs = 10.5 * k;
     const place = reachPlacements(pts, name.length * fs * 0.52).find((cand) => {
-      const box = textBox(cand.x, cand.y - 4 * k, name, fs, "middle");
+      const box = textBox(cand.x, cand.y - 4 * k, name, fs, "middle", shareOf(name));
       const ink = rotatedRect(box, cand.angleDeg, cand.x, cand.y);
       const footprint = rotatedSpanBoxes(box, cand.angleDeg, cand.x, cand.y);
       return labels.tryClaimPoly(ink, footprint, RIVER_MAX_OVERLAP);
@@ -226,7 +229,7 @@ function lakeLabelNodes(ctx: RenderCtx): SvgNode[] {
     const ly = proj.py(lake.y);
     const fs = 11.5 * k;
     const placedY = [ly, ly - 15 * k, ly + 15 * k].find((cy) =>
-      labels.tryClaim(textBox(lx, cy, lake.name, fs, "middle"), 3),
+      labels.tryClaim(textBox(lx, cy, lake.name, fs, "middle", shareOf(lake.name)), 3),
     );
     if (placedY === undefined) continue;
     nodes.push(
@@ -266,7 +269,7 @@ function forestLabelNodes(ctx: RenderCtx): SvgNode[] {
     ...offsetCandidates(c.y, k).map((cy) => ({ x: c.x, y: cy })),
     ...interiorProbes(blob, w, proj, c),
   ];
-  const placed = candidates.find((p) => labels.tryClaim(textBox(p.x, p.y, forest, fs, "middle"), 4));
+  const placed = candidates.find((p) => labels.tryClaim(textBox(p.x, p.y, forest, fs, "middle", shareOf(forest)), 4));
   if (placed === undefined) return [];
   return nameNodes(
     ctx,
