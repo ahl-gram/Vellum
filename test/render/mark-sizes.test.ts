@@ -3,11 +3,8 @@ import assert from "node:assert/strict";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
 import { generateRegionWorld, regionTitle } from "../../src/world/region.ts";
 import type { NamedSettlement, World } from "../../src/world/types.ts";
-import { createRng } from "../../src/core/rng.ts";
-import { minMax } from "../../src/core/grid.ts";
-import { createLabelArena, type RenderCtx } from "../../src/render/context.ts";
+import type { RenderCtx } from "../../src/render/context.ts";
 import { boxesOverlap, type Box } from "../../src/render/geometry.ts";
-import { createProjection, marginFor } from "../../src/render/transform.ts";
 import { featureLabelsLayer } from "../../src/render/layers/feature-labels.ts";
 import { nameSetting, settlementsLayer } from "../../src/render/layers/settlements.ts";
 import { renderMap } from "../../src/render/map-renderer.ts";
@@ -25,7 +22,7 @@ import {
   type SettlementTier,
 } from "../../src/render/layers/settlement-marks.ts";
 import { attrsOf, inkExtent, type Extent } from "../../test-support/dress-svg.ts";
-import { sheetOf } from "../../test-support/antique-sheet.ts";
+import { antiqueCtxOf, sheetOf } from "../../test-support/antique-sheet.ts";
 
 const largerSide = (e: Extent): number => Math.max(e.x1 - e.x0, e.y1 - e.y0);
 
@@ -148,20 +145,6 @@ test("growth rises with the survey's depth, stops at the Glass's deepest band, a
   }
 });
 
-function layerCtx(region: World, style: MapStyle = STYLES.antique): RenderCtx {
-  const { max } = minMax(region.elev);
-  return {
-    world: region,
-    style,
-    proj: createProjection(region.elev.w, region.elev.h, 1500, marginFor(1500)),
-    coastRings: [],
-    elevSpan: Math.max(1e-9, max - region.seaLevel),
-    rng: createRng(region.recipe.seed).fork("render"),
-    realmTint: [],
-    labels: createLabelArena(),
-  };
-}
-
 const extentBox = (e: Extent): Box => ({ x: e.x0, y: e.y0, w: e.x1 - e.x0, h: e.y1 - e.y0 });
 
 const corners = ({ x0, x1, y0, y1 }: Extent): Poly => [
@@ -184,7 +167,7 @@ for (const tier of ["capital", "seat"] as const) {
     const { world, seat } =
       tier === "seat" ? seatedDeep() : { world: DEEP, seat: DEEP.settlements.find((s) => s.kind === "capital") };
     assert.ok(seat, "the close-up holds the settlement");
-    const ctx = layerCtx(world);
+    const ctx = antiqueCtxOf(world);
     const { tries } = nameSetting(world, ctx.proj, seat, tier, ctx.style.seatMark);
     ctx.labels.claim(tries[0]!.box);
     ctx.labels.claim(tries[1]!.box);
@@ -224,7 +207,7 @@ test("on a close-up a capital's or a seat's name begins past the outer edge of i
 });
 
 test("the room between a capital's or a seat's mark and the name east of it is the same at every depth, in every dress (Issue #1133)", () => {
-  const { proj } = layerCtx(BARE);
+  const { proj } = antiqueCtxOf(BARE);
   const seat = BARE.settlements.find((s) => s.kind === "capital")!;
   for (const dress of DRESSES) {
     const { seatMark } = STYLES[dress];
@@ -263,7 +246,7 @@ function castleBoxes({ world, proj, style }: RenderCtx): Map<string, Box> {
 test("a mark that asks feature names to keep off claims the box it is drawn in after the place names set before them, and one that does not claims nothing (Issue #1617)", () => {
   for (const [where, world] of [["chart 24", world24] as const, ["the close-up", DEEP] as const]) {
     const [off, on] = [false, true].map((asks) => {
-      const ctx = layerCtx(world, castleStyle(asks));
+      const ctx = { ...antiqueCtxOf(world), style: castleStyle(asks) };
       const draft = settlementsLayer(ctx);
       const boxes = castleBoxes(ctx);
       assert.ok(boxes.size > 0, `${where} draws a castle`);
@@ -279,7 +262,7 @@ test("a mark that asks feature names to keep off claims the box it is drawn in a
 
 test("The Rawechou Waters lies on chart 24's castle, and no feature name lies there when the mark asks (Issue #1617)", () => {
   const onCastle = (asks: boolean): number => {
-    const ctx = layerCtx(world24, castleStyle(asks));
+    const ctx = { ...antiqueCtxOf(world24), style: castleStyle(asks) };
     settlementsLayer(ctx);
     const names = textNodes(renderSvg(featureLabelsLayer(ctx, null).node));
     const { x, y, w, h } = castleBoxes(ctx).get("Doun")!;
@@ -317,7 +300,7 @@ test("the box a name must clear is the box the mark is drawn in, for every tier 
 });
 
 test("a farmstead's or mill's room is claimed at the size its mark is drawn (Issue #1104)", () => {
-  const ctx = layerCtx(DEEP);
+  const ctx = antiqueCtxOf(DEEP);
   settlementsLayer(ctx);
   const k = ctx.proj.widthPx / 1500;
   const finer = DEEP.settlements.filter((s) => s.kind === "farmstead" || s.kind === "mill");

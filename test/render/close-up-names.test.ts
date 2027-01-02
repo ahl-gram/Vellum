@@ -4,9 +4,7 @@ import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
 import { regionPlateSpec } from "../../src/atlas/compose.ts";
 import { generateRegionWorld } from "../../src/world/region.ts";
 import type { NamedSettlement, World } from "../../src/world/types.ts";
-import { createRng } from "../../src/core/rng.ts";
-import { minMax } from "../../src/core/grid.ts";
-import { createLabelArena, type RenderCtx } from "../../src/render/context.ts";
+import { boxOf } from "../../src/render/geometry.ts";
 import { renderSvg } from "../../src/render/svg.ts";
 import { STYLES } from "../../src/render/style.ts";
 import { nameSetting } from "../../src/render/layers/settlements.ts";
@@ -16,7 +14,7 @@ import { glyphDensity, glyphsLayer, markStandsOn } from "../../src/render/layers
 import { SYMBOL_EXTENT } from "../../src/render/layers/glyph-symbols.ts";
 import type { MarkKind } from "../../src/render/layers/glyph-clearance.ts";
 import { glyphPoly, polysOverlap, textNodes, type Poly } from "../../test-support/label-geometry.ts";
-import { SHEET_WIDTH, projOf, sheetOf } from "../../test-support/antique-sheet.ts";
+import { antiqueCtxOf, SHEET_WIDTH, projOf, sheetOf } from "../../test-support/antique-sheet.ts";
 
 function closeUp(seed: number, window: { u0: number; v0: number; u1: number; v1: number }): World {
   const world = generateWorld(defaultRecipe(seed));
@@ -136,20 +134,6 @@ function namePolys(region: World, svg: string): { readonly place: Poly[]; readon
 const marksMeeting = (marks: ReadonlyArray<ReadMark>, names: ReadonlyArray<Poly>): number =>
   marks.filter((m) => names.some((n) => polysOverlap(m.poly, n))).length;
 
-function witnessCtx(region: World): RenderCtx {
-  const { max } = minMax(region.elev);
-  return {
-    world: region,
-    style: STYLES.antique,
-    proj: projOf(region),
-    coastRings: [],
-    elevSpan: Math.max(1e-9, max - region.seaLevel),
-    rng: createRng(region.recipe.seed).fork("render"),
-    realmTint: [],
-    labels: createLabelArena(),
-  };
-}
-
 function readClearance(region: World): {
   readonly witnessPlace: number;
   readonly witnessRealm: number;
@@ -160,7 +144,7 @@ function readClearance(region: World): {
 } {
   const svg = sheetOf(region);
   const names = namePolys(region, svg);
-  const uncleared = marksIn(renderSvg(glyphsLayer(witnessCtx(region), [])!));
+  const uncleared = marksIn(renderSvg(glyphsLayer(antiqueCtxOf(region), [])!));
   const built = marksIn(svg);
   return {
     witnessPlace: marksMeeting(uncleared, names.place),
@@ -195,6 +179,20 @@ test("a name kept on its river by the second pass is cleared too (Mangkoa Mill, 
   assert.equal(read.place, 0, "no mark meets a place name");
 });
 
+// 2027-01-01: NUMOWOPUA at a close-up capital's size, as Brave draws it in Georgia bold, the widest of the faces the styles list, less the space after its last letter.
+const NUMOWOPUA_DRAWN = 192.54;
+
+test("on a close-up no terrain mark meets a letter of a name wider than its length alone would say (NUMOWOPUA, chart 7, band 1, Issue #1640)", () => {
+  const region = closeUp(7, { u0: 0.5, v0: 0.125, u1: 1, v1: 0.625 });
+  const svg = sheetOf(region);
+  const [name, ...others] = textNodes(svg).filter((n) => n.text === "NUMOWOPUA");
+  assert.ok(name && others.length === 0, "the capital's name is drawn once");
+  const lettersOf = glyphPoly(name, (NUMOWOPUA_DRAWN / name.text.length - name.letterSpacing) / name.fontSize);
+  const uncleared = marksIn(renderSvg(glyphsLayer(antiqueCtxOf(region), [boxOf(glyphPoly(name))])!));
+  assert.ok(marksMeeting(uncleared, [lettersOf]) > 0, "cleared for its length alone, marks stand on its last letters");
+  assert.equal(marksMeeting(marksIn(svg), [lettersOf]), 0, "no mark meets a letter");
+});
+
 const KIND_OF_PREFIX: ReadonlyArray<readonly [string, MarkKind]> = [
   ["gl-mtn", "mtn"],
   ["gl-hill", "hill"],
@@ -206,7 +204,7 @@ const KIND_OF_PREFIX: ReadonlyArray<readonly [string, MarkKind]> = [
 test("every terrain mark on a close-up stands on ground of its own kind", () => {
   for (const region of [SEVEN_B5, STAL_PLATE]) {
     const proj = projOf(region);
-    const { elevSpan } = witnessCtx(region);
+    const { elevSpan } = antiqueCtxOf(region);
     const { w, data } = region.elev;
     const marks = marksIn(sheetOf(region));
     assert.ok(marks.length > 0, "the sheet draws marks");
@@ -235,7 +233,7 @@ const markKey = (m: ReadMark): string => `${m.symbol}|${m.x}|${m.y}|${m.scale}`;
 test("a slid mark moves no farther than half its kind's spacing at the sheet's spread", () => {
   for (const region of [SEVEN_B5, STAL_PLATE]) {
     const spread = (SHEET_WIDTH / 1500) * glyphDensity(region.elev.w, region.region).zoom;
-    const uncleared = marksIn(renderSvg(glyphsLayer(witnessCtx(region), [])!));
+    const uncleared = marksIn(renderSvg(glyphsLayer(antiqueCtxOf(region), [])!));
     const built = marksIn(sheetOf(region));
     const left = new Map<string, number>();
     for (const m of uncleared) left.set(markKey(m), (left.get(markKey(m)) ?? 0) + 1);

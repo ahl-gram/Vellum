@@ -1,5 +1,6 @@
 import { el, type SvgNode } from "../svg.ts";
 import { boxesOverlap, textBox, WIDTH_FACTOR, type Box } from "../geometry.ts";
+import { letterShare } from "../letter-widths.ts";
 import type { RenderCtx } from "../context.ts";
 import type { SeatMark } from "../seat-marks.ts";
 import type { Projection } from "../transform.ts";
@@ -142,13 +143,18 @@ export function nameSetting(
     (s.ruined ? 0 : markGrowthGap(tier, world, seatMark)) * k;
   const upper = tier === "capital" || tier === "seat";
   const text = tier === "mill" ? `${s.name} Mill` : s.name;
-  const wf = upper ? WIDTH_FACTOR.caps : WIDTH_FACTOR.mixed;
+  const display = upper ? text.toUpperCase() : text;
+  const wf = letterShare(
+    display,
+    tier === "capital" ? "bold" : "regular",
+    upper ? WIDTH_FACTOR.caps : WIDTH_FACTOR.mixed,
+  );
   const ls = tier === "capital" ? 0.8 : tier === "seat" ? 0.5 : 0;
   const tries = labelCandidates(proj.px(s.x), proj.py(s.y), fs, gap).map((at) => ({
     at,
-    box: textBox(at.x, at.y, text, fs, at.anchor, wf, ls),
+    box: textBox(at.x, at.y, display, fs, at.anchor, wf, ls),
   }));
-  return { display: upper ? text.toUpperCase() : text, fs, tries };
+  return { display, fs, tries };
 }
 
 type PlacedName = { readonly nodes: ReadonlyArray<SvgNode>; readonly box: Box };

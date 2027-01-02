@@ -355,9 +355,12 @@ comment. This is a convenience index, not their home.
   stage one is the reading, stage two the planes, the seats and the colours, stage three the JPEG made
   of those colours. A change to the painter re-pins stages two and three on purpose, a change to the
   encoder stage three alone, a change to where the engine sets a marsh tuft (`marshTufts` in
-  `src/render/layers/glyphs.ts`) all three, and its pull request says so; a red at stage one in a pull
-  request that meant to change no world and no tuft is a defect. A pin proves the worlds it pins and
-  no other. **A picture leaves the paint by one of two doors:** `encodeJpeg` in
+  `src/render/layers/glyphs.ts`) or to the box a place's or a realm's name claims (`nameSetting` in
+  `src/render/layers/settlements.ts`, `placeRealmLabel` in
+  `src/render/layers/realm-label-placement.ts`) all three, since the painter's trees keep off those
+  boxes, and its pull request says so; a red at stage one in a pull request that meant to change no
+  world, no tuft and no name's box is a defect. A pin proves the worlds it pins and no other. **A
+  picture leaves the paint by one of two doors:** `encodeJpeg` in
   `src/render/paint/jpeg.ts` for the land and the sea, and `markPicture` in
   `src/render/paint/mark-picture.ts` for one settlement's mark on a clear ground, which is a PNG.
   The rest of the painter knows nothing of how a picture is packed. Outside it, `stampPng` in
