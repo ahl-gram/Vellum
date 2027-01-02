@@ -6,6 +6,7 @@ import { ribbonDress } from "../../src/itinerary/dress/context.ts";
 import { layoutRibbon, RIBBON_MARGIN, RIBBON_W } from "../../src/itinerary/dress/layout.ts";
 import { STYLES, type MapStyle } from "../../src/render/style.ts";
 import { capitalJourneys, namedJourney } from "../../test-support/ribbon-fixtures.ts";
+import { MARGIN_LETTER } from "../../test-support/margin-letter.ts";
 
 const SWEEP_SEEDS = [99, 15, 42];
 const DRESSES = ["antique", "ink"] as const;
@@ -98,8 +99,6 @@ test("the ribbon's bottom line gives the web address, and at its longest stays i
   }
 });
 
-// 2027-01-02: the most a letter of a chart's margin line rises and falls in shares of its size, as Brave draws the same faces; what was swept is at LINE_RISE in src/render/layers/frame.ts.
-const LETTER = { rise: 0.731, fall: 0.196 };
 // How far a strip's ink reaches past its outline at its ends; what was measured is at PAD_BOTTOM in src/site/ribbon/ink.ts.
 const STRIP_INK = 1.35;
 const INK_STRIP = new RegExp(
@@ -125,7 +124,7 @@ test("the ribbon's bottom line stands clear of the strips above it and the frame
           );
     assert.equal(outlines.length, layoutRibbon(road42).strips.length, `${dress}: every strip's outline was read`);
     const strips = Math.max(...outlines) + STRIP_INK;
-    const [top, foot] = [y! - LETTER.rise * size!, y! + LETTER.fall * size!];
+    const [top, foot] = [y! - MARGIN_LETTER.rise * size!, y! + MARGIN_LETTER.fall * size!];
     assert.ok(top > strips, `${dress}: the line's top at ${top.toFixed(2)}, the strips' foot at ${strips.toFixed(2)}`);
     assert.ok(foot < rule, `${dress}: the line's foot at ${foot.toFixed(2)}, the rule at ${rule.toFixed(2)}`);
   }

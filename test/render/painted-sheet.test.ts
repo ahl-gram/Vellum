@@ -14,6 +14,7 @@ import { marginFor } from "../../src/render/transform.ts";
 import { defaultRecipe, generateWorld } from "../../src/world/generate.ts";
 import { generateRegionWorld } from "../../src/world/region.ts";
 import { all, FULL, sheetOf } from "../../test-support/painted-dom.ts";
+import { MARGIN_LETTER } from "../../test-support/margin-letter.ts";
 
 const realms = generateWorld(defaultRecipe(42, { gridW: 160, gridH: 120 }));
 const lone = generateWorld(defaultRecipe(3, { gridW: 160, gridH: 120 }));
@@ -221,9 +222,6 @@ test("the bottom margin names a painted sheet's sea, and every other style by it
   }
 });
 
-// 2027-01-02: the most a letter of this line rises, falls and, averaged over the line, widens, in shares of its size, as Brave draws it over the five styles, the seven faces they name or fall to on a Mac and chart numbers up to 4294967295.
-const LETTER = { rise: 0.731, fall: 0.196, width: 0.614 };
-
 test("the bottom margin's line stands clear of the ticks, the inner rule and the panel's sides at every width, and shrinks only where it must (Issues #1654 and #1655)", () => {
   const num = (el: Element, name: string): number => Number(el.getAttribute(name));
   const shrunk: number[] = [];
@@ -242,10 +240,10 @@ test("the bottom margin's line stands clear of the ticks, the inner rule and the
         const panel = num(map, "y") + num(map, "height");
         assert.ok(panel < ticks && ticks < rule, `${named}: no strip was read`);
         const thick = style === "painted" ? num(line, "stroke-width") / 2 : 0;
-        const [top, foot] = [y - LETTER.rise * size - thick, y + LETTER.fall * size + thick];
+        const [top, foot] = [y - MARGIN_LETTER.rise * size - thick, y + MARGIN_LETTER.fall * size + thick];
         assert.ok(top > ticks, `${named}: the line's top at ${top.toFixed(2)} meets the ticks at ${ticks.toFixed(2)}`);
         assert.ok(foot < rule, `${named}: the line's foot at ${foot.toFixed(2)} meets the rule at ${rule.toFixed(2)}`);
-        const wide = line.textContent.length * (size * LETTER.width + spacing);
+        const wide = line.textContent.length * (size * MARGIN_LETTER.width + spacing);
         assert.ok(wide < widthPx - 2 * marginFor(widthPx), `${named}: the line draws ${wide.toFixed(1)} wide`);
         assert.ok(Math.abs(spacing / size - 2.5 / 11) < 1e-9, `${named}: the spacing keeps to the size`);
         if (style === "painted")
