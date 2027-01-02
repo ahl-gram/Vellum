@@ -231,7 +231,7 @@ test("the bottom margin's line stays within the map's width on the narrowest she
     const line = sheetOf(world, { style, widthPx }).querySelector("#layer-frame text")!;
     const read = (name: string): number => Number(line.getAttribute(name));
     const [size, spacing] = [read("font-size"), read("letter-spacing")];
-    const letters = line.textContent!.length;
+    const letters = line.textContent.length;
     return {
       size,
       spacing,
